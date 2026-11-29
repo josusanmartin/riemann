@@ -17,16 +17,16 @@
       "checkerReplayOf": "8fc5d941-2b55-4f40-98fd-100c6f954882",
       "setupLease": 1795929135601,
       "retryAt": 1795929225601,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1795929119837,
-      "lastProviderStatus": 400,
+      "stagedAt": 1795929140348,
       "allocationPinned": true,
       "baseCommitSha": "a9cdd9d8ecd6bd54cae85f810eae6c8514d18879",
       "track": "critical-line",
       "previousRecordId": "beiyi-devine-eight-ow-residual",
       "issuedAt": 1795928016663,
       "startedAt": 1795929112945,
-      "workerId": "bx_47tzvs4g"
+      "workerId": "bx_47tzvs4g",
+      "uploaded": true
     }
   },
   "pending": [],
