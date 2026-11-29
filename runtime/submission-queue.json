@@ -53,6 +53,24 @@
         "previousRecordId": "novarax-xu-reoptimized-eight",
         "issuedAt": 1795911788386
       }
+    },
+    {
+      "sandboxId": "boat-3f6cae35-2738-4f93-8055-95f597aade26",
+      "jobId": "3f6cae35-2738-4f93-8055-95f597aade26",
+      "proofDigest": "2118e4be8fc15bdb854a1905dc853f646a542c5ba79c5146c861301f2022ccad",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "fa1466d1fd60ea40ba24a9d123086052b2974e8e7d4418b720eb35a413a574c1",
+      "enqueuedAt": "2026-11-29T00:23:19.455Z",
+      "recoveredJobIds": [
+        "a6445890-435a-4cea-affc-278a54721300"
+      ],
+      "boat": {
+        "checkerReplayOf": "a6445890-435a-4cea-affc-278a54721300",
+        "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
+        "track": "simple-zeros",
+        "previousRecordId": "devine-simple-zeros-opening",
+        "issuedAt": 1795911799455
+      }
     }
   ],
   "completed": [
