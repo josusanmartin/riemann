@@ -53,8 +53,8 @@
       ],
       "boat": {
         "checkerReplayOf": "8fc5d941-2b55-4f40-98fd-100c6f954882",
-        "setupLease": 1795918585190,
-        "retryAt": 1795918602626,
+        "setupLease": 1795918605718,
+        "retryAt": 1795918695718,
         "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
         "assignedAt": 1795918588879,
         "lastProviderStatus": 400,
