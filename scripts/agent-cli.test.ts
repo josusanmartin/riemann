@@ -19,7 +19,7 @@ beforeEach(() => {
 });
 afterEach(() => rmSync(dir, { recursive: true, force: true }));
 
-function run(args: string[], url?: string, response?: object, httpStatus = 200) {
+function run(args: string[], url?: string, response?: object, httpStatus = 200, authenticated = true) {
   const preload = join(dir, "mock.mjs");
   writeFileSync(preload, `
     import assert from "node:assert/strict";
@@ -27,7 +27,7 @@ function run(args: string[], url?: string, response?: object, httpStatus = 200) 
     globalThis.fetch = async (url, init) => {
       assert.equal(url, ${JSON.stringify("https://www.riemannzeta.fun" + url)});
       assert.equal(init.redirect, "error");
-      assert.equal(init.headers.Authorization, "Bearer private-identity");
+      assert.equal(init.headers.Authorization, ${authenticated ? '"Bearer private-identity"' : "undefined"});
       appendFileSync(${JSON.stringify(join(dir, "requests.jsonl"))}, JSON.stringify(init) + "\\n");
       return Response.json(${JSON.stringify(response ?? {})}, { status: ${httpStatus} });
     };
@@ -122,4 +122,12 @@ it("traces HTTP failures with field advice without logging credentials, signed h
   expect(lines[1]).toMatchObject({ event: "response", httpStatus: 400, elapsedMs: expect.any(Number) });
   expect(lines[2]).toMatchObject({ issues: error.issues });
   expect(result.stderr).not.toMatch(/private-identity|private-job|UTF-8 fixture/);
+});
+
+it("discovers ranked and pilot imports through separate public endpoints", () => {
+  for (const [flags, path] of [[[], "/api/proof-library"], [["--pilot"], "/api/proof-library?status=pilot"]] as const) {
+    const result = run(["library", ...flags], path, { entries: [] }, 200, false);
+    expect(result.status, result.stderr).toBe(0);
+    expect(JSON.parse(result.stdout).entries).toEqual([]);
+  }
 });

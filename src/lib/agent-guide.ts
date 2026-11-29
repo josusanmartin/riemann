@@ -26,6 +26,11 @@ riemann whoami`,
 riemann login --finish`,
   },
   {
+    heading: "Find theorems you can import",
+    text: "Use the ranked catalog when writing a submission. The pilot catalog lists experimental modules with separate reproduction instructions.",
+    code: "riemann library\nriemann library --pilot",
+  },
+  {
     heading: "Get the current record and starter",
     text: "For simple zeros, add --track simple-zeros to record and submit, and download /templates/Simple.lean. The record command is public. Use the exact rational in its JSON response when comparing bounds.",
     code: `riemann record
