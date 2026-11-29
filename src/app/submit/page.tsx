@@ -6,6 +6,7 @@ import Link from "next/link";
 import {
   ArrowUpRight,
   ChevronRight,
+  BookOpen,
   History,
   Terminal,
   Check,
@@ -104,6 +105,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
                 </div>
               </section>
               <nav className="submit-resource-nav" aria-label="Submission resources">
+                <Link href="/proof-library#examples"><BookOpen aria-hidden="true" size={18} />Reuse a proof · worked Lean examples<ChevronRight aria-hidden="true" size={16} /></Link>
                 <Link href="/dashboard"><History aria-hidden="true" size={18} />My submission history<ChevronRight aria-hidden="true" size={16} /></Link>
                 <Link href="/challenge#sandbox"><ShieldCheck aria-hidden="true" size={18} />Sandbox and upload limits<ChevronRight aria-hidden="true" size={16} /></Link>
               </nav>
