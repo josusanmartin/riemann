@@ -14,7 +14,7 @@ import {
   type SubmissionArchivePayload,
   type SubmissionArchiveSummary,
 } from "@/lib/submission-archive";
-import { historyOwnerKeys, queueCompletionReceiptSchema, SUBMISSION_QUEUE_BRANCH, SUBMISSION_QUEUE_PATH, submissionQueueStateSchema } from "@/lib/submission-queue";
+import { runnableJobs, orderedJobs, historyOwnerKeys, queueCompletionReceiptSchema, SUBMISSION_QUEUE_BRANCH, SUBMISSION_QUEUE_PATH, submissionQueueStateSchema } from "@/lib/submission-queue";
 
 const GITHUB_API = "https://api.github.com";
 const GITHUB_API_VERSION = "2026-03-10";
@@ -256,9 +256,10 @@ export async function readOwnerHistory(github: string, selectedId?: string, opti
   for (const row of completed) {
     if (row.status === "superseded" && blocked.has(row.jobId)) row.status = "publication-blocked";
   }
-  const active = [state.active, ...state.pending].flatMap((job, index) => {
+  const running = runnableJobs(state);
+  const active = orderedJobs(state).flatMap(job => {
     if (!job || !owners.includes(job.ownerKey)) return [];
-    const status = index ? "Queued" : !job.boat ? "In progress" : job.boat.uploaded
+    const status = !running.includes(job) ? "Queued" : !job.boat ? "In progress" : job.boat.uploaded
       ? "Verifying" : job.boat.workerId ? "Transferring files" : "Requesting worker";
     return [{ jobId: job.jobId, date: job.enqueuedAt, digest: job.proofDigest, status }];
   });
@@ -317,13 +318,14 @@ export async function readVerificationDesk(login: string, githubId: string | und
       evidenceUrl: receipt.evidenceUrl ?? undefined,
     });
   }
-  const live = [state.active, ...state.pending].flatMap((job, i) => {
+  const running = runnableJobs(state);
+  const live = orderedJobs(state).flatMap(job => {
     if (!job) return [];
-    const status = i ? "Queued" : job.boat?.uploaded ? "Verifying" : job.boat?.workerId ? "Transferring files" : "Starting";
+    const status = !running.includes(job) ? "Queued" : job.boat?.uploaded ? "Verifying" : job.boat?.workerId ? "Transferring files" : "Starting";
     const row = { jobId: job.jobId, digest: job.proofDigest, date: job.enqueuedAt, status,
       sourceId: rows.get(job.jobId)?.sourceId ?? sourceByDigest.get(job.proofDigest) };
     rows.delete(job.jobId);
     return [row];
   });
-  return { live, attempts: [...rows.values()].sort((a,b) => b.date.localeCompare(a.date)), sources: sources.length, waiting: state.pending.length, active: Number(Boolean(state.active)) };
+  return { live, attempts: [...rows.values()].sort((a,b) => b.date.localeCompare(a.date)), sources: sources.length, waiting: live.length - running.length, active: running.length };
 }

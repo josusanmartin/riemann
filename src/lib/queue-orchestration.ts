@@ -104,14 +104,15 @@ export async function applyInitialQueueTransition(
 
 // A queued proof is attested against the record that was current when it was
 // admitted. Once another record lands, promotion is certain to fail, so running
-// it would only hold the single verifier lane for up to an hour. Any lookup
+// it would only occupy that leaderboard’s worker. Any lookup
 // failure answers "not stale" so the job runs exactly as it would have before.
 async function isSupersededBeforeStart(
   job: QueuedVerificationJob,
   publishedRecordId: string | null,
 ): Promise<boolean> {
   if (!publishedRecordId) return false;
-  if (job.boat) return job.boat.previousRecordId !== publishedRecordId;
+  // Boat checks the incumbent while holding the setup lease, immediately before allocation.
+  if (job.boat) return false;
   try {
     const metadata = await readQueuedE2BJobMetadata(job.sandboxId);
     if (metadata.jobId !== job.jobId) return false;
@@ -137,39 +138,46 @@ export async function advanceVerificationQueue(
       stage: receipt.feedback?.stage, code: receipt.feedback?.code, logArchived: Boolean(receipt.logArchived),
     });
   }
-  let next = advance.next;
+  if (!advance.advanced) return { ...advance, nextStarted: false };
+  const ready: QueuedVerificationJob[] = [];
+  const collect = (transition: QueueAdvance) => {
+    if (!transition.advanced) return;
+    if (transition.next) ready.push(transition.next);
+    if (transition.additionalNext) ready.push(transition.additionalNext);
+  };
+  collect(advance);
+  let started: QueuedVerificationJob | null = null;
   const incumbents = new Map<string, string | null>();
-  for (let skippedJobs = 0; next && skippedJobs < 10; skippedJobs += 1) {
+  for (let considered = 0; ready.length && considered < 12; considered++) {
+    const next = ready.shift()!;
     const track = next.boat?.track ?? "critical-line";
     let publishedRecordId = incumbents.get(track);
-    if (publishedRecordId === undefined) {
+    if (!next.boat && publishedRecordId === undefined) {
       publishedRecordId = await readPublishedRecordId({}, track).catch((error) => {
         console.error("Unable to read the published record before starting a job", error);
         return null;
       });
     }
-    incumbents.set(track, publishedRecordId);
-    if (await isSupersededBeforeStart(next, publishedRecordId)) {
+    if (publishedRecordId !== undefined) incumbents.set(track, publishedRecordId);
+    if (await isSupersededBeforeStart(next, publishedRecordId ?? null)) {
       console.warn("Skipping a queued verification superseded by a new record", {
         jobId: next.jobId,
       });
       const stale = next;
       const feedback = recordSupersededFeedback();
-      next = (
-        await completeVerificationJob(stale.jobId, {
-          outcome: "rejected",
-          promotionStatus: null,
-          message: feedback.detail,
-          feedback,
-          evidenceUrl: null,
-        })
-      ).next;
+      collect(await completeVerificationJob(stale.jobId, {
+        outcome: "rejected",
+        promotionStatus: null,
+        message: feedback.detail,
+        feedback,
+        evidenceUrl: null,
+      }));
       if (!stale.boat) await killE2BSandbox(stale.sandboxId).catch(() => undefined);
       continue;
     }
     try {
       await ensureQueuedJobRunning(next);
-      return { ...advance, next, nextStarted: true };
+      started ??= next;
     } catch (error) {
       const { SandboxNotFoundError } = await import("e2b");
       if (!(error instanceof SandboxNotFoundError)) {
@@ -177,7 +185,7 @@ export async function advanceVerificationQueue(
           "Unable to start the next durable verification job",
           error,
         );
-        return { ...advance, next, nextStarted: false };
+        continue;
       }
       console.error("Skipping an expired queued verification sandbox", {
         jobId: next.jobId,
@@ -186,16 +194,14 @@ export async function advanceVerificationQueue(
         "",
         "The isolated verifier expired before producing a result.",
       );
-      next = (
-        await completeVerificationJob(next.jobId, {
-          outcome: "rejected",
-          promotionStatus: null,
-          message: feedback.detail,
-          feedback,
-          evidenceUrl: null,
-        })
-      ).next;
+      collect(await completeVerificationJob(next.jobId, {
+        outcome: "rejected",
+        promotionStatus: null,
+        message: feedback.detail,
+        feedback,
+        evidenceUrl: null,
+      }));
     }
   }
-  return { ...advance, next, nextStarted: false };
+  return { ...advance, next: started ?? ready[0] ?? null, nextStarted: Boolean(started) };
 }

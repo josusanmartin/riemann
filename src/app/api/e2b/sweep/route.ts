@@ -21,7 +21,7 @@ import {
   ensureQueuedJobRunning,
 } from "@/lib/queue-orchestration";
 import {
-  getActiveVerificationJob,
+  getRunnableVerificationJobs,
   type QueuedVerificationJob,
 } from "@/lib/submission-queue";
 import { describeVerifierRejection } from "@/lib/verifier-feedback";
@@ -53,13 +53,23 @@ export async function GET(request: Request): Promise<Response> {
 
   let activeQueueJob: QueuedVerificationJob | null = null;
   try {
-    activeQueueJob = await getActiveVerificationJob();
+    const running = await getRunnableVerificationJobs();
+    activeQueueJob = running[0] ?? null;
     if (!activeQueueJob) return noStore(200, { status: "idle" });
     if (activeQueueJob.boat) {
-      const result = await reconcileBoat(activeQueueJob);
-      if (result.status === "running") return noStore(200, {error:"result_not_ready"});
-      if (result.status === "rejected") return noStore(200,{status:"rejected-cleaned"});
-      return noStore(200,{status:result.promotion.status === "superseded" ? "superseded" : "promoted"});
+      const results = await Promise.allSettled(running.map(async job => {
+        const result = await reconcileBoat(job);
+        const status = result.status === "running" ? "running" : result.status === "rejected"
+          ? "rejected-cleaned" : result.promotion.status === "superseded" ? "superseded" : "promoted";
+        return { jobId: job.jobId, track: job.boat?.track ?? "critical-line", status };
+      }));
+      const jobs = results.flatMap(result => result.status === "fulfilled" ? [result.value] : []);
+      for (const result of results) {
+        if (result.status === "rejected") console.error("Boat sweep failed", result.reason);
+      }
+      if (jobs.length !== running.length) return noStore(503, { error: "sweep_failed", jobs });
+      const finished = jobs.find(job => job.status !== "running");
+      return noStore(200, finished ? { status: finished.status, jobs } : { error: "result_not_ready", jobs });
     }
     const job = await readQueuedE2BJobMetadata(activeQueueJob.sandboxId);
     assertQueueJobMatches(activeQueueJob, job);

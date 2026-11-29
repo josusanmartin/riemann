@@ -46,6 +46,7 @@ vi.mock("@/lib/submission-jobs", async (importOriginal) => {
 });
 vi.mock("@/lib/submission-queue", () => ({
   getActiveVerificationJob: mocks.getActiveVerificationJob,
+  getRunnableVerificationJobs: async () => { const job = await mocks.getActiveVerificationJob(); return job ? [job] : []; },
   inspectVerificationJob: mocks.inspectVerificationJob,
 }));
 vi.mock("@/lib/queue-orchestration", () => ({

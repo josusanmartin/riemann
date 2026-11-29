@@ -7,7 +7,7 @@ import { ensureBoatWorker, reconcileBoat, reserveBoatJob, scheduleBoatSetup } fr
 
 const m = vi.hoisted(() => ({
   wait: vi.fn(), update: vi.fn(), claim: vi.fn(), find: vi.fn(), after: vi.fn(), active: vi.fn(),
-  retry: vi.fn(),
+  retry: vi.fn(), published: vi.fn(),
   archive: vi.fn(),
   create: vi.fn(),
   upload: vi.fn(),
@@ -19,7 +19,7 @@ const m = vi.hoisted(() => ({
 }));
 vi.mock("node:timers/promises", () => ({ setTimeout: m.wait }));
 vi.mock("next/server", () => ({ after: m.after }));
-vi.mock("./submission-queue", () => ({ claimBoatSetup: m.claim, getActiveVerificationJob: m.active, updateBoatJob: m.update, retryBoatAfterOom: m.retry }));
+vi.mock("./submission-queue", () => ({ claimBoatSetup: m.claim, inspectVerificationJob: m.active, readPublishedRecordId: m.published, updateBoatJob: m.update, retryBoatAfterOom: m.retry }));
 vi.mock("./submission-archive-store", () => ({
   readSubmissionArchive: m.archive,
 }));
@@ -29,7 +29,7 @@ vi.mock("./boat-worker", () => ({
   BoatError: class extends Error { constructor(readonly status: number, readonly code: string, readonly operation?: string) { super(code); } },
   findCompetitiveWorker: m.find,
   readBoatFile: m.read,
-  activeBoatFlow: m.flow,
+  verifierCapacityBusy: m.flow,
   createBoatWorker: m.create,
   stageBoatFiles: m.upload,
   boatResult: m.result,
@@ -79,6 +79,8 @@ beforeEach(() => {
   });
   m.create.mockResolvedValue(id);
   m.flow.mockResolvedValue(false);
+  m.published.mockResolvedValue("previous");
+  m.active.mockImplementation(async () => ({status: "active", job}));
   m.stop.mockResolvedValue(undefined);
 });
 describe("competitive Boat queue", () => {
@@ -110,7 +112,7 @@ describe("competitive Boat queue", () => {
   it("retries a temporary outage after admission without a browser poll", async () => {
     m.create.mockRejectedValueOnce(new BoatError(503, "fixture")).mockResolvedValue(id);
     m.wait.mockImplementation(async () => { job.boat!.retryAt = 0; job.boat!.startedAt = Date.now() - 10_000; });
-    m.active.mockImplementation(async () => job);
+    m.active.mockImplementation(async () => ({status: "active", job}));
     scheduleBoatSetup(job);
     expect(m.create).not.toHaveBeenCalled();
     await m.after.mock.calls[0][0]();
@@ -268,4 +270,15 @@ it("retries an HTTP 400 from staging on the same VM without charging another adm
   await ensureBoatWorker(job);
   expect(m.create).toHaveBeenCalledTimes(1);
   expect(job.boat?.uploaded).toBe(true);
+});
+
+it("checks the selected board before paying for a stale queued proof", async () => {
+  job.boat!.track = "simple-zeros";
+  m.published.mockResolvedValue("new-simple-record");
+  expect((await reconcileBoat(job)).status).toBe("rejected");
+  expect(m.published).toHaveBeenCalledWith({}, "simple-zeros");
+  expect(m.create).not.toHaveBeenCalled();
+  expect(m.advance).toHaveBeenCalledWith(job.jobId, expect.objectContaining({
+    outcome: "rejected", feedback: expect.objectContaining({ code: "record-superseded" }),
+  }));
 });

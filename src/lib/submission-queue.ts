@@ -114,7 +114,7 @@ export const queueCompletionReceiptSchema = z
 
 export const submissionQueueStateSchema = z
   .object({
-    schemaVersion: z.literal(1),
+    schemaVersion: z.union([z.literal(1), z.literal(2)]),
     active: queuedVerificationJobSchema.nullable(),
     pending: z.array(queuedVerificationJobSchema).max(MAX_QUEUED_SUBMISSIONS),
     completed: z.array(queueCompletionReceiptSchema).max(MAX_COMPLETED_RECEIPTS),
@@ -164,6 +164,50 @@ export type QueuedVerificationJob = z.infer<typeof queuedVerificationJobSchema>;
 export type QueueCompletionReceipt = z.infer<typeof queueCompletionReceiptSchema>;
 export type SubmissionQueueState = z.infer<typeof submissionQueueStateSchema>;
 
+// Keep the persisted FIFO compatible with existing admissions. The first job of
+// each board can run; a larger retry or legacy worker reserves both slots.
+export function orderedJobs(state: SubmissionQueueState): QueuedVerificationJob[] {
+  return state.active ? [state.active, ...state.pending] : [...state.pending];
+}
+
+function exclusive(job: QueuedVerificationJob) {
+  return !job.boat || Boolean(job.boat.memoryReplayOf);
+}
+
+export function runnableJobs(state: SubmissionQueueState): QueuedVerificationJob[] {
+  const first = state.active;
+  if (!first) return [];
+  if (!exclusive(first)) {
+    for (const job of state.pending) {
+      if (exclusive(job)) break;
+      if ((job.boat?.track ?? "critical-line") !== (first.boat?.track ?? "critical-line")) return [first, job];
+    }
+  }
+  return [first];
+}
+
+function withJobs(state: SubmissionQueueState, jobs: QueuedVerificationJob[]): SubmissionQueueState {
+  return { ...state, active: jobs[0] ?? null, pending: jobs.slice(1) };
+}
+
+function queuePosition(state: SubmissionQueueState, job: QueuedVerificationJob): number {
+  if (runnableJobs(state).some(active => active.jobId === job.jobId)) return 0;
+  const jobs = orderedJobs(state);
+  const ahead = jobs.slice(0, jobs.findIndex(entry => entry.jobId === job.jobId));
+  if (exclusive(job)) return ahead.length;
+  // All earlier jobs must finish before an exclusive worker can run.
+  let blockers = 0;
+  for (const [index, entry] of ahead.entries()) {
+    if (exclusive(entry)) blockers = index + 1;
+    else if ((entry.boat?.track ?? "critical-line") === (job.boat?.track ?? "critical-line")) blockers++;
+  }
+  return blockers;
+}
+
+function updateLiveJob(state: SubmissionQueueState, originalId: string, replacement: QueuedVerificationJob) {
+  return withJobs(state, orderedJobs(state).map(job => job.jobId === originalId ? replacement : job));
+}
+
 export type QueueJobInput = {
   boat?: Pick<z.infer<typeof boatJobSchema>, "baseCommitSha" | "previousRecordId" | "issuedAt" | "track">;
   sandboxId: string;
@@ -203,6 +247,7 @@ export type OwnerQueueInspection =
 
 export type QueueAdvance = {
   advanced: boolean;
+  additionalNext?: QueuedVerificationJob;
   next: QueuedVerificationJob | null;
   receipt: QueueCompletionReceipt | null;
 };
@@ -363,15 +408,12 @@ export function enqueueQueueState(
     ) {
       throw new Error("Queue retry does not match the admitted job identity");
     }
-    const active = next.active?.jobId === existing.jobId;
     return {
       state: next,
       changed: false,
       result: {
         job: existing,
-        position: active
-          ? 0
-          : next.pending.findIndex((job) => job.jobId === existing.jobId) + 1,
+        position: queuePosition(next, existing),
         dailyUsed: used,
         dailyLimit,
         shouldStart: false,
@@ -398,16 +440,10 @@ export function enqueueQueueState(
     enqueuedAt: now.toISOString(),
   });
   next.daily.attempts[ownerKey] = used + 1;
-  let position: number;
-  let shouldStart = false;
-  if (next.active) {
-    next.pending.push(job);
-    position = next.pending.length;
-  } else {
-    next.active = job;
-    position = 0;
-    shouldStart = true;
-  }
+  if (next.active) next.pending.push(job);
+  else next.active = job;
+  const position = queuePosition(next, job);
+  const shouldStart = position === 0;
   return {
     state: submissionQueueStateSchema.parse(next),
     changed: true,
@@ -438,7 +474,9 @@ export function completeQueueState(
       result: { advanced: false, next: parsed.active, receipt: existingReceipt },
     };
   }
-  if (parsed.active?.jobId !== jobId) {
+  const running = runnableJobs(parsed);
+  const active = running.find(job => job.jobId === jobId);
+  if (!active) {
     return {
       state: parsed,
       changed: false,
@@ -448,20 +486,19 @@ export function completeQueueState(
   const receipt = queueCompletionReceiptSchema.parse({
     ...completion,
     jobId,
-    proofDigest: parsed.active.proofDigest,
+    proofDigest: active.proofDigest,
     completedAt: completion.completedAt ?? now.toISOString(),
-    ...(parsed.active.recoveredJobIds
-      ? { recoveredJobIds: parsed.active.recoveredJobIds }
+    ...(active.recoveredJobIds
+      ? { recoveredJobIds: active.recoveredJobIds }
       : {}),
     ...(logArchived ? { logArchived: true } : {}),
-    ...(parsed.active.boat?.checkerReplayOf ? { firstAttemptLogId: parsed.active.boat.checkerReplayOf } : {}),
-    ...(parsed.active.boat?.retiredWorkerId
-      ? { firstAttemptLogId: parsed.active.boat.memoryReplayOf }
+    ...(active.boat?.checkerReplayOf ? { firstAttemptLogId: active.boat.checkerReplayOf } : {}),
+    ...(active.boat?.retiredWorkerId
+      ? { firstAttemptLogId: active.boat.memoryReplayOf }
       : {}),
   });
-  const pending = [...parsed.pending];
-  const next = pending.shift() ?? null;
-  const active = parsed.active;
+  const survivors = running.filter(job => job.jobId !== jobId);
+  const waiting = orderedJobs(parsed).filter(job => !running.some(activeJob => activeJob.jobId === job.jobId));
   let daily = parsed.daily;
   if (setupFailure && completion.outcome === "rejected" && active.boat && !active.boat.uploaded &&
       !active.boat.memoryReplayOf && !active.boat.checkerReplayOf &&
@@ -470,18 +507,17 @@ export function completeQueueState(
     daily = { ...daily, attempts: { ...daily.attempts, [active.ownerKey]: Math.max(0, used - 1) } };
   }
   const updated = submissionQueueStateSchema.parse({
-    ...parsed,
+    ...withJobs(parsed, [...survivors, ...waiting]),
     daily,
-    active: next,
-    pending,
     completed: [receipt, ...parsed.completed].slice(0, MAX_COMPLETED_RECEIPTS),
   });
+  const [next, additionalNext] = runnableJobs(updated).filter(job => !survivors.some(other => other.jobId === job.jobId));
   return {
     state: updated,
     changed: true,
-    result: { advanced: true, next, receipt },
+    result: { advanced: true, next: next ?? null, ...(additionalNext && { additionalNext }), receipt },
     files: [{
-      path: `runtime/history/${parsed.active.ownerKey}/${receipt.completedAt}_${receipt.outcome}_${receipt.proofDigest}_${jobId}.json`,
+      path: `runtime/history/${active.ownerKey}/${receipt.completedAt}_${receipt.outcome}_${receipt.proofDigest}_${jobId}.json`,
       content: JSON.stringify(receipt),
     }],
   };
@@ -493,13 +529,14 @@ export function replaceActiveQueueState(
   replacement: ActiveQueueJobReplacement,
 ): QueueMutation<QueuedVerificationJob> {
   const parsed = submissionQueueStateSchema.parse(state);
+  const active = runnableJobs(parsed).find(job => job.jobId === expected.jobId);
   if (
-    !parsed.active ||
-    parsed.active.sandboxId !== expected.sandboxId ||
-    parsed.active.jobId !== expected.jobId ||
-    parsed.active.proofDigest !== expected.proofDigest ||
-    parsed.active.ownerKey !== expected.ownerKey ||
-    parsed.active.submissionKey !== expected.submissionKey
+    !active ||
+    active.sandboxId !== expected.sandboxId ||
+    active.jobId !== expected.jobId ||
+    active.proofDigest !== expected.proofDigest ||
+    active.ownerKey !== expected.ownerKey ||
+    active.submissionKey !== expected.submissionKey
   ) {
     throw new Error("The active verification job changed before recovery");
   }
@@ -517,7 +554,7 @@ export function replaceActiveQueueState(
     ),
   });
   return {
-    state: submissionQueueStateSchema.parse({ ...parsed, active: recovered }),
+    state: submissionQueueStateSchema.parse(updateLiveJob(parsed, expected.jobId, recovered)),
     result: recovered,
     changed: true,
   };
@@ -530,12 +567,10 @@ export function inspectQueueState(
   const parsed = submissionQueueStateSchema.parse(state);
   const matches = (candidate: { jobId: string; recoveredJobIds?: string[] }) =>
     candidate.jobId === jobId || Boolean(candidate.recoveredJobIds?.includes(jobId));
-  if (parsed.active && matches(parsed.active)) {
-    return { status: "active", position: 0, job: parsed.active };
-  }
-  const index = parsed.pending.findIndex(matches);
-  if (index >= 0) {
-    return { status: "queued", position: index + 1, job: parsed.pending[index] };
+  const job = orderedJobs(parsed).find(matches);
+  if (job) {
+    const position = queuePosition(parsed, job);
+    return position === 0 ? { status: "active", position: 0, job } : { status: "queued", position, job };
   }
   const receipt = parsed.completed.find(matches);
   return receipt ? { status: "completed", receipt } : { status: "missing" };
@@ -549,13 +584,11 @@ export function inspectOwnerQueueState(
 ): OwnerQueueInspection {
   const parsed = submissionQueueStateSchema.parse(state);
   const owners = historyOwnerKeys(github, githubId, ownerSecret);
-  if (parsed.active && owners.includes(parsed.active.ownerKey)) {
-    return { status: "active", position: 0, job: parsed.active };
-  }
-  const index = parsed.pending.findIndex((job) => owners.includes(job.ownerKey));
-  return index >= 0
-    ? { status: "queued", position: index + 1, job: parsed.pending[index] }
-    : { status: "missing" };
+  const matches = (job: QueuedVerificationJob) => owners.includes(job.ownerKey);
+  const job = runnableJobs(parsed).find(matches) ?? parsed.pending.find(matches);
+  if (!job) return { status: "missing" };
+  const position = queuePosition(parsed, job);
+  return position === 0 ? { status: "active", position: 0, job } : { status: "queued", position, job };
 }
 
 function requiredToken(options: QueueOptions): string {
@@ -733,7 +766,8 @@ async function writeStateCommit(
   const files = [
     {
       path: SUBMISSION_QUEUE_PATH,
-      content: `${JSON.stringify(state, null, 2)}\n`,
+      // A single-worker deployment must fail closed while two boards are live.
+      content: `${JSON.stringify({ ...state, schemaVersion: runnableJobs(state).length > 1 ? 2 : 1 }, null, 2)}\n`,
     },
     ...additionalFiles,
   ];
@@ -940,8 +974,9 @@ export function completeVerificationJob(
     { ...options, now },
     "queue: complete and advance formal verification FIFO",
     (state) => {
-      if (setupLease !== undefined && state.active?.jobId === jobId &&
-          (state.active.boat?.setupLease !== setupLease || state.active.boat.uploaded)) {
+      const assigned = runnableJobs(state).find(job => job.jobId === jobId);
+      if (setupLease !== undefined && assigned &&
+          (assigned.boat?.setupLease !== setupLease || assigned.boat.uploaded)) {
         throw new Error("Boat setup has moved on");
       }
       const mutation = completeQueueState(state, jobId, completion, now, archiveKey !== undefined, setupLease !== undefined);
@@ -977,7 +1012,9 @@ export function replaceActiveVerificationJob(
 export function retryBoatMemoryState(
   state: SubmissionQueueState, expected: QueuedVerificationJob, nextId: string, issuedAt: number,
 ): QueueMutation<QueuedVerificationJob> {
-  const active = state.active;
+  const running = runnableJobs(state);
+  const active = orderedJobs(state).find(job => job.boat?.memoryReplayOf === expected.jobId) ??
+    running.find(job => job.jobId === expected.jobId);
   if (active?.boat?.memoryReplayOf === expected.jobId &&
       active.proofDigest === expected.proofDigest && active.ownerKey === expected.ownerKey) {
     return { state, result: active, changed: false };
@@ -995,7 +1032,11 @@ export function retryBoatMemoryState(
     boat: { track: boat.track, baseCommitSha: boat.baseCommitSha, previousRecordId: boat.previousRecordId,
       issuedAt, memoryReplayOf: active.jobId, retiredWorkerId: boat.workerId },
   });
-  return { state: { ...replacement.state, active: retry }, result: retry, changed: true };
+  // Let a peer already holding a slot finish. Put the exclusive retry ahead
+  // of all waiting jobs so a stream of standard submissions cannot starve it.
+  const peers = running.filter(job => job.jobId !== expected.jobId);
+  const waiting = orderedJobs(state).filter(job => !running.some(activeJob => activeJob.jobId === job.jobId));
+  return { state: withJobs(state, [...peers, retry, ...waiting]), result: retry, changed: true };
 }
 
 export function retryBoatAfterOom(
@@ -1024,7 +1065,7 @@ export async function requeueCheckerFailure(admissionRevision: string, originalI
   const lineage = z.object({ status: z.enum(["ahead", "identical"]) });
   lineage.parse(await client.json(repositoryPath(`compare/${admissionRevision}...${SUBMISSION_QUEUE_BRANCH}`)));
   const historical = await readState(client, admissionRevision);
-  const original = historical.active;
+  const original = runnableJobs(historical).find(job => job.jobId === originalId);
   if (original?.jobId !== originalId || !original.boat?.uploaded || original.boat.checkerReplayOf || original.boat.memoryReplayOf) {
     throw new Error("Select the original staged Boat admission");
   }
@@ -1119,20 +1160,28 @@ export async function getActiveVerificationJob(
   return (await readBranchState(client))?.active ?? null;
 }
 
+export async function getRunnableVerificationJobs(options: QueueOptions = {}) {
+  const client = new QueueGitHubClient(requiredToken(options), options.fetchImplementation ?? fetch);
+  const state = await readBranchState(client);
+  return state ? runnableJobs(state) : [];
+}
+
 type BoatState = NonNullable<QueuedVerificationJob["boat"]>;
 
 export function claimBoatSetup(jobId: string, now = Date.now(), options: QueueOptions = {}) {
   return mutateQueue(options, "queue: reserve Boat setup attempt", state => {
-    const job = state.active;
-    if (!job?.boat || job.jobId !== jobId) throw new Error("Boat job is no longer active");
+    const running = runnableJobs(state);
+    const eligibleIds = running.map(entry => entry.jobId);
+    const job = running.find(entry => entry.jobId === jobId);
+    if (!job?.boat) throw new Error("Boat job is no longer active");
     if (job.boat.uploaded || (job.boat.retryAt ?? 0) > now) {
-      return { changed: false, state, result: { job, claimed: false } };
+      return { changed: false, state, result: { job, claimed: false, eligibleIds } };
     }
     // The lease outlives a setup request. If its caller disappears another
     // checker can resume with the job's original Boat idempotency key.
     const boat = { ...job.boat, startedAt: job.boat.startedAt ?? now, setupLease: now, retryAt: now + 90_000 };
     const active = { ...job, boat };
-    return { changed: true, state: { ...state, active }, result: { job: active, claimed: true } };
+    return { changed: true, state: updateLiveJob(state, jobId, active), result: { job: active, claimed: true, eligibleIds } };
   });
 }
 
@@ -1140,11 +1189,11 @@ export function updateBoatJob(jobId: string, setupLease: number, update: Partial
   "workerId" | "uploaded" | "assignedAt" | "stagedAt" | "lastProviderStatus" | "setupIssue" | "startedAt" | "retryAt"
 >>) {
   return mutateQueue({}, "queue: update Boat setup", state => {
-    const job = state.active;
-    if (!job?.boat || job.jobId !== jobId || job.boat.setupLease !== setupLease) throw new Error("Boat setup has moved on");
+    const job = runnableJobs(state).find(entry => entry.jobId === jobId);
+    if (!job?.boat || job.boat.setupLease !== setupLease) throw new Error("Boat setup has moved on");
     if (job.boat.workerId && update.workerId && job.boat.workerId !== update.workerId) throw new Error("Boat worker mismatch");
     const boat = boatJobSchema.parse({ ...job.boat, ...update });
     const active = { ...job, boat };
-    return { changed: true, state: { ...state, active }, result: active };
+    return { changed: true, state: updateLiveJob(state, jobId, active), result: active };
   });
 }
