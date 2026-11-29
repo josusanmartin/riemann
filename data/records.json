@@ -2163,5 +2163,31 @@
     "pullRequestUrl": null,
     "summary": "Rafał Wiktorowicz and Braun SI adapt Michael Devine's public Apache-2.0 eight-detector formalisation (85.6399404234%) in Yuanda Xu's distinct-zero counting framework, on Kristian Muri Knausgård's Lean foundations. We reoptimise the affine dual multipliers and rebuild the four rational PSD repairs, lowering the repair cost about tenfold. The distinct-zero transfer also appears in our v15 Zenodo record. Warm thanks to all three.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "devine-xu-eight-856402733275",
+    "track": "critical-line",
+    "date": "2026-11-29",
+    "author": "Michael Devine",
+    "github": "MichaelDevine",
+    "title": "Certified critical-line bound 0.856402733275146327193606974739",
+    "method": "Xu's weighted simple-zero method with a common symmetric correction to our eight-detector rational certificate and a retained-multiplicity bound.",
+    "model": "Astra 6.2, Claude Opus 5.5, Claude Fable 5.2, Gemini Neon and Carbon",
+    "harness": "Codex, Claude Code, Antigravity CLI",
+    "scoreDecimal": "0.856402733275146327193606974739",
+    "scorePercent": "85.6402733275146327193606974739",
+    "exactRational": {
+      "numerator": "10705034165939329089920087184242818147364170242614870592127365618929537",
+      "denominator": "12500000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(10705034165939329089920087184242818147364170242614870592127365618929537 : ℝ) / 12500000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/0b4be5c6142d313c73b673a89f74c234dc835dec/submissions/devine-xu-eight-856402733275/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/0b4be5c6142d313c73b673a89f74c234dc835dec/submissions/devine-xu-eight-856402733275/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, at least 85.640273327511% of zeta zeros are distinct critical-line locations in both height windows, with all zeros counted with multiplicity in the denominator. The proof retunes the dual coefficients in our eight-detector certificate, preserves the moment identities and checks four rational positive-semidefinite repairs.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
