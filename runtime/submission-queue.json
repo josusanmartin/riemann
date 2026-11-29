@@ -1,47 +1,35 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-fe26a5f2-05d5-4be9-9caf-028afdadb717",
-    "jobId": "fe26a5f2-05d5-4be9-9caf-028afdadb717",
-    "proofDigest": "8a7c2f584cd65c8322fe122e4ebd18f5065c66ea044ea330e61c5f130b76fa94",
-    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "bc8324bcea6df113a011811fff1d7dc3e27bc62b7f04ab7ef8a7826a7afb31d9",
-    "enqueuedAt": "2026-11-29T00:15:48.311Z",
+    "sandboxId": "boat-3f6cae35-2738-4f93-8055-95f597aade26",
+    "jobId": "3f6cae35-2738-4f93-8055-95f597aade26",
+    "proofDigest": "2118e4be8fc15bdb854a1905dc853f646a542c5ba79c5146c861301f2022ccad",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "fa1466d1fd60ea40ba24a9d123086052b2974e8e7d4418b720eb35a413a574c1",
+    "enqueuedAt": "2026-11-29T00:23:19.455Z",
+    "recoveredJobIds": [
+      "a6445890-435a-4cea-affc-278a54721300"
+    ],
     "boat": {
-      "setupLease": 1795913794714,
-      "retryAt": 1795913884714,
-      "assignedAt": 1795913739562,
-      "stagedAt": 1795913800415,
+      "checkerReplayOf": "a6445890-435a-4cea-affc-278a54721300",
       "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
       "track": "simple-zeros",
       "previousRecordId": "devine-simple-zeros-opening",
-      "issuedAt": 1795911348310,
-      "startedAt": 1795913736067,
-      "workerId": "bx_grrwhksy",
-      "uploaded": true
+      "issuedAt": 1795911799455
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-3f6cae35-2738-4f93-8055-95f597aade26",
-      "jobId": "3f6cae35-2738-4f93-8055-95f597aade26",
-      "proofDigest": "2118e4be8fc15bdb854a1905dc853f646a542c5ba79c5146c861301f2022ccad",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "fa1466d1fd60ea40ba24a9d123086052b2974e8e7d4418b720eb35a413a574c1",
-      "enqueuedAt": "2026-11-29T00:23:19.455Z",
-      "recoveredJobIds": [
-        "a6445890-435a-4cea-affc-278a54721300"
-      ],
-      "boat": {
-        "checkerReplayOf": "a6445890-435a-4cea-affc-278a54721300",
-        "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
-        "track": "simple-zeros",
-        "previousRecordId": "devine-simple-zeros-opening",
-        "issuedAt": 1795911799455
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "fe26a5f2-05d5-4be9-9caf-028afdadb717",
+      "proofDigest": "8a7c2f584cd65c8322fe122e4ebd18f5065c66ea044ea330e61c5f130b76fa94",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e45b22dfeeb08442cff60979eeb70287f13b847a/submissions/novarax-simple-zeros-eight-detectors",
+      "completedAt": "2026-11-29T03:07:56.967Z",
+      "logArchived": true
+    },
     {
       "jobId": "c78b0bdc-23dd-4358-ab26-cbe84c65ac7a",
       "proofDigest": "2d86bfa7b3f95df0f6dcdf7b2826be4fe9151afee9858a2b4f24e8592f248945",
