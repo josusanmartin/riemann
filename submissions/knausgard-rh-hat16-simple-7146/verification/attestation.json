@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-zeros",
+  "submissionId": "knausgard-rh-hat16-simple-7146",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "model": "Claude Opus 5.5 and GPT-6.2 Astra (earlier modules also Claude Fable 5.2)",
+  "harness": "Claude and Codex",
+  "score": {
+    "numerator": "7146",
+    "denominator": "10000"
+  },
+  "scoreDecimal": "0.714600000000000000000000000000",
+  "previousRecordId": "knausgard-rh-localised-simple-71338",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-11-29T23:00:51.493Z",
+  "challengeDigest": "da8dab4a87fe51a89f2478d30c83b4f09f925a7a584d5720b8908562692c72e9",
+  "verifierTemplateDigest": "0f492db6b4c5b4b4123cf2bab67b4f5d2124ee4c1d0eec0880499ae8fbb92ce1",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "85438007ca7f334cfa2391a0c867588382193af1dafe61479195c07ec654ed98",
+    "solutionSha256": "6ac294f35fb1a09d5efa7392919ba310a33d269e0616d7a0b4e6eb71e1cc78b6"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
