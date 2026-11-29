@@ -16,6 +16,11 @@
     "availability": "ranked",
     "module": "Zeta23.Unconditional",
     "title": "Two-thirds critical-line bounds",
+    "examples": [{
+      "title": "Turn a proven coefficient into an exact rational claim",
+      "description": "Supply a proof that your rational is at most the proven coefficient. The helper preserves the error estimate for the same count and interval.",
+      "url": "https://www.riemannzeta.fun/proof-examples/RationalClaim.lean"
+    }],
     "description": "Both the dyadic and cumulative bounds count distinct zeros on the critical line against all zeros counted with multiplicity.",
     "attribution": "Zeta23 contributors; mathematics of Alpöge and Furman",
     "sourceUrl": "https://github.com/anthropics/formal-math/blob/3635e74826a4c1fcece7d1cd2b6fa75e43a00510/Zeta23/Unconditional.lean",
