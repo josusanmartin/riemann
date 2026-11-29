@@ -15,13 +15,14 @@
     "boat": {
       "memoryReplayOf": "c78b0bdc-23dd-4358-ab26-cbe84c65ac7a",
       "checkerReplayOf": "8fc5d941-2b55-4f40-98fd-100c6f954882",
-      "baseCommitSha": "4ce1cb2e6dcb43d080fb879d13dec93bcf763dc0",
-      "track": "critical-line",
-      "previousRecordId": "devine-xu-eight-856402733275",
-      "issuedAt": 1795928016663,
-      "startedAt": 1795929112945,
       "setupLease": 1795929112945,
-      "retryAt": 1795929202945
+      "retryAt": 1795929202945,
+      "allocationPinned": true,
+      "baseCommitSha": "a9cdd9d8ecd6bd54cae85f810eae6c8514d18879",
+      "track": "critical-line",
+      "previousRecordId": "beiyi-devine-eight-ow-residual",
+      "issuedAt": 1795928016663,
+      "startedAt": 1795929112945
     }
   },
   "pending": [],
