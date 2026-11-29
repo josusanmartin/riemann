@@ -16,7 +16,10 @@
       "baseCommitSha": "5925c715d7dc794204a8b6137fd23756b4fda183",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-localised-85669",
-      "issuedAt": 1795971640849
+      "issuedAt": 1795971640849,
+      "startedAt": 1795971644415,
+      "setupLease": 1795971644415,
+      "retryAt": 1795971734415
     }
   },
   "pending": [],
