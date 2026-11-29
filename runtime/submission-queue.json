@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-46cb57a5-5599-4bc0-acb3-1e172c8b501e",
     "jobId": "46cb57a5-5599-4bc0-acb3-1e172c8b501e",
@@ -33,7 +33,10 @@
         "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
         "track": "simple-zeros",
         "previousRecordId": "devine-simple-zeros-opening",
-        "issuedAt": 1795911348310
+        "issuedAt": 1795911348310,
+        "startedAt": 1795913736067,
+        "setupLease": 1795913736067,
+        "retryAt": 1795913826067
       }
     },
     {
