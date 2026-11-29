@@ -9,8 +9,10 @@
     "enqueuedAt": "2026-11-29T16:26:06.344Z",
     "boat": {
       "setupLease": 1795969569742,
-      "retryAt": 1795969666501,
+      "retryAt": 1795969590342,
+      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1795969576501,
+      "lastProviderStatus": 400,
       "allocationPinned": true,
       "baseCommitSha": "5925c715d7dc794204a8b6137fd23756b4fda183",
       "track": "critical-line",
