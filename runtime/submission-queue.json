@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-fe26a5f2-05d5-4be9-9caf-028afdadb717",
     "jobId": "fe26a5f2-05d5-4be9-9caf-028afdadb717",
@@ -23,27 +23,6 @@
   },
   "pending": [
     {
-      "sandboxId": "boat-d47bdacc-d227-4558-a510-45c7947e9c31",
-      "jobId": "d47bdacc-d227-4558-a510-45c7947e9c31",
-      "proofDigest": "2d86bfa7b3f95df0f6dcdf7b2826be4fe9151afee9858a2b4f24e8592f248945",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "7dde337f819eb5175457fc3899377cf8cb7bc519b5100bd545e376c856a732a8",
-      "enqueuedAt": "2026-11-29T00:23:08.386Z",
-      "recoveredJobIds": [
-        "8fc5d941-2b55-4f40-98fd-100c6f954882"
-      ],
-      "boat": {
-        "checkerReplayOf": "8fc5d941-2b55-4f40-98fd-100c6f954882",
-        "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
-        "track": "critical-line",
-        "previousRecordId": "novarax-xu-reoptimized-eight",
-        "issuedAt": 1795911788386,
-        "startedAt": 1795916527804,
-        "setupLease": 1795916527804,
-        "retryAt": 1795916617804
-      }
-    },
-    {
       "sandboxId": "boat-3f6cae35-2738-4f93-8055-95f597aade26",
       "jobId": "3f6cae35-2738-4f93-8055-95f597aade26",
       "proofDigest": "2118e4be8fc15bdb854a1905dc853f646a542c5ba79c5146c861301f2022ccad",
@@ -63,6 +42,27 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "d47bdacc-d227-4558-a510-45c7947e9c31",
+      "proofDigest": "2d86bfa7b3f95df0f6dcdf7b2826be4fe9151afee9858a2b4f24e8592f248945",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "Another proof became the record while this one was waiting in the queue. It was not run, because a result checked against the old record could not be published.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "Another proof became the record while this one was waiting in the queue. It was not run, because a result checked against the old record could not be published.",
+        "action": "Check the new record. If your score still beats it, submit the same source again.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-11-29T01:42:10.457Z",
+      "recoveredJobIds": [
+        "8fc5d941-2b55-4f40-98fd-100c6f954882"
+      ],
+      "firstAttemptLogId": "8fc5d941-2b55-4f40-98fd-100c6f954882"
+    },
     {
       "jobId": "46cb57a5-5599-4bc0-acb3-1e172c8b501e",
       "proofDigest": "7105c208230fbd24927121504238f8d1483d57ee95edd699a045a93ee419f725",
