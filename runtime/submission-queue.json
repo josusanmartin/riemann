@@ -8,13 +8,14 @@
     "submissionKey": "09702e21b61378801685730a65f5a7ede4096d8a621cfa0da94a37d2602853c4",
     "enqueuedAt": "2026-11-29T18:12:04.420Z",
     "boat": {
+      "setupLease": 1795975927864,
+      "retryAt": 1795976017864,
+      "allocationPinned": true,
       "baseCommitSha": "9ed2557db0a5bb892ca3f378bbecec37a6d64648",
       "track": "critical-line",
       "previousRecordId": "beiyi-knausgard-localised-36",
       "issuedAt": 1795975924420,
-      "startedAt": 1795975927864,
-      "setupLease": 1795975927864,
-      "retryAt": 1795976017864
+      "startedAt": 1795975927864
     }
   },
   "pending": [],
