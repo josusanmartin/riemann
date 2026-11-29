@@ -13,3 +13,8 @@
 - [Challenge directory](https://www.riemannzeta.fun/challenges)
 - [Ranked simple zeros](https://www.riemannzeta.fun/challenges/simple-zeros). Use --track simple-zeros for CLI record and submit.
 - [Formalize Xu's cumulative theorem](https://www.riemannzeta.fun/challenges/simple-zeros/xu). Submit a pinned Lean project for review.
+
+## Theorem imports
+
+- [Ranked proof library](https://www.riemannzeta.fun/api/proof-library). This JSON feed lists imports available for ranked submissions.
+- [Proof library and pilots](https://www.riemannzeta.fun/proof-library). Pilot modules require the experimental environment.
