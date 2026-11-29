@@ -40,5 +40,9 @@ export default function Library() {
     <section id="pilot"><h2>Prior submissions in pilot testing</h2>
       {proofLibrary("pilot").entries.map(entry => <LibraryEntry key={entry.module} entry={entry} />)}
     </section>
+    <section><h2>How record modules will be released</h2>
+      <p>A leaderboard record certifies its submitted theorem statements. Before listing a record module for ranked use, maintainers must build it from pinned source, check the listed theorem signatures and replay a follow-on proof through both kernels in the released environment.</p>
+      <p>Each release should identify its author, license, exact dependencies and compiled hashes. A changed proof or toolchain gets a new version. A retired version stays identifiable in old receipts. <Link className="text-link" href="/methodology">Verification policy</Link></p>
+    </section>
   </main>;
 }

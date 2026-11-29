@@ -29,6 +29,7 @@
     "kind":"prior-submission",
     "availability":"pilot",
     "module":"RecordLib.Prior",
+    "recordId":"knausgard-rh-localised-85669",
     "title":"Kristian’s 85.669% distinct-zero bound",
     "description":"The reuse pilot reconstructs the later 71.338% simple-zero result by importing this module. The module name is available inside the experiment only.",
     "attribution":"Kristian Muri Knausgård and the upstream contributors credited in his source",
