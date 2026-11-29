@@ -53,6 +53,7 @@ const boatJobSchema = z.object({
   stagedAt: z.number().int().positive().optional(),
   lastProviderStatus: z.number().int().min(100).max(599).optional(),
   retiredWorkerId: z.string().regex(/^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/).optional(),
+  allocationPinned: z.literal(true).optional(),
   baseCommitSha: shaSchema,
   track: competitionTrackSchema.optional(),
   previousRecordId: z.string().min(1).max(160),
@@ -1140,14 +1141,21 @@ export async function readPublishedRecordId(
     requiredToken(options),
     options.fetchImplementation ?? fetch,
   );
-  const response = await client.request(
-    repositoryPath(
-      `contents/data/records.json?ref=${encodeURIComponent(RECORDS_BRANCH)}`,
-    ),
-    { headers: { Accept: "application/vnd.github.raw+json" } },
-  );
-  const records = recordsSchema.parse(JSON.parse(await response.text()));
-  return competitionIncumbent(records, track).id;
+  return (await readIncumbentAt(client, RECORDS_BRANCH, track)).id;
+}
+
+// Read the score and the revision that contains it as a single immutable target.
+export async function readPublishedTarget(track: CompetitionTrack = "critical-line", options: QueueOptions = {}) {
+  const client = new QueueGitHubClient(requiredToken(options), options.fetchImplementation ?? fetch);
+  const revision = await getRef(client, RECORDS_BRANCH);
+  if (!revision) throw new Error("Published verifier revision unavailable");
+  return { revision, incumbent: await readIncumbentAt(client, revision, track) };
+}
+
+async function readIncumbentAt(client: QueueGitHubClient, ref: string, track: CompetitionTrack) {
+  const response = await client.request(repositoryPath(`contents/data/records.json?ref=${encodeURIComponent(ref)}`),
+    { headers: { Accept: "application/vnd.github.raw+json" } });
+  return competitionIncumbent(recordsSchema.parse(JSON.parse(await response.text())), track);
 }
 
 export async function getActiveVerificationJob(
@@ -1187,11 +1195,14 @@ export function claimBoatSetup(jobId: string, now = Date.now(), options: QueueOp
 
 export function updateBoatJob(jobId: string, setupLease: number, update: Partial<Pick<BoatState,
   "workerId" | "uploaded" | "assignedAt" | "stagedAt" | "lastProviderStatus" | "setupIssue" | "startedAt" | "retryAt"
->>) {
+>> | { allocationPinned: true; baseCommitSha: string; previousRecordId: string }) {
   return mutateQueue({}, "queue: update Boat setup", state => {
     const job = runnableJobs(state).find(entry => entry.jobId === jobId);
     if (!job?.boat || job.boat.setupLease !== setupLease) throw new Error("Boat setup has moved on");
-    if (job.boat.workerId && update.workerId && job.boat.workerId !== update.workerId) throw new Error("Boat worker mismatch");
+    if ("allocationPinned" in update && (job.boat.workerId || job.boat.uploaded || job.boat.allocationPinned)) {
+      throw new Error("Boat allocation target already locked");
+    }
+    if (job.boat.workerId && "workerId" in update && update.workerId && job.boat.workerId !== update.workerId) throw new Error("Boat worker mismatch");
     const boat = boatJobSchema.parse({ ...job.boat, ...update });
     const active = { ...job, boat };
     return { changed: true, state: updateLiveJob(state, jobId, active), result: active };

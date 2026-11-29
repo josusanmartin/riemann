@@ -4,9 +4,10 @@ import { after } from "next/server";
 import { setTimeout as delay } from "node:timers/promises";
 import { setupLimitMs, setupRetryMs, boatProgress } from "./boat-progress";
 import { randomUUID } from "node:crypto";
+import { compareRationals } from "./challenge";
 import { computeDirectProofDigest } from "./direct-submission";
 import { readSubmissionArchive } from "./submission-archive-store";
-import { claimBoatSetup, inspectVerificationJob, readPublishedRecordId, retryBoatAfterOom, updateBoatJob, type QueuedVerificationJob } from "./submission-queue";
+import { claimBoatSetup, inspectVerificationJob, readPublishedTarget, retryBoatAfterOom, updateBoatJob, type QueuedVerificationJob } from "./submission-queue";
 import {
   BoatError,
   BoatIdentityMismatchError,
@@ -128,6 +129,7 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
     }
     return finishSetupFailure(current, "Boat proof upload timed out.");
   }
+  let entry: Awaited<ReturnType<typeof archived>> | undefined;
   let operation = "Check worker allocation";
   try {
     if (!b.workerId) {
@@ -142,12 +144,28 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
             startedAt: undefined, retryAt: Date.now() + setupRetryMs, setupIssue: "Waiting for another verifier sandbox to stop",
           });
         }
-        const incumbent = await readPublishedRecordId({}, b.track);
-        if (incumbent && incumbent !== b.previousRecordId) {
-          const feedback = recordSupersededFeedback();
-          await advanceVerificationQueue(job.jobId, { outcome: "rejected", promotionStatus: null,
-            evidenceUrl: null, message: feedback.detail, feedback });
-          throw new BoatSetupFinished(feedback.detail);
+        if (!b.allocationPinned) {
+          operation = "Resolve leaderboard target";
+          const { revision, incumbent } = await readPublishedTarget(b.track);
+          const changed = incumbent.id !== b.previousRecordId;
+          if (changed) {
+            entry = await archived(current);
+            const candidate = entry.summary.submission;
+            if (candidate.track !== (b.track ?? "critical-line")) throw new Error("Archived leaderboard mismatch");
+            if (incumbent.exactRational && compareRationals(candidate.score, incumbent.exactRational) <= 0) {
+              const feedback = { ...recordSupersededFeedback(),
+                detail: "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+                action: "A new submission must prove a strictly higher bound.", retryable: false };
+              await advanceVerificationQueue(job.jobId, { outcome: "rejected", promotionStatus: null,
+                evidenceUrl: null, message: feedback.detail, feedback });
+              throw new BoatSetupFinished(feedback.detail);
+            }
+          }
+          // Commit the target before the provider call: a lost create response
+          // can be retried with the same idempotency key and identical checkout.
+          current = await updateBoatJob(job.jobId, lease, { allocationPinned: true,
+            baseCommitSha: changed ? revision : b.baseCommitSha, previousRecordId: incumbent.id });
+          b = current.boat!;
         }
         operation = "Create worker";
         id = await createBoatWorker(job.jobId, b.baseCommitSha, job.proofDigest, "competitive", Boolean(b.memoryReplayOf));
@@ -157,7 +175,7 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
       b = current.boat!;
     }
     operation = "Read archived proof";
-    const entry = await archived(current);
+    entry ??= await archived(current);
     operation = "Transfer proof files";
     await stageBoatFiles(b.workerId!, entry.payload.manifest, entry.payload.solution, job.proofDigest,
       { jobId: job.jobId, kind: "competitive", sha: b.baseCommitSha }, {

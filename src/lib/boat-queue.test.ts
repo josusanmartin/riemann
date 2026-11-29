@@ -19,7 +19,7 @@ const m = vi.hoisted(() => ({
 }));
 vi.mock("node:timers/promises", () => ({ setTimeout: m.wait }));
 vi.mock("next/server", () => ({ after: m.after }));
-vi.mock("./submission-queue", () => ({ claimBoatSetup: m.claim, inspectVerificationJob: m.active, readPublishedRecordId: m.published, updateBoatJob: m.update, retryBoatAfterOom: m.retry }));
+vi.mock("./submission-queue", () => ({ claimBoatSetup: m.claim, inspectVerificationJob: m.active, readPublishedTarget: m.published, updateBoatJob: m.update, retryBoatAfterOom: m.retry }));
 vi.mock("./submission-archive-store", () => ({
   readSubmissionArchive: m.archive,
 }));
@@ -75,11 +75,11 @@ beforeEach(() => {
   });
   m.archive.mockResolvedValue({
     payload: { manifest, solution, proofDigest },
-    summary: { submission: { id: "candidate" } },
+    summary: { submission: { id: "candidate", track: "simple-zeros", score: { numerator: "3", denominator: "4" } } },
   });
   m.create.mockResolvedValue(id);
   m.flow.mockResolvedValue(false);
-  m.published.mockResolvedValue("previous");
+  m.published.mockResolvedValue({ revision: "f".repeat(40), incumbent: { id: "previous", exactRational: null } });
   m.active.mockImplementation(async () => ({status: "active", job}));
   m.stop.mockResolvedValue(undefined);
 });
@@ -89,7 +89,7 @@ describe("competitive Boat queue", () => {
     await ensureBoatWorker(job);
     expect(m.create).toHaveBeenCalledTimes(1);
     expect(m.claim).toHaveBeenCalledTimes(1);
-    expect(m.update.mock.calls[0][2]).toMatchObject({ workerId: id, assignedAt: expect.any(Number) });
+    expect(m.update.mock.calls.find(call => call[2].workerId === id)![2]).toMatchObject({ workerId: id, assignedAt: expect.any(Number) });
     expect(m.upload).toHaveBeenCalledExactlyOnceWith(
       id,
       manifest,
@@ -272,13 +272,34 @@ it("retries an HTTP 400 from staging on the same VM without charging another adm
   expect(job.boat?.uploaded).toBe(true);
 });
 
-it("checks the selected board before paying for a stale queued proof", async () => {
+it.each(["6", "7"])("skips a 3/4 claim when the new board record is %s/8", async numerator => {
   job.boat!.track = "simple-zeros";
-  m.published.mockResolvedValue("new-simple-record");
+  m.published.mockResolvedValue({ revision: "f".repeat(40), incumbent: { id: "new-simple-record", exactRational: { numerator, denominator: "8" } } });
   expect((await reconcileBoat(job)).status).toBe("rejected");
-  expect(m.published).toHaveBeenCalledWith({}, "simple-zeros");
+  expect(m.published).toHaveBeenCalledWith("simple-zeros");
   expect(m.create).not.toHaveBeenCalled();
   expect(m.advance).toHaveBeenCalledWith(job.jobId, expect.objectContaining({
     outcome: "rejected", feedback: expect.objectContaining({ code: "record-superseded" }),
   }));
+});
+
+it("pins a higher queued claim to the new record and keeps the same target across an uncertain create", async () => {
+  job.boat!.track = "simple-zeros";
+  const revision = "f".repeat(40);
+  const incumbent = { id: "advanced", exactRational: { numerator: "749999999999999999", denominator: "1000000000000000000" } };
+  m.published.mockResolvedValue({ revision, incumbent });
+  m.create.mockRejectedValueOnce(new BoatError(503, "temporary")).mockResolvedValue(id);
+  const first = await ensureBoatWorker(job);
+  expect(first.boat).toMatchObject({ previousRecordId: "advanced", baseCommitSha: revision, allocationPinned: true });
+  job.boat!.retryAt = 0;
+  await ensureBoatWorker(job);
+  expect(m.published).toHaveBeenCalledTimes(1);
+  expect(m.create.mock.calls.map(call => call[1])).toEqual([revision, revision]);
+  expect(m.upload).toHaveBeenCalledWith(id, manifest, solution, proofDigest,
+    expect.objectContaining({sha: revision, jobId: job.jobId}), expect.anything());
+  expect(m.advance).not.toHaveBeenCalled();
+  m.result.mockResolvedValue({status:"verified", submissionId:"candidate", proofDigest, completedAt:new Date().toISOString(), log:"ok"});
+  m.promote.mockResolvedValue({status:"promoted", evidenceUrl:"https://example.com/evidence"});
+  await reconcileBoat(job);
+  expect(m.promote).toHaveBeenCalledWith(expect.objectContaining({baseCommitSha:revision, previousRecordId:incumbent.id, manifest, solution, proofDigest}));
 });
