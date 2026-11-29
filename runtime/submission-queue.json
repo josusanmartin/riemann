@@ -1,51 +1,38 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-aa698548-bf16-4037-96a7-980e8bb7f05b",
-    "jobId": "aa698548-bf16-4037-96a7-980e8bb7f05b",
-    "proofDigest": "b3869439b169abe2adb579e8d055be0eb47be3ee276b647665545a3d44ed0993",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "d9f4b3c252eccf12b46a08ed5a35cc73552b284752bcc2a367acf964df0dd3f6",
-    "enqueuedAt": "2026-11-29T03:42:07.867Z",
+    "sandboxId": "boat-3c3c1bfd-a20c-41b7-9ebd-3650dfb15524",
+    "jobId": "3c3c1bfd-a20c-41b7-9ebd-3650dfb15524",
+    "proofDigest": "2d86bfa7b3f95df0f6dcdf7b2826be4fe9151afee9858a2b4f24e8592f248945",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "7dde337f819eb5175457fc3899377cf8cb7bc519b5100bd545e376c856a732a8",
+    "enqueuedAt": "2026-11-29T04:53:36.663Z",
+    "recoveredJobIds": [
+      "8fc5d941-2b55-4f40-98fd-100c6f954882",
+      "d47bdacc-d227-4558-a510-45c7947e9c31",
+      "c78b0bdc-23dd-4358-ab26-cbe84c65ac7a"
+    ],
     "boat": {
-      "setupLease": 1795923754277,
-      "retryAt": 1795923844277,
-      "assignedAt": 1795923738026,
-      "stagedAt": 1795923759173,
-      "allocationPinned": true,
-      "baseCommitSha": "e0bc0e12600ca031d6a2d16df7ae2f4e0369ee97",
+      "memoryReplayOf": "c78b0bdc-23dd-4358-ab26-cbe84c65ac7a",
+      "checkerReplayOf": "8fc5d941-2b55-4f40-98fd-100c6f954882",
+      "baseCommitSha": "4ce1cb2e6dcb43d080fb879d13dec93bcf763dc0",
       "track": "critical-line",
       "previousRecordId": "devine-xu-eight-856402733275",
-      "issuedAt": 1795923727867,
-      "startedAt": 1795923731553,
-      "workerId": "bx_t87hc8jq",
-      "uploaded": true
+      "issuedAt": 1795928016663
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-3c3c1bfd-a20c-41b7-9ebd-3650dfb15524",
-      "jobId": "3c3c1bfd-a20c-41b7-9ebd-3650dfb15524",
-      "proofDigest": "2d86bfa7b3f95df0f6dcdf7b2826be4fe9151afee9858a2b4f24e8592f248945",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "7dde337f819eb5175457fc3899377cf8cb7bc519b5100bd545e376c856a732a8",
-      "enqueuedAt": "2026-11-29T04:53:36.663Z",
-      "recoveredJobIds": [
-        "8fc5d941-2b55-4f40-98fd-100c6f954882",
-        "d47bdacc-d227-4558-a510-45c7947e9c31",
-        "c78b0bdc-23dd-4358-ab26-cbe84c65ac7a"
-      ],
-      "boat": {
-        "memoryReplayOf": "c78b0bdc-23dd-4358-ab26-cbe84c65ac7a",
-        "checkerReplayOf": "8fc5d941-2b55-4f40-98fd-100c6f954882",
-        "baseCommitSha": "4ce1cb2e6dcb43d080fb879d13dec93bcf763dc0",
-        "track": "critical-line",
-        "previousRecordId": "devine-xu-eight-856402733275",
-        "issuedAt": 1795928016663
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "aa698548-bf16-4037-96a7-980e8bb7f05b",
+      "proofDigest": "b3869439b169abe2adb579e8d055be0eb47be3ee276b647665545a3d44ed0993",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6393c599961839790aa8814201b16f43d46b0f90/submissions/beiyi-devine-eight-ow-residual",
+      "completedAt": "2026-11-29T05:11:42.302Z",
+      "logArchived": true
+    },
     {
       "jobId": "3f6cae35-2738-4f93-8055-95f597aade26",
       "proofDigest": "2118e4be8fc15bdb854a1905dc853f646a542c5ba79c5146c861301f2022ccad",
