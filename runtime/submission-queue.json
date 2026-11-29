@@ -15,7 +15,10 @@
       "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
       "track": "simple-zeros",
       "previousRecordId": "devine-simple-zeros-opening",
-      "issuedAt": 1795911799455
+      "issuedAt": 1795911799455,
+      "startedAt": 1795921689917,
+      "setupLease": 1795921689917,
+      "retryAt": 1795921779917
     }
   },
   "pending": [],
