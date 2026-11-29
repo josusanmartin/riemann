@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-3f6cae35-2738-4f93-8055-95f597aade26",
     "jobId": "3f6cae35-2738-4f93-8055-95f597aade26",
@@ -26,7 +26,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-aa698548-bf16-4037-96a7-980e8bb7f05b",
+      "jobId": "aa698548-bf16-4037-96a7-980e8bb7f05b",
+      "proofDigest": "b3869439b169abe2adb579e8d055be0eb47be3ee276b647665545a3d44ed0993",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "d9f4b3c252eccf12b46a08ed5a35cc73552b284752bcc2a367acf964df0dd3f6",
+      "enqueuedAt": "2026-11-29T03:42:07.867Z",
+      "boat": {
+        "baseCommitSha": "e0bc0e12600ca031d6a2d16df7ae2f4e0369ee97",
+        "track": "critical-line",
+        "previousRecordId": "devine-xu-eight-856402733275",
+        "issuedAt": 1795923727867
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "fe26a5f2-05d5-4be9-9caf-028afdadb717",
@@ -2002,7 +2017,8 @@
     "day": "2026-11-29",
     "attempts": {
       "c8f24f00845805ba5a780a14da28b306f4366845f198c4404676c5d917bc4e8d": 1,
-      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1,
+      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1
     }
   }
 }
