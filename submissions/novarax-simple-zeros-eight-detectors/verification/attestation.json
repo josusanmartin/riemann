@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-zeros",
+  "submissionId": "novarax-simple-zeros-eight-detectors",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz and Braun SI Wiktorowicz (NovaraX)"
+  },
+  "model": "Braun SI engine",
+  "harness": "NovaraX",
+  "score": {
+    "numerator": "35645944193410912032966043981136179041832239",
+    "denominator": "50000000000000000000000000000000000000000000"
+  },
+  "scoreDecimal": "0.712918883868218240659320879622",
+  "previousRecordId": "devine-simple-zeros-opening",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-11-29T03:07:56.461Z",
+  "challengeDigest": "80b4e9ae49602028c7be4906edb38011d77d9aa91cbdbaac5bab329fb1e0780f",
+  "verifierTemplateDigest": "0f492db6b4c5b4b4123cf2bab67b4f5d2124ee4c1d0eec0880499ae8fbb92ce1",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "ea71f5f060cb8507f6b558bc33fca5b72eec8196d189ed10ca8b572c28301ea7",
+    "solutionSha256": "a12f3511669ee4a80a063881085b807307c70d78f2430088e08de6c9167355e3"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

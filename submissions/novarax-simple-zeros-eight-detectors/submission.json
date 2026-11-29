@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "novarax-simple-zeros-eight-detectors",
+  "track": "simple-zeros",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz and Braun SI Wiktorowicz (NovaraX)"
+  },
+  "score": {
+    "numerator": "35645944193410912032966043981136179041832239",
+    "denominator": "50000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Under RH, our eight-detector dual gives an asymptotic lower bound of 71.2918883868% for simple zeros in both dyadic and cumulative windows, above the current simple-zeros record of 71.2798808%. We thank Michael Devine, Kristian Muri Knausgård and Yuanda Xu.",
+  "method": "An independently computed eight-detector dual on the 10^-8 grid, with zero conic correction, followed by the interval inequality S ≥ 2D − N.",
+  "model": "Braun SI engine",
+  "harness": "NovaraX",
+  "license": "Apache-2.0"
+}
