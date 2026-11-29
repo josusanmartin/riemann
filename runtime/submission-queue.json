@@ -56,7 +56,10 @@
         "baseCommitSha": "fa02aad59083373a46d3f21c4d44408c684f7b5a",
         "track": "critical-line",
         "previousRecordId": "devine-xu-eight-856402733275",
-        "issuedAt": 1795918547147
+        "issuedAt": 1795918547147,
+        "startedAt": 1795918585190,
+        "setupLease": 1795918585190,
+        "retryAt": 1795918675190
       }
     }
   ],
