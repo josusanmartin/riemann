@@ -11,7 +11,10 @@
       "baseCommitSha": "a9cdd9d8ecd6bd54cae85f810eae6c8514d18879",
       "track": "critical-line",
       "previousRecordId": "beiyi-devine-eight-ow-residual",
-      "issuedAt": 1795930145034
+      "issuedAt": 1795930145034,
+      "startedAt": 1795933714068,
+      "setupLease": 1795933714068,
+      "retryAt": 1795933804068
     }
   },
   "pending": [],
