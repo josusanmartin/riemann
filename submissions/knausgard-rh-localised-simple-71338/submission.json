@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-localised-simple-71338",
+  "track": "simple-zeros",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "71338",
+    "denominator": "100000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. The proof of the distinct-zero entry knausgard-rh-localised-85669 gives N_d ≥ (0.85669 − o(1))N under RH on (T, 2T] and (0, T]: at each zero the explicit formula with windows that depend on the zero gives positive semidefinite matrix inequalities for the multiplicity, localised by short prime polynomials in Xu's letters, and with the detector moments of the mollified derivative (Bui and Heath-Brown) they form a semidefinite programme with a rational certificate decided in the kernel. Every multiple zero counts at least twice, so N_s ≥ 2N_d − N, and N_s ≥ (0.71338 − o(1))N in both windows. This is a small configuration of the certificate of the author's paper \"Distinct zeros of the Riemann zeta function beyond 6/7\" (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros).",
+  "method": "Localised matrix inequalities from zero-dependent explicit-formula tests give N_d ≥ 0.85669 N (a rational semidefinite certificate checked in the kernel); then N_s ≥ 2N_d − N.",
+  "model": "Claude",
+  "harness": "Claude Opus 5.5",
+  "license": "Apache-2.0"
+}
