@@ -32,15 +32,15 @@
       "boat": {
         "setupLease": 1795913794714,
         "retryAt": 1795913884714,
-        "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
         "assignedAt": 1795913739562,
-        "lastProviderStatus": 400,
+        "stagedAt": 1795913800415,
         "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
         "track": "simple-zeros",
         "previousRecordId": "devine-simple-zeros-opening",
         "issuedAt": 1795911348310,
         "startedAt": 1795913736067,
-        "workerId": "bx_grrwhksy"
+        "workerId": "bx_grrwhksy",
+        "uploaded": true
       }
     },
     {
