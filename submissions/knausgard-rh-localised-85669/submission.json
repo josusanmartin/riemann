@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-localised-85669",
+  "track": "critical-line",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "85669",
+    "denominator": "100000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Summary: Contribution by Kristian Muri Knausgård. At each zero the explicit formula with windows that depend on the zero gives positive semidefinite matrix inequalities for the multiplicity, localised by short prime polynomials. The words are Xu's letters Y, X and S, hat atoms of the grid 1/8 and their products (36 coordinates). Their pairings (Xu's Theorem 5.1, proved here) and the detector moments of the mollified derivative (Bui and Heath-Brown) turn the inequalities for three classes of zeros into a semidefinite programme. A rational certificate with eleven multipliers, decided in the kernel, gives N_d ≥ (0.85669 − o(1))N under RH on (T, 2T] and (0, T]. This is a small configuration of the certificate of the author's paper \"Distinct zeros of the Riemann zeta function beyond 6/7\" (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros); the Bui–Heath-Brown moments and earlier modules come from knausgard-rh-two-prime-855366.",
+  "method": "Localised matrix inequalities from explicit-formula tests that depend on the zero, with Xu's letters, hat atoms and the mollified derivative; a rational semidefinite certificate checked in the kernel.",
+  "model": "Claude Opus 5.5",
+  "harness": "Claude",
+  "license": "Apache-2.0"
+}
