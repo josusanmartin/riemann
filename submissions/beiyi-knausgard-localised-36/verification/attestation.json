@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "beiyi-knausgard-localised-36",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "model": null,
+  "harness": "OpenAI Codex",
+  "score": {
+    "numerator": "85669671461524487664",
+    "denominator": "100000000000000000000"
+  },
+  "scoreDecimal": "0.856696714615244876640000000000",
+  "previousRecordId": "knausgard-rh-localised-85669",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-11-29T18:09:20.502Z",
+  "challengeDigest": "751e3326c795ecf40626842983d0bf2aabb4a8e687270e109f6bc067d1844d9a",
+  "verifierTemplateDigest": "0f492db6b4c5b4b4123cf2bab67b4f5d2124ee4c1d0eec0880499ae8fbb92ce1",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "c5bf7914fd17ca8472f711b5636a5b7a4d125752ace034b8a718db398c93336b",
+    "solutionSha256": "beed2120347011771fffef3f6bba8b751738c489b1ae04c7921c2fa3cea87456"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

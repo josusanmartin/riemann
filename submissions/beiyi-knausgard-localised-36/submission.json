@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "beiyi-knausgard-localised-36",
+  "track": "critical-line",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "score": {
+    "numerator": "85669671461524487664",
+    "denominator": "100000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "This revision tightens two class multipliers and six dyadic norm bounds and adjusts one entry of the m3 Gram factor. Knausgård’s upstream certificate already yields approximately 85.669671161820126677%; the certificate revisions improve that arithmetic bound by about 0.000000299704361 percentage points. Both the dyadic and cumulative windows are certified at the same exact threshold.",
+  "method": "Localised matrix inequalities and a rational SDP certificate (Knausgård’s 36-coordinate framework, Xu’s mixed moments, Bui–Heath-Brown detector).",
+  "model": null,
+  "harness": "OpenAI Codex",
+  "license": "Apache-2.0"
+}
