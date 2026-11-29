@@ -1,48 +1,27 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-46cb57a5-5599-4bc0-acb3-1e172c8b501e",
-    "jobId": "46cb57a5-5599-4bc0-acb3-1e172c8b501e",
-    "proofDigest": "7105c208230fbd24927121504238f8d1483d57ee95edd699a045a93ee419f725",
-    "ownerKey": "c8f24f00845805ba5a780a14da28b306f4366845f198c4404676c5d917bc4e8d",
-    "submissionKey": "8d6a4c8acd78070d6236deda58f9946569a0a63da626d44c6883c31c77bb15e3",
-    "enqueuedAt": "2026-11-29T00:00:01.521Z",
+    "sandboxId": "boat-fe26a5f2-05d5-4be9-9caf-028afdadb717",
+    "jobId": "fe26a5f2-05d5-4be9-9caf-028afdadb717",
+    "proofDigest": "8a7c2f584cd65c8322fe122e4ebd18f5065c66ea044ea330e61c5f130b76fa94",
+    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+    "submissionKey": "bc8324bcea6df113a011811fff1d7dc3e27bc62b7f04ab7ef8a7826a7afb31d9",
+    "enqueuedAt": "2026-11-29T00:15:48.311Z",
     "boat": {
-      "setupLease": 1795910405007,
-      "retryAt": 1795910498814,
-      "assignedAt": 1795910408814,
-      "stagedAt": 1795910414869,
-      "baseCommitSha": "c8df4e82909a25092d3c2636fc55eab17be972c3",
-      "track": "critical-line",
-      "previousRecordId": "novarax-xu-reoptimized-eight",
-      "issuedAt": 1795910401521,
-      "startedAt": 1795910405007,
-      "workerId": "bx_94gzawuw",
+      "setupLease": 1795913794714,
+      "retryAt": 1795913884714,
+      "assignedAt": 1795913739562,
+      "stagedAt": 1795913800415,
+      "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
+      "track": "simple-zeros",
+      "previousRecordId": "devine-simple-zeros-opening",
+      "issuedAt": 1795911348310,
+      "startedAt": 1795913736067,
+      "workerId": "bx_grrwhksy",
       "uploaded": true
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-fe26a5f2-05d5-4be9-9caf-028afdadb717",
-      "jobId": "fe26a5f2-05d5-4be9-9caf-028afdadb717",
-      "proofDigest": "8a7c2f584cd65c8322fe122e4ebd18f5065c66ea044ea330e61c5f130b76fa94",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "bc8324bcea6df113a011811fff1d7dc3e27bc62b7f04ab7ef8a7826a7afb31d9",
-      "enqueuedAt": "2026-11-29T00:15:48.311Z",
-      "boat": {
-        "setupLease": 1795913794714,
-        "retryAt": 1795913884714,
-        "assignedAt": 1795913739562,
-        "stagedAt": 1795913800415,
-        "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
-        "track": "simple-zeros",
-        "previousRecordId": "devine-simple-zeros-opening",
-        "issuedAt": 1795911348310,
-        "startedAt": 1795913736067,
-        "workerId": "bx_grrwhksy",
-        "uploaded": true
-      }
-    },
     {
       "sandboxId": "boat-d47bdacc-d227-4558-a510-45c7947e9c31",
       "jobId": "d47bdacc-d227-4558-a510-45c7947e9c31",
@@ -81,6 +60,16 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "46cb57a5-5599-4bc0-acb3-1e172c8b501e",
+      "proofDigest": "7105c208230fbd24927121504238f8d1483d57ee95edd699a045a93ee419f725",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0b4be5c6142d313c73b673a89f74c234dc835dec/submissions/devine-xu-eight-856402733275",
+      "completedAt": "2026-11-29T01:41:57.469Z",
+      "logArchived": true
+    },
     {
       "jobId": "a6445890-435a-4cea-affc-278a54721300",
       "proofDigest": "2118e4be8fc15bdb854a1905dc853f646a542c5ba79c5146c861301f2022ccad",
