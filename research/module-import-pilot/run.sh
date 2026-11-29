@@ -8,7 +8,7 @@ memory=${4:?12G or 28G}
 [[ $EUID == 0 && ( $mode == control || $mode == full ) && $root == /opt/* && ! -e "$root" ]]
 here=$(cd "$(dirname "$0")" && pwd)
 repo=$(cd "$here/../.." && pwd)
-export PATH="$prefix/bin:/usr/bin:/bin"
+export PATH="$prefix/bin:/usr/sbin:/usr/bin:/bin"
 mkdir -p "$root/cache" "$root/results"
 python3 "$here/prepare.py" "$mode" "$root/inputs" > "$root/results/inputs.json"
 python3 "$here/worker.py" "$root/worker"
