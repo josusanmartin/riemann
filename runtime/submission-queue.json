@@ -14,9 +14,8 @@
       "memoryReplayOf": "cacadd0c-6b15-4dcb-91fd-b711ce00073c",
       "setupLease": 1795948644359,
       "retryAt": 1795948734359,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1795948627043,
-      "lastProviderStatus": 400,
+      "stagedAt": 1795948650150,
       "retiredWorkerId": "bx_jbftmgjc",
       "allocationPinned": true,
       "baseCommitSha": "9ac1e197d37b2394301f214c04c092f57e48ee7b",
@@ -24,7 +23,8 @@
       "previousRecordId": "novarax-simple-zeros-eight-detectors",
       "issuedAt": 1795948617941,
       "startedAt": 1795948621018,
-      "workerId": "bx_nbjmkf7b"
+      "workerId": "bx_nbjmkf7b",
+      "uploaded": true
     }
   },
   "pending": [],
