@@ -427,6 +427,7 @@ export function completeQueueState(
   completion: QueueCompletionInput,
   now = new Date(),
   logArchived = false,
+  setupFailure = false,
 ): QueueMutation<QueueAdvance> {
   const parsed = submissionQueueStateSchema.parse(state);
   const existingReceipt = parsed.completed.find((receipt) => receipt.jobId === jobId);
@@ -460,8 +461,17 @@ export function completeQueueState(
   });
   const pending = [...parsed.pending];
   const next = pending.shift() ?? null;
+  const active = parsed.active;
+  let daily = parsed.daily;
+  if (setupFailure && completion.outcome === "rejected" && active.boat && !active.boat.uploaded &&
+      !active.boat.memoryReplayOf && !active.boat.checkerReplayOf &&
+      utcDay(new Date(active.enqueuedAt)) === daily.day) {
+    const used = daily.attempts[active.ownerKey] ?? 0;
+    daily = { ...daily, attempts: { ...daily.attempts, [active.ownerKey]: Math.max(0, used - 1) } };
+  }
   const updated = submissionQueueStateSchema.parse({
     ...parsed,
+    daily,
     active: next,
     pending,
     completed: [receipt, ...parsed.completed].slice(0, MAX_COMPLETED_RECEIPTS),
@@ -934,7 +944,7 @@ export function completeVerificationJob(
           (state.active.boat?.setupLease !== setupLease || state.active.boat.uploaded)) {
         throw new Error("Boat setup has moved on");
       }
-      const mutation = completeQueueState(state, jobId, completion, now, archiveKey !== undefined);
+      const mutation = completeQueueState(state, jobId, completion, now, archiveKey !== undefined, setupLease !== undefined);
       const receipt = mutation.result.receipt;
       if (!mutation.changed || archiveKey === undefined || !receipt) return mutation;
       // The log is committed atomically with the receipt that points at it.

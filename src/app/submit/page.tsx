@@ -196,11 +196,8 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
               : `${dailyLimit} admitted uploads per day`}
           </strong>
           <p>
-            A slot is charged only after an upload enters the durable FIFO. From
-            that point every outcome counts—including Lean errors, statement or
-            axiom mismatch, kernel rejection, timeout, and sandbox expiration.
-            Requests rejected before queue admission do not consume a slot, and
-            admitted slots are not automatically refunded. A confirmed memory failure gets one larger-worker retry using the same slot.
+            Queue admission reserves a slot. A provider setup failure before proof transfer releases it.
+            Once verification starts, Lean errors, kernel rejections and timeouts count. A confirmed memory failure gets one larger-worker retry using the same slot.
           </p>
         </div>
         <dl className="rate-limit-facts">

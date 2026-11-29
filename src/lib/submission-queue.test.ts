@@ -880,3 +880,21 @@ describe("durable formal verification queue", () => {
     }
   });
 });
+
+it("releases only the original day's setup reservation, exactly once", () => {
+  const day = "2026-08-11";
+  const req = { ...input(1), boat: { baseCommitSha: "a".repeat(40), previousRecordId: "first", issuedAt: firstDay.getTime() } };
+  const { state } = enqueueQueueState(createEmptyQueueState(day), req, "solver", ownerSecret, firstDay);
+  const key = state.active!.ownerKey;
+  const failure = { outcome: "rejected" as const, promotionStatus: null, evidenceUrl: null, message: "Boat declined worker setup." };
+  const finish = (s: typeof state, setup: boolean) => completeQueueState(s, req.jobId, failure, firstDay, true, setup).state;
+  const refunded = finish(state, true);
+  expect(refunded.daily.attempts[key]).toBe(0);
+  expect(finish(refunded, true).daily.attempts[key]).toBe(0);
+  expect(finish(state, false).daily.attempts[key]).toBe(1);
+  expect(finish({ ...state, daily: { day: "2026-08-12", attempts: { [key]: 3 } } }, true).daily.attempts[key]).toBe(3);
+  for (const metadata of [{ uploaded: true as const }, { memoryReplayOf: input(2).jobId }, { checkerReplayOf: input(2).jobId }]) {
+    const active = { ...state.active!, boat: { ...state.active!.boat!, ...metadata } };
+    expect(finish({ ...state, active }, true).daily.attempts[key]).toBe(1);
+  }
+});

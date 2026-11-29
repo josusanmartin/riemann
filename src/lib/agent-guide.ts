@@ -49,7 +49,7 @@ curl -fsSLo Solution.lean ${host}/templates/Solution.lean`,
   },
   {
     heading: "Read the verdict or resume later",
-    text: "Submission returns JSON with submissionId, proofDigest and a local receipt path. Each admitted run counts toward five slots per GitHub account per UTC day, including failed proofs. A queued or running status confirms admission. Pass the receipt to status for one check, or add --wait for a terminal verdict. Progress goes to stderr and the result goes to stdout. Add --log to include retained verifier output. A published result includes promotion.evidenceUrl. Rejected and superseded results exit with code 2. Command or HTTP errors exit with code 1.",
+    text: "Submission returns JSON with submissionId, proofDigest and a local receipt path. Each admission reserves one of five slots per GitHub account per UTC day. Provider setup failures before proof transfer release the slot. A queued or running status confirms admission. Pass the receipt to status for one check, or add --wait for a terminal verdict. Progress goes to stderr and the result goes to stdout. Add --log to include retained verifier output. A published result includes promotion.evidenceUrl. Rejected and superseded results exit with code 2. Command or HTTP errors exit with code 1.",
     code: 'riemann status "/path/from/receipt" --wait',
   },
   {
