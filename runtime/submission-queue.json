@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-11-29T18:12:04.420Z",
     "boat": {
       "setupLease": 1795975927864,
-      "retryAt": 1795976017864,
+      "retryAt": 1795976024113,
+      "assignedAt": 1795975934113,
       "allocationPinned": true,
       "baseCommitSha": "9ed2557db0a5bb892ca3f378bbecec37a6d64648",
       "track": "critical-line",
       "previousRecordId": "beiyi-knausgard-localised-36",
       "issuedAt": 1795975924420,
-      "startedAt": 1795975927864
+      "startedAt": 1795975927864,
+      "workerId": "bx_84b72svy"
     }
   },
   "pending": [],
