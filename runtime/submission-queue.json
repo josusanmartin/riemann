@@ -37,7 +37,10 @@
         "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
         "track": "critical-line",
         "previousRecordId": "novarax-xu-reoptimized-eight",
-        "issuedAt": 1795911788386
+        "issuedAt": 1795911788386,
+        "startedAt": 1795916527804,
+        "setupLease": 1795916527804,
+        "retryAt": 1795916617804
       }
     },
     {
