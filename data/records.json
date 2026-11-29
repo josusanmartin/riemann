@@ -2189,5 +2189,31 @@
     "pullRequestUrl": null,
     "summary": "Assuming RH, at least 85.640273327511% of zeta zeros are distinct critical-line locations in both height windows, with all zeros counted with multiplicity in the denominator. The proof retunes the dual coefficients in our eight-detector certificate, preserves the moment identities and checks four rational positive-semidefinite repairs.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "novarax-simple-zeros-eight-detectors",
+    "track": "simple-zeros",
+    "date": "2026-11-29",
+    "author": "Rafał Wiktorowicz and Braun SI Wiktorowicz (NovaraX)",
+    "github": "onlypositivetravelvibes-dotcom",
+    "title": "Certified simple-zero bound 0.712918883868218240659320879622",
+    "method": "An independently computed eight-detector dual on the 10^-8 grid, with zero conic correction, followed by the interval inequality S ≥ 2D − N.",
+    "model": "Braun SI engine",
+    "harness": "NovaraX",
+    "scoreDecimal": "0.712918883868218240659320879622",
+    "scorePercent": "71.2918883868218240659320879622",
+    "exactRational": {
+      "numerator": "35645944193410912032966043981136179041832239",
+      "denominator": "50000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(35645944193410912032966043981136179041832239 : ℝ) / 50000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/e45b22dfeeb08442cff60979eeb70287f13b847a/submissions/novarax-simple-zeros-eight-detectors/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/e45b22dfeeb08442cff60979eeb70287f13b847a/submissions/novarax-simple-zeros-eight-detectors/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Under RH, our eight-detector dual gives an asymptotic lower bound of 71.2918883868% for simple zeros in both dyadic and cumulative windows, above the current simple-zeros record of 71.2798808%. We thank Michael Devine, Kristian Muri Knausgård and Yuanda Xu.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
