@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-3c2a1c6b-383c-477d-9209-0e0b5da0c6ca",
-    "jobId": "3c2a1c6b-383c-477d-9209-0e0b5da0c6ca",
-    "proofDigest": "180bbc4149df3bb32f82c3e7101707dc1cad2973dcf8f846844553045347e294",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "174af3796eb11c1b7035f0714299e6ac443cd72b352556d5cfbf0b4dc27bc053",
-    "enqueuedAt": "2026-11-29T20:45:38.385Z",
-    "recoveredJobIds": [
-      "4483a2c9-62d4-4c14-8e03-52f0f32f1d7e"
-    ],
-    "boat": {
-      "memoryReplayOf": "4483a2c9-62d4-4c14-8e03-52f0f32f1d7e",
-      "setupLease": 1795986855712,
-      "retryAt": 1795986945712,
-      "assignedAt": 1795986838762,
-      "stagedAt": 1795986860500,
-      "retiredWorkerId": "bx_evwkb5zh",
-      "allocationPinned": true,
-      "baseCommitSha": "078d37eb03ff4fd123214542e19126effca14b9e",
-      "track": "simple-zeros",
-      "previousRecordId": "knausgard-rh-localised-simple-71338",
-      "issuedAt": 1795986828123,
-      "startedAt": 1795986831408,
-      "workerId": "bx_z7b7tcng",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "3c2a1c6b-383c-477d-9209-0e0b5da0c6ca",
+      "proofDigest": "180bbc4149df3bb32f82c3e7101707dc1cad2973dcf8f846844553045347e294",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/cf8b7c25f199e3f535a0d823c0fdbc012420b0fd/submissions/knausgard-rh-hat16-simple-7146",
+      "completedAt": "2026-11-29T23:00:51.770Z",
+      "recoveredJobIds": [
+        "4483a2c9-62d4-4c14-8e03-52f0f32f1d7e"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "4483a2c9-62d4-4c14-8e03-52f0f32f1d7e"
+    },
     {
       "jobId": "0aa61ffb-85bf-4c5f-87f1-bfc9214e2a63",
       "proofDigest": "870e80cd171ae3a51d740a23ffafa0c6794d1f31e03f50cd7b7caaa7ee144aa1",
