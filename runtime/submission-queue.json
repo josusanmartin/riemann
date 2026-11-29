@@ -21,7 +21,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-fe26a5f2-05d5-4be9-9caf-028afdadb717",
+      "jobId": "fe26a5f2-05d5-4be9-9caf-028afdadb717",
+      "proofDigest": "8a7c2f584cd65c8322fe122e4ebd18f5065c66ea044ea330e61c5f130b76fa94",
+      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+      "submissionKey": "bc8324bcea6df113a011811fff1d7dc3e27bc62b7f04ab7ef8a7826a7afb31d9",
+      "enqueuedAt": "2026-11-29T00:15:48.311Z",
+      "boat": {
+        "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
+        "track": "simple-zeros",
+        "previousRecordId": "devine-simple-zeros-opening",
+        "issuedAt": 1795911348310
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "a6445890-435a-4cea-affc-278a54721300",
@@ -1932,7 +1947,8 @@
   "daily": {
     "day": "2026-11-29",
     "attempts": {
-      "c8f24f00845805ba5a780a14da28b306f4366845f198c4404676c5d917bc4e8d": 1
+      "c8f24f00845805ba5a780a14da28b306f4366845f198c4404676c5d917bc4e8d": 1,
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1
     }
   }
 }
