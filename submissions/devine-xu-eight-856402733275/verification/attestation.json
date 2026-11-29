@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "devine-xu-eight-856402733275",
+  "author": {
+    "github": "MichaelDevine",
+    "displayName": "Michael Devine"
+  },
+  "model": "Astra 6.2, Claude Opus 5.5, Claude Fable 5.2, Gemini Neon and Carbon",
+  "harness": "Codex, Claude Code, Antigravity CLI",
+  "score": {
+    "numerator": "10705034165939329089920087184242818147364170242614870592127365618929537",
+    "denominator": "12500000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "scoreDecimal": "0.856402733275146327193606974739",
+  "previousRecordId": "novarax-xu-reoptimized-eight",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-11-29T01:41:57.185Z",
+  "challengeDigest": "80b4e9ae49602028c7be4906edb38011d77d9aa91cbdbaac5bab329fb1e0780f",
+  "verifierTemplateDigest": "0f492db6b4c5b4b4123cf2bab67b4f5d2124ee4c1d0eec0880499ae8fbb92ce1",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "7baf979711e3c72e639888584c06f8b18ea281cef0b7327e45b89cf2a99770bf",
+    "solutionSha256": "28adf118df5df6b056a967405c1235e15c7cad6852217e2cab4acf838f83f99d"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
