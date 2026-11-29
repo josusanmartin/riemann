@@ -8,13 +8,14 @@
     "submissionKey": "fa1466d1fd60ea40ba24a9d123086052b2974e8e7d4418b720eb35a413a574c1",
     "enqueuedAt": "2026-11-29T09:38:44.508Z",
     "boat": {
+      "setupLease": 1795945128558,
+      "retryAt": 1795945218558,
+      "allocationPinned": true,
       "baseCommitSha": "9ac1e197d37b2394301f214c04c092f57e48ee7b",
       "track": "simple-zeros",
       "previousRecordId": "novarax-simple-zeros-eight-detectors",
       "issuedAt": 1795945124507,
-      "startedAt": 1795945128558,
-      "setupLease": 1795945128558,
-      "retryAt": 1795945218558
+      "startedAt": 1795945128558
     }
   },
   "pending": [],
