@@ -9,6 +9,8 @@ const mocks = vi.hoisted(() => ({
   reconcileQueuedJobPause: vi.fn(),
   inspectVerificationJob: vi.fn(),
   getActiveVerificationJob: vi.fn(),
+  getRunnableVerificationJobs: vi.fn(),
+  reconcileBoat: vi.fn(),
   readE2BVerification: vi.fn(),
   readQueuedE2BJobMetadata: vi.fn(),
   verifySubmissionJob: vi.fn(),
@@ -24,6 +26,7 @@ const promotionErrors = vi.hoisted(() => {
   return { UnpublishableResultError, PromotionRaceError };
 });
 
+vi.mock("@/lib/boat-queue", async original => ({ ...await original<typeof import("@/lib/boat-queue")>(), reconcileBoat: mocks.reconcileBoat }));
 vi.mock("@/auth", () => ({ getSession: mocks.getSession }));
 vi.mock("@/lib/e2b-verifier", () => ({
   inspectE2BVerificationProgress: vi.fn(),
@@ -46,7 +49,7 @@ vi.mock("@/lib/submission-jobs", async (importOriginal) => {
 });
 vi.mock("@/lib/submission-queue", () => ({
   getActiveVerificationJob: mocks.getActiveVerificationJob,
-  getRunnableVerificationJobs: async () => { const job = await mocks.getActiveVerificationJob(); return job ? [job] : []; },
+  getRunnableVerificationJobs: mocks.getRunnableVerificationJobs,
   inspectVerificationJob: mocks.inspectVerificationJob,
 }));
 vi.mock("@/lib/queue-orchestration", () => ({
@@ -97,6 +100,7 @@ beforeEach(() => {
   mocks.verifyE2BWebhookSignature.mockReturnValue(true);
   mocks.inspectVerificationJob.mockResolvedValue({ status: "missing" });
   mocks.getActiveVerificationJob.mockResolvedValue(null);
+  mocks.getRunnableVerificationJobs.mockResolvedValue([]);
   mocks.ensureQueuedJobRunning.mockResolvedValue("running");
 });
 
@@ -313,4 +317,19 @@ describe("durable queue finalization boundary", () => {
     expect(mocks.readQueuedE2BJobMetadata).not.toHaveBeenCalled();
     expect(mocks.readE2BVerification).not.toHaveBeenCalled();
   });
+});
+
+it("collects one board while scheduling the other board's full setup retry loop", async () => {
+  const first = { jobId: "first", boat: { track: "critical-line", uploaded: true } };
+  const second = { jobId: "second", boat: { track: "simple-zeros" } };
+  mocks.getRunnableVerificationJobs.mockResolvedValue([first, second]);
+  mocks.reconcileBoat.mockResolvedValue({ status: "running" });
+  const response = await sweepRequest(new Request("https://www.riemannzeta.fun/api/submissions/sweep", {
+    headers: { Authorization: "Bearer test-cron-secret" },
+  }));
+  const body = await response.json();
+  expect(body.jobs).toHaveLength(2);
+  expect(body.error).toBe("result_not_ready");
+  expect(mocks.ensureQueuedJobRunning).toHaveBeenCalledExactlyOnceWith(second);
+  expect(mocks.reconcileBoat).toHaveBeenCalledExactlyOnceWith(first);
 });

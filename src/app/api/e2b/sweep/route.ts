@@ -58,6 +58,12 @@ export async function GET(request: Request): Promise<Response> {
     if (!activeQueueJob) return noStore(200, { status: "idle" });
     if (activeQueueJob.boat) {
       const results = await Promise.allSettled(running.map(async job => {
+        if (!job.boat?.uploaded) {
+          // Keep retrying the same assignment within the setup window even
+          // when nobody is polling and a sweep first discovers this board.
+          await ensureQueuedJobRunning(job);
+          return { jobId: job.jobId, track: job.boat?.track ?? "critical-line", status: "running" };
+        }
         const result = await reconcileBoat(job);
         const status = result.status === "running" ? "running" : result.status === "rejected"
           ? "rejected-cleaned" : result.promotion.status === "superseded" ? "superseded" : "promoted";
