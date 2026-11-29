@@ -16,13 +16,15 @@
       "memoryReplayOf": "c78b0bdc-23dd-4358-ab26-cbe84c65ac7a",
       "checkerReplayOf": "8fc5d941-2b55-4f40-98fd-100c6f954882",
       "setupLease": 1795929112945,
-      "retryAt": 1795929202945,
+      "retryAt": 1795929209837,
+      "assignedAt": 1795929119837,
       "allocationPinned": true,
       "baseCommitSha": "a9cdd9d8ecd6bd54cae85f810eae6c8514d18879",
       "track": "critical-line",
       "previousRecordId": "beiyi-devine-eight-ow-residual",
       "issuedAt": 1795928016663,
-      "startedAt": 1795929112945
+      "startedAt": 1795929112945,
+      "workerId": "bx_47tzvs4g"
     }
   },
   "pending": [],
