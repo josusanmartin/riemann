@@ -1,0 +1,24 @@
+name: Non-ranked proof module pilot
+on:
+  push:
+    branches: ['experiment/verified-module-imports']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  controls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Compare bundled and imported controls through both kernels
+        run: |
+          sudo bash boat/compact/install-toolchain.sh /opt/lean435
+          sudo bash research/module-import-pilot/run.sh control /opt/import-pilot /opt/lean435 12G
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: import-control-evidence
+          path: /opt/import-pilot/results
