@@ -35,13 +35,14 @@
       "submissionKey": "d9f4b3c252eccf12b46a08ed5a35cc73552b284752bcc2a367acf964df0dd3f6",
       "enqueuedAt": "2026-11-29T03:42:07.867Z",
       "boat": {
+        "setupLease": 1795923731553,
+        "retryAt": 1795923821553,
+        "allocationPinned": true,
         "baseCommitSha": "e0bc0e12600ca031d6a2d16df7ae2f4e0369ee97",
         "track": "critical-line",
         "previousRecordId": "devine-xu-eight-856402733275",
         "issuedAt": 1795923727867,
-        "startedAt": 1795923731553,
-        "setupLease": 1795923731553,
-        "retryAt": 1795923821553
+        "startedAt": 1795923731553
       }
     }
   ],
