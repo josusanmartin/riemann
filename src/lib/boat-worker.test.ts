@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
-import { boatResult, createBoatWorker, stageBoatFiles } from "./boat-worker";
+import { boatResult, createBoatWorker, stageBoatFiles, verifierCapacityBusy } from "./boat-worker";
 
 const job = "12345678-1234-4123-8123-123456789abc",
   box = "bx_23456789",
@@ -144,4 +144,13 @@ it("recovers an inline source rejection using raw UTF-8 bytes and seals the uplo
   });
   await stageBoatFiles(box, "manifest", source, digest, { jobId: job, kind: "competitive", sha });
   expect(JSON.parse(mockedFetch.mock.calls.at(-1)![1].body).path).toBe("riemann-incoming/ready");
+});
+
+it("waits for a retired sandbox to stop before spending the reserved capacity", async () => {
+  const box = (job: string) => ({ labels: { service: "riemann", kind: "competitive", job } });
+  mockedFetch.mockResolvedValueOnce(Response.json({ ok: true, sandboxes: [box("first")], pageInfo: { nextCursor: "more" } }));
+  mockedFetch.mockResolvedValueOnce(Response.json({ ok: true, sandboxes: [box("retired")] }));
+  expect(await verifierCapacityBusy(["first", "second"])).toBe(true);
+  mockedFetch.mockResolvedValueOnce(Response.json({ ok: true, sandboxes: [box("first")] }));
+  expect(await verifierCapacityBusy(["first", "second"])).toBe(false);
 });

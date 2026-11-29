@@ -898,3 +898,73 @@ it("releases only the original day's setup reservation, exactly once", () => {
     expect(finish({ ...state, active }, true).daily.attempts[key]).toBe(1);
   }
 });
+
+describe("parallel leaderboard scheduling", () => {
+  const tracks = ["critical-line", "critical-line", "simple-zeros", "simple-zeros"] as const;
+  const finish = { outcome: "rejected" as const, promotionStatus: null, message: "test", evidenceUrl: null };
+  function fixture() {
+    let state = createEmptyQueueState("2026-08-11");
+    for (const [i, track] of tracks.entries()) {
+      const req = { ...input(i + 1), boat: { track, previousRecordId: "previous", baseCommitSha: "a".repeat(40), issuedAt: firstDay.getTime() } };
+      const admission = enqueueQueueState(state, req, "solver", ownerSecret, firstDay);
+      expect(admission.result.shouldStart).toBe(i === 0 || i === 2);
+      state = admission.state;
+    }
+    return state;
+  }
+  it("starts the other board immediately and advances only the board that finished", () => {
+    const state = fixture();
+    const second = inspectQueueState(state, input(3).jobId);
+    expect(second.status).toBe("active");
+    const next = completeQueueState(state, input(3).jobId, finish);
+    expect(next.result.next?.jobId).toBe(input(4).jobId);
+    expect(inspectQueueState(next.state, input(1).jobId).status).toBe("active");
+    expect(inspectQueueState(next.state, input(2).jobId)).toMatchObject({status: "queued", position: 1});
+    expect(completeQueueState(next.state, input(3).jobId, finish).changed).toBe(false);
+    expect(inspectQueueState(next.state, input(3).jobId).status).toBe("completed");
+    expect(next.state.daily.attempts).toEqual(state.daily.attempts);
+  });
+  it.each([1, 3])("waits for the other active board before running the exclusive retry of job %i", i => {
+    const state = fixture();
+    const original = [state.active!, ...state.pending].find(job => job.jobId === input(i).jobId)!;
+    original.boat = { ...original.boat!, uploaded: true, workerId: "bx_23456789" };
+    const peer = input(i === 1 ? 3 : 1).jobId;
+    const retry = retryBoatMemoryState(state, original, input(8).jobId, firstDay.getTime());
+    expect(inspectQueueState(retry.state, original.jobId).status).toBe("queued");
+    expect(retryBoatMemoryState(retry.state, original, input(9).jobId, firstDay.getTime()).changed).toBe(false);
+    expect(inspectQueueState(retry.state, peer).status).toBe("active");
+    const solo = completeQueueState(retry.state, peer, finish);
+    expect(solo.result.next?.jobId).toBe(input(8).jobId);
+    expect(inspectQueueState(solo.state, input(2).jobId).status).toBe("queued");
+    expect(inspectQueueState(solo.state, input(4).jobId).status).toBe("queued");
+    const after = completeQueueState(solo.state, input(8).jobId, finish);
+    expect([after.result.next?.jobId, after.result.additionalNext?.jobId].sort()).toEqual([input(2).jobId, input(4).jobId]);
+  });
+});
+
+it("persists independent setup leases and receipts when both boards update concurrently", async () => {
+  const github = fakeQueueGitHub();
+  const options = { token: "fixture", ownerSecret, archiveKey, now: firstDay, fetchImplementation: github.fetchImplementation };
+  const ids: string[] = [];
+  for (const [i, track] of (["critical-line", "simple-zeros"] as const).entries()) {
+    const archived = archivedInput(i + 1, "solver");
+    const manifest = JSON.stringify({ ...JSON.parse(archived.archive.manifest), track });
+    const boat = { track, baseCommitSha: "a".repeat(40), previousRecordId: "old", issuedAt: firstDay.getTime() };
+    const input = { ...archived.input, boat, proofDigest: computeDirectProofDigest(manifest, archived.archive.solution) };
+    await enqueueVerificationJob(input, "solver", { ...archived.archive, manifest }, options);
+    ids.push(input.jobId);
+  }
+  github.synchronizeNextPatches(2);
+  const claims = await Promise.all(ids.map(id => claimBoatSetup(id, firstDay.getTime(), options)));
+  expect(claims.every(claim => claim.claimed)).toBe(true);
+  expect(claims[0].eligibleIds).toEqual(ids);
+  expect(JSON.parse(github.latestState()).schemaVersion).toBe(2);
+  github.synchronizeNextPatches(2);
+  await Promise.all(ids.map(id => completeVerificationJob(id, {
+    outcome: "rejected", promotionStatus: null, message: "test", evidenceUrl: null,
+  }, options)));
+  const final = JSON.parse(github.latestState());
+  expect(final.active).toBeNull();
+  expect(final.pending).toHaveLength(0);
+  expect(final.completed.map((r: { jobId: string }) => r.jobId).sort()).toEqual(ids);
+});

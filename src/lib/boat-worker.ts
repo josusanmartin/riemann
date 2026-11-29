@@ -290,6 +290,24 @@ export async function boatResult(
   return null;
 }
 
+// Include workers still shutting down: their VM can outlive its queue receipt.
+// Account-wide non-verifier workloads are outside this scheduler.
+export async function verifierCapacityBusy(eligibleIds: string[]) {
+  const query = new URLSearchParams({ label: "service=riemann",
+    state: "init,provisioning,provisioned,cloning,ready,idle,running,archiving" });
+  const box = z.object({ labels: z.record(z.string(), z.string()) });
+  let cursor: string | undefined;
+  do {
+    if (cursor) query.set("cursor", cursor);
+    const data = await api(`/sandboxes?${query}`, "GET", undefined, undefined, 15_000);
+    if (z.array(box).parse(data.sandboxes).some(({ labels }) =>
+      labels.service === "riemann" && (labels.kind === "flow" ||
+        (labels.kind === "competitive" && !eligibleIds.includes(labels.job))))) return true;
+    cursor = data.pageInfo?.nextCursor;
+  } while (cursor);
+  return false;
+}
+
 export async function activeBoatFlow() {
   const data = await api("/sandboxes?label=kind%3Dflow", "GET", undefined, undefined, 15_000);
   return z

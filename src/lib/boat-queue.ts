@@ -6,12 +6,12 @@ import { setupLimitMs, setupRetryMs, boatProgress } from "./boat-progress";
 import { randomUUID } from "node:crypto";
 import { computeDirectProofDigest } from "./direct-submission";
 import { readSubmissionArchive } from "./submission-archive-store";
-import { claimBoatSetup, getActiveVerificationJob, retryBoatAfterOom, updateBoatJob, type QueuedVerificationJob } from "./submission-queue";
+import { claimBoatSetup, inspectVerificationJob, readPublishedRecordId, retryBoatAfterOom, updateBoatJob, type QueuedVerificationJob } from "./submission-queue";
 import {
   BoatError,
   BoatIdentityMismatchError,
   assertBoatWorkerIdentity,
-  activeBoatFlow,
+  verifierCapacityBusy,
   createBoatWorker,
   findCompetitiveWorker,
   readBoatFile,
@@ -24,7 +24,7 @@ import {
   promoteVerifiedSubmission,
   UnpublishableResultError,
 } from "./github-promotion";
-import { describeVerifierRejection, kernelOomMessage } from "./verifier-feedback";
+import { recordSupersededFeedback, describeVerifierRejection, kernelOomMessage } from "./verifier-feedback";
 import {
   advanceVerificationQueue,
 } from "./queue-orchestration";
@@ -136,12 +136,19 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
       if (b.startedAt !== lease || allocationExpired) id = await findCompetitiveWorker(job.jobId);
       if (!id) {
         if (allocationExpired) return finishSetupFailure(current, "Boat worker allocation timed out.");
-        if (await activeBoatFlow()) {
+        if (b.retiredWorkerId) await stopBoatWorker(b.retiredWorkerId);
+        if (await verifierCapacityBusy(claim.eligibleIds)) {
           return await updateBoatJob(job.jobId, lease, {
-            startedAt: undefined, retryAt: Date.now() + setupRetryMs, setupIssue: "Waiting for an operator verification to finish",
+            startedAt: undefined, retryAt: Date.now() + setupRetryMs, setupIssue: "Waiting for another verifier sandbox to stop",
           });
         }
-        if (b.retiredWorkerId) await stopBoatWorker(b.retiredWorkerId);
+        const incumbent = await readPublishedRecordId({}, b.track);
+        if (incumbent && incumbent !== b.previousRecordId) {
+          const feedback = recordSupersededFeedback();
+          await advanceVerificationQueue(job.jobId, { outcome: "rejected", promotionStatus: null,
+            evidenceUrl: null, message: feedback.detail, feedback });
+          throw new BoatSetupFinished(feedback.detail);
+        }
         operation = "Create worker";
         id = await createBoatWorker(job.jobId, b.baseCommitSha, job.proofDigest, "competitive", Boolean(b.memoryReplayOf));
       }
@@ -160,6 +167,7 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
     operation = "Confirm proof transfer";
     return await updateBoatJob(job.jobId, lease, { uploaded: true, stagedAt: Date.now(), setupIssue: undefined, lastProviderStatus: undefined });
   } catch (error) {
+    if (error instanceof BoatSetupFinished) throw error;
     if (error instanceof BoatIdentityMismatchError) return finishSetupFailure(current, "Boat worker identity mismatch.", "The worker did not match the pinned job, role or source revision.");
     const issue = `${operation}: ${setupIssue(error)}`;
     // A cold worker can reject a fixed file operation before its checkout or
@@ -194,7 +202,8 @@ export function scheduleBoatSetup(job: QueuedVerificationJob) {
       }
       await delay(setupRetryMs);
       try {
-        current = await getActiveVerificationJob();
+        const inspection = await inspectVerificationJob(job.jobId);
+        current = inspection.status === "active" ? inspection.job : null;
       } catch {
         // The next claim checks the live queue before touching the worker.
         console.warn("Unable to refresh Boat setup state", { jobId: job.jobId });
@@ -239,6 +248,14 @@ export async function reconcileBoat(job: QueuedVerificationJob, receiptReady = f
       result.log,
       result.completedAt,
     );
+    // The receipt is now durable. Release the 16 GB VM even if the 32 GB
+    // replacement must wait for the other board to finish.
+    await stopBoatWorker(workerId!).catch(() => undefined);
+    const inspection = await inspectVerificationJob(retry.jobId);
+    if (inspection.status === "queued") return {
+      status: "running" as const, proofDigest: job.proofDigest,
+      message: "The 32 GB memory retry is queued until the other worker finishes.",
+    };
     scheduleBoatSetup(retry);
     return {
       status: "running" as const,
