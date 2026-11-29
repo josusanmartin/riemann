@@ -12,8 +12,8 @@
     ],
     "boat": {
       "memoryReplayOf": "55b218bc-660b-4723-b48c-3bee7d642a06",
-      "setupLease": 1795971644415,
-      "retryAt": 1795971665323,
+      "setupLease": 1795971667831,
+      "retryAt": 1795971757831,
       "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1795971650795,
       "lastProviderStatus": 400,
