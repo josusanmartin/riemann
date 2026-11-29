@@ -14,16 +14,16 @@
       "checkerReplayOf": "a6445890-435a-4cea-affc-278a54721300",
       "setupLease": 1795921712734,
       "retryAt": 1795921802734,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1795921697434,
-      "lastProviderStatus": 400,
+      "stagedAt": 1795921717809,
       "allocationPinned": true,
       "baseCommitSha": "4ce1cb2e6dcb43d080fb879d13dec93bcf763dc0",
       "track": "simple-zeros",
       "previousRecordId": "novarax-simple-zeros-eight-detectors",
       "issuedAt": 1795911799455,
       "startedAt": 1795921689917,
-      "workerId": "bx_uvksdj56"
+      "workerId": "bx_uvksdj56",
+      "uploaded": true
     }
   },
   "pending": [],
