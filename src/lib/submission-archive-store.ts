@@ -287,7 +287,10 @@ type DeskRow = {
   sourceId?: string; hasLog?: boolean; message?: string; evidenceUrl?: string;
 };
 
-/** Read only archive indexes and queue metadata. Source and log blobs are opened on demand. */
+// Keep only verified metadata in process memory, keyed by immutable archive path and blob.
+const deskSummaryCache = new Map<string, SubmissionArchiveSummary>();
+
+/** Read the indexes once. Resolve only the rows the maintainer is viewing. */
 export async function readVerificationDesk(login: string, githubId: string | undefined, options: SubmissionArchiveStoreOptions = {}) {
   if (!isSubmissionArchiveMaintainer(login, githubId)) throw new Error("Maintainer access required");
   const { client, tree } = await archiveClientAndTree(options);
@@ -327,5 +330,33 @@ export async function readVerificationDesk(login: string, githubId: string | und
     rows.delete(job.jobId);
     return [row];
   });
-  return { live, attempts: [...rows.values()].sort((a,b) => b.date.localeCompare(a.date)), sources: sources.length, waiting: live.length - running.length, active: running.length };
+  const sourceEntries = new Map(sources.map(entry => [entry.jobId, entry]));
+  async function summariesFor(sourceIds: (string | undefined)[]) {
+    const ids = [...new Set(sourceIds.filter((id): id is string => !!id))];
+    const summaries = new Map<string, SubmissionArchiveSummary>();
+    // Older archives store the authenticated handle alongside the source. Bound
+    // the number of large blobs being downloaded and decrypted at the same time.
+    for (let i = 0; i < ids.length; i += 4) {
+      await Promise.all(ids.slice(i, i + 4).map(async id => {
+        const entry = sourceEntries.get(id);
+        if (!entry) return;
+        const key = entry.path + ":" + entry.blobSha;
+        let summary = deskSummaryCache.get(key);
+        if (!summary) {
+          try {
+            const payload = await readArchiveBlob(client, entry, options.archiveKey ?? requireSubmissionArchiveKey());
+            summary = summarizeSubmissionArchive(payload);
+          } catch {
+            console.warn("Admin submission metadata unavailable", { jobId: id });
+            return;
+          }
+          if (deskSummaryCache.size >= 256) deskSummaryCache.delete(deskSummaryCache.keys().next().value!);
+          deskSummaryCache.set(key, summary);
+        }
+        summaries.set(id, summary);
+      }));
+    }
+    return summaries;
+  }
+  return { live, summariesFor, attempts: [...rows.values()].sort((a,b) => b.date.localeCompare(a.date)), sources: sources.length, waiting: live.length - running.length, active: running.length };
 }

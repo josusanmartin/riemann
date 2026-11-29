@@ -4,7 +4,7 @@ import { notFound, redirect } from "next/navigation";
 import { getSession } from "@/auth";
 import { WorkspaceHeader, Metrics, resultLabel } from "@/components/account-workspace";
 import styles from "@/components/account-workspace.module.css";
-import { isSubmissionArchiveMaintainer, readSubmissionArchive, readVerificationDesk } from "@/lib/submission-archive-store";
+import { isSubmissionArchiveMaintainer, readVerificationDesk } from "@/lib/submission-archive-store";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Verification desk", robots: { index: false, follow: false, noarchive: true } };
@@ -27,16 +27,27 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
   const page = Math.min(totalPages, Math.max(1, Number.parseInt(params.page ?? "1", 10) || 1));
   const pageLink = (n: number) => `/admin?${new URLSearchParams({ q, result, page: String(n) })}#attempts`;
   const selected = params.attempt && desk ? [...desk.live, ...desk.attempts].find(row => row.jobId === params.attempt) : undefined;
-  const submission = selected?.sourceId
-    ? await readSubmissionArchive(selected.sourceId).then(entry => entry?.summary).catch(() => undefined)
-    : undefined;
+  const visibleAttempts = matches.slice((page - 1) * perPage, page * perPage);
+  const summaries = await desk?.summariesFor([
+    ...desk.live.map(row => row.sourceId),
+    ...visibleAttempts.map(row => row.sourceId),
+    selected?.sourceId,
+  ]);
+  const submission = selected?.sourceId ? summaries?.get(selected.sourceId) : undefined;
   function detailLink(id: string) {
     return `/admin?${new URLSearchParams({ q, result, page: String(page), attempt: id })}#attempt`;
   }
   function rowView(row: NonNullable<typeof desk>["attempts"][number]) {
     const source = row.sourceId && `/api/admin/submission-archive/${row.sourceId}`;
-    return <li className={styles.row} key={row.jobId}>
+    const author = row.sourceId ? summaries?.get(row.sourceId)?.submission.author : undefined;
+    return <li className={`${styles.row} ${styles.adminRow}`} key={row.jobId}>
       <div><time dateTime={row.date}>{date.format(new Date(row.date))} UTC</time><small>{resultLabel(row.status)}</small></div>
+      <div className={styles.submitter}>
+        <small>Submitter</small>
+        {author ? <><strong>@{author.github}</strong>
+          {author.displayName.toLowerCase() !== author.github.toLowerCase() && <small>{author.displayName}</small>}
+        </> : <span>Unavailable</span>}
+      </div>
       <div><small>Job</small><code title={row.jobId}>{row.jobId}</code></div>
       <div><small>SHA-256</small><code title={row.digest}>{row.digest.slice(0, 12)}…</code></div>
       <div>{row.message && <small>{row.message}</small>}<div className={styles.actions}>
@@ -81,7 +92,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
         </form>
         {matches.length ? <>
           <p>{matches.length} matching {matches.length === 1 ? "attempt" : "attempts"}</p>
-          <ul className={styles.list}>{matches.slice((page-1)*perPage,page*perPage).map(rowView)}</ul>
+          <ul className={styles.list}>{visibleAttempts.map(rowView)}</ul>
           {totalPages > 1 && <nav className={styles.pages} aria-label="Archive pages">{page>1 && <Link className={styles.textlink} href={pageLink(page-1)}>Previous</Link>}<span>Page {page} of {totalPages}</span>{page<totalPages && <Link className={styles.textlink} href={pageLink(page+1)}>Next</Link>}</nav>}
         </> : <p className={styles.empty}>{q || result ? "No attempts match these filters." : "No archived attempts yet."}</p>}
       </section>

@@ -177,3 +177,29 @@ it("denies non-maintainers before reading the shared dashboard", async () => {
   }
   expect(fetchImplementation).not.toHaveBeenCalled();
 });
+
+it("resolves a replay's authenticated submitter from the original archive once for the visible rows", async () => {
+  const replayId = "5480a946-12ce-47c1-aea4-b0f49375d738";
+  const queue = { ...createEmptyQueueState("2026-08-13"), active: {
+    jobId: replayId, sandboxId: `boat-${replayId}`, proofDigest,
+    ownerKey: "a".repeat(64), submissionKey: "b".repeat(64), enqueuedAt: submittedAt,
+  } };
+  const underlying = fakeArchiveGitHub();
+  let archiveReads = 0;
+  const fetchImplementation: typeof fetch = async (request, init) => {
+    const url = String(request);
+    if (url.endsWith("/git/blobs/" + "c".repeat(40))) {
+      return Response.json({ encoding: "base64", content: Buffer.from(JSON.stringify(queue)).toString("base64") });
+    }
+    if (url.endsWith("/git/blobs/" + "d".repeat(40))) archiveReads++;
+    return underlying(request, init);
+  };
+  const desk = await readVerificationDesk("josusanmartin", "5554649", { token: "fixture", fetchImplementation, archiveKey });
+  expect(archiveReads).toBe(0);
+  expect(desk.live[0]).toMatchObject({ jobId: replayId, sourceId: jobId });
+  const summaries = await desk.summariesFor([desk.live[0].sourceId, desk.attempts[0].sourceId, undefined]);
+  expect(summaries.get(jobId)?.submission.author).toEqual({ github: "store-solver", displayName: "Store Solver" });
+  expect(summaries.get(jobId)).not.toHaveProperty("solution");
+  await desk.summariesFor([jobId]);
+  expect(archiveReads).toBe(1);
+});
