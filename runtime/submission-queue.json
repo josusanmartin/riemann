@@ -16,7 +16,10 @@
       "baseCommitSha": "9ed2557db0a5bb892ca3f378bbecec37a6d64648",
       "track": "critical-line",
       "previousRecordId": "beiyi-knausgard-localised-36",
-      "issuedAt": 1795977631437
+      "issuedAt": 1795977631437,
+      "startedAt": 1795977634949,
+      "setupLease": 1795977634949,
+      "retryAt": 1795977724949
     }
   },
   "pending": [],
