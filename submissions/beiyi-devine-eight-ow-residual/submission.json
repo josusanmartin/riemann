@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "beiyi-devine-eight-ow-residual",
+  "track": "critical-line",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "score": {
+    "numerator": "10705034165939346304389453136657127022804770416143658590701205618929537",
+    "denominator": "12500000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Based on Michael Devine’s eight-detector proof and Yuanda Xu’s framework. Bei Yi tightens the uniform error bound for the rotated Ow certificate by checking all 1,830 independent residual entries exactly. Both distinct-zero counting windows retain the original multiplicity correction.",
+  "method": "Exact residual bound for the rotated Ow certificate",
+  "model": null,
+  "harness": "OpenAI Codex",
+  "license": "Apache-2.0"
+}
