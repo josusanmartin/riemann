@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "c5aecee4-ce40-46ff-8396-43d42fb225c2",
       "setupLease": 1795977634949,
-      "retryAt": 1795977724949,
+      "retryAt": 1795977731253,
+      "assignedAt": 1795977641253,
       "retiredWorkerId": "bx_84b72svy",
       "allocationPinned": true,
       "baseCommitSha": "9ed2557db0a5bb892ca3f378bbecec37a6d64648",
       "track": "critical-line",
       "previousRecordId": "beiyi-knausgard-localised-36",
       "issuedAt": 1795977631437,
-      "startedAt": 1795977634949
+      "startedAt": 1795977634949,
+      "workerId": "bx_5qxwqee3"
     }
   },
   "pending": [],
