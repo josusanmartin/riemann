@@ -36,13 +36,15 @@
       "enqueuedAt": "2026-11-29T03:42:07.867Z",
       "boat": {
         "setupLease": 1795923731553,
-        "retryAt": 1795923821553,
+        "retryAt": 1795923828026,
+        "assignedAt": 1795923738026,
         "allocationPinned": true,
         "baseCommitSha": "e0bc0e12600ca031d6a2d16df7ae2f4e0369ee97",
         "track": "critical-line",
         "previousRecordId": "devine-xu-eight-856402733275",
         "issuedAt": 1795923727867,
-        "startedAt": 1795923731553
+        "startedAt": 1795923731553,
+        "workerId": "bx_t87hc8jq"
       }
     }
   ],
