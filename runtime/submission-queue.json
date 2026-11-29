@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-cacadd0c-6b15-4dcb-91fd-b711ce00073c",
-    "jobId": "cacadd0c-6b15-4dcb-91fd-b711ce00073c",
+    "sandboxId": "boat-4eb58b5e-2bf9-46fd-bfd4-d083e26e5246",
+    "jobId": "4eb58b5e-2bf9-46fd-bfd4-d083e26e5246",
     "proofDigest": "2118e4be8fc15bdb854a1905dc853f646a542c5ba79c5146c861301f2022ccad",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
     "submissionKey": "fa1466d1fd60ea40ba24a9d123086052b2974e8e7d4418b720eb35a413a574c1",
     "enqueuedAt": "2026-11-29T09:38:44.508Z",
+    "recoveredJobIds": [
+      "cacadd0c-6b15-4dcb-91fd-b711ce00073c"
+    ],
     "boat": {
-      "setupLease": 1795945151179,
-      "retryAt": 1795945241179,
-      "assignedAt": 1795945134620,
-      "stagedAt": 1795945156378,
-      "allocationPinned": true,
+      "memoryReplayOf": "cacadd0c-6b15-4dcb-91fd-b711ce00073c",
+      "retiredWorkerId": "bx_jbftmgjc",
       "baseCommitSha": "9ac1e197d37b2394301f214c04c092f57e48ee7b",
       "track": "simple-zeros",
       "previousRecordId": "novarax-simple-zeros-eight-detectors",
-      "issuedAt": 1795945124507,
-      "startedAt": 1795945128558,
-      "workerId": "bx_jbftmgjc",
-      "uploaded": true
+      "issuedAt": 1795948617941
     }
   },
   "pending": [],
