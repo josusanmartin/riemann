@@ -5,6 +5,9 @@ on:
       - 'challenge/templates/**'
       - 'public/templates/XuSimpleZeros.lean'
       - 'challenge/compact-runtime.json'
+      - 'challenge/contract.json'
+      - 'data/proof-library.json'
+      - 'scripts/check-library-examples.py'
       - '.github/workflows/simple-zero-targets.yml'
   workflow_dispatch:
 permissions:
@@ -37,3 +40,4 @@ jobs:
           lean -o ChallengeDeps/CandidateSpec.olean ChallengeDeps/CandidateSpec.lean
           lean Ranked.lean
           lean XuSimpleZeros.lean
+          python3 "$GITHUB_WORKSPACE/scripts/check-library-examples.py" "$GITHUB_WORKSPACE/data/proof-library.json"

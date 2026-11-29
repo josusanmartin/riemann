@@ -102,3 +102,11 @@ The ranked API accepts `?track=critical-line` or `?track=simple-zeros` on both `
 The selected track travels in the signed upload’s manifest, trusted reference selection, queue entry and verifier attestation. Older receipts belong to the original competition. Both tracks use the original three verifier declaration names for compatibility. Their fixed Lean statements use different numerators. Promotion compares the candidate with its own track’s incumbent, then appends the evidence and record to the shared ledger. Score comparisons, ranks and history are per track.
 
 Before assigning a competitive Boat worker, the queue checks that leaderboard’s current record. If the record advanced, the verifier compares the archived claim by exact rational arithmetic. A higher claim keeps its slot and is replayed from the revision containing the new incumbent. Equal and lower claims are skipped. The original Lean source must prove strict improvement against the generated target and pass both kernel checks.
+
+## Communicating theorem imports
+
+Share `/proof-library` with participants. The submission page and agent guide link to it. The page and `/api/proof-library` use the same reviewed entries in `data/proof-library.json`; the default API response includes ranked imports only. Experimental record modules are opt-in at `?status=pilot`. CI checks the ranked example signatures in the pinned environment and verifies pilot attribution sources against accepted records.
+
+Before supporting ranked record imports, pin the original evidence commit, source SHA-256, theorem statements, attribution, license, Lean/Mathlib/verifier revisions and all transitive module versions. Build compiled modules from those sources in an isolated verifier. Provide only operator-built, hash-verified objects through the worker’s read-only import path. Require a valid follow-on and negative controls under the released dual-kernel verifier. Include the exact dependency lock and compiled hashes in the new submission’s receipt. Expose a module as ranked only once that worker release is live. The catalog itself grants no execution or import permissions.
+
+Publish revisions under distinct versions. If a module is withdrawn, remove it from current availability and preserve the immutable sources, lock and evidence for previously accepted results.

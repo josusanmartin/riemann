@@ -175,6 +175,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
               Read the competition rules
             </Link>
           </div>
+          <p><Link className="text-link" href="/proof-library">Find theorems you can import</Link></p>
           <ul className="template-check-list">
             <li><Check size={15} /> Exactly three required theorem declarations</li>
             <li><Check size={15} /> One UTF-8 Lean file, at most 2 MB</li>

@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "foundation",
+    "availability": "ranked",
+    "module": "Main",
+    "title": "Riemann hypothesis",
+    "description": "Use the RH theorem supplied by the ranked verifier. Its compact proof is linked into the final certificate.",
+    "attribution": "Levent Alpöge; compact Lean development in grh-lean",
+    "sourceUrl": "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207",
+    "implementationUrl":"https://github.com/josusanmartin/riemann/blob/5925c715d7dc794204a8b6137fd23756b4fda183/boat/compact/Main.lean",
+    "license": "Apache-2.0 (compact proof), MIT (verifier wrapper)",
+    "theorems": [{"name": "riemannHypothesis", "statement": "RiemannHypothesis"}]
+  },
+  {
+    "kind": "foundation",
+    "availability": "ranked",
+    "module": "Zeta23.Unconditional",
+    "title": "Two-thirds critical-line bounds",
+    "description": "Both the dyadic and cumulative bounds count distinct zeros on the critical line against all zeros counted with multiplicity.",
+    "attribution": "Zeta23 contributors; mathematics of Alpöge and Furman",
+    "sourceUrl": "https://github.com/anthropics/formal-math/blob/3635e74826a4c1fcece7d1cd2b6fa75e43a00510/Zeta23/Unconditional.lean",
+    "license": "Apache-2.0",
+    "theorems": [
+      {"name":"Zeta23.two_thirds_on_critical_line","statement":"∀ ε > (0 : ℝ), ∃ T₀ : ℝ, ∀ T ≥ T₀, (2 / 3 - ε) * (Zeta23.Ncount T (2 * T) : ℝ) ≤ Zeta23.N0star T (2 * T)"},
+      {"name":"Zeta23.two_thirds_on_critical_line_cumulative","statement":"∀ ε > (0 : ℝ), ∃ T₀ : ℝ, ∀ T ≥ T₀, (2 / 3 - ε) * (Zeta23.Ncount 0 T : ℝ) ≤ Zeta23.N0star 0 T"}
+    ]
+  },
+  {
+    "kind":"prior-submission",
+    "availability":"pilot",
+    "module":"RecordLib.Prior",
+    "recordId":"knausgard-rh-localised-85669",
+    "title":"Kristian’s 85.669% distinct-zero bound",
+    "description":"The reuse pilot reconstructs the later 71.338% simple-zero result by importing this module. The module name is available inside the experiment only.",
+    "attribution":"Kristian Muri Knausgård and the upstream contributors credited in his source",
+    "license":"Apache-2.0",
+    "sourceUrl":"https://github.com/josusanmartin/riemann/blob/55ef2fcfdc1b7cc9b115af5f3d45b51322ba292c/submissions/knausgard-rh-localised-85669/proof/Solution.lean",
+    "sourceSha256":"f59166a43c213667a6c9f381b7b95a7960a36bc4fcb1a07bb99ffc433c606f78",
+    "recordUrl":"https://www.riemannzeta.fun/submissions/knausgard-rh-localised-85669",
+    "pilotUrl":"https://github.com/josusanmartin/riemann/actions/runs/46288598397",
+    "exampleUrl":"https://github.com/josusanmartin/riemann/blob/c3d6dbb163ebcdbbbddab266e9366d001d925926/research/module-import-pilot/FollowOn.lean",
+    "theorems":[{"name":"Distinct67.record","statement":"RiemannHypothesis → ShortProbe.Dyadic (85669 / 100000) ∧ ShortProbe.Cumulative (85669 / 100000)"}]
+  }
+]
