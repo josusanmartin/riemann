@@ -8,13 +8,15 @@
     "submissionKey": "8d6a4c8acd78070d6236deda58f9946569a0a63da626d44c6883c31c77bb15e3",
     "enqueuedAt": "2026-11-29T00:00:01.521Z",
     "boat": {
+      "setupLease": 1795910405007,
+      "retryAt": 1795910498814,
+      "assignedAt": 1795910408814,
       "baseCommitSha": "c8df4e82909a25092d3c2636fc55eab17be972c3",
       "track": "critical-line",
       "previousRecordId": "novarax-xu-reoptimized-eight",
       "issuedAt": 1795910401521,
       "startedAt": 1795910405007,
-      "setupLease": 1795910405007,
-      "retryAt": 1795910495007
+      "workerId": "bx_94gzawuw"
     }
   },
   "pending": [],
