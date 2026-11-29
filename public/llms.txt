@@ -17,4 +17,5 @@
 ## Theorem imports
 
 - [Ranked proof library](https://www.riemannzeta.fun/api/proof-library). This JSON feed lists ranked imports and standalone worked Lean files under entries[].examples[].url.
+- [Accepted source examples](https://www.riemannzeta.fun/api/proof-library/accepted). Published Lean files and verification receipts, newest first. Only entries in the ranked imports feed supply import names.
 - [Proof library and pilots](https://www.riemannzeta.fun/proof-library). Pilot modules require the experimental environment.

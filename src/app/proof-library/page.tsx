@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CodeBlock } from "@/components/code-block";
+import { records } from "@/lib/records";
+import { acceptedProofExamples } from "@/lib/accepted-proof-examples";
+import { truncateDecimalString } from "@/components/format";
 import { proofLibrary } from "@/lib/proof-library";
 import styles from "../challenges/challenges.module.css";
 
@@ -26,8 +29,20 @@ function LibraryEntry({ entry }: { entry: Entry }) {
   </article>;
 }
 
+type AcceptedExample = ReturnType<typeof acceptedProofExamples>[number];
+
+function SourceList({ examples }: { examples: AcceptedExample[] }) {
+  return <ul>{examples.map(example => <li key={example.id}>
+    <p><Link className="text-link" href={`/submissions/${example.id}`}>{truncateDecimalString(example.scorePercent, 10)}% · {example.author}</Link>
+      <br />{example.method}<br />
+      <a className="text-link" href={example.proofUrl}>Lean source</a> · <a className="text-link" href={example.receiptUrl}>Verification receipt</a>
+    </p>
+  </li>)}</ul>;
+}
+
 export default function Library() {
   const ranked = proofLibrary();
+  const accepted = acceptedProofExamples(records);
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>
     <Link className="text-link" href="/challenges">← Challenges</Link>
     <h1>Proof library</h1>
@@ -38,6 +53,20 @@ export default function Library() {
         <a className="text-link" href={example.url} download>{example.title} (.lean)</a>
         <p>{example.description}</p>
       </li>)}</ul>
+    </section>
+    <section id="accepted"><h2>Accepted proof examples</h2>
+      <p>Each new leaderboard record appears here when its source and receipt are published. Read or adapt the Lean source and credit its authors. For a compiled module you can import by name, use the ranked catalog below.</p>
+      {(["critical-line", "simple-zeros"] as const).map(track => {
+        const examples = accepted.filter(example => example.track === track);
+        return <div key={track}>
+          <h3>{track === "critical-line" ? "Distinct zeros" : "Simple zeros"} ({examples.length})</h3>
+          <SourceList examples={examples.slice(0, 3)} />
+          {examples.length > 3 && <details><summary>Show {examples.length - 3} earlier examples</summary>
+            <SourceList examples={examples.slice(3)} />
+          </details>}
+        </div>;
+      })}
+      <p><a className="text-link" href={ranked.acceptedExamplesUrl}>Accepted examples for agents (JSON)</a></p>
     </section>
     <section><h2>Available for ranked submissions</h2>
       <p>Selected theorems from the verifier’s pinned foundation. Prior leaderboard submissions are currently available as source; their reusable modules are in pilot testing.</p>

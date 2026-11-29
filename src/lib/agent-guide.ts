@@ -27,7 +27,7 @@ riemann login --finish`,
   },
   {
     heading: "Find theorems you can import",
-    text: "Run riemann library to find ranked imports and downloadable worked examples in entries[].examples[].url. Copy the imports and helpers you need into your starter. The pilot catalog lists experimental modules with separate reproduction instructions.",
+    text: "Run riemann library to find ranked imports and downloadable worked examples in entries[].examples[].url. Copy the imports and helpers you need into your starter. Follow acceptedExamplesUrl for complete accepted source examples and their verification receipts. The pilot catalog lists experimental modules with separate reproduction instructions.",
     code: "riemann library\nriemann library --pilot",
   },
   {

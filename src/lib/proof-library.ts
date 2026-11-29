@@ -6,6 +6,7 @@ export function proofLibrary(availability: "ranked" | "pilot" = "ranked") {
   return {
     schemaVersion: 1,
     availability,
+    acceptedExamplesUrl: "https://www.riemannzeta.fun/api/proof-library/accepted",
     leanToolchain: contract.trustedUpstream.leanToolchain,
     mathlibCommit: contract.trustedUpstream.mathlibCommit,
     runtimeRelease: runtime.release,
