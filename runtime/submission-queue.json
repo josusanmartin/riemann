@@ -8,13 +8,14 @@
     "submissionKey": "174af3796eb11c1b7035f0714299e6ac443cd72b352556d5cfbf0b4dc27bc053",
     "enqueuedAt": "2026-11-29T20:45:38.385Z",
     "boat": {
+      "setupLease": 1795985141955,
+      "retryAt": 1795985231955,
+      "allocationPinned": true,
       "baseCommitSha": "078d37eb03ff4fd123214542e19126effca14b9e",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-localised-simple-71338",
       "issuedAt": 1795985138385,
-      "startedAt": 1795985141955,
-      "setupLease": 1795985141955,
-      "retryAt": 1795985231955
+      "startedAt": 1795985141955
     }
   },
   "pending": [],
