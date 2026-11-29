@@ -2319,5 +2319,31 @@
     "pullRequestUrl": null,
     "summary": "This revision tightens two class multipliers and six dyadic norm bounds and adjusts one entry of the m3 Gram factor. Knausgård’s upstream certificate already yields approximately 85.669671161820126677%; the certificate revisions improve that arithmetic bound by about 0.000000299704361 percentage points. Both the dyadic and cumulative windows are certified at the same exact threshold.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "knausgard-rh-distinct-zeros-beyond-6-7",
+    "track": "critical-line",
+    "date": "2026-11-29",
+    "author": "Kristian Muri Knausgård",
+    "github": "kristianmk",
+    "title": "Certified critical-line bound 0.857300000000000000000000000000",
+    "method": "Localised matrix inequalities from zero-dependent explicit-formula tests, with Xu’s prime letters, hat atoms on the grid 1/16 and the mollified derivative. Lean checks a rational certificate.",
+    "model": "Claude Opus 5.5 and GPT-6.2 Astra (earlier modules also Claude Fable 5.2)",
+    "harness": "Claude and Codex",
+    "scoreDecimal": "0.857300000000000000000000000000",
+    "scorePercent": "85.7300000000000000000000000000",
+    "exactRational": {
+      "numerator": "8573",
+      "denominator": "10000"
+    },
+    "exactExpression": "(8573 : ℝ) / 10000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/3c9497fc9e6786a9a715ad83ce1704caea6d7d3a/submissions/knausgard-rh-distinct-zeros-beyond-6-7/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/3c9497fc9e6786a9a715ad83ce1704caea6d7d3a/submissions/knausgard-rh-distinct-zeros-beyond-6-7/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Summary: Contribution by Kristian Muri Knausgård. This extends the 85.669% entry knausgard-rh-localised-85669 from the grid 1/8 to 1/16. At each zero, explicit-formula tests with windows that depend on the zero give positive semidefinite matrix inequalities for its multiplicity. The 135 coordinates use Xu’s prime letters, the hat atoms and their products. The proof establishes the required cases of Yuanda Xu’s Theorem 5.1 and uses the Bui–Heath-Brown moments of the mollified derivative from knausgard-rh-two-prime-855366. Eleven rational multipliers, checked in the kernel, give N_d ≥ (0.8573 − o(1))N under RH on (T, 2T] and (0, T]. This is the resolution-1/16 certificate of the author’s paper “Distinct zeros of the Riemann zeta function beyond 6/7” (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros).",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
