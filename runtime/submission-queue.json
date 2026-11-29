@@ -13,13 +13,15 @@
     "boat": {
       "checkerReplayOf": "a6445890-435a-4cea-affc-278a54721300",
       "setupLease": 1795921689917,
-      "retryAt": 1795921779917,
+      "retryAt": 1795921787434,
+      "assignedAt": 1795921697434,
       "allocationPinned": true,
       "baseCommitSha": "4ce1cb2e6dcb43d080fb879d13dec93bcf763dc0",
       "track": "simple-zeros",
       "previousRecordId": "novarax-simple-zeros-eight-detectors",
       "issuedAt": 1795911799455,
-      "startedAt": 1795921689917
+      "startedAt": 1795921689917,
+      "workerId": "bx_uvksdj56"
     }
   },
   "pending": [],
