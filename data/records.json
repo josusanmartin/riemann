@@ -2293,5 +2293,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. The proof of the distinct-zero entry knausgard-rh-localised-85669 gives N_d ≥ (0.85669 − o(1))N under RH on (T, 2T] and (0, T]: at each zero the explicit formula with windows that depend on the zero gives positive semidefinite matrix inequalities for the multiplicity, localised by short prime polynomials in Xu's letters, and with the detector moments of the mollified derivative (Bui and Heath-Brown) they form a semidefinite programme with a rational certificate decided in the kernel. Every multiple zero counts at least twice, so N_s ≥ 2N_d − N, and N_s ≥ (0.71338 − o(1))N in both windows. This is a small configuration of the certificate of the author's paper \"Distinct zeros of the Riemann zeta function beyond 6/7\" (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros).",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "beiyi-knausgard-localised-36",
+    "track": "critical-line",
+    "date": "2026-11-29",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified critical-line bound 0.856696714615244876640000000000",
+    "method": "Localised matrix inequalities and a rational SDP certificate (Knausgård’s 36-coordinate framework, Xu’s mixed moments, Bui–Heath-Brown detector).",
+    "model": null,
+    "harness": "OpenAI Codex",
+    "scoreDecimal": "0.856696714615244876640000000000",
+    "scorePercent": "85.6696714615244876640000000000",
+    "exactRational": {
+      "numerator": "85669671461524487664",
+      "denominator": "100000000000000000000"
+    },
+    "exactExpression": "(85669671461524487664 : ℝ) / 100000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/9fdccc617e9b50faf0fcc945fa6373c094df0988/submissions/beiyi-knausgard-localised-36/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/9fdccc617e9b50faf0fcc945fa6373c094df0988/submissions/beiyi-knausgard-localised-36/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "This revision tightens two class multipliers and six dyadic norm bounds and adjusts one entry of the m3 Gram factor. Knausgård’s upstream certificate already yields approximately 85.669671161820126677%; the certificate revisions improve that arithmetic bound by about 0.000000299704361 percentage points. Both the dyadic and cumulative windows are certified at the same exact threshold.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
