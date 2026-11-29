@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-c5aecee4-ce40-46ff-8396-43d42fb225c2",
-    "jobId": "c5aecee4-ce40-46ff-8396-43d42fb225c2",
+    "sandboxId": "boat-0aa61ffb-85bf-4c5f-87f1-bfc9214e2a63",
+    "jobId": "0aa61ffb-85bf-4c5f-87f1-bfc9214e2a63",
     "proofDigest": "870e80cd171ae3a51d740a23ffafa0c6794d1f31e03f50cd7b7caaa7ee144aa1",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
     "submissionKey": "09702e21b61378801685730a65f5a7ede4096d8a621cfa0da94a37d2602853c4",
     "enqueuedAt": "2026-11-29T18:12:04.420Z",
+    "recoveredJobIds": [
+      "c5aecee4-ce40-46ff-8396-43d42fb225c2"
+    ],
     "boat": {
-      "setupLease": 1795975949213,
-      "retryAt": 1795976039213,
-      "assignedAt": 1795975934113,
-      "stagedAt": 1795975955370,
-      "allocationPinned": true,
+      "memoryReplayOf": "c5aecee4-ce40-46ff-8396-43d42fb225c2",
+      "retiredWorkerId": "bx_84b72svy",
       "baseCommitSha": "9ed2557db0a5bb892ca3f378bbecec37a6d64648",
       "track": "critical-line",
       "previousRecordId": "beiyi-knausgard-localised-36",
-      "issuedAt": 1795975924420,
-      "startedAt": 1795975927864,
-      "workerId": "bx_84b72svy",
-      "uploaded": true
+      "issuedAt": 1795977631437
     }
   },
   "pending": [],
