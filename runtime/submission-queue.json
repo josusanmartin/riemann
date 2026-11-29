@@ -30,13 +30,15 @@
       "submissionKey": "bc8324bcea6df113a011811fff1d7dc3e27bc62b7f04ab7ef8a7826a7afb31d9",
       "enqueuedAt": "2026-11-29T00:15:48.311Z",
       "boat": {
+        "setupLease": 1795913736067,
+        "retryAt": 1795913829562,
+        "assignedAt": 1795913739562,
         "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
         "track": "simple-zeros",
         "previousRecordId": "devine-simple-zeros-opening",
         "issuedAt": 1795911348310,
         "startedAt": 1795913736067,
-        "setupLease": 1795913736067,
-        "retryAt": 1795913826067
+        "workerId": "bx_grrwhksy"
       }
     },
     {
