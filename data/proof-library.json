@@ -26,6 +26,51 @@
     ]
   },
   {
+    "kind": "foundation",
+    "availability": "ranked",
+    "module": "Zeta23.ThmD.Mult",
+    "title": "Theorem D bounds for distinct and simple zeros",
+    "description": "Use the published multiplicity estimates with their exact constants GD 1 and HD 1 in either window.",
+    "attribution": "Zeta23 contributors; mathematics of Alpöge and Furman",
+    "sourceUrl": "https://github.com/anthropics/formal-math/blob/3635e74826a4c1fcece7d1cd2b6fa75e43a00510/Zeta23/ThmD/Mult.lean",
+    "license": "Apache-2.0",
+    "theorems": [
+      {
+        "name": "Zeta23.ThmD.thmD₀_dist_mult",
+        "statement": "∀ ε > (0 : ℝ), ∃ T₀ : ℝ, ∀ T ≥ T₀, (Zeta23.ThmD.GD 1 - ε) * (Zeta23.Ncount T (2 * T) : ℝ) ≤ Zeta23.Ndist T (2 * T)"
+      },
+      {
+        "name": "Zeta23.ThmD.thmD₀_dist_mult_cumulative",
+        "statement": "∀ ε > (0 : ℝ), ∃ T₀ : ℝ, ∀ T ≥ T₀, (Zeta23.ThmD.GD 1 - ε) * (Zeta23.Ncount 0 T : ℝ) ≤ Zeta23.Ndist 0 T"
+      },
+      {
+        "name": "Zeta23.ThmD.thmD₀_simple_mult",
+        "statement": "∀ ε > (0 : ℝ), ∃ T₀ : ℝ, ∀ T ≥ T₀, (Zeta23.ThmD.HD 1 - ε) * (Zeta23.Ncount T (2 * T) : ℝ) ≤ Zeta23.N0simple T (2 * T)"
+      },
+      {
+        "name": "Zeta23.ThmD.thmD₀_simple_mult_cumulative",
+        "statement": "∀ ε > (0 : ℝ), ∃ T₀ : ℝ, ∀ T ≥ T₀, (Zeta23.ThmD.HD 1 - ε) * (Zeta23.Ncount 0 T : ℝ) ≤ Zeta23.N0simple 0 T"
+      }
+    ],
+    "examples": [
+      {
+        "title": "Derive the cumulative bound from your dyadic proof",
+        "description": "For distinct zeros on the line, apply cumulativeFromDyadic to your bound and its dyadic proof. The library handles the sum over windows.",
+        "url": "https://www.riemannzeta.fun/proof-examples/DyadicToCumulative.lean"
+      },
+      {
+        "title": "Move a distinct-zero estimate onto the critical line",
+        "description": "Apply distinctToLine to an estimate on any interval. The worked example combines RH with the cumulative Theorem D bound.",
+        "url": "https://www.riemannzeta.fun/proof-examples/DistinctOnLine.lean"
+      },
+      {
+        "title": "Use a critical-line estimate on the simple-zero board",
+        "description": "Apply simpleOnLineToSimple to a bound on simple zeros on the line. The example proves the all-simple bound in both windows.",
+        "url": "https://www.riemannzeta.fun/proof-examples/SimpleZeros.lean"
+      }
+    ]
+  },
+  {
     "kind":"prior-submission",
     "availability":"pilot",
     "module":"RecordLib.Prior",

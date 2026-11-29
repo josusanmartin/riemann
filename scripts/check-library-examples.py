@@ -2,6 +2,7 @@
 import hashlib
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -11,8 +12,9 @@ repo = catalog.parents[1]
 entries = json.loads(catalog.read_text())
 records = {r["id"]: r for r in json.loads((repo/"data/records.json").read_text())}
 pins = json.loads((repo/"challenge/contract.json").read_text())["trustedUpstream"]
-foundation_pins = {"Main": pins["rh"]["commit"], "Zeta23.Unconditional": pins["commit"]}
+foundation_pins = {"Main": pins["rh"]["commit"], "Zeta23.Unconditional": pins["commit"], "Zeta23.ThmD.Mult": pins["commit"]}
 seen = set()
+checked_examples = set()
 with TemporaryDirectory() as tmp:
     for entry in entries:
         module = entry["module"]
@@ -37,3 +39,18 @@ with TemporaryDirectory() as tmp:
         file.write_text("\n".join(statements) + "\n")
         subprocess.run(["lean", file.name], cwd=tmp, check=True)
         print("Checked", entry["module"], flush=True)
+        for example in entry.get("examples", []):
+            match = re.fullmatch(r"https://www\.riemannzeta\.fun/proof-examples/([A-Za-z0-9]+\.lean)", example["url"])
+            if not match:
+                raise ValueError(f"Invalid example URL: {example['url']}")
+            name = match.group(1)
+            source = repo / "public/proof-examples" / name
+            local = Path(tmp) / name
+            local.write_bytes(source.read_bytes())
+            subprocess.run(["lean", "-DwarningAsError=true", name], cwd=tmp, check=True)
+            checked_examples.add(name)
+            print("Checked", name, flush=True)
+
+published_examples = {p.name for p in (repo / "public/proof-examples").glob("*.lean")}
+if published_examples != checked_examples:
+    raise ValueError("Each published example must be checked through the ranked catalog")

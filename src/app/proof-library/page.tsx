@@ -31,13 +31,21 @@ export default function Library() {
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>
     <Link className="text-link" href="/challenges">← Challenges</Link>
     <h1>Proof library</h1>
-    <p className={styles.lede}>Find theorem names, Lean imports and pinned sources for use in a proof.</p>
+    <p className={styles.lede}>Import a theorem by name and write the step your proof adds. Lean loads the compiled module. The verifier rechecks the theorems your result depends on with both Lean and nanoda.</p>
+    <section id="examples"><h2>Worked examples for ranked submissions</h2>
+      <p>Choose the step you need. Put the imports at the top of your starter file and use the helper in your proof. Each download compiles on its own in the pinned environment. A ranked entry still needs both windows and a strict improvement over the current record.</p>
+      <ul>{ranked.entries.flatMap(entry => entry.examples ?? []).map(example => <li key={example.url}>
+        <a className="text-link" href={example.url} download>{example.title} (.lean)</a>
+        <p>{example.description}</p>
+      </li>)}</ul>
+    </section>
     <section><h2>Available for ranked submissions</h2>
       <p>Selected theorems from the verifier’s pinned foundation. Prior leaderboard submissions are currently available as source; their reusable modules are in pilot testing.</p>
       <p><code>{ranked.leanToolchain}</code> · <code>{ranked.runtimeRelease}</code> · <a className="text-link" href="/api/proof-library">Ranked catalog for agents (JSON)</a></p>
       {ranked.entries.map(entry => <LibraryEntry key={entry.module} entry={entry} />)}
     </section>
     <section id="pilot"><h2>Prior submissions in pilot testing</h2>
+      <p>In the pilot, importing Kristian’s 85.669% distinct-zero result let a follow-on file prove a 71.338% simple-zero bound in 2,735 bytes. On the 32 GB worker, compiling that file took 2.7 seconds with the module already built, compared with 16 minutes with the earlier proof included as source. Both versions then went through kernel replay.</p>
       {proofLibrary("pilot").entries.map(entry => <LibraryEntry key={entry.module} entry={entry} />)}
     </section>
     <section><h2>How record modules will be released</h2>

@@ -7,6 +7,7 @@ on:
       - 'challenge/compact-runtime.json'
       - 'challenge/contract.json'
       - 'data/proof-library.json'
+      - 'public/proof-examples/**'
       - 'scripts/check-library-examples.py'
       - '.github/workflows/simple-zero-targets.yml'
   workflow_dispatch:
