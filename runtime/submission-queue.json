@@ -29,7 +29,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-c95edfdd-8a8f-4bb1-baee-adc354e454cb",
+      "jobId": "c95edfdd-8a8f-4bb1-baee-adc354e454cb",
+      "proofDigest": "4c74c36c913583756347171f8999b5af7dfe5031dffde1e9f889993dba137fa1",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "b00c0a4f31d72c57fc594d815472eefe6daa5a2e6a3471efe0d7219144294d73",
+      "enqueuedAt": "2026-11-29T05:29:05.034Z",
+      "boat": {
+        "baseCommitSha": "a9cdd9d8ecd6bd54cae85f810eae6c8514d18879",
+        "track": "critical-line",
+        "previousRecordId": "beiyi-devine-eight-ow-residual",
+        "issuedAt": 1795930145034
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "aa698548-bf16-4037-96a7-980e8bb7f05b",
@@ -2038,7 +2053,7 @@
     "attempts": {
       "c8f24f00845805ba5a780a14da28b306f4366845f198c4404676c5d917bc4e8d": 1,
       "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1,
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1
+      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2
     }
   }
 }
