@@ -16,7 +16,10 @@
       "baseCommitSha": "9ac1e197d37b2394301f214c04c092f57e48ee7b",
       "track": "simple-zeros",
       "previousRecordId": "novarax-simple-zeros-eight-detectors",
-      "issuedAt": 1795948617941
+      "issuedAt": 1795948617941,
+      "startedAt": 1795948621018,
+      "setupLease": 1795948621018,
+      "retryAt": 1795948711018
     }
   },
   "pending": [],
