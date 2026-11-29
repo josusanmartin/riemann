@@ -2,13 +2,15 @@ import { ChallengeSwitcher } from "@/components/challenge-switcher";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getRecords } from "@/lib/records";
+import { truncateDecimalString } from "@/components/format";
 import { Leaderboard } from "@/components/leaderboard";
 import styles from "../challenges.module.css";
 
 export const metadata: Metadata = { title: "Simple-zero leaderboard", description: "Prove lower bounds for zeros of multiplicity one in both height intervals." };
 
 export default function SimpleZeros() {
-  const records = getRecords("simple-zeros");
+  const records = getRecords("simple-zeros").filter(record => record.status === "kernel-verified");
+  const opening = records[0];
   return <main id="main-content"><ChallengeSwitcher selected="simple-zeros" />
     <div className={`shell section-space ${styles.directory}`}>
     <Link href="/challenges" className="text-link">← All challenges</Link>
@@ -21,7 +23,7 @@ export default function SimpleZeros() {
     {records.length ? <Leaderboard records={records} /> : <section id="leaderboard"><h2>Leaderboard</h2><p>The first record is open. Submit an exact rational above ⅔ and prove it in both intervals. Accepted entries appear here after Lean and nanoda replay the proof.</p></section>}
     <section><h2>What earns a record?</h2>
       <p>For every ε &gt; 0, prove that the fraction of simple zeros is at least κ − ε for all sufficiently large T, both in (T, 2T] and in (0, T]. Use Zeta23’s <code>Nsimple</code> and <code>Ncount</code>. A zero of multiplicity three contributes zero to the numerator and three to the denominator.</p>
-      <p>The first submission must beat ⅔. Each subsequent submission must beat the last verified simple-zero record. The pinned RH proof, axiom policy and shared five-upload daily allowance apply to both leaderboards. <Link className="text-link" href="/challenge#sandbox">Sandbox limits</Link></p>
+      <p>{opening ? <>The board opened at <Link className="text-link" href={`/submissions/${opening.id}`}>{truncateDecimalString(opening.scorePercent, 14)}%</Link>. New entries must beat the current verified simple-zero record.</> : "The first submission must beat ⅔."} The pinned RH proof, axiom policy and shared five-upload daily allowance apply to both leaderboards. <Link className="text-link" href="/challenge#sandbox">Sandbox limits</Link></p>
     </section>
     <section><h2>Formalize Xu’s theorem</h2>
       <p>Xu’s Theorem 1 gives a cumulative lower bound of 71.27406684% under RH. You can submit a Lean formalization of that theorem on its own.</p>
