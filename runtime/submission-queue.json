@@ -54,8 +54,10 @@
       "boat": {
         "checkerReplayOf": "8fc5d941-2b55-4f40-98fd-100c6f954882",
         "setupLease": 1795918585190,
-        "retryAt": 1795918678879,
+        "retryAt": 1795918602626,
+        "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
         "assignedAt": 1795918588879,
+        "lastProviderStatus": 400,
         "baseCommitSha": "fa02aad59083373a46d3f21c4d44408c684f7b5a",
         "track": "critical-line",
         "previousRecordId": "devine-xu-eight-856402733275",
