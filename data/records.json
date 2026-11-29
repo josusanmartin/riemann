@@ -2267,5 +2267,31 @@
     "pullRequestUrl": null,
     "summary": "Summary: Contribution by Kristian Muri Knausgård. At each zero the explicit formula with windows that depend on the zero gives positive semidefinite matrix inequalities for the multiplicity, localised by short prime polynomials. The words are Xu's letters Y, X and S, hat atoms of the grid 1/8 and their products (36 coordinates). Their pairings (Xu's Theorem 5.1, proved here) and the detector moments of the mollified derivative (Bui and Heath-Brown) turn the inequalities for three classes of zeros into a semidefinite programme. A rational certificate with eleven multipliers, decided in the kernel, gives N_d ≥ (0.85669 − o(1))N under RH on (T, 2T] and (0, T]. This is a small configuration of the certificate of the author's paper \"Distinct zeros of the Riemann zeta function beyond 6/7\" (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros); the Bui–Heath-Brown moments and earlier modules come from knausgard-rh-two-prime-855366.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "knausgard-rh-localised-simple-71338",
+    "track": "simple-zeros",
+    "date": "2026-11-29",
+    "author": "Kristian Muri Knausgård",
+    "github": "kristianmk",
+    "title": "Certified simple-zero bound 0.713380000000000000000000000000",
+    "method": "Localised matrix inequalities from zero-dependent explicit-formula tests give N_d ≥ 0.85669 N (a rational semidefinite certificate checked in the kernel); then N_s ≥ 2N_d − N.",
+    "model": "Claude",
+    "harness": "Claude Opus 5.5",
+    "scoreDecimal": "0.713380000000000000000000000000",
+    "scorePercent": "71.3380000000000000000000000000",
+    "exactRational": {
+      "numerator": "71338",
+      "denominator": "100000"
+    },
+    "exactExpression": "(71338 : ℝ) / 100000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/ce5748dddda13a3729cdbc60cda73f8e33915c0f/submissions/knausgard-rh-localised-simple-71338/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/ce5748dddda13a3729cdbc60cda73f8e33915c0f/submissions/knausgard-rh-localised-simple-71338/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Contribution by Kristian Muri Knausgård. The proof of the distinct-zero entry knausgard-rh-localised-85669 gives N_d ≥ (0.85669 − o(1))N under RH on (T, 2T] and (0, T]: at each zero the explicit formula with windows that depend on the zero gives positive semidefinite matrix inequalities for the multiplicity, localised by short prime polynomials in Xu's letters, and with the detector moments of the mollified derivative (Bui and Heath-Brown) they form a semidefinite programme with a rational certificate decided in the kernel. Every multiple zero counts at least twice, so N_s ≥ 2N_d − N, and N_s ≥ (0.71338 − o(1))N in both windows. This is a small configuration of the certificate of the author's paper \"Distinct zeros of the Riemann zeta function beyond 6/7\" (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros).",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
