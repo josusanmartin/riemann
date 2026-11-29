@@ -17,23 +17,16 @@ if mode == "full":
     cut = original.rindex("noncomputable section\n\ntheorem candidate_strict_improvement")
     core = original[:cut].replace("import ChallengeDeps.CandidateSpec", "import LegacyFinsetSyntax\nimport ChallengeDeps", 1)
     # The parent keeps its published mathematical declarations and attribution.
-    # The follow-on proves the slightly weaker 85.668% in both windows.
+    child = repo / "submissions/knausgard-rh-localised-simple-71338"
+    bundled = (child / "proof/Solution.lean").read_text()
+    assert hashlib.sha256(bundled.encode()).hexdigest() == "698ea67279b5acf44fabe2c6087cee6bc4b467ed710f78050345db07ac3cc1f7"
+    prior_id = json.loads((child / "verification/attestation.json").read_text())["previousRecordId"]
+    prior = next(r for r in json.loads((repo/"data/records.json").read_text()) if r["id"] == prior_id)
     template = (repo / "challenge/templates/CandidateSpec.lean.tmpl").read_text()
-    spec = template.replace("{{CURRENT_EXPRESSION}}", "(85 : ℝ) / 100").replace("{{NUMERATOR}}", "85668").replace("{{DENOMINATOR}}", "100000")
-    reference = (repo / "challenge/templates/Challenge.Candidate.lean").read_text()
-    proofs = ["  norm_num [candidateKappa, currentRecordKappa]"]
-    for window, projection in [("T (2*T)", 1), ("0 T", 2)]:
-        proofs.append(f"""  intro ε hε
-  obtain ⟨T₀, h⟩ := (Distinct67.record _root_.riemannHypothesis).{projection} ε hε
-  refine ⟨T₀, fun T hT => ?_⟩
-  have hbound := h T hT
-  have hnonneg := Nat.cast_nonneg (α := ℝ) (Ncount {window})
-  unfold candidateKappa
-  linarith""")
-    body = reference.split("import ChallengeDeps.CandidateSpec\n", 1)[1]
-    assert body.count("  sorry") == len(proofs)
-    for proof in proofs:
-        body = body.replace("  sorry", proof, 1)
+    spec = template.replace("{{CURRENT_EXPRESSION}}", prior["exactExpression"]).replace("{{NUMERATOR}}", "71338").replace("{{DENOMINATOR}}", "100000")
+    reference = (repo / "challenge/templates/Simple.Candidate.lean").read_text()
+    new_lemmas = Path(__file__).with_name("SimpleTrack.lean.inc").read_text()
+    body = new_lemmas + bundled[bundled.rindex("noncomputable section\n\ntheorem candidate_strict_improvement"):]
 elif mode == "control":
     core = """import Main
 namespace Prior
@@ -58,7 +51,8 @@ else:
 root.mkdir(parents=True, exist_ok=True)
 (root / "Prior.lean").write_text(core)
 # Lean imports must precede all declarations in the bundled program.
-bundled = "import ChallengeDeps.CandidateSpec\n" + core + "\n" + body
+if mode == "control":
+    bundled = "import ChallengeDeps.CandidateSpec\n" + core + "\n" + body
 imported = "import ChallengeDeps.CandidateSpec\nimport " + module + "\n" + body
 for name, source in [("bundled", bundled), ("imported", imported)]:
     dest = root / name / "comparator"

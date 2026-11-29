@@ -4,7 +4,8 @@ set -euo pipefail
 mode=${1:?control or full}
 root=${2:?fresh directory under /opt}
 prefix=${3:?pinned Lean installation}
-memory=${4:?12G or 28G}
+memory=${4:?per-process-group memory ceiling}
+arm_set=${5:-both}
 [[ $EUID == 0 && ( $mode == control || $mode == full ) && $root == /opt/* && ! -e "$root" ]]
 here=$(cd "$(dirname "$0")" && pwd)
 repo=$(cd "$here/../.." && pwd)
@@ -44,10 +45,14 @@ run_arm() {
   awk '/^PILOT [a-z]+ [0-9.]+ [0-9]+$/{print}' "$root/$arm.log" > "$root/results/$arm.metrics"
   cat "$root/results/$arm.metrics"
 }
-run_arm producer "$root/inputs/imported" "$root/inputs/Prior.lean"
-cp "$root/cache/manifest.sha256" "$root/results/cache.sha256"
-run_arm imported "$root/inputs/imported"
-run_arm bundled "$root/inputs/bundled"
+if [[ $arm_set == imported || $arm_set == both ]]; then
+  run_arm producer "$root/inputs/imported" "$root/inputs/Prior.lean"
+  cp "$root/cache/manifest.sha256" "$root/results/cache.sha256"
+  run_arm imported "$root/inputs/imported"
+fi
+if [[ $arm_set == bundled || $arm_set == both ]]; then
+  run_arm bundled "$root/inputs/bundled"
+fi
 if [[ $mode == control ]]; then
   printf '\0' >> "$root/cache/Prior.olean"
   if run_arm imported-corrupt "$root/inputs/imported"; then exit 42; fi
@@ -59,12 +64,13 @@ if [[ $mode == control ]]; then
   test ! -e "$root/results/imported-unproved.json"
   printf '%s\n' 'Corrupt cache and unproved dependency both rejected.' > "$root/results/controls.txt"
 fi
-python3 - "$root/results" <<'PY'
+python3 - "$root/results" "$arm_set" <<'PY'
 import json, pathlib,sys
 root=pathlib.Path(sys.argv[1])
-for arm in ("imported","bundled"):
+arms = ["imported","bundled"] if sys.argv[2] == "both" else [sys.argv[2]]
+for arm in arms:
     receipt=json.loads((root/(arm+".json")).read_text())
     assert receipt["policyVersion"] == 3 and receipt["nanoda"]["version"]=="0.4.32"
     print(arm, receipt["solutionSha256"])
-assert json.loads((root/"imported.json").read_text())["referenceSha256"] == json.loads((root/"bundled.json").read_text())["referenceSha256"]
+if len(arms) == 2: assert json.loads((root/"imported.json").read_text())["referenceSha256"] == json.loads((root/"bundled.json").read_text())["referenceSha256"]
 PY

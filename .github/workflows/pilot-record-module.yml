@@ -22,3 +22,30 @@ jobs:
         with:
           name: import-control-evidence
           path: /opt/import-pilot/results
+  actual:
+    needs: controls
+    runs-on: ubuntu-24.04
+    timeout-minutes: 235
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [bundled, imported]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Replay the published simple-zero proof
+        run: |
+          set -euo pipefail
+          free -h
+          df -h /opt
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup
+          sudo bash boat/compact/install-toolchain.sh /opt/lean435
+          sudo bash research/module-import-pilot/run.sh full /opt/import-pilot /opt/lean435 14G "${{ matrix.arm }}"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: full-${{ matrix.arm }}-evidence
+          path: |
+            /opt/import-pilot/results
+            /opt/import-pilot/*.log

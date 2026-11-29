@@ -12,6 +12,8 @@ runner = dest / "run-job.sh"
 s = runner.read_text()
 assert hashlib.sha256(runner.read_bytes()).hexdigest() == "90ad0c0ee3337a6f5dc41391727495ae5b877b6de36496e17aa5fa7aeafc474d"
 assert hashlib.sha256((dest / "check-export.sh").read_bytes()).hexdigest() == "04414669a3496eefa4b9e2799e70f903c1ce6f2d24a2e46a08ddfabcc92d2fbd"
+# The standard hosted Linux runner has 16 GB total; leave room for the OS.
+s = s.replace('|| "$memory" == 28G', '|| "$memory" == 14G || "$memory" == 28G')
 i = s.index("# This directory is the only persistent write destination")
 s = s[:i] + '''# Pilot-only operator arguments: immutable parent source and an empty cache, or an existing cache.
 cache=$(realpath "${6:?operator cache}")
