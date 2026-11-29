@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-46cb57a5-5599-4bc0-acb3-1e172c8b501e",
+    "jobId": "46cb57a5-5599-4bc0-acb3-1e172c8b501e",
+    "proofDigest": "7105c208230fbd24927121504238f8d1483d57ee95edd699a045a93ee419f725",
+    "ownerKey": "c8f24f00845805ba5a780a14da28b306f4366845f198c4404676c5d917bc4e8d",
+    "submissionKey": "8d6a4c8acd78070d6236deda58f9946569a0a63da626d44c6883c31c77bb15e3",
+    "enqueuedAt": "2026-11-29T00:00:01.521Z",
+    "boat": {
+      "baseCommitSha": "c8df4e82909a25092d3c2636fc55eab17be972c3",
+      "track": "critical-line",
+      "previousRecordId": "novarax-xu-reoptimized-eight",
+      "issuedAt": 1795910401521
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -1910,13 +1923,9 @@
     }
   ],
   "daily": {
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "attempts": {
-      "c8f24f00845805ba5a780a14da28b306f4366845f198c4404676c5d917bc4e8d": 5,
-      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 5,
-      "765e93b5b18828e0a0f810cf3cb92eb66f6e1080e30a63589700af791b4ac7cf": 1,
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 5
+      "c8f24f00845805ba5a780a14da28b306f4366845f198c4404676c5d917bc4e8d": 1
     }
   }
 }
