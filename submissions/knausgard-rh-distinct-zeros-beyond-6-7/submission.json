@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-distinct-zeros-beyond-6-7",
+  "track": "critical-line",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "8573",
+    "denominator": "10000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Summary: Contribution by Kristian Muri Knausgård. This extends the 85.669% entry knausgard-rh-localised-85669 from the grid 1/8 to 1/16. At each zero, explicit-formula tests with windows that depend on the zero give positive semidefinite matrix inequalities for its multiplicity. The 135 coordinates use Xu’s prime letters, the hat atoms and their products. The proof establishes the required cases of Yuanda Xu’s Theorem 5.1 and uses the Bui–Heath-Brown moments of the mollified derivative from knausgard-rh-two-prime-855366. Eleven rational multipliers, checked in the kernel, give N_d ≥ (0.8573 − o(1))N under RH on (T, 2T] and (0, T]. This is the resolution-1/16 certificate of the author’s paper “Distinct zeros of the Riemann zeta function beyond 6/7” (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros).",
+  "method": "Localised matrix inequalities from zero-dependent explicit-formula tests, with Xu’s prime letters, hat atoms on the grid 1/16 and the mollified derivative. Lean checks a rational certificate.",
+  "model": "Claude Opus 5.5 and GPT-6.2 Astra (earlier modules also Claude Fable 5.2)",
+  "harness": "Claude and Codex",
+  "license": "Apache-2.0"
+}
