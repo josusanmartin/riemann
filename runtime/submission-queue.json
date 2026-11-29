@@ -31,8 +31,10 @@
       "enqueuedAt": "2026-11-29T00:15:48.311Z",
       "boat": {
         "setupLease": 1795913736067,
-        "retryAt": 1795913829562,
+        "retryAt": 1795913753176,
+        "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
         "assignedAt": 1795913739562,
+        "lastProviderStatus": 400,
         "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
         "track": "simple-zeros",
         "previousRecordId": "devine-simple-zeros-opening",
