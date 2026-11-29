@@ -2215,5 +2215,31 @@
     "pullRequestUrl": null,
     "summary": "Under RH, our eight-detector dual gives an asymptotic lower bound of 71.2918883868% for simple zeros in both dyadic and cumulative windows, above the current simple-zeros record of 71.2798808%. We thank Michael Devine, Kristian Muri Knausgård and Yuanda Xu.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "beiyi-devine-eight-ow-residual",
+    "track": "critical-line",
+    "date": "2026-11-29",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified critical-line bound 0.856402733275147704351156250932",
+    "method": "Exact residual bound for the rotated Ow certificate",
+    "model": null,
+    "harness": "OpenAI Codex",
+    "scoreDecimal": "0.856402733275147704351156250932",
+    "scorePercent": "85.6402733275147704351156250932",
+    "exactRational": {
+      "numerator": "10705034165939346304389453136657127022804770416143658590701205618929537",
+      "denominator": "12500000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(10705034165939346304389453136657127022804770416143658590701205618929537 : ℝ) / 12500000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/6393c599961839790aa8814201b16f43d46b0f90/submissions/beiyi-devine-eight-ow-residual/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/6393c599961839790aa8814201b16f43d46b0f90/submissions/beiyi-devine-eight-ow-residual/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Based on Michael Devine’s eight-detector proof and Yuanda Xu’s framework. Bei Yi tightens the uniform error bound for the rotated Ow certificate by checking all 1,830 independent residual entries exactly. Both distinct-zero counting windows retain the original multiplicity correction.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
