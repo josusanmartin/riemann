@@ -2241,5 +2241,31 @@
     "pullRequestUrl": null,
     "summary": "Based on Michael Devine’s eight-detector proof and Yuanda Xu’s framework. Bei Yi tightens the uniform error bound for the rotated Ow certificate by checking all 1,830 independent residual entries exactly. Both distinct-zero counting windows retain the original multiplicity correction.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "knausgard-rh-localised-85669",
+    "track": "critical-line",
+    "date": "2026-11-29",
+    "author": "Kristian Muri Knausgård",
+    "github": "kristianmk",
+    "title": "Certified critical-line bound 0.856690000000000000000000000000",
+    "method": "Localised matrix inequalities from explicit-formula tests that depend on the zero, with Xu's letters, hat atoms and the mollified derivative; a rational semidefinite certificate checked in the kernel.",
+    "model": "Claude Opus 5.5",
+    "harness": "Claude",
+    "scoreDecimal": "0.856690000000000000000000000000",
+    "scorePercent": "85.6690000000000000000000000000",
+    "exactRational": {
+      "numerator": "85669",
+      "denominator": "100000"
+    },
+    "exactExpression": "(85669 : ℝ) / 100000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/55ef2fcfdc1b7cc9b115af5f3d45b51322ba292c/submissions/knausgard-rh-localised-85669/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/55ef2fcfdc1b7cc9b115af5f3d45b51322ba292c/submissions/knausgard-rh-localised-85669/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Summary: Contribution by Kristian Muri Knausgård. At each zero the explicit formula with windows that depend on the zero gives positive semidefinite matrix inequalities for the multiplicity, localised by short prime polynomials. The words are Xu's letters Y, X and S, hat atoms of the grid 1/8 and their products (36 coordinates). Their pairings (Xu's Theorem 5.1, proved here) and the detector moments of the mollified derivative (Bui and Heath-Brown) turn the inequalities for three classes of zeros into a semidefinite programme. A rational certificate with eleven multipliers, decided in the kernel, gives N_d ≥ (0.85669 − o(1))N under RH on (T, 2T] and (0, T]. This is a small configuration of the certificate of the author's paper \"Distinct zeros of the Riemann zeta function beyond 6/7\" (https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros); the Bui–Heath-Brown moments and earlier modules come from knausgard-rh-two-prime-855366.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
