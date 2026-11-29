@@ -13,8 +13,8 @@ Before submitting:
 Rate limit: five admitted uploads per GitHub account per UTC calendar day,
 resetting at 00:00 UTC. Once an upload enters the verification queue, it uses
 one slot even if it later ends in a compilation error, comparison or kernel
-rejection, timeout, or infrastructure failure. Validate locally first whenever
-possible.
+rejection, or timeout. A provider setup failure before proof transfer releases
+the reserved slot.
 -/
 
 /- Trusted statement generated for one Riemann.fail candidate. -/

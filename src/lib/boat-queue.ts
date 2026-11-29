@@ -74,7 +74,7 @@ function setupIssue(error: unknown) {
   if (error instanceof Error && error.message === "Boat verifier checkout is still preparing") return "Waiting for the pinned verifier checkout";
   if (error instanceof BoatError && error.status === 402) return "Boat requires payment (HTTP 402)";
   if (error instanceof BoatError && [401, 403].includes(error.status)) return `Boat denied verifier access (HTTP ${error.status})`;
-  if (error instanceof BoatError) return `Boat API returned HTTP ${error.status}`;
+  if (error instanceof BoatError) return `${error.operation ?? "Boat API"} returned HTTP ${error.status} (${error.code})`;
   if (error instanceof Error && ["TimeoutError", "AbortError"].includes(error.name)) return "Boat request timed out";
   if (error instanceof TypeError) return "Could not connect to Boat";
   return "The service could not complete the setup step";
@@ -82,7 +82,12 @@ function setupIssue(error: unknown) {
 
 async function finishSetupFailure(job: QueuedVerificationJob, message: string, issue?: string): Promise<never> {
   const b = job.boat!;
-  const feedback = describeVerifierRejection("", message);
+  const baseFeedback = describeVerifierRejection("", message);
+  const diagnostic = issue ?? b.setupIssue;
+  const feedback = {
+    ...baseFeedback,
+    detail: [baseFeedback.detail, diagnostic, !b.memoryReplayOf && !b.checkerReplayOf ? "This setup failure does not use a daily slot." : ""].filter(Boolean).join(" "),
+  };
   const log = [
     `Queue admission: ${job.enqueuedAt}`,
     `Setup began: ${new Date(b.startedAt!).toISOString()}`,
@@ -157,7 +162,10 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
   } catch (error) {
     if (error instanceof BoatIdentityMismatchError) return finishSetupFailure(current, "Boat worker identity mismatch.", "The worker did not match the pinned job, role or source revision.");
     const issue = `${operation}: ${setupIssue(error)}`;
-    const permanent = error instanceof BoatError && [400, 401, 402, 403, 422].includes(error.status);
+    // A cold worker can reject a fixed file operation before its checkout or
+    // inbox is ready. Retry that phase on this VM within the existing deadline.
+    const permanent = error instanceof BoatError && ([401, 402, 403, 422].includes(error.status) ||
+      (error.status === 400 && !current.boat?.workerId));
     if (permanent) return finishSetupFailure(current, "Boat declined worker setup.", issue);
     if (!b.workerId && Date.now() - b.startedAt! >= setupLimitMs) {
       return finishSetupFailure(current, "Boat worker allocation timed out.", issue);

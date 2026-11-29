@@ -27,9 +27,14 @@ export class BoatError extends Error {
   constructor(
     readonly status: number,
     readonly code: string,
+    readonly operation?: string,
   ) {
     super(`Boat returned ${status} (${code})`);
   }
+}
+
+function safeBoatCode(value: unknown): string {
+  return typeof value === "string" && /^[a-z][a-z0-9_]{0,47}$/i.test(value) ? value : "unknown";
 }
 
 async function api(
@@ -38,6 +43,7 @@ async function api(
   body?: unknown,
   idempotencyKey?: string,
   timeoutMs = 75_000,
+  operation?: string,
 ) {
   const key = process.env.RIEMANN_BOAT_API_KEY;
   if (!key) throw new Error("Boat verification is not configured");
@@ -61,7 +67,8 @@ async function api(
   if (!response.ok || data?.ok !== true)
     throw new BoatError(
       response.status,
-      String(data?.code ?? "unknown").slice(0, 100),
+      safeBoatCode(data?.code ?? data?.error?.code),
+      operation,
     );
   return data;
 }
@@ -83,6 +90,7 @@ git -C riemann-site fetch --quiet --depth=1 https://github.com/josusanmartin/rie
 git -C riemann-site checkout --quiet --detach FETCH_HEAD
 actual=$(git -C riemann-site rev-parse HEAD)
 test "$actual" = ${sha}
+mkdir -p "$HOME/riemann-incoming"
 printf '%s\\n' "$actual" > "$HOME/riemann-source-revision.tmp"
 mv "$HOME/riemann-source-revision.tmp" "$HOME/riemann-source-revision"
 exec bash riemann-site/boat/verify-job.sh ${proofDigest} ${kind} ${highMemory ? "28G" : "12G"}`;
@@ -139,7 +147,7 @@ export async function assertBoatWorkerIdentity(id: string, pin: WorkerPin) {
   commit.parse(pin.sha);
   z.string().uuid().parse(pin.jobId);
   const worker = `/sandboxes/${workerId.parse(id)}`;
-  const info = (await api(worker, "GET", undefined, undefined, 15_000)).sandbox;
+  const info = (await api(worker, "GET", undefined, undefined, 15_000, "Inspect assigned worker")).sandbox;
   if (
     info.environment !== "riemann-production" ||
     info.holdsCreatorLogins !== false ||
@@ -158,7 +166,7 @@ export async function assertBoatWorkerIdentity(id: string, pin: WorkerPin) {
   const deadline = Date.now() + (pin.kind === "flow" ? 90_000 : 0);
   for (;;) {
     let revision: string | undefined;
-    try { revision = (await readBoatFile(id, marker, 5_000)).trim(); }
+    try { revision = (await readBoatFile(id, marker, 5_000, "Read worker revision")).trim(); }
     catch (error) {
       const pending = error instanceof BoatError && (error.status === 404 ||
         ([400, 409].includes(error.status) && ["not_found", "file_not_found", "ENOENT"].includes(error.code)));
@@ -189,18 +197,34 @@ export async function stageBoatFiles(
     ...(notification ? [["notification", JSON.stringify(notification)]] : []),
     ["ready", proofDigest],
   ]) {
-    await api(path, "PUT", {
-      path: `riemann-incoming/${file}`,
-      content,
-      encoding: "utf8",
-    }, undefined, 15_000);
+    const destination = `riemann-incoming/${file}`;
+    try {
+      await api(path, "PUT", { path: destination, content, encoding: "utf8" },
+        undefined, 15_000, `Write ${file}`);
+    } catch (error) {
+      if (file !== "solution" || !(error instanceof BoatError) || ![400, 413].includes(error.status)) throw error;
+      // Boat also supports a raw file PUT. It replaces the destination atomically.
+      // Never copy the worker key to the signed endpoint or follow redirects.
+      const ticket = await api(path + "/upload-url", "POST", { path: destination, ttlSeconds: 120 },
+        undefined, 15_000, "Request source upload URL");
+      const url = new URL(ticket.url);
+      if (ticket.type !== "file.upload_url" || ticket.method !== "PUT" ||
+          ![destination, "/home/user/" + destination].includes(ticket.path) || url.protocol !== "https:" || url.username || url.password ||
+          (url.port && url.port !== "443") || !(url.hostname === "boat.dev" || url.hostname.endsWith(".boat.dev"))) {
+        throw new Error("Unexpected Boat upload destination");
+      }
+      const response = await fetch(url, { method: "PUT", redirect: "error", body: Buffer.from(content, "utf8"),
+        headers: { "Content-Type": "application/octet-stream" }, signal: AbortSignal.timeout(30_000) });
+      await response.body?.cancel();
+      if (!response.ok) throw new BoatError(response.status, "raw_upload_failed", "Upload source bytes");
+    }
   }
 }
 
-export async function readBoatFile(id: string, file: string, timeoutMs = 75_000): Promise<string> {
+export async function readBoatFile(id: string, file: string, timeoutMs = 75_000, operation?: string): Promise<string> {
   const data = await api(
     `/sandboxes/${workerId.parse(id)}/files?path=${encodeURIComponent(file)}&encoding=utf8`,
-    "GET", undefined, undefined, timeoutMs,
+    "GET", undefined, undefined, timeoutMs, operation,
   );
   return z.string().parse(data.content);
 }

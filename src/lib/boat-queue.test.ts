@@ -26,7 +26,7 @@ vi.mock("./submission-archive-store", () => ({
 vi.mock("./boat-worker", () => ({
   BoatIdentityMismatchError: class extends Error {},
   assertBoatWorkerIdentity: m.identity,
-  BoatError: class extends Error { constructor(readonly status: number, readonly code: string) { super(code); } },
+  BoatError: class extends Error { constructor(readonly status: number, readonly code: string, readonly operation?: string) { super(code); } },
   findCompetitiveWorker: m.find,
   readBoatFile: m.read,
   activeBoatFlow: m.flow,
@@ -255,4 +255,17 @@ describe("competitive Boat queue", () => {
     await expect(reconcileBoat(job)).rejects.toThrow("attestation failed");
     expect(m.advance).not.toHaveBeenCalled();
   });
+});
+
+it("retries an HTTP 400 from staging on the same VM without charging another admission", async () => {
+  m.upload.mockRejectedValueOnce(new BoatError(400, "invalid_path", "Read worker revision"));
+  const first = await ensureBoatWorker(job);
+  expect(first.boat?.workerId).toBe(id);
+  expect(first.boat?.lastProviderStatus).toBe(400);
+  expect(first.boat?.setupIssue).toContain("Read worker revision returned HTTP 400 (invalid_path)");
+  expect(m.advance).not.toHaveBeenCalled();
+  job.boat!.retryAt = 0;
+  await ensureBoatWorker(job);
+  expect(m.create).toHaveBeenCalledTimes(1);
+  expect(job.boat?.uploaded).toBe(true);
 });

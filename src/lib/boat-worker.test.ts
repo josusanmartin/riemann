@@ -123,3 +123,25 @@ it.each(["job", "kind", "revision", "checkout", "legacy-checkout"])("refuses to 
   await expect(stageBoatFiles(box, "manifest", "solution", digest, { jobId: job, kind: "competitive", sha })).rejects.toThrow("identity");
   expect(mockedFetch.mock.calls.some(([, init]) => init.method === "PUT")).toBe(false);
 });
+
+it("recovers an inline source rejection using raw UTF-8 bytes and seals the upload last", async () => {
+  const signed = "https://fixture.on.boat.dev/file-transfer/test";
+  const source = "é".repeat(1_000_000);
+  mockedFetch.mockImplementation(async (url, init) => {
+    const address = String(url);
+    if (address === signed) {
+      expect(init.headers.Authorization).toBeUndefined();
+      expect(init.redirect).toBe("error");
+      expect(Buffer.isBuffer(init.body) && init.body.equals(Buffer.from(source))).toBe(true);
+      return new Response(null, { status: 204 });
+    }
+    if (address.endsWith("/upload-url")) return Response.json({ ok: true, type: "file.upload_url", method: "PUT", path: "/home/user/riemann-incoming/solution", url: signed });
+    if (init.method === "GET") return address.includes("?path=") ? Response.json({ ok: true, content: sha }) :
+      Response.json({ ok: true, sandbox: { environment: "riemann-production", holdsCreatorLogins: false,
+        snapshots: false, labels: { service: "riemann", kind: "competitive", job, revision: sha } } });
+    const { path } = JSON.parse(init.body);
+    return path.endsWith("/solution") ? Response.json({ code: "invalid_request" }, { status: 400 }) : Response.json({ ok: true });
+  });
+  await stageBoatFiles(box, "manifest", source, digest, { jobId: job, kind: "competitive", sha });
+  expect(JSON.parse(mockedFetch.mock.calls.at(-1)![1].body).path).toBe("riemann-incoming/ready");
+});
