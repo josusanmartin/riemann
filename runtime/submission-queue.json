@@ -12,13 +12,14 @@
     ],
     "boat": {
       "checkerReplayOf": "a6445890-435a-4cea-affc-278a54721300",
-      "baseCommitSha": "3653c9129e24acaeb351c6cbde6e3a955e595505",
-      "track": "simple-zeros",
-      "previousRecordId": "devine-simple-zeros-opening",
-      "issuedAt": 1795911799455,
-      "startedAt": 1795921689917,
       "setupLease": 1795921689917,
-      "retryAt": 1795921779917
+      "retryAt": 1795921779917,
+      "allocationPinned": true,
+      "baseCommitSha": "4ce1cb2e6dcb43d080fb879d13dec93bcf763dc0",
+      "track": "simple-zeros",
+      "previousRecordId": "novarax-simple-zeros-eight-detectors",
+      "issuedAt": 1795911799455,
+      "startedAt": 1795921689917
     }
   },
   "pending": [],
