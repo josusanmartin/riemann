@@ -10,15 +10,16 @@
     "boat": {
       "setupLease": 1796120664823,
       "retryAt": 1796120754823,
-      "setupIssue": "Transfer proof files: Boat request timed out",
       "assignedAt": 1796120642990,
+      "stagedAt": 1796120672111,
       "allocationPinned": true,
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
       "issuedAt": 1796120631650,
       "startedAt": 1796120635706,
-      "workerId": "bx_esfee8b9"
+      "workerId": "bx_esfee8b9",
+      "uploaded": true
     }
   },
   "pending": [],
