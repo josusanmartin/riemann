@@ -16,7 +16,10 @@
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
-      "issuedAt": 1796126303686
+      "issuedAt": 1796126303686,
+      "startedAt": 1796126307594,
+      "setupLease": 1796126307594,
+      "retryAt": 1796126397594
     }
   },
   "pending": [],
