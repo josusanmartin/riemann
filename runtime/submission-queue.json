@@ -27,7 +27,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-3f342ba2-e330-4a38-90a8-00db0c3a8ee9",
+      "jobId": "3f342ba2-e330-4a38-90a8-00db0c3a8ee9",
+      "proofDigest": "a6ebd37f77d07a601a77bf550587329854937dbb4ded4c30224d5f2a77c72677",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "bafa57878439c159c43a2fb34768f3f838858f166b8f5e5841c34085812eab0b",
+      "enqueuedAt": "2026-12-01T21:37:36.580Z",
+      "boat": {
+        "baseCommitSha": "4b8cb84938d3efd9be070d4110901599e0096190",
+        "track": "simple-zeros",
+        "previousRecordId": "novarax-simple-zeros-knausgard-refined",
+        "issuedAt": 1796161056580
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "019568b9-fb0f-4c1a-b189-3d516b7a69a2",
@@ -2229,7 +2244,8 @@
     "attempts": {
       "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 2,
       "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 3,
-      "85ba9fb1589ac720d4a02e4a18638255d0762629e95e926df37121b3f43f25e8": 1
+      "85ba9fb1589ac720d4a02e4a18638255d0762629e95e926df37121b3f43f25e8": 1,
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
     }
   }
 }
