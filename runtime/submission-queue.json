@@ -8,13 +8,14 @@
     "submissionKey": "1e79ee68c21ab03efd6e1d26e5b42cbd1b7d2fcb6fb537aa1ff6eafbcb1a80b7",
     "enqueuedAt": "2026-12-01T03:46:39.485Z",
     "boat": {
+      "setupLease": 1796096803226,
+      "retryAt": 1796096893226,
+      "allocationPinned": true,
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-hat16-simple-7146",
       "issuedAt": 1796096799484,
-      "startedAt": 1796096803226,
-      "setupLease": 1796096803226,
-      "retryAt": 1796096893226
+      "startedAt": 1796096803226
     }
   },
   "pending": [],
