@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "3f342ba2-e330-4a38-90a8-00db0c3a8ee9",
       "setupLease": 1796167616254,
-      "retryAt": 1796167706254,
+      "retryAt": 1796167713088,
+      "assignedAt": 1796167623088,
       "retiredWorkerId": "bx_q65jmj3u",
       "allocationPinned": true,
       "baseCommitSha": "4b8cb84938d3efd9be070d4110901599e0096190",
       "track": "simple-zeros",
       "previousRecordId": "novarax-simple-zeros-knausgard-refined",
       "issuedAt": 1796167612576,
-      "startedAt": 1796167616254
+      "startedAt": 1796167616254,
+      "workerId": "bx_n75wqccs"
     }
   },
   "pending": [],
