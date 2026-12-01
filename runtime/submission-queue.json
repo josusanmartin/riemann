@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1796151381169,
       "retryAt": 1796151471169,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796151363741,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796151387094,
       "allocationPinned": true,
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
       "issuedAt": 1796140598223,
       "startedAt": 1796151356461,
-      "workerId": "bx_wmjqbak8"
+      "workerId": "bx_wmjqbak8",
+      "uploaded": true
     }
   },
   "pending": [],
