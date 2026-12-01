@@ -16,7 +16,10 @@
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-hat16-simple-7146",
-      "issuedAt": 1796098599721
+      "issuedAt": 1796098599721,
+      "startedAt": 1796098603203,
+      "setupLease": 1796098603203,
+      "retryAt": 1796098693203
     }
   },
   "pending": [],
