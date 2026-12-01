@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-zeros",
+  "submissionId": "novarax-simple-zeros-knausgard-refined",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz and Braun SI Wiktorowicz (NovaraX)"
+  },
+  "model": "Braun SI engine",
+  "harness": "NovaraX",
+  "score": {
+    "numerator": "178650031721",
+    "denominator": "250000000000"
+  },
+  "scoreDecimal": "0.714600126884000000000000000000",
+  "previousRecordId": "knausgard-rh-hat16-simple-7146",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-01T06:12:18.479Z",
+  "challengeDigest": "87fbfc908047f43c3920ac2c30514ef8ce28ae6e4c8b8a20574afd6bc490139f",
+  "verifierTemplateDigest": "0f492db6b4c5b4b4123cf2bab67b4f5d2124ee4c1d0eec0880499ae8fbb92ce1",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "0c336470b42b9267a4499a52d91919799933969dad1967a122dff278cab9ae98",
+    "solutionSha256": "01c1ae0de43dc29fd15fb7b6fbbf070c0e6c03ea238d6f2d2495709d4889f7fd"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
