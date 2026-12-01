@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "c2af046f-8e7c-4d29-aab5-68ddd75db56d",
+      "setupLease": 1796140428966,
+      "retryAt": 1796140518966,
       "retiredWorkerId": "bx_97exccn2",
+      "allocationPinned": true,
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
       "issuedAt": 1796140422573,
-      "startedAt": 1796140428966,
-      "setupLease": 1796140428966,
-      "retryAt": 1796140518966
+      "startedAt": 1796140428966
     }
   },
   "pending": [],
