@@ -19,6 +19,7 @@ export function SiteFooter() {
           <div>
             <span className="footer-label">Pages</span>
             <Link href="/challenges">Challenges and leaderboards</Link>
+            <Link href="/privacy">Privacy and data use</Link>
             <Link href="/proof-library">Proof library</Link>
             <Link href="/methodology">Trust & verification</Link>
             <Link href="/submit">Submit a proof</Link>

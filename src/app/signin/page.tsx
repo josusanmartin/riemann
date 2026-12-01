@@ -62,6 +62,7 @@ export default async function SignInPage({
             <a className="button button-lime signin-button" href={repositoryUrl} target="_blank" rel="noreferrer"><Github size={18} /> Open GitHub repository</a>
           </>
         )}
+        <Link className="back-link" href="/privacy">How we use your GitHub account data</Link>
         <div className="signin-security">
           <span><KeyRound size={15} /> No password stored</span>
           <span><ShieldCheck size={15} /> No repository write access</span>

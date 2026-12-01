@@ -1,0 +1,42 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import styles from "../challenges/challenges.module.css";
+
+export const metadata: Metadata = {
+  title: "Privacy and data use",
+  description: "What happens to your account details, Lean source and verification history, and how to make a private request.",
+};
+
+const contact = "soft.hope2834@fastmail.com";
+
+export default function PrivacyPage() {
+  return <main id="main-content" className={`shell section-space ${styles.directory}`}>
+    <h1>Privacy and data use</h1>
+    <p>Updated 1 December 2026. You can read the leaderboards without an account. If you enter a challenge, your proof can become a public research record.</p>
+
+    <section id="requests"><h2>Contact and privacy requests</h2>
+      <p>Email the project operator at <a className="text-link" href={`mailto:${contact}`}>{contact}</a>. You can write in English or Spanish, including if you have lost access to GitHub or someone else named you in a proof. Include the record link or account handle if you have it. Please keep personal details out of public GitHub issues.</p>
+      <p>You may request access and a copy, correction, deletion, restriction, or object to processing. Where applicable, you can request a portable copy or withdraw consent. Describe the data and what you want done. We may ask for information needed to verify your connection to that data. Your <Link className="text-link" href="/dashboard">dashboard</Link> shows your own submission history.</p>
+      <p>For GDPR requests, we normally respond within one month of receipt. If an extension is necessary, we will explain why within that month. You can also contact the <a className="text-link" href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">data protection authority</a> where you live or work or where you believe an infringement occurred.</p>
+      <p lang="es">Para ejercer tus derechos de acceso, rectificación, cancelación u oposición (ARCO), escribe al correo anterior. Indica a qué datos se refiere tu solicitud y qué necesitas. Puedes usar este canal sin iniciar sesión.</p>
+    </section>
+
+    <section><h2>When you browse or sign in</h2>
+      <p>Vercel serves the site and receives connection information such as IP addresses, requested paths and request times. The site uses IP-based limits on submission and status requests to protect the queue. The pages do not load optional visitor analytics.</p>
+      <p>GitHub handles sign-in. The app uses your numeric GitHub ID, login and profile name to identify your account, enforce submission limits and show your history. It requests the profile permission and discards email and avatar fields. You can revoke the app in <a className="text-link" href="https://github.com/settings/applications">GitHub’s authorized applications</a>.</p>
+      <p>Sign-in uses cookies for the session, callback and security checks. The browser session expires after 30 days of inactivity. The submission page stores a job handle and digest in your browser so it can reconnect. Clearing this site’s browser data removes those local copies. A CLI session lasts 24 hours. Running <code>riemann logout</code> removes its saved credential from your device.</p>
+    </section>
+
+    <section><h2>When you submit a proof</h2>
+      <p>You supply the source, claimed score, display name, method and summary. Model and harness credits are optional. The verifier uses a Boat sandbox to check the proof. Verification produces job IDs, digests, timestamps, results and diagnostic output. Keep private email addresses, secrets and other personal details out of the source and comments.</p>
+      <p>GitHub hosts the queue and archive. Every admitted upload, including a failed one, enters the encrypted archive. Authorized maintainers can recover it for verification, troubleshooting or a replay. The public automation branch contains encrypted files and queue metadata, including pseudonymous account keys, job identifiers, digests and status information. Your account dashboard can show retained logs for your own attempts.</p>
+      <p>If a proof sets a record, the site and public GitHub repository publish the source under Apache-2.0, its attribution, method, score and verification evidence. Copies can be downloaded, forked or cited worldwide. Earlier research entries also use author and result information from the linked publications and repositories.</p>
+    </section>
+
+    <section><h2>Purposes and retention</h2>
+      <p>We use account and submission data to provide the verification and publication you request. We process operational data for the project’s interests in preventing abuse, investigating failures and keeping scientific records reproducible. You can ask us to review a verdict or object to a use of your personal data. The publication checkbox authorizes licensing and publication of your proof.</p>
+      <p>Public records are intended to remain available for citation. The current encrypted submission archive and retained verifier logs have no automatic expiry. Git history can retain earlier versions. If you request removal or correction, we will assess the personal data, explain what we can change, and tell you about any copies or retention requirements that affect your request.</p>
+      <p>Hosting, sign-in, repository storage, verification and the privacy inbox involve Vercel, GitHub, Boat and Fastmail. Data may be processed outside your country, including outside the European Economic Area. You can ask about processing locations and applicable transfer safeguards using the private email above. We publish changes to these practices on this page and update its date.</p>
+    </section>
+  </main>;
+}

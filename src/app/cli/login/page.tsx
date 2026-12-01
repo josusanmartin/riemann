@@ -21,6 +21,7 @@ export default async function CliLoginPage({ searchParams }: { searchParams: Pro
         <Approval pairing={pairing} />
       </> : <form action={signInForCli.bind(null, pairing)}><button className="button button-lime" type="submit">Sign in with GitHub</button></form>}
     </> : <p>Run <code>riemann login</code> in your terminal to start a fresh login request.</p>}
+    <Link className="back-link" href="/privacy">Privacy and data use</Link>
     <Link className="back-link" href="/submit/agent">CLI guide</Link>
   </section></main>;
 }

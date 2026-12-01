@@ -95,6 +95,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
             <h1>{simple ? "Submit a simple-zero bound" : "Submit a distinct-zero bound"}</h1>
             <Link className="agent-guide-link" href="/challenges">Choose a different challenge</Link>
             <p>Enter an exact rational bound and upload your Lean source. The web form and CLI use the same queue and formal verifier.</p>
+            <Link className="agent-guide-link" href="/privacy">What stays private and what gets published</Link>
             <div className="submit-resources">
               <section className="submit-agent-panel" aria-labelledby="agent-option">
                 <h2 id="agent-option"><Terminal aria-hidden="true" size={21} />Submit with your AI agent</h2>
