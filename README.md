@@ -59,7 +59,7 @@ Homepage URL:              http://localhost:3000
 Authorization callback:   http://localhost:3000/api/auth/callback/github
 ```
 
-Use the production deployment URL for the production OAuth app. Only `read:user user:email` is requested. Sessions use signed JWTs; the application does not store GitHub access tokens in a database.
+Use the production deployment URL for the production OAuth app. Only `read:user` is requested. The profile lookup keeps the account ID, login and display name. Sessions use encrypted JWTs; the application does not store GitHub access tokens in a database.
 
 The deployed project uses:
 
