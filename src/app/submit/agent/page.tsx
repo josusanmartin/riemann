@@ -19,6 +19,7 @@ export default function AgentGuide() {
         <a className="text-link" href={cliSource}>View CLI source on GitHub</a>
         <a className="text-link" href={cliLicense}>MIT license</a>
         <a className="text-link" href="/agent-guide.md">Markdown for agents</a>
+        <Link className="text-link" href="/privacy">Privacy and data use</Link>
         <Link className="text-link" href="/proof-library">Proof library</Link>
         <Link className="text-link" href="/challenge">Competition rules</Link>
       </nav>

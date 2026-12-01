@@ -49,7 +49,7 @@ curl -fsSLo Solution.lean ${host}/templates/Solution.lean`,
   },
   {
     heading: "Submit the proof",
-    text: "Every admitted source is archived privately for maintainers. Pass --accept-license when you authorize publication of accepted source under Apache-2.0.",
+    text: "Every admitted source is retained in the encrypted archive without automatic expiry. Read https://www.riemannzeta.fun/privacy for publication details and privacy requests. Pass --accept-license when you authorize publication of accepted source under Apache-2.0.",
     code: "riemann submit Solution.lean --metadata candidate.json --accept-license",
   },
   {

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Github, LogOut } from "lucide-react";
-import { getSession, isGitHubAuthConfigured } from "@/auth";
-import { signInWithGitHub, signOutFromGitHub } from "@/lib/auth-actions";
+import { getSession } from "@/auth";
+import { signOutFromGitHub } from "@/lib/auth-actions";
 import { BrandMark } from "@/components/brand-mark";
 import { isSubmissionArchiveMaintainer } from "@/lib/submission-archive-store";
 import { MobileMenu } from "@/components/mobile-menu";
@@ -47,13 +47,6 @@ export async function SiteHeader() {
                 </button>
               </form>
             </>
-          ) : isGitHubAuthConfigured ? (
-            <form action={signInWithGitHub}>
-              <button className="button button-small button-dark" type="submit">
-                <Github size={16} />
-                Sign in
-              </button>
-            </form>
           ) : (
             <Link className="button button-small button-dark" href="/signin">
               <Github size={16} />

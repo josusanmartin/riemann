@@ -502,9 +502,10 @@ export function DirectSubmissionForm({
         </div>
       </div>
 
+      <p>Every admitted upload enters the encrypted maintainer archive, including failed attempts. The archive currently has no automatic expiry. <a className="text-link" href="/privacy">Privacy and data use</a></p>
       <label className="license-consent">
         <input name="acceptLicense" type="checkbox" required disabled={busy} />
-        <span>I agree that every admitted upload is retained indefinitely in the encrypted maintainer-only archive. If accepted, I also publish this proof source under Apache-2.0 as permanent public evidence.</span>
+        <span>If accepted, I authorize publication of this Lean source under Apache-2.0 with my GitHub login, submitted attribution and verification evidence.</span>
       </label>
 
       <div className={`verification-job-card ${phase}`} aria-live="polite">
