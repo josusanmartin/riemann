@@ -1,49 +1,35 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-9b29ca1d-4651-4a54-a69d-4b3adf0e6c68",
-    "jobId": "9b29ca1d-4651-4a54-a69d-4b3adf0e6c68",
-    "proofDigest": "d73b8c9a528a5a666e8e7f72e46bcddf675af119eb7421ef9da8d08d6a96296c",
-    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "5fcb05b081715beb407baebfb4787814b35035de9e3790a937121ab41128cc38",
-    "enqueuedAt": "2026-12-01T15:56:38.224Z",
-    "recoveredJobIds": [
-      "c5d35089-1d06-412e-9274-2a61b2e51c2a"
-    ],
+    "sandboxId": "boat-3f342ba2-e330-4a38-90a8-00db0c3a8ee9",
+    "jobId": "3f342ba2-e330-4a38-90a8-00db0c3a8ee9",
+    "proofDigest": "a6ebd37f77d07a601a77bf550587329854937dbb4ded4c30224d5f2a77c72677",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "bafa57878439c159c43a2fb34768f3f838858f166b8f5e5841c34085812eab0b",
+    "enqueuedAt": "2026-12-01T21:37:36.580Z",
     "boat": {
-      "memoryReplayOf": "c5d35089-1d06-412e-9274-2a61b2e51c2a",
-      "setupLease": 1796154927645,
-      "retryAt": 1796155017645,
-      "assignedAt": 1796154909231,
-      "stagedAt": 1796154933921,
-      "retiredWorkerId": "bx_wmjqbak8",
-      "allocationPinned": true,
-      "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
-      "issuedAt": 1796154897400,
-      "startedAt": 1796154901474,
-      "workerId": "bx_b7u6hu7c",
-      "uploaded": true
+      "baseCommitSha": "4b8cb84938d3efd9be070d4110901599e0096190",
+      "track": "simple-zeros",
+      "previousRecordId": "novarax-simple-zeros-knausgard-refined",
+      "issuedAt": 1796161056580
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-3f342ba2-e330-4a38-90a8-00db0c3a8ee9",
-      "jobId": "3f342ba2-e330-4a38-90a8-00db0c3a8ee9",
-      "proofDigest": "a6ebd37f77d07a601a77bf550587329854937dbb4ded4c30224d5f2a77c72677",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "bafa57878439c159c43a2fb34768f3f838858f166b8f5e5841c34085812eab0b",
-      "enqueuedAt": "2026-12-01T21:37:36.580Z",
-      "boat": {
-        "baseCommitSha": "4b8cb84938d3efd9be070d4110901599e0096190",
-        "track": "simple-zeros",
-        "previousRecordId": "novarax-simple-zeros-knausgard-refined",
-        "issuedAt": 1796161056580
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "9b29ca1d-4651-4a54-a69d-4b3adf0e6c68",
+      "proofDigest": "d73b8c9a528a5a666e8e7f72e46bcddf675af119eb7421ef9da8d08d6a96296c",
+      "outcome": "publication-blocked",
+      "promotionStatus": null,
+      "message": "The proof passed verification. Publication was blocked because the worker and publisher verifier fingerprints differ. Contact the maintainers with your job ID before submitting again.",
+      "evidenceUrl": null,
+      "completedAt": "2026-12-01T22:30:12.331Z",
+      "recoveredJobIds": [
+        "c5d35089-1d06-412e-9274-2a61b2e51c2a"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "c5d35089-1d06-412e-9274-2a61b2e51c2a"
+    },
     {
       "jobId": "019568b9-fb0f-4c1a-b189-3d516b7a69a2",
       "proofDigest": "dc0adc09cb60a5c874f469a79b50e8c263214b41d7ca3cced5336e89a54e6896",
