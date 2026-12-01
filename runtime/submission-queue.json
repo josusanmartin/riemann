@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-3ac5a45d-99c5-4cfe-a22c-c826e8c5dddc",
-    "jobId": "3ac5a45d-99c5-4cfe-a22c-c826e8c5dddc",
-    "proofDigest": "61cf34429f87f3eb19ba772ca21b46ec3da291ce4dae9d8cf5736ee779c4890f",
-    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-    "submissionKey": "c3281a22fc66fda213623250c5f35ccad27e6d803e63aeff3181f4c3d2628dc1",
-    "enqueuedAt": "2026-12-01T10:23:51.650Z",
+    "sandboxId": "boat-5fb98f8c-e27e-45e7-9cdf-6c6cad478c9e",
+    "jobId": "5fb98f8c-e27e-45e7-9cdf-6c6cad478c9e",
+    "proofDigest": "b8dd8e52c283f33a6a8d9d2ad1d2575c9e3d493285610cd5fb8fe0a761055bcf",
+    "ownerKey": "85ba9fb1589ac720d4a02e4a18638255d0762629e95e926df37121b3f43f25e8",
+    "submissionKey": "da9918ea19ccb67c0b28cf9286afc7968773b7b4dab0363a22a18c2c8eec72fb",
+    "enqueuedAt": "2026-12-01T10:36:27.670Z",
     "boat": {
-      "setupLease": 1796120664823,
-      "retryAt": 1796120754823,
-      "assignedAt": 1796120642990,
-      "stagedAt": 1796120672111,
-      "allocationPinned": true,
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
-      "issuedAt": 1796120631650,
-      "startedAt": 1796120635706,
-      "workerId": "bx_esfee8b9",
-      "uploaded": true
+      "issuedAt": 1796121387670
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-5fb98f8c-e27e-45e7-9cdf-6c6cad478c9e",
-      "jobId": "5fb98f8c-e27e-45e7-9cdf-6c6cad478c9e",
-      "proofDigest": "b8dd8e52c283f33a6a8d9d2ad1d2575c9e3d493285610cd5fb8fe0a761055bcf",
-      "ownerKey": "85ba9fb1589ac720d4a02e4a18638255d0762629e95e926df37121b3f43f25e8",
-      "submissionKey": "da9918ea19ccb67c0b28cf9286afc7968773b7b4dab0363a22a18c2c8eec72fb",
-      "enqueuedAt": "2026-12-01T10:36:27.670Z",
-      "boat": {
-        "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
-        "issuedAt": 1796121387670
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "3ac5a45d-99c5-4cfe-a22c-c826e8c5dddc",
+      "proofDigest": "61cf34429f87f3eb19ba772ca21b46ec3da291ce4dae9d8cf5736ee779c4890f",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+      "feedback": {
+        "code": "lean-elaboration-failed",
+        "stage": "lean-compilation",
+        "title": "Lean could not elaborate the proof",
+        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
+        "retryable": false,
+        "location": {
+          "file": "Solution.lean",
+          "line": 735,
+          "column": 2
+        }
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-01T11:03:57.868Z",
+      "logArchived": true
+    },
     {
       "jobId": "6f393e39-b948-4330-ab9b-94db6e16080a",
       "proofDigest": "61cf34429f87f3eb19ba772ca21b46ec3da291ce4dae9d8cf5736ee779c4890f",
