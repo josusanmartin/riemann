@@ -42,7 +42,7 @@ const providers = isGitHubAuthConfigured
           },
         },
         profile(profile) {
-          return { id: String(profile.id), name: profile.name ?? profile.login };
+          return { id: String(profile.id), name: profile.login };
         },
       }),
     ]
@@ -62,6 +62,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         if (account?.provider === "github") token.githubId = account.providerAccountId;
       }
       // Remove fields from sessions issued before profile collection was narrowed.
+      token.name = token.githubLogin;
       delete token.email;
       delete token.picture;
       return token;
@@ -82,7 +83,7 @@ export async function getSession(request?: Request): Promise<Session | null> {
     const identity = await githubApiIdentity(request);
     if (!identity) return null;
     return {
-      user: { githubId: String(identity.id), githubLogin: identity.login, name: identity.name ?? identity.login },
+      user: { githubId: String(identity.id), githubLogin: identity.login, name: identity.login },
       expires: new Date(Date.now() + 60_000).toISOString(),
     };
   }

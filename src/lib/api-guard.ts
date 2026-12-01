@@ -1,6 +1,9 @@
+import { createHmac, randomBytes } from "node:crypto";
 import { isIP } from "node:net";
 
 const windowMs = 60_000;
+const instanceSecret = randomBytes(32);
+let nextCleanup = 0;
 const budgets = { upload: 20, poll: 120 };
 const buckets = new Map<string, { count: number; until: number }>();
 
@@ -26,7 +29,13 @@ export function guardUserApi(request: Request, kind: keyof typeof budgets, now =
   if (process.env.VERCEL !== "1") return null;
   const ip = request.headers.get("x-vercel-forwarded-for")?.trim();
   if (!ip || !isIP(ip)) return null;
-  const key = `${kind}:${ip}`;
+  if (now >= nextCleanup) {
+    for (const [key, value] of buckets) {
+      if (value.until <= now) buckets.delete(key);
+    }
+    nextCleanup = now + windowMs;
+  }
+  const key = createHmac("sha256", instanceSecret).update(kind + ":" + ip).digest("base64url");
   let bucket = buckets.get(key);
   if (!bucket || now >= bucket.until) {
     if (!bucket && buckets.size >= 4096) buckets.delete(buckets.keys().next().value!);

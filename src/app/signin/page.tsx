@@ -51,7 +51,7 @@ export default async function SignInPage({
           </>
         ) : isGitHubAuthConfigured ? (
           <>
-            <p>Sign in with GitHub to prepare a submission. The site uses your GitHub account ID, login and display name to identify your submissions.</p>
+            <p>Sign in with GitHub to prepare a submission. The site uses your GitHub account ID and login to identify your submissions.</p>
             <form action={signInToAccountView.bind(null, destination.slice(1))}>
               <button className="button button-lime signin-button" type="submit"><Github size={18} /> Continue with GitHub</button>
             </form>

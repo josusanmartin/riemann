@@ -12,7 +12,7 @@ const contact = "soft.hope2834@fastmail.com";
 export default function PrivacyPage() {
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>
     <h1>Privacy and data use</h1>
-    <p>Updated 1 December 2026. You can read the leaderboards without an account. If you enter a challenge, your proof can become a public research record.</p>
+    <p>You can read the leaderboards without signing in. The pages use no visitor analytics. If you submit a proof, we use your GitHub handle to credit your work. An accepted proof becomes public.</p>
 
     <section id="requests"><h2>Contact and privacy requests</h2>
       <p>Email the project operator at <a className="text-link" href={`mailto:${contact}`}>{contact}</a>. You can write in English or Spanish, including if you have lost access to GitHub or someone else named you in a proof. Include the record link or account handle if you have it. Please keep personal details out of public GitHub issues.</p>
@@ -22,8 +22,8 @@ export default function PrivacyPage() {
     </section>
 
     <section><h2>When you browse or sign in</h2>
-      <p>Vercel serves the site and receives connection information such as IP addresses, requested paths and request times. The site uses IP-based limits on submission and status requests to protect the queue. The pages do not load optional visitor analytics.</p>
-      <p>GitHub handles sign-in. The app uses your numeric GitHub ID, login and profile name to identify your account, enforce submission limits and show your history. It requests the profile permission and discards email and avatar fields. You can revoke the app in <a className="text-link" href="https://github.com/settings/applications">GitHub’s authorized applications</a>.</p>
+      <p>Vercel serves the site and receives connection information such as IP addresses, requested paths and request times. For submission and status requests, the app uses a keyed digest of the IP address for one-minute rate limits. It clears expired counters when traffic resumes. The hosting provider still receives the IP address.</p>
+      <p>GitHub handles sign-in. The app uses your numeric GitHub ID and login to identify your account, enforce submission limits and show your history. It requests the profile permission and discards profile names, email and avatar fields. You can revoke the app in <a className="text-link" href="https://github.com/settings/applications">GitHub’s authorized applications</a>.</p>
       <p>Sign-in uses cookies for the session, callback and security checks. The browser session expires after 30 days of inactivity. The submission page stores a job handle and digest in your browser so it can reconnect. Clearing this site’s browser data removes those local copies. A CLI session lasts 24 hours. Running <code>riemann logout</code> removes its saved credential from your device.</p>
     </section>
 
@@ -36,6 +36,7 @@ export default function PrivacyPage() {
     <section><h2>Purposes and retention</h2>
       <p>We use account and submission data to provide the verification and publication you request. We process operational data for the project’s interests in preventing abuse, investigating failures and keeping scientific records reproducible. You can ask us to review a verdict or object to a use of your personal data. The publication checkbox authorizes licensing and publication of your proof.</p>
       <p>Public records are intended to remain available for citation. The current encrypted submission archive and retained verifier logs have no automatic expiry. Git history can retain earlier versions. If you request removal or correction, we will assess the personal data, explain what we can change, and tell you about any copies or retention requirements that affect your request.</p>
+      <p>Last updated 1 December 2026.</p>
       <p>Hosting, sign-in, repository storage, verification and the privacy inbox involve Vercel, GitHub, Boat and Fastmail. Data may be processed outside your country, including outside the European Economic Area. You can ask about processing locations and applicable transfer safeguards using the private email above. We publish changes to these practices on this page and update its date.</p>
     </section>
   </main>;
