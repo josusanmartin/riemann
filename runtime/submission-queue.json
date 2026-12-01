@@ -16,7 +16,10 @@
       "baseCommitSha": "4b8cb84938d3efd9be070d4110901599e0096190",
       "track": "simple-zeros",
       "previousRecordId": "novarax-simple-zeros-knausgard-refined",
-      "issuedAt": 1796167612576
+      "issuedAt": 1796167612576,
+      "startedAt": 1796167616254,
+      "setupLease": 1796167616254,
+      "retryAt": 1796167706254
     }
   },
   "pending": [],
