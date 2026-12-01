@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-01T21:37:36.580Z",
     "boat": {
       "setupLease": 1796164221938,
-      "retryAt": 1796164311938,
+      "retryAt": 1796164320174,
+      "assignedAt": 1796164230174,
       "allocationPinned": true,
       "baseCommitSha": "4b8cb84938d3efd9be070d4110901599e0096190",
       "track": "simple-zeros",
       "previousRecordId": "novarax-simple-zeros-knausgard-refined",
       "issuedAt": 1796161056580,
-      "startedAt": 1796164221938
+      "startedAt": 1796164221938,
+      "workerId": "bx_q65jmj3u"
     }
   },
   "pending": [],
