@@ -261,7 +261,6 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         {github ? (
           <DirectSubmissionForm
             github={github}
-            defaultDisplayName={session?.user.name ?? github}
             verifierConfigured={verifierConfigured}
             track={track}
             starterSource={source}

@@ -6,8 +6,8 @@ const request = new Request("https://www.riemannzeta.fun/api/submissions", {
 });
 describe("GitHub CLI identity", () => {
   it("uses only GitHub's authenticated identity with no caching or redirects", async () => {
-    const fetcher = vi.fn().mockResolvedValue(Response.json({ id: 1, login: "solver", name: null, type: "User", email: "private@example.test", avatar_url: "https://example.test/avatar" }));
-    await expect(githubApiIdentity(request, fetcher)).resolves.toEqual({ login: "solver", id: 1, name: null, type: "User" });
+    const fetcher = vi.fn().mockResolvedValue(Response.json({ id: 1, login: "solver", name: "Private display name", type: "User", email: "private@example.test", avatar_url: "https://example.test/avatar" }));
+    await expect(githubApiIdentity(request, fetcher)).resolves.toEqual({ login: "solver", id: 1, type: "User" });
     expect(fetcher).toHaveBeenCalledTimes(1);
     expect(fetcher).toHaveBeenCalledWith("https://api.github.com/user", expect.objectContaining({ cache: "no-store", redirect: "error" }));
   });

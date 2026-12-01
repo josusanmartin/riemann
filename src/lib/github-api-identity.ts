@@ -4,7 +4,6 @@ import { githubLoginSchema } from "./challenge";
 const identitySchema = z.object({
   id: z.number().int().positive(),
   login: githubLoginSchema,
-  name: z.string().nullable(),
   type: z.literal("User"),
 });
 
@@ -17,7 +16,7 @@ export async function githubApiIdentity(request: Request, fetcher = fetch) {
   return fetchGitHubIdentity(authorization, fetcher);
 }
 
-/** Use one profile request for OAuth and CLI login. The schema discards email and avatar fields. */
+/** Use one profile request for OAuth and CLI login. The schema retains only the ID, login and account type. */
 export async function fetchGitHubIdentity(authorization: string, fetcher = fetch) {
   try {
     const response = await fetcher("https://api.github.com/user", {

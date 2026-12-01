@@ -126,7 +126,6 @@ function clearActiveJob(storageKey: string): void {
 export function DirectSubmissionForm({
   track,
   github,
-  defaultDisplayName,
   verifierConfigured,
   starterSource,
   flowTestSource,
@@ -134,7 +133,6 @@ export function DirectSubmissionForm({
 }: {
   track: "critical-line" | "simple-zeros";
   github: string;
-  defaultDisplayName: string;
   verifierConfigured: boolean;
   starterSource: string;
   flowTestSource: string;
@@ -429,8 +427,8 @@ export function DirectSubmissionForm({
         </label>
         <label>
           <span>Public author</span>
-          <input name="displayName" required maxLength={100} defaultValue={defaultDisplayName} disabled={busy} />
-          <small>Bound server-side to @{github}.</small>
+          <input name="displayName" required maxLength={100} defaultValue={github} disabled={busy} />
+          <small>Your handle is enough. Use a different public credit here if you prefer. Your GitHub login @{github} is also published for an accepted record.</small>
         </label>
         <label>
           <span>Exact numerator p</span>
