@@ -27,7 +27,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-c2af046f-8e7c-4d29-aab5-68ddd75db56d",
+      "jobId": "c2af046f-8e7c-4d29-aab5-68ddd75db56d",
+      "proofDigest": "dc0adc09cb60a5c874f469a79b50e8c263214b41d7ca3cced5336e89a54e6896",
+      "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
+      "submissionKey": "c3281a22fc66fda213623250c5f35ccad27e6d803e63aeff3181f4c3d2628dc1",
+      "enqueuedAt": "2026-12-01T14:52:14.384Z",
+      "boat": {
+        "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
+        "track": "critical-line",
+        "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
+        "issuedAt": 1796136734384
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "3ac5a45d-99c5-4cfe-a22c-c826e8c5dddc",
@@ -2184,7 +2199,7 @@
     "day": "2026-12-01",
     "attempts": {
       "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1,
-      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 2,
+      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 3,
       "85ba9fb1589ac720d4a02e4a18638255d0762629e95e926df37121b3f43f25e8": 1
     }
   }
