@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-c2af046f-8e7c-4d29-aab5-68ddd75db56d",
-    "jobId": "c2af046f-8e7c-4d29-aab5-68ddd75db56d",
+    "sandboxId": "boat-019568b9-fb0f-4c1a-b189-3d516b7a69a2",
+    "jobId": "019568b9-fb0f-4c1a-b189-3d516b7a69a2",
     "proofDigest": "dc0adc09cb60a5c874f469a79b50e8c263214b41d7ca3cced5336e89a54e6896",
     "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
     "submissionKey": "c3281a22fc66fda213623250c5f35ccad27e6d803e63aeff3181f4c3d2628dc1",
     "enqueuedAt": "2026-12-01T14:52:14.384Z",
+    "recoveredJobIds": [
+      "c2af046f-8e7c-4d29-aab5-68ddd75db56d"
+    ],
     "boat": {
-      "setupLease": 1796137251019,
-      "retryAt": 1796137341019,
-      "assignedAt": 1796137232106,
-      "stagedAt": 1796137259041,
-      "allocationPinned": true,
+      "memoryReplayOf": "c2af046f-8e7c-4d29-aab5-68ddd75db56d",
+      "retiredWorkerId": "bx_97exccn2",
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
-      "issuedAt": 1796136734384,
-      "startedAt": 1796137224005,
-      "workerId": "bx_97exccn2",
-      "uploaded": true
+      "issuedAt": 1796140422573
     }
   },
   "pending": [],
