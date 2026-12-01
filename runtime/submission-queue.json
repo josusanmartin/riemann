@@ -8,13 +8,14 @@
     "submissionKey": "da9918ea19ccb67c0b28cf9286afc7968773b7b4dab0363a22a18c2c8eec72fb",
     "enqueuedAt": "2026-12-01T10:36:27.670Z",
     "boat": {
+      "setupLease": 1796123044390,
+      "retryAt": 1796123134390,
+      "allocationPinned": true,
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
       "issuedAt": 1796121387670,
-      "startedAt": 1796123044390,
-      "setupLease": 1796123044390,
-      "retryAt": 1796123134390
+      "startedAt": 1796123044390
     }
   },
   "pending": [],
