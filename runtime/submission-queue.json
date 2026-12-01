@@ -1,49 +1,43 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-2411ce4a-80ed-403a-abab-46e98b21d5da",
-    "jobId": "2411ce4a-80ed-403a-abab-46e98b21d5da",
-    "proofDigest": "b8dd8e52c283f33a6a8d9d2ad1d2575c9e3d493285610cd5fb8fe0a761055bcf",
-    "ownerKey": "85ba9fb1589ac720d4a02e4a18638255d0762629e95e926df37121b3f43f25e8",
-    "submissionKey": "da9918ea19ccb67c0b28cf9286afc7968773b7b4dab0363a22a18c2c8eec72fb",
-    "enqueuedAt": "2026-12-01T10:36:27.670Z",
-    "recoveredJobIds": [
-      "5fb98f8c-e27e-45e7-9cdf-6c6cad478c9e"
-    ],
+    "sandboxId": "boat-c2af046f-8e7c-4d29-aab5-68ddd75db56d",
+    "jobId": "c2af046f-8e7c-4d29-aab5-68ddd75db56d",
+    "proofDigest": "dc0adc09cb60a5c874f469a79b50e8c263214b41d7ca3cced5336e89a54e6896",
+    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
+    "submissionKey": "c3281a22fc66fda213623250c5f35ccad27e6d803e63aeff3181f4c3d2628dc1",
+    "enqueuedAt": "2026-12-01T14:52:14.384Z",
     "boat": {
-      "memoryReplayOf": "5fb98f8c-e27e-45e7-9cdf-6c6cad478c9e",
-      "setupLease": 1796126331711,
-      "retryAt": 1796126421711,
-      "assignedAt": 1796126314427,
-      "stagedAt": 1796126337047,
-      "retiredWorkerId": "bx_vsz7bp3t",
-      "allocationPinned": true,
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
-      "issuedAt": 1796126303686,
-      "startedAt": 1796126307594,
-      "workerId": "bx_7w7c5gys",
-      "uploaded": true
+      "issuedAt": 1796136734384
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-c2af046f-8e7c-4d29-aab5-68ddd75db56d",
-      "jobId": "c2af046f-8e7c-4d29-aab5-68ddd75db56d",
-      "proofDigest": "dc0adc09cb60a5c874f469a79b50e8c263214b41d7ca3cced5336e89a54e6896",
-      "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-      "submissionKey": "c3281a22fc66fda213623250c5f35ccad27e6d803e63aeff3181f4c3d2628dc1",
-      "enqueuedAt": "2026-12-01T14:52:14.384Z",
-      "boat": {
-        "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
-        "issuedAt": 1796136734384
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "2411ce4a-80ed-403a-abab-46e98b21d5da",
+      "proofDigest": "b8dd8e52c283f33a6a8d9d2ad1d2575c9e3d493285610cd5fb8fe0a761055bcf",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-01T15:00:13.991Z",
+      "recoveredJobIds": [
+        "5fb98f8c-e27e-45e7-9cdf-6c6cad478c9e"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "5fb98f8c-e27e-45e7-9cdf-6c6cad478c9e"
+    },
     {
       "jobId": "3ac5a45d-99c5-4cfe-a22c-c826e8c5dddc",
       "proofDigest": "61cf34429f87f3eb19ba772ca21b46ec3da291ce4dae9d8cf5736ee779c4890f",
