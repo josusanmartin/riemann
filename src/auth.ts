@@ -2,7 +2,7 @@ import NextAuth from "next-auth";
 import GitHub from "next-auth/providers/github";
 import type { DefaultSession, Session } from "next-auth";
 import { siteUrl } from "@/lib/site";
-import { githubApiIdentity } from "@/lib/github-api-identity";
+import { fetchGitHubIdentity, githubApiIdentity } from "@/lib/github-api-identity";
 
 declare module "next-auth" {
   interface Session {
@@ -31,7 +31,19 @@ const providers = isGitHubAuthConfigured
       GitHub({
         clientId: process.env.AUTH_GITHUB_ID,
         clientSecret: process.env.AUTH_GITHUB_SECRET,
-        authorization: { params: { scope: "read:user user:email" } },
+        authorization: { params: { scope: "read:user" } },
+        userinfo: {
+          url: "https://api.github.com/user",
+          async request({ tokens }: { tokens: { access_token?: string } }) {
+            if (!tokens.access_token) throw new Error("Missing GitHub profile authorization");
+            const identity = await fetchGitHubIdentity(`Bearer ${tokens.access_token}`);
+            if (!identity) throw new Error("GitHub identity unavailable");
+            return identity;
+          },
+        },
+        profile(profile) {
+          return { id: String(profile.id), name: profile.name ?? profile.login };
+        },
       }),
     ]
   : [];
@@ -49,6 +61,9 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         token.githubLogin = profile.login;
         if (account?.provider === "github") token.githubId = account.providerAccountId;
       }
+      // Remove fields from sessions issued before profile collection was narrowed.
+      delete token.email;
+      delete token.picture;
       return token;
     },
     session({ session, token }) {

@@ -14,6 +14,11 @@ export async function githubApiIdentity(request: Request, fetcher = fetch) {
   // Do not forward unrelated bearer credentials (cron/admin/job secrets) to
   // GitHub. Only its documented modern user-token formats are accepted here.
   if (!authorization || !/^Bearer (?:gh[pou]_|github_pat_)[A-Za-z0-9_]{15,240}$/.test(authorization)) return null;
+  return fetchGitHubIdentity(authorization, fetcher);
+}
+
+/** Use one profile request for OAuth and CLI login. The schema discards email and avatar fields. */
+export async function fetchGitHubIdentity(authorization: string, fetcher = fetch) {
   try {
     const response = await fetcher("https://api.github.com/user", {
       headers: {
