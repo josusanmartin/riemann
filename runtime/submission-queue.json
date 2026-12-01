@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1796096826873,
       "retryAt": 1796096916873,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796096810061,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796096832316,
       "allocationPinned": true,
       "baseCommitSha": "0ea45b26d1ac67b6d21fc15d53fdc4e0c5f1a6b3",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-hat16-simple-7146",
       "issuedAt": 1796096799484,
       "startedAt": 1796096803226,
-      "workerId": "bx_w3jj9cjm"
+      "workerId": "bx_w3jj9cjm",
+      "uploaded": true
     }
   },
   "pending": [],
