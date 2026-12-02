@@ -10,8 +10,19 @@ import {
 export const contract = contractSchema.parse(contractJson);
 export const records = recordsSchema.parse(recordsJson);
 
+// Contributor-requested website credits are scoped to individual records.
+export const creditCorrections = new Map([
+  ["knausgard-rh-hat16-simple-714626", "Kristian Muri Knausgård"],
+  ["knausgard-rh-hat16-distinct-857313", "Kristian Muri Knausgård"],
+]);
+
+export const publicRecords = records.map(record => {
+  const author = creditCorrections.get(record.id);
+  return author ? { ...record, author } : record;
+});
+
 export function getRecords(track: Track = "critical-line"): RecordEntry[] {
-  return records.filter((record) => record.track === track);
+  return publicRecords.filter((record) => record.track === track);
 }
 
 export function getCurrentRecord(track: Track = "critical-line"): RecordEntry {
@@ -28,5 +39,5 @@ export function getCurrentRecord(track: Track = "critical-line"): RecordEntry {
 }
 
 export function getRecord(id: string): RecordEntry | undefined {
-  return records.find((record) => record.id === id);
+  return publicRecords.find((record) => record.id === id);
 }

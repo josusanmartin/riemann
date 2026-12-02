@@ -9,7 +9,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 import { compactReplay, compactCertificateUrl } from "@/lib/compact-replay";
-import { getRecord, records } from "@/lib/records";
+import { creditCorrections, getRecord, records } from "@/lib/records";
 import { formatRecordTime, recordVerifiedAt } from "@/lib/record-times";
 import { recordPresentation } from "./presentation";
 import styles from "./record.module.css";
@@ -29,8 +29,9 @@ export async function generateMetadata({
   const title = `At least ${score} · ${heading}`;
   const description = `${record.author} · ${status}. ${record.method}`;
   const url = `/submissions/${record.id}`;
+  const imageVersion = creditCorrections.has(record.id) ? 5 : (compactCertificateUrl(record) ? 4 : 3);
   const image = {
-    url: `${url}/share-image?v=${compactCertificateUrl(record) ? 4 : 3}`,
+    url: `${url}/share-image?v=${imageVersion}`,
     width: 1200,
     height: 630,
     alt: `${title} · ${record.author}`,

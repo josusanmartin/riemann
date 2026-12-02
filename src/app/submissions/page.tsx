@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, BookOpen, UploadCloud, UserCheck } from "lucide-react";
 import { displayRecordTitle } from "@/lib/record-times";
-import { records as allRecords } from "@/lib/records";
+import { publicRecords as allRecords } from "@/lib/records";
 import { truncateDecimalString } from "@/components/format";
 
 export const metadata: Metadata = {

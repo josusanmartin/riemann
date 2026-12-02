@@ -355,7 +355,7 @@ export function DirectSubmissionForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           id: form.get("id"),
-          displayName: form.get("displayName"),
+          displayName: form.get("displayName")?.toString().trim() || github,
           score: {
             numerator: form.get("numerator"),
             denominator: form.get("denominator"),
@@ -426,9 +426,9 @@ export function DirectSubmissionForm({
           <small>A short identifier for this record — lowercase letters, digits, and hyphens. It becomes the record’s URL and its entry in the public ledger, so pick something recognizable.</small>
         </label>
         <label>
-          <span>Public author</span>
-          <input name="displayName" required maxLength={100} defaultValue={github} disabled={busy} />
-          <small>Your handle is enough. Use a different public credit here if you prefer. Your GitHub login @{github} is also published for an accepted record.</small>
+          <span>Public name on the leaderboard <span className="optional">optional</span></span>
+          <input name="displayName" maxLength={100} placeholder={github} disabled={busy} />
+          <small>Leave blank for @{github}, or enter the full name or pseudonym you want published alongside your handle if this proof is accepted.</small>
         </label>
         <label>
           <span>Exact numerator p</span>

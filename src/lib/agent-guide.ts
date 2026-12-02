@@ -39,7 +39,7 @@ curl -fsSLo Solution.lean ${host}/templates/Solution.lean`,
   },
   {
     heading: "Prepare the proof and metadata",
-    text: "Replace the starter placeholders with proofs of all three theorems. Edit candidate.json to match your work. The sample fraction is a historical bound. Your actual fraction must strictly improve the current record. Write the numerator and denominator as strings, each at most 200 digits. Model and harness attribution are optional.",
+    text: "Replace the starter placeholders with proofs of all three theorems. In candidate.json, set displayName to the full name, pseudonym or GitHub handle you want published for this proof. Your GitHub login also appears on the record. The sample fraction is a historical bound. Your actual fraction must strictly improve the current record. Write the numerator and denominator as strings, each at most 200 digits. Model and harness attribution are optional.",
     code: JSON.stringify(example, null, 2),
   },
   {
