@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { acceptedProofExamples } from "./accepted-proof-examples";
-import { records } from "./records";
+import { publicRecords, records } from "./records";
 import { GET } from "../app/api/proof-library/accepted/route";
 
 describe("accepted source examples", () => {
@@ -26,6 +26,6 @@ describe("accepted source examples", () => {
   it("publishes the same examples in the source feed", async () => {
     const feed = await GET().json();
     expect(feed.kind).toBe("accepted-source");
-    expect(feed.examples).toEqual(acceptedProofExamples(records));
+    expect(feed.examples).toEqual(acceptedProofExamples(publicRecords));
   });
 });

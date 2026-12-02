@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CodeBlock } from "@/components/code-block";
-import { records } from "@/lib/records";
+import { publicRecords } from "@/lib/records";
 import { acceptedProofExamples } from "@/lib/accepted-proof-examples";
 import { truncateDecimalString } from "@/components/format";
 import { proofLibrary } from "@/lib/proof-library";
@@ -42,7 +42,7 @@ function SourceList({ examples }: { examples: AcceptedExample[] }) {
 
 export default function Library() {
   const ranked = proofLibrary();
-  const accepted = acceptedProofExamples(records);
+  const accepted = acceptedProofExamples(publicRecords);
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>
     <Link className="text-link" href="/challenges">← Challenges</Link>
     <h1>Proof library</h1>
