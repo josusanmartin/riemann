@@ -14,9 +14,8 @@
       "memoryReplayOf": "44d159d9-e570-4c30-960d-9516e81cfdb4",
       "setupLease": 1796233158022,
       "retryAt": 1796233248022,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796233141815,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796233164718,
       "retiredWorkerId": "bx_2xj727xa",
       "allocationPinned": true,
       "baseCommitSha": "10ccc59d8c442f94579320ad13476d998c558597",
@@ -24,7 +23,8 @@
       "previousRecordId": "knausgard-rh-hat16-distinct-857313",
       "issuedAt": 1796233130814,
       "startedAt": 1796233134273,
-      "workerId": "bx_ej28nbd9"
+      "workerId": "bx_ej28nbd9",
+      "uploaded": true
     }
   },
   "pending": [],
