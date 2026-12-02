@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-02T03:41:33.929Z",
     "boat": {
       "setupLease": 1796182897859,
-      "retryAt": 1796182987859,
+      "retryAt": 1796182994411,
+      "assignedAt": 1796182904411,
       "allocationPinned": true,
       "baseCommitSha": "4b8cb84938d3efd9be070d4110901599e0096190",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
       "issuedAt": 1796182893928,
-      "startedAt": 1796182897859
+      "startedAt": 1796182897859,
+      "workerId": "bx_6x3uxjm6"
     }
   },
   "pending": [],
