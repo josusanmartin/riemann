@@ -1,34 +1,35 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-83644282-0123-4c5a-8056-79fc14d51231",
-    "jobId": "83644282-0123-4c5a-8056-79fc14d51231",
-    "proofDigest": "7ac7f414f93344e213eceb295d94b3a50abd9960daff57a985ac5e1bede75314",
-    "ownerKey": "4076f8dec0737c6c7736e15969cda5331137712a9fe7c81738747edb554b1a9b",
-    "submissionKey": "34f4a84ebc3194d0d335bfd834fefe116ab0b9b34c1dead361eaa01a11919a22",
-    "enqueuedAt": "2026-12-02T17:04:47.200Z",
-    "recoveredJobIds": [
-      "44d159d9-e570-4c30-960d-9516e81cfdb4"
-    ],
-    "boat": {
-      "memoryReplayOf": "44d159d9-e570-4c30-960d-9516e81cfdb4",
-      "setupLease": 1796233158022,
-      "retryAt": 1796233248022,
-      "assignedAt": 1796233141815,
-      "stagedAt": 1796233164718,
-      "retiredWorkerId": "bx_2xj727xa",
-      "allocationPinned": true,
-      "baseCommitSha": "10ccc59d8c442f94579320ad13476d998c558597",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-hat16-distinct-857313",
-      "issuedAt": 1796233130814,
-      "startedAt": 1796233134273,
-      "workerId": "bx_ej28nbd9",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "83644282-0123-4c5a-8056-79fc14d51231",
+      "proofDigest": "7ac7f414f93344e213eceb295d94b3a50abd9960daff57a985ac5e1bede75314",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+      "feedback": {
+        "code": "lean-elaboration-failed",
+        "stage": "lean-compilation",
+        "title": "Lean could not elaborate the proof",
+        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
+        "retryable": false,
+        "location": {
+          "file": "Solution.lean",
+          "line": 643,
+          "column": 30
+        }
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-02T18:31:50.408Z",
+      "recoveredJobIds": [
+        "44d159d9-e570-4c30-960d-9516e81cfdb4"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "44d159d9-e570-4c30-960d-9516e81cfdb4"
+    },
     {
       "jobId": "028fa534-2cc7-45b7-b152-a4b347884499",
       "proofDigest": "7e87fc9171459f644606a1b8e91f8b985359100c98ee379055d7ee528b576ba0",
