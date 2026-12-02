@@ -11,7 +11,10 @@
       "baseCommitSha": "10ccc59d8c442f94579320ad13476d998c558597",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-hat16-distinct-857313",
-      "issuedAt": 1796231087199
+      "issuedAt": 1796231087199,
+      "startedAt": 1796231092062,
+      "setupLease": 1796231092062,
+      "retryAt": 1796231182062
     }
   },
   "pending": [],
