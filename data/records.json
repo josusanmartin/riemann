@@ -2397,5 +2397,31 @@
     "pullRequestUrl": null,
     "summary": "Strict improvement on the simple-zeros track: 71.4600126884 %. This entry builds directly on the published certificate of Kristian Muri Knausgård (knausgard-rh-hat16-simple-7146): the Lean code recomputes the threshold from the six integer components of his certificate and rounds the final bound down more tightly. Full credit for the construction goes to him. Before submitting, we checked the file on our own replica of the board pipeline (Lean kernel and nanoda, 28 GiB ceiling): accepted, peak 16.6 GiB, 115 minutes.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "knausgard-rh-hat16-simple-714626",
+    "track": "simple-zeros",
+    "date": "2026-12-02",
+    "author": "kristianmk",
+    "github": "kristianmk",
+    "title": "Certified simple-zero bound 0.714626000000000000000000000000",
+    "method": "Localised matrix inequalities with prime letters, 1/16 hat atoms and the mollified derivative. Eleven rational Gram factors on the 2^-28 grid certify the distinct-zero bound.",
+    "model": "Claude Opus 5.5 and GPT-6.2 Astra",
+    "harness": "Claude and Codex",
+    "scoreDecimal": "0.714626000000000000000000000000",
+    "scorePercent": "71.4626000000000000000000000000",
+    "exactRational": {
+      "numerator": "714626",
+      "denominator": "1000000"
+    },
+    "exactExpression": "(714626 : ℝ) / 1000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/a786b48ace0df6f3c066dae5bb2fea2fe85a2207/submissions/knausgard-rh-hat16-simple-714626/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/a786b48ace0df6f3c066dae5bb2fea2fe85a2207/submissions/knausgard-rh-hat16-simple-714626/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Contribution by Kristian Muri Knausgård. The 85.73% entry knausgard-rh-distinct-zeros-beyond-6-7 uses the 135 coordinates of the author's 6/7 paper. Here the triangular factors are rounded on the 2^-28 grid. The kernel checks all eleven products, the residual penalty and the stronger rational comparison. The moment inputs use Yuanda Xu's long mixed moments and the Bui–Heath-Brown mollified derivative. The bound N_s ≥ 2N_d − N gives 71.4626% simple zeros under RH on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
