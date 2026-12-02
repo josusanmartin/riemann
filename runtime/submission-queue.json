@@ -8,13 +8,14 @@
     "submissionKey": "34f4a84ebc3194d0d335bfd834fefe116ab0b9b34c1dead361eaa01a11919a22",
     "enqueuedAt": "2026-12-02T17:04:47.200Z",
     "boat": {
+      "setupLease": 1796231092062,
+      "retryAt": 1796231182062,
+      "allocationPinned": true,
       "baseCommitSha": "10ccc59d8c442f94579320ad13476d998c558597",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-hat16-distinct-857313",
       "issuedAt": 1796231087199,
-      "startedAt": 1796231092062,
-      "setupLease": 1796231092062,
-      "retryAt": 1796231182062
+      "startedAt": 1796231092062
     }
   },
   "pending": [],
