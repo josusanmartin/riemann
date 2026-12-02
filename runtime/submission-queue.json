@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-d9a92cc8-7fde-4afd-8d80-226a2f07be3a",
-    "jobId": "d9a92cc8-7fde-4afd-8d80-226a2f07be3a",
-    "proofDigest": "a6ebd37f77d07a601a77bf550587329854937dbb4ded4c30224d5f2a77c72677",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "bafa57878439c159c43a2fb34768f3f838858f166b8f5e5841c34085812eab0b",
-    "enqueuedAt": "2026-12-01T21:37:36.580Z",
-    "recoveredJobIds": [
-      "3f342ba2-e330-4a38-90a8-00db0c3a8ee9"
-    ],
-    "boat": {
-      "memoryReplayOf": "3f342ba2-e330-4a38-90a8-00db0c3a8ee9",
-      "setupLease": 1796167640508,
-      "retryAt": 1796167730508,
-      "assignedAt": 1796167623088,
-      "stagedAt": 1796167645984,
-      "retiredWorkerId": "bx_q65jmj3u",
-      "allocationPinned": true,
-      "baseCommitSha": "4b8cb84938d3efd9be070d4110901599e0096190",
-      "track": "simple-zeros",
-      "previousRecordId": "novarax-simple-zeros-knausgard-refined",
-      "issuedAt": 1796167612576,
-      "startedAt": 1796167616254,
-      "workerId": "bx_n75wqccs",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "d9a92cc8-7fde-4afd-8d80-226a2f07be3a",
+      "proofDigest": "a6ebd37f77d07a601a77bf550587329854937dbb4ded4c30224d5f2a77c72677",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/a786b48ace0df6f3c066dae5bb2fea2fe85a2207/submissions/knausgard-rh-hat16-simple-714626",
+      "completedAt": "2026-12-02T01:41:53.476Z",
+      "recoveredJobIds": [
+        "3f342ba2-e330-4a38-90a8-00db0c3a8ee9"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "3f342ba2-e330-4a38-90a8-00db0c3a8ee9"
+    },
     {
       "jobId": "9b29ca1d-4651-4a54-a69d-4b3adf0e6c68",
       "proofDigest": "d73b8c9a528a5a666e8e7f72e46bcddf675af119eb7421ef9da8d08d6a96296c",
