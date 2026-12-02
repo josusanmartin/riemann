@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "knausgard-rh-hat16-distinct-857313",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "kristianmk"
+  },
+  "model": "Claude Opus 5.5 and GPT-6.2 Astra",
+  "harness": "Claude and Codex",
+  "score": {
+    "numerator": "857313",
+    "denominator": "1000000"
+  },
+  "scoreDecimal": "0.857313000000000000000000000000",
+  "previousRecordId": "knausgard-rh-distinct-zeros-beyond-6-7",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-02T10:45:33.038Z",
+  "challengeDigest": "9894c58830a23aa66c221b0b94adae3f967b35a3d32e4792feaf6b9025c1cd48",
+  "verifierTemplateDigest": "bf4826199f2cdef8e648c516cad65bfba67aecd29351630b6092c95f15f47414",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "ca392c6e6bd20c083452d5c4764bb1470b8592f5d85e23de17bfe3bba5afdf60",
+    "solutionSha256": "1d30abbc6a7723709da0e7f028ecadd3905aca54a6412c34c108d45a2767b7e6"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
