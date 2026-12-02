@@ -231,7 +231,7 @@ export function DirectSubmissionForm({
             setMessage(
               payload.promotion?.status === "promoted" ||
                 payload.promotion?.status === "already-promoted"
-                ? "Lean and nanoda accepted the source, and the new record is now published."
+                ? "Lean and nanoda accepted your proof. Its evidence is on GitHub. The leaderboard updates when the website deployment succeeds."
                 : payload.promotion?.message ??
                     "Lean and nanoda accepted the exact uploaded source.",
             );
@@ -511,7 +511,7 @@ export function DirectSubmissionForm({
           {busy ? <LoaderCircle className="spin" size={23} /> : phase === "verified" ? <CheckCircle2 size={23} /> : <ShieldAlert size={23} />}
         </div>
         <div>
-          <strong>{phase === "idle" ? "Ready for isolated verification" : phase === "starting" ? "Saving your submission" : phase === "allocation" ? "Requesting a worker" : phase === "staging" ? "Transferring proof files" : phase === "verified" ? "Kernel verified and published" : phase === "publication-blocked" ? "Verified · publication blocked" : phase === "superseded" ? "Verified against an older record" : phase === "rejected" ? feedback?.title ?? "Proof rejected" : phase === "error" ? "Submission unavailable" : phase === "queued" ? "Waiting in the verification queue" : "Verification running"}</strong>
+          <strong>{phase === "idle" ? "Ready for isolated verification" : phase === "starting" ? "Saving your submission" : phase === "allocation" ? "Requesting a worker" : phase === "staging" ? "Transferring proof files" : phase === "verified" ? "Kernel verified" : phase === "publication-blocked" ? "Verified · publication blocked" : phase === "superseded" ? "Verified against an older record" : phase === "rejected" ? feedback?.title ?? "Proof rejected" : phase === "error" ? "Submission unavailable" : phase === "queued" ? "Waiting in the verification queue" : "Verification running"}</strong>
           <p>{message || "Nothing is accepted until Lean and nanoda independently replay the proof."}</p>
           {jobId && <code>Job {jobId}</code>}
           {digest && <code>sha256:{digest}</code>}
