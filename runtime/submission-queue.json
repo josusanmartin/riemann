@@ -14,9 +14,8 @@
       "memoryReplayOf": "33d1678b-44c0-4ecd-8c65-f89c4aaadfe8",
       "setupLease": 1796339262551,
       "retryAt": 1796339352551,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796339245487,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796339267935,
       "retiredWorkerId": "bx_e2dtrg5n",
       "allocationPinned": true,
       "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
@@ -24,7 +23,8 @@
       "previousRecordId": "charlie-taylor-distinctbound",
       "issuedAt": 1796326352366,
       "startedAt": 1796339239175,
-      "workerId": "bx_hc76grbs"
+      "workerId": "bx_hc76grbs",
+      "uploaded": true
     }
   },
   "pending": [],
