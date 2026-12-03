@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "24d1d4ee-5937-455f-a4dc-9ed654789550",
+      "setupLease": 1796328248010,
+      "retryAt": 1796328338010,
       "retiredWorkerId": "bx_uyq6mq52",
+      "allocationPinned": true,
       "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-hat16-simple-714626",
       "issuedAt": 1796328244111,
-      "startedAt": 1796328248010,
-      "setupLease": 1796328248010,
-      "retryAt": 1796328338010
+      "startedAt": 1796328248010
     }
   },
   "pending": [
