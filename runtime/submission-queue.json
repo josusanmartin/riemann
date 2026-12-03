@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "33d1678b-44c0-4ecd-8c65-f89c4aaadfe8",
       "setupLease": 1796339239175,
-      "retryAt": 1796339329175,
+      "retryAt": 1796339335487,
+      "assignedAt": 1796339245487,
       "retiredWorkerId": "bx_e2dtrg5n",
       "allocationPinned": true,
       "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-distinctbound",
       "issuedAt": 1796326352366,
-      "startedAt": 1796339239175
+      "startedAt": 1796339239175,
+      "workerId": "bx_hc76grbs"
     }
   },
   "pending": [],
