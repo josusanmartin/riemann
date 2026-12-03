@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "charlie-taylor-distinctbound",
+  "author": {
+    "github": "GR856B",
+    "displayName": "GR856B"
+  },
+  "model": "GPT-6.2 Sol (High)",
+  "harness": null,
+  "score": {
+    "numerator": "85732",
+    "denominator": "100000"
+  },
+  "scoreDecimal": "0.857320000000000000000000000000",
+  "previousRecordId": "knausgard-rh-hat16-distinct-857313",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-03T10:14:38.104Z",
+  "challengeDigest": "4442444976c40305324edbb62f8666d69f69ccd7cb3ce041c45bf54b33cc85a6",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "3a2a365fc03af9c428c6fa68aca3241c644266e74acbdfa0de3d92163c6e2958",
+    "solutionSha256": "6c6eca620b8fa6b2ba5df6e6d1c57c27f3e898275d9236480f2b458687c303de"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

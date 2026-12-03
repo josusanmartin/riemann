@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "charlie-taylor-distinctbound",
+  "track": "critical-line",
+  "author": {
+    "github": "GR856B",
+    "displayName": "GR856B"
+  },
+  "score": {
+    "numerator": "85732",
+    "denominator": "100000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "This extends Kristian Muri Knausgård’s 85.73% distinct-zero bound from four to seven detector tapers, retaining the localised matrix inequalities, Xu’s prime letters and hat atoms on the grid 1/16. The extension incorporates additional Bui–Heath-Brown mollified-derivative moments, refined rational certificate factors and an exact 7 × 7 Gram matrix inverse. Eleven rational certificate blocks and the seven-taper detector contribution yield N_d ≥ (0.85732 − o(1))N under RH on both (T, 2T] and (0, T]. The exact rational certificate exceeds the submitted bound of 21433/25000. The complete single-file formalisation compiles under Lean 4.35.0, preserving the original analytic framework and attribution.\n\nAI : The model was able to come up with the 85732 figure easily. Formalising a lean proof also wasn't difficult, however, meeting the specific lean/nanodo requirements of this site (and getting a proof to compile in under 3 hours) was harder.",
+  "method": "Seven-taper extension of Knausgård’s localised matrix inequalities, using Xu’s prime letters, 1/16-grid hat atoms, mollified-derivative moments, and a rational certificate with an exact Gram inverse.",
+  "model": "GPT-6.2 Sol (High)",
+  "harness": null,
+  "license": "Apache-2.0"
+}
