@@ -32,13 +32,15 @@
       "enqueuedAt": "2026-12-03T18:31:34.463Z",
       "boat": {
         "setupLease": 1796322699095,
-        "retryAt": 1796322789095,
+        "retryAt": 1796322796254,
+        "assignedAt": 1796322706254,
         "allocationPinned": true,
         "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
         "track": "simple-zeros",
         "previousRecordId": "knausgard-rh-hat16-simple-714626",
         "issuedAt": 1796322694463,
-        "startedAt": 1796322699095
+        "startedAt": 1796322699095,
+        "workerId": "bx_uyq6mq52"
       }
     }
   ],
