@@ -8,13 +8,14 @@
     "submissionKey": "17a85a1c7486924a217f55da28ccfceb33c24c6da44b350115afdb421c9d21ac",
     "enqueuedAt": "2026-12-03T18:31:02.373Z",
     "boat": {
+      "setupLease": 1796322667195,
+      "retryAt": 1796322757195,
+      "allocationPinned": true,
       "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-distinctbound",
       "issuedAt": 1796322662373,
-      "startedAt": 1796322667195,
-      "setupLease": 1796322667195,
-      "retryAt": 1796322757195
+      "startedAt": 1796322667195
     }
   },
   "pending": [],
