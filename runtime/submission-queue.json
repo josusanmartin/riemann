@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-33d1678b-44c0-4ecd-8c65-f89c4aaadfe8",
     "jobId": "33d1678b-44c0-4ecd-8c65-f89c4aaadfe8",
@@ -22,7 +22,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-24d1d4ee-5937-455f-a4dc-9ed654789550",
+      "jobId": "24d1d4ee-5937-455f-a4dc-9ed654789550",
+      "proofDigest": "3dbf3441f13e11f8fb7adf3094eae002dad0b006a15c6eef14cb988eaf97318f",
+      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+      "submissionKey": "13da4ee17f11034eb8fde2e342559e5e43508d1b8a33be7d50327b39bec420ea",
+      "enqueuedAt": "2026-12-03T18:31:34.463Z",
+      "boat": {
+        "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
+        "track": "simple-zeros",
+        "previousRecordId": "knausgard-rh-hat16-simple-714626",
+        "issuedAt": 1796322694463
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "ca118303-535e-4a42-a499-a68f33e63e1e",
@@ -2375,7 +2390,7 @@
     "day": "2026-12-03",
     "attempts": {
       "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 3,
-      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 2
     }
   }
 }
