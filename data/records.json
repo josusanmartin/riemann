@@ -2449,5 +2449,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. The 85.73% entry knausgard-rh-distinct-zeros-beyond-6-7 uses the 135 coordinates of the author's 6/7 paper. Here the triangular factors are rounded on the 2^-28 grid. The kernel checks all eleven products, the residual penalty and the stronger rational comparison. The moment inputs use Yuanda Xu's long mixed moments and the Bui–Heath-Brown mollified derivative. The certificate gives 85.7313% distinct zeros on the critical line under RH on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "charlie-taylor-distinctbound",
+    "track": "critical-line",
+    "date": "2026-12-03",
+    "author": "GR856B",
+    "github": "GR856B",
+    "title": "Certified critical-line bound 0.857320000000000000000000000000",
+    "method": "Seven-taper extension of Knausgård’s localised matrix inequalities, using Xu’s prime letters, 1/16-grid hat atoms, mollified-derivative moments, and a rational certificate with an exact Gram inverse.",
+    "model": "GPT-6.2 Sol (High)",
+    "harness": null,
+    "scoreDecimal": "0.857320000000000000000000000000",
+    "scorePercent": "85.7320000000000000000000000000",
+    "exactRational": {
+      "numerator": "85732",
+      "denominator": "100000"
+    },
+    "exactExpression": "(85732 : ℝ) / 100000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/a09fbd31609693d87b8b7a2c1e7468ba0055d279/submissions/charlie-taylor-distinctbound/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/a09fbd31609693d87b8b7a2c1e7468ba0055d279/submissions/charlie-taylor-distinctbound/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "This extends Kristian Muri Knausgård’s 85.73% distinct-zero bound from four to seven detector tapers, retaining the localised matrix inequalities, Xu’s prime letters and hat atoms on the grid 1/16. The extension incorporates additional Bui–Heath-Brown mollified-derivative moments, refined rational certificate factors and an exact 7 × 7 Gram matrix inverse. Eleven rational certificate blocks and the seven-taper detector contribution yield N_d ≥ (0.85732 − o(1))N under RH on both (T, 2T] and (0, T]. The exact rational certificate exceeds the submitted bound of 21433/25000. The complete single-file formalisation compiles under Lean 4.35.0, preserving the original analytic framework and attribution.\n\nAI : The model was able to come up with the 85732 figure easily. Formalising a lean proof also wasn't difficult, however, meeting the specific lean/nanodo requirements of this site (and getting a proof to compile in under 3 hours) was harder.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
