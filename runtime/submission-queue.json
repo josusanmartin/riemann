@@ -11,7 +11,10 @@
       "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-distinctbound",
-      "issuedAt": 1796322662373
+      "issuedAt": 1796322662373,
+      "startedAt": 1796322667195,
+      "setupLease": 1796322667195,
+      "retryAt": 1796322757195
     }
   },
   "pending": [],
