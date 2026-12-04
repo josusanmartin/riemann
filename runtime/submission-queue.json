@@ -8,13 +8,13 @@
     "submissionKey": "f83e319f46950d6f731cdd87990ca5cb0b33af84259bc7b8e5420b346311b5f8",
     "enqueuedAt": "2026-12-04T00:13:16.055Z",
     "boat": {
+      "setupLease": 1796348292385,
+      "retryAt": 1796348382385,
       "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-distinctbound",
       "issuedAt": 1796343196055,
-      "startedAt": 1796348292385,
-      "setupLease": 1796348292385,
-      "retryAt": 1796348382385
+      "startedAt": 1796348292385
     }
   },
   "pending": [
@@ -28,6 +28,7 @@
       "boat": {
         "setupLease": 1796348292386,
         "retryAt": 1796348382386,
+        "allocationPinned": true,
         "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
         "track": "simple-zeros",
         "previousRecordId": "knausgard-rh-hat16-simple-714626",
