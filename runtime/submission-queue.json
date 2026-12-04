@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-04T14:32:19.961Z",
     "boat": {
       "setupLease": 1796394744013,
-      "retryAt": 1796394834013,
+      "retryAt": 1796394840559,
+      "assignedAt": 1796394750559,
       "allocationPinned": true,
       "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-boundzeta",
       "issuedAt": 1796394739960,
-      "startedAt": 1796394744013
+      "startedAt": 1796394744013,
+      "workerId": "bx_ey5mbdng"
     }
   },
   "pending": [],
