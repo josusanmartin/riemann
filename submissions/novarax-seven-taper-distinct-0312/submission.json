@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "novarax-seven-taper-distinct-0312",
+  "track": "critical-line",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz and Braun SI Wiktorowicz (NovaraX)"
+  },
+  "score": {
+    "numerator": "42866000861516133",
+    "denominator": "50000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "We use K. M. Knausgård’s localised matrix certificate, Xu’s prime moments, the Bui–Heath-Brown mollified derivative and GR856B’s seven-taper extension. A signed-integer line search refits the three nonnegative multipliers. The bound includes the exact detector trace, paired contribution and residual penalty. The bound holds on both dyadic and cumulative windows under the board’s RH foundation.",
+  "method": "Seven-taper GR856B certificate with three dyadic multipliers reoptimised on a 2^-80 grid.",
+  "model": null,
+  "harness": null,
+  "license": "Apache-2.0"
+}

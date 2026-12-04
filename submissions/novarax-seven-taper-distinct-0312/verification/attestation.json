@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "novarax-seven-taper-distinct-0312",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz and Braun SI Wiktorowicz (NovaraX)"
+  },
+  "model": null,
+  "harness": null,
+  "score": {
+    "numerator": "42866000861516133",
+    "denominator": "50000000000000000"
+  },
+  "scoreDecimal": "0.857320017230322660000000000000",
+  "previousRecordId": "charlie-taylor-distinctbound",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-04T01:37:59.695Z",
+  "challengeDigest": "2e4ab92d5da975d9548217935980028aac2cc8e5a0ceab3bfb168f6c777db595",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "e5fece4f30f1fd6354e645b79fa2f045bfbf15cf5c997b755174e7a223e3ae68",
+    "solutionSha256": "0181d94087508b8bdd0dc6d530a5e85e9d56e82749384a6ce0d9554710f36e91"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
