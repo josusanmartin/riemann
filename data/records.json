@@ -2475,5 +2475,31 @@
     "pullRequestUrl": null,
     "summary": "This extends Kristian Muri Knausgård’s 85.73% distinct-zero bound from four to seven detector tapers, retaining the localised matrix inequalities, Xu’s prime letters and hat atoms on the grid 1/16. The extension incorporates additional Bui–Heath-Brown mollified-derivative moments, refined rational certificate factors and an exact 7 × 7 Gram matrix inverse. Eleven rational certificate blocks and the seven-taper detector contribution yield N_d ≥ (0.85732 − o(1))N under RH on both (T, 2T] and (0, T]. The exact rational certificate exceeds the submitted bound of 21433/25000. The complete single-file formalisation compiles under Lean 4.35.0, preserving the original analytic framework and attribution.\n\nAI : The model was able to come up with the 85732 figure easily. Formalising a lean proof also wasn't difficult, however, meeting the specific lean/nanodo requirements of this site (and getting a proof to compile in under 3 hours) was harder.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "novarax-seven-taper-distinct-0312",
+    "track": "critical-line",
+    "date": "2026-12-04",
+    "author": "Rafał Wiktorowicz and Braun SI Wiktorowicz (NovaraX)",
+    "github": "onlypositivetravelvibes-dotcom",
+    "title": "Certified critical-line bound 0.857320017230322660000000000000",
+    "method": "Seven-taper GR856B certificate with three dyadic multipliers reoptimised on a 2^-80 grid.",
+    "model": null,
+    "harness": null,
+    "scoreDecimal": "0.857320017230322660000000000000",
+    "scorePercent": "85.7320017230322660000000000000",
+    "exactRational": {
+      "numerator": "42866000861516133",
+      "denominator": "50000000000000000"
+    },
+    "exactExpression": "(42866000861516133 : ℝ) / 50000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/00e89d268c9565ed26f610a4fd509e6081df665e/submissions/novarax-seven-taper-distinct-0312/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/00e89d268c9565ed26f610a4fd509e6081df665e/submissions/novarax-seven-taper-distinct-0312/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "We use K. M. Knausgård’s localised matrix certificate, Xu’s prime moments, the Bui–Heath-Brown mollified derivative and GR856B’s seven-taper extension. A signed-integer line search refits the three nonnegative multipliers. The bound includes the exact detector trace, paired contribution and residual penalty. The bound holds on both dyadic and cumulative windows under the board’s RH foundation.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
