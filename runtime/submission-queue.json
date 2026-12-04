@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-b8b64fd4-ed29-491e-b18d-fe4b0ad847d9",
-    "jobId": "b8b64fd4-ed29-491e-b18d-fe4b0ad847d9",
-    "proofDigest": "7e117041b2a01c8f29d5e20cff604fcd39b66aa610a9a972437582916ad6c12f",
-    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-    "submissionKey": "a6015647a849d0da54c9f9be2c174ec5225d1be51362d5262c54b84886ebe12e",
-    "enqueuedAt": "2026-12-04T09:20:57.567Z",
-    "recoveredJobIds": [
-      "ca666f3d-9389-4e54-a3de-73bf2760a602"
-    ],
-    "boat": {
-      "memoryReplayOf": "ca666f3d-9389-4e54-a3de-73bf2760a602",
-      "setupLease": 1796380447750,
-      "retryAt": 1796380537750,
-      "assignedAt": 1796380430480,
-      "stagedAt": 1796380453248,
-      "retiredWorkerId": "bx_49xp2nc5",
-      "allocationPinned": true,
-      "baseCommitSha": "7feb04645036b91bd9eccf24d8c7af5fea696ee3",
-      "track": "critical-line",
-      "previousRecordId": "hat16-7taper-mixed-distinct-857323",
-      "issuedAt": 1796380419132,
-      "startedAt": 1796380423589,
-      "workerId": "bx_2baczzaf",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "b8b64fd4-ed29-491e-b18d-fe4b0ad847d9",
+      "proofDigest": "7e117041b2a01c8f29d5e20cff604fcd39b66aa610a9a972437582916ad6c12f",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/26d40b381a2761d66aa9330f0eac5358300b55d0/submissions/charlie-taylor-boundzeta",
+      "completedAt": "2026-12-04T12:29:46.356Z",
+      "recoveredJobIds": [
+        "ca666f3d-9389-4e54-a3de-73bf2760a602"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "ca666f3d-9389-4e54-a3de-73bf2760a602"
+    },
     {
       "jobId": "93d82a25-2bd4-4e6b-9ac4-da4913166f79",
       "proofDigest": "b138249112945756b16bc299da57dfe8019a419f26ecd35aa0cc46b869c67c35",
