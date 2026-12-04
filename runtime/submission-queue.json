@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-ca666f3d-9389-4e54-a3de-73bf2760a602",
+    "jobId": "ca666f3d-9389-4e54-a3de-73bf2760a602",
+    "proofDigest": "7e117041b2a01c8f29d5e20cff604fcd39b66aa610a9a972437582916ad6c12f",
+    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
+    "submissionKey": "a6015647a849d0da54c9f9be2c174ec5225d1be51362d5262c54b84886ebe12e",
+    "enqueuedAt": "2026-12-04T09:20:57.567Z",
+    "boat": {
+      "baseCommitSha": "7feb04645036b91bd9eccf24d8c7af5fea696ee3",
+      "track": "critical-line",
+      "previousRecordId": "hat16-7taper-mixed-distinct-857323",
+      "issuedAt": 1796376057567
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2435,7 +2448,7 @@
     "day": "2026-12-04",
     "attempts": {
       "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2,
-      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 1
+      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 2
     }
   }
 }
