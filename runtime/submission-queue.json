@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-d8a24cd0-b258-402c-9e13-53a32a5ee9fe",
+    "jobId": "d8a24cd0-b258-402c-9e13-53a32a5ee9fe",
+    "proofDigest": "961c93005b9bc89fc1e3df2436327dcbea18dd1f3ac0f289dbf86b6cf22c6e13",
+    "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
+    "submissionKey": "ed279030b75b6902d6d808aa38a6095d8420913451d88d3dfe243d5ce150d901",
+    "enqueuedAt": "2026-12-04T14:32:19.961Z",
+    "boat": {
+      "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
+      "track": "critical-line",
+      "previousRecordId": "charlie-taylor-boundzeta",
+      "issuedAt": 1796394739960
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2448,7 +2461,7 @@
   "daily": {
     "day": "2026-12-04",
     "attempts": {
-      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2,
+      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 3,
       "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 2
     }
   }
