@@ -11,7 +11,10 @@
       "baseCommitSha": "3273d3d785d370b6d25a04a55b5e9e36e909faa2",
       "track": "critical-line",
       "previousRecordId": "novarax-seven-taper-distinct-0312",
-      "issuedAt": 1796353946996
+      "issuedAt": 1796353946996,
+      "startedAt": 1796367093767,
+      "setupLease": 1796367093767,
+      "retryAt": 1796367183767
     }
   },
   "pending": [],
