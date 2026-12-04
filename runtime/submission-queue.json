@@ -16,7 +16,10 @@
       "baseCommitSha": "7feb04645036b91bd9eccf24d8c7af5fea696ee3",
       "track": "critical-line",
       "previousRecordId": "hat16-7taper-mixed-distinct-857323",
-      "issuedAt": 1796380419132
+      "issuedAt": 1796380419132,
+      "startedAt": 1796380423589,
+      "setupLease": 1796380423589,
+      "retryAt": 1796380513589
     }
   },
   "pending": [],
