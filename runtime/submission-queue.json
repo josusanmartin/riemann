@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-0477c2ce-8aaa-4ad7-a2de-07d63f03d664",
-    "jobId": "0477c2ce-8aaa-4ad7-a2de-07d63f03d664",
+    "sandboxId": "boat-4f22a89f-70f7-4125-8a71-3aa6d08095de",
+    "jobId": "4f22a89f-70f7-4125-8a71-3aa6d08095de",
     "proofDigest": "4deda2ee4ef7a58ef2db8b0e2090b81818d21784432a33e4fc5d8e5b0cb02a5d",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
     "submissionKey": "4aff07f78d599b5a06ae7c251b1504d90511b2f89e7ac06a371a08eb69ff3bb6",
     "enqueuedAt": "2026-12-04T19:59:31.114Z",
+    "recoveredJobIds": [
+      "0477c2ce-8aaa-4ad7-a2de-07d63f03d664"
+    ],
     "boat": {
-      "setupLease": 1796422017999,
-      "retryAt": 1796422107999,
-      "assignedAt": 1796422000799,
-      "stagedAt": 1796422024401,
-      "allocationPinned": true,
+      "memoryReplayOf": "0477c2ce-8aaa-4ad7-a2de-07d63f03d664",
+      "retiredWorkerId": "bx_vkjgj73c",
       "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-boundzeta",
-      "issuedAt": 1796414371113,
-      "startedAt": 1796421993953,
-      "workerId": "bx_vkjgj73c",
-      "uploaded": true
+      "issuedAt": 1796423091372
     }
   },
   "pending": [],
