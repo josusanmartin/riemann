@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1796422017999,
       "retryAt": 1796422107999,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796422000799,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796422024401,
       "allocationPinned": true,
       "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-boundzeta",
       "issuedAt": 1796414371113,
       "startedAt": 1796421993953,
-      "workerId": "bx_vkjgj73c"
+      "workerId": "bx_vkjgj73c",
+      "uploaded": true
     }
   },
   "pending": [],
