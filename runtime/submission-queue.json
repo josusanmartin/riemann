@@ -15,6 +15,7 @@
       "setupLease": 1796352548545,
       "retryAt": 1796352644866,
       "assignedAt": 1796352554866,
+      "stagedAt": 1796352560899,
       "retiredWorkerId": "bx_2quxutut",
       "allocationPinned": true,
       "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
@@ -22,7 +23,8 @@
       "previousRecordId": "knausgard-rh-hat16-simple-714626",
       "issuedAt": 1796352545465,
       "startedAt": 1796352548545,
-      "workerId": "bx_skzn77wt"
+      "workerId": "bx_skzn77wt",
+      "uploaded": true
     }
   },
   "pending": [
