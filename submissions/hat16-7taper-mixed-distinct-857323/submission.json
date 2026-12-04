@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "hat16-7taper-mixed-distinct-857323",
+  "track": "critical-line",
+  "author": {
+    "github": "typhdotcom",
+    "displayName": "typh"
+  },
+  "score": {
+    "numerator": "857323",
+    "denominator": "1000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Assuming RH, at least 85.7323% of zeta zeros on (T, 2T] and (0, T] are distinct. Combines Knausgård's Apache-2.0 135-coordinate n=16 Distinct67.WPF framework and GR856B's Apache-2.0 7-taper Mtap7 refinement (charlie-taylor-distinctbound, 0.857320) with 29 rational PSD Gram blocks on the 2^-30 grid: adding the 157x157 conjugate-coupled Class-0 moment block (m1_conj) and 17 mixed-bidegree hat+Xu GRe/GIm blocks.",
+  "method": "7-taper 1/16-hat + Xu moment SDP under RH with m1_conj and 17 hat+Xu GRe/GIm blocks; QR-triangularized 2^-30 factors verified via decide +kernel.",
+  "model": "Gemini Neon",
+  "harness": null,
+  "license": "Apache-2.0"
+}
