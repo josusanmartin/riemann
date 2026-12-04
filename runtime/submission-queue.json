@@ -1,49 +1,35 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-9a30aa01-0b15-42bf-a6d0-806ecf72e18c",
-    "jobId": "9a30aa01-0b15-42bf-a6d0-806ecf72e18c",
-    "proofDigest": "dc30026d10da30a24410c67e7d9652825af71ea19a4c56b0c751a45c71980efd",
-    "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-    "submissionKey": "f83e319f46950d6f731cdd87990ca5cb0b33af84259bc7b8e5420b346311b5f8",
-    "enqueuedAt": "2026-12-04T00:13:16.055Z",
-    "recoveredJobIds": [
-      "d5c37796-4052-4a4d-a5d4-e812b16e9a06"
-    ],
+    "sandboxId": "boat-93d82a25-2bd4-4e6b-9ac4-da4913166f79",
+    "jobId": "93d82a25-2bd4-4e6b-9ac4-da4913166f79",
+    "proofDigest": "b138249112945756b16bc299da57dfe8019a419f26ecd35aa0cc46b869c67c35",
+    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
+    "submissionKey": "a6015647a849d0da54c9f9be2c174ec5225d1be51362d5262c54b84886ebe12e",
+    "enqueuedAt": "2026-12-04T03:12:26.997Z",
     "boat": {
-      "memoryReplayOf": "d5c37796-4052-4a4d-a5d4-e812b16e9a06",
-      "setupLease": 1796359953992,
-      "retryAt": 1796360043992,
-      "assignedAt": 1796359936565,
-      "stagedAt": 1796359959974,
-      "retiredWorkerId": "bx_dueh2wnm",
-      "allocationPinned": true,
       "baseCommitSha": "3273d3d785d370b6d25a04a55b5e9e36e909faa2",
       "track": "critical-line",
       "previousRecordId": "novarax-seven-taper-distinct-0312",
-      "issuedAt": 1796352127119,
-      "startedAt": 1796359929792,
-      "workerId": "bx_sdu2sr6f",
-      "uploaded": true
+      "issuedAt": 1796353946996
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-93d82a25-2bd4-4e6b-9ac4-da4913166f79",
-      "jobId": "93d82a25-2bd4-4e6b-9ac4-da4913166f79",
-      "proofDigest": "b138249112945756b16bc299da57dfe8019a419f26ecd35aa0cc46b869c67c35",
-      "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-      "submissionKey": "a6015647a849d0da54c9f9be2c174ec5225d1be51362d5262c54b84886ebe12e",
-      "enqueuedAt": "2026-12-04T03:12:26.997Z",
-      "boat": {
-        "baseCommitSha": "3273d3d785d370b6d25a04a55b5e9e36e909faa2",
-        "track": "critical-line",
-        "previousRecordId": "novarax-seven-taper-distinct-0312",
-        "issuedAt": 1796353946996
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "9a30aa01-0b15-42bf-a6d0-806ecf72e18c",
+      "proofDigest": "dc30026d10da30a24410c67e7d9652825af71ea19a4c56b0c751a45c71980efd",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/8d969098bf4546873c1681c901627c43b086846d/submissions/hat16-7taper-mixed-distinct-857323",
+      "completedAt": "2026-12-04T06:51:20.948Z",
+      "recoveredJobIds": [
+        "d5c37796-4052-4a4d-a5d4-e812b16e9a06"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "d5c37796-4052-4a4d-a5d4-e812b16e9a06"
+    },
     {
       "jobId": "f1dbcb3b-7902-4807-92b3-e1c56ffc1474",
       "proofDigest": "4bb3cae5e2663e7db81f6f695fc5f47a592160a49d4bec5d4ca871903d727fb2",
