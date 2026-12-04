@@ -27,7 +27,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-d5c37796-4052-4a4d-a5d4-e812b16e9a06",
+      "jobId": "d5c37796-4052-4a4d-a5d4-e812b16e9a06",
+      "proofDigest": "dc30026d10da30a24410c67e7d9652825af71ea19a4c56b0c751a45c71980efd",
+      "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
+      "submissionKey": "f83e319f46950d6f731cdd87990ca5cb0b33af84259bc7b8e5420b346311b5f8",
+      "enqueuedAt": "2026-12-04T00:13:16.055Z",
+      "boat": {
+        "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
+        "track": "critical-line",
+        "previousRecordId": "charlie-taylor-distinctbound",
+        "issuedAt": 1796343196055
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "e9e14d32-b4b9-4d63-aba8-911d437940fc",
@@ -2399,10 +2414,9 @@
     }
   ],
   "daily": {
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "attempts": {
-      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 3,
-      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 2
+      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 1
     }
   }
 }
