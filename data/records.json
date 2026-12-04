@@ -2553,5 +2553,31 @@
     "pullRequestUrl": null,
     "summary": "Assuming RH, at least 85.7323% of zeta zeros on (T, 2T] and (0, T] are distinct. Combines Knausgård's Apache-2.0 135-coordinate n=16 Distinct67.WPF framework and GR856B's Apache-2.0 7-taper Mtap7 refinement (charlie-taylor-distinctbound, 0.857320) with 29 rational PSD Gram blocks on the 2^-30 grid: adding the 157x157 conjugate-coupled Class-0 moment block (m1_conj) and 17 mixed-bidegree hat+Xu GRe/GIm blocks.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "charlie-taylor-boundzeta",
+    "track": "critical-line",
+    "date": "2026-12-04",
+    "author": "Charlie Taylor",
+    "github": "GR856B",
+    "title": "Certified critical-line bound 0.857324092982999895000000000000",
+    "method": "Twelve monomial tapers and a 2^-32 refit of the moment Gram factors in typh’s 29-block hat–Xu certificate, with exact rational residual bounds.",
+    "model": "GPT-6.2 Astra (High)",
+    "harness": null,
+    "scoreDecimal": "0.857324092982999895000000000000",
+    "scorePercent": "85.7324092982999895000000000000",
+    "exactRational": {
+      "numerator": "171464818596599979",
+      "denominator": "200000000000000000"
+    },
+    "exactExpression": "(171464818596599979 : ℝ) / 200000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/26d40b381a2761d66aa9330f0eac5358300b55d0/submissions/charlie-taylor-boundzeta/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/26d40b381a2761d66aa9330f0eac5358300b55d0/submissions/charlie-taylor-boundzeta/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Building on Knausgård, GR856B, and typh, this submission extends the detector from seven to twelve monomial tapers and refits the moment Gram factors to reduce the residual penalty. Under RH, the resulting certificate targets a distinct critical-line zero proportion of at least 0.857324092982999895 on both dyadic and cumulative height intervals.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
