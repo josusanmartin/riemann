@@ -14,9 +14,8 @@
       "memoryReplayOf": "ca666f3d-9389-4e54-a3de-73bf2760a602",
       "setupLease": 1796380447750,
       "retryAt": 1796380537750,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796380430480,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796380453248,
       "retiredWorkerId": "bx_49xp2nc5",
       "allocationPinned": true,
       "baseCommitSha": "7feb04645036b91bd9eccf24d8c7af5fea696ee3",
@@ -24,7 +23,8 @@
       "previousRecordId": "hat16-7taper-mixed-distinct-857323",
       "issuedAt": 1796380419132,
       "startedAt": 1796380423589,
-      "workerId": "bx_2baczzaf"
+      "workerId": "bx_2baczzaf",
+      "uploaded": true
     }
   },
   "pending": [],
