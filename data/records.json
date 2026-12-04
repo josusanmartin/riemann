@@ -2501,5 +2501,31 @@
     "pullRequestUrl": null,
     "summary": "We use K. M. Knausgård’s localised matrix certificate, Xu’s prime moments, the Bui–Heath-Brown mollified derivative and GR856B’s seven-taper extension. A signed-integer line search refits the three nonnegative multipliers. The bound includes the exact detector trace, paired contribution and residual penalty. The bound holds on both dyadic and cumulative windows under the board’s RH foundation.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "hat16-7taper-mixed-simple-714646",
+    "track": "simple-zeros",
+    "date": "2026-12-04",
+    "author": "typh",
+    "github": "typhdotcom",
+    "title": "Certified simple-zero bound 0.714646000000000000000000000000",
+    "method": "7-taper 1/16-hat + Xu moment SDP under RH with m1_conj and 17 hat+Xu GRe/GIm blocks on the 2^-30 grid, followed by 2 N_d <= N + N_s.",
+    "model": "Gemini Neon",
+    "harness": null,
+    "scoreDecimal": "0.714646000000000000000000000000",
+    "scorePercent": "71.4646000000000000000000000000",
+    "exactRational": {
+      "numerator": "714646",
+      "denominator": "1000000"
+    },
+    "exactExpression": "(714646 : ℝ) / 1000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/4fb8dfee8446375404658f8a222ad64756d50cdb/submissions/hat16-7taper-mixed-simple-714646/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/4fb8dfee8446375404658f8a222ad64756d50cdb/submissions/hat16-7taper-mixed-simple-714646/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, at least 71.4646% of zeta zeros on (T, 2T] and (0, T] are simple, via N_s >= 2 N_d - N from the 85.7323% distinct-zero certificate (hat16-7taper-mixed-distinct-857323). Combines Knausgård's 135-coordinate Distinct67.WPF framework and GR856B's 7-taper refinement with 29 rational PSD Gram blocks (m1_conj + 17 hat+Xu GRe/GIm blocks) on the 2^-30 grid.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
