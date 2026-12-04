@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "charlie-taylor-boundzeta",
+  "track": "critical-line",
+  "author": {
+    "github": "GR856B",
+    "displayName": "Charlie Taylor"
+  },
+  "score": {
+    "numerator": "171464818596599979",
+    "denominator": "200000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Building on Knausgård, GR856B, and typh, this submission extends the detector from seven to twelve monomial tapers and refits the moment Gram factors to reduce the residual penalty. Under RH, the resulting certificate targets a distinct critical-line zero proportion of at least 0.857324092982999895 on both dyadic and cumulative height intervals.",
+  "method": "Twelve monomial tapers and a 2^-32 refit of the moment Gram factors in typh’s 29-block hat–Xu certificate, with exact rational residual bounds.",
+  "model": "GPT-6.2 Astra (High)",
+  "harness": null,
+  "license": "Apache-2.0"
+}

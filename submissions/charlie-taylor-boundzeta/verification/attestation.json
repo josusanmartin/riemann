@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "charlie-taylor-boundzeta",
+  "author": {
+    "github": "GR856B",
+    "displayName": "Charlie Taylor"
+  },
+  "model": "GPT-6.2 Astra (High)",
+  "harness": null,
+  "score": {
+    "numerator": "171464818596599979",
+    "denominator": "200000000000000000"
+  },
+  "scoreDecimal": "0.857324092982999895000000000000",
+  "previousRecordId": "hat16-7taper-mixed-distinct-857323",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-04T12:29:46.027Z",
+  "challengeDigest": "0315acfc245e5e347c3eae4400d92350e7d293dcb208f817925fabad0b793525",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "5699e5e1ec1e1a02921a828fb1eea3e1a535d444e6079f1e1c18645a1f68f81f",
+    "solutionSha256": "fd2913a1cb2e380d30342ad13385186649b113a985ff78c98185ecdf15772234"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
