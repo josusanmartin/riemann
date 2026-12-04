@@ -11,13 +11,15 @@
       "setupLease": 1796348292385,
       "retryAt": 1796348393925,
       "assignedAt": 1796348303925,
+      "stagedAt": 1796348310040,
       "allocationPinned": true,
       "baseCommitSha": "3273d3d785d370b6d25a04a55b5e9e36e909faa2",
       "track": "critical-line",
       "previousRecordId": "novarax-seven-taper-distinct-0312",
       "issuedAt": 1796343196055,
       "startedAt": 1796348292385,
-      "workerId": "bx_dueh2wnm"
+      "workerId": "bx_dueh2wnm",
+      "uploaded": true
     }
   },
   "pending": [
