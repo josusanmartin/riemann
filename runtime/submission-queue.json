@@ -11,7 +11,10 @@
       "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-boundzeta",
-      "issuedAt": 1796414371113
+      "issuedAt": 1796414371113,
+      "startedAt": 1796421993953,
+      "setupLease": 1796421993953,
+      "retryAt": 1796422083953
     }
   },
   "pending": [],
