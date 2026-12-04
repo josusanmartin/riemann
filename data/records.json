@@ -2527,5 +2527,31 @@
     "pullRequestUrl": null,
     "summary": "Assuming RH, at least 71.4646% of zeta zeros on (T, 2T] and (0, T] are simple, via N_s >= 2 N_d - N from the 85.7323% distinct-zero certificate (hat16-7taper-mixed-distinct-857323). Combines Knausgård's 135-coordinate Distinct67.WPF framework and GR856B's 7-taper refinement with 29 rational PSD Gram blocks (m1_conj + 17 hat+Xu GRe/GIm blocks) on the 2^-30 grid.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "hat16-7taper-mixed-distinct-857323",
+    "track": "critical-line",
+    "date": "2026-12-04",
+    "author": "typh",
+    "github": "typhdotcom",
+    "title": "Certified critical-line bound 0.857323000000000000000000000000",
+    "method": "7-taper 1/16-hat + Xu moment SDP under RH with m1_conj and 17 hat+Xu GRe/GIm blocks; QR-triangularized 2^-30 factors verified via decide +kernel.",
+    "model": "Gemini Neon",
+    "harness": null,
+    "scoreDecimal": "0.857323000000000000000000000000",
+    "scorePercent": "85.7323000000000000000000000000",
+    "exactRational": {
+      "numerator": "857323",
+      "denominator": "1000000"
+    },
+    "exactExpression": "(857323 : ℝ) / 1000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/8d969098bf4546873c1681c901627c43b086846d/submissions/hat16-7taper-mixed-distinct-857323/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/8d969098bf4546873c1681c901627c43b086846d/submissions/hat16-7taper-mixed-distinct-857323/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, at least 85.7323% of zeta zeros on (T, 2T] and (0, T] are distinct. Combines Knausgård's Apache-2.0 135-coordinate n=16 Distinct67.WPF framework and GR856B's Apache-2.0 7-taper Mtap7 refinement (charlie-taylor-distinctbound, 0.857320) with 29 rational PSD Gram blocks on the 2^-30 grid: adding the 157x157 conjugate-coupled Class-0 moment block (m1_conj) and 17 mixed-bidegree hat+Xu GRe/GIm blocks.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
