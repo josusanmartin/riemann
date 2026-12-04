@@ -1,48 +1,45 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-d5c37796-4052-4a4d-a5d4-e812b16e9a06",
-    "jobId": "d5c37796-4052-4a4d-a5d4-e812b16e9a06",
-    "proofDigest": "dc30026d10da30a24410c67e7d9652825af71ea19a4c56b0c751a45c71980efd",
+    "sandboxId": "boat-a8e5d128-1390-4e86-b113-b5c581f6f84d",
+    "jobId": "a8e5d128-1390-4e86-b113-b5c581f6f84d",
+    "proofDigest": "4bb3cae5e2663e7db81f6f695fc5f47a592160a49d4bec5d4ca871903d727fb2",
     "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-    "submissionKey": "f83e319f46950d6f731cdd87990ca5cb0b33af84259bc7b8e5420b346311b5f8",
-    "enqueuedAt": "2026-12-04T00:13:16.055Z",
+    "submissionKey": "fa479ff01ac1bfba1b842ccd96cf23f8a05ec3778a58701bc49be7178514c36f",
+    "enqueuedAt": "2026-12-04T00:13:38.632Z",
     "boat": {
-      "setupLease": 1796348292385,
-      "retryAt": 1796348393925,
-      "assignedAt": 1796348303925,
-      "stagedAt": 1796348310040,
+      "setupLease": 1796348292386,
+      "retryAt": 1796348391203,
+      "assignedAt": 1796348301203,
+      "stagedAt": 1796348308477,
       "allocationPinned": true,
-      "baseCommitSha": "3273d3d785d370b6d25a04a55b5e9e36e909faa2",
-      "track": "critical-line",
-      "previousRecordId": "novarax-seven-taper-distinct-0312",
-      "issuedAt": 1796343196055,
-      "startedAt": 1796348292385,
-      "workerId": "bx_dueh2wnm",
+      "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
+      "track": "simple-zeros",
+      "previousRecordId": "knausgard-rh-hat16-simple-714626",
+      "issuedAt": 1796343218632,
+      "startedAt": 1796348292386,
+      "workerId": "bx_2quxutut",
       "uploaded": true
     }
   },
   "pending": [
     {
-      "sandboxId": "boat-a8e5d128-1390-4e86-b113-b5c581f6f84d",
-      "jobId": "a8e5d128-1390-4e86-b113-b5c581f6f84d",
-      "proofDigest": "4bb3cae5e2663e7db81f6f695fc5f47a592160a49d4bec5d4ca871903d727fb2",
+      "sandboxId": "boat-9a30aa01-0b15-42bf-a6d0-806ecf72e18c",
+      "jobId": "9a30aa01-0b15-42bf-a6d0-806ecf72e18c",
+      "proofDigest": "dc30026d10da30a24410c67e7d9652825af71ea19a4c56b0c751a45c71980efd",
       "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-      "submissionKey": "fa479ff01ac1bfba1b842ccd96cf23f8a05ec3778a58701bc49be7178514c36f",
-      "enqueuedAt": "2026-12-04T00:13:38.632Z",
+      "submissionKey": "f83e319f46950d6f731cdd87990ca5cb0b33af84259bc7b8e5420b346311b5f8",
+      "enqueuedAt": "2026-12-04T00:13:16.055Z",
+      "recoveredJobIds": [
+        "d5c37796-4052-4a4d-a5d4-e812b16e9a06"
+      ],
       "boat": {
-        "setupLease": 1796348292386,
-        "retryAt": 1796348391203,
-        "assignedAt": 1796348301203,
-        "stagedAt": 1796348308477,
-        "allocationPinned": true,
-        "baseCommitSha": "6abc2ee8e7b235e056f90a7556c546fa7a7864ff",
-        "track": "simple-zeros",
-        "previousRecordId": "knausgard-rh-hat16-simple-714626",
-        "issuedAt": 1796343218632,
-        "startedAt": 1796348292386,
-        "workerId": "bx_2quxutut",
-        "uploaded": true
+        "memoryReplayOf": "d5c37796-4052-4a4d-a5d4-e812b16e9a06",
+        "retiredWorkerId": "bx_dueh2wnm",
+        "baseCommitSha": "3273d3d785d370b6d25a04a55b5e9e36e909faa2",
+        "track": "critical-line",
+        "previousRecordId": "novarax-seven-taper-distinct-0312",
+        "issuedAt": 1796352127119
       }
     }
   ],
