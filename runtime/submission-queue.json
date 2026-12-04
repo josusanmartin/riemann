@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "0477c2ce-8aaa-4ad7-a2de-07d63f03d664",
+      "setupLease": 1796423094881,
+      "retryAt": 1796423184881,
       "retiredWorkerId": "bx_vkjgj73c",
+      "allocationPinned": true,
       "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-boundzeta",
       "issuedAt": 1796423091372,
-      "startedAt": 1796423094881,
-      "setupLease": 1796423094881,
-      "retryAt": 1796423184881
+      "startedAt": 1796423094881
     }
   },
   "pending": [],
