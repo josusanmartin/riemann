@@ -1,24 +1,25 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-93d82a25-2bd4-4e6b-9ac4-da4913166f79",
-    "jobId": "93d82a25-2bd4-4e6b-9ac4-da4913166f79",
-    "proofDigest": "b138249112945756b16bc299da57dfe8019a419f26ecd35aa0cc46b869c67c35",
-    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-    "submissionKey": "a6015647a849d0da54c9f9be2c174ec5225d1be51362d5262c54b84886ebe12e",
-    "enqueuedAt": "2026-12-04T03:12:26.997Z",
-    "boat": {
-      "baseCommitSha": "3273d3d785d370b6d25a04a55b5e9e36e909faa2",
-      "track": "critical-line",
-      "previousRecordId": "novarax-seven-taper-distinct-0312",
-      "issuedAt": 1796353946996,
-      "startedAt": 1796367093767,
-      "setupLease": 1796367093767,
-      "retryAt": 1796367183767
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "93d82a25-2bd4-4e6b-9ac4-da4913166f79",
+      "proofDigest": "b138249112945756b16bc299da57dfe8019a419f26ecd35aa0cc46b869c67c35",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-04T06:51:38.096Z"
+    },
     {
       "jobId": "9a30aa01-0b15-42bf-a6d0-806ecf72e18c",
       "proofDigest": "dc30026d10da30a24410c67e7d9652825af71ea19a4c56b0c751a45c71980efd",
