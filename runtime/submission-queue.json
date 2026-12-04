@@ -1,54 +1,48 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-79af6820-7522-4f9d-9e1a-12a389f40385",
-    "jobId": "79af6820-7522-4f9d-9e1a-12a389f40385",
-    "proofDigest": "961c93005b9bc89fc1e3df2436327dcbea18dd1f3ac0f289dbf86b6cf22c6e13",
+    "sandboxId": "boat-9becf5f5-49f2-4aa3-ba64-87a076eaa89d",
+    "jobId": "9becf5f5-49f2-4aa3-ba64-87a076eaa89d",
+    "proofDigest": "fae0efd90e46099cfa8d82ebfe110ff43862cde587def0dfbc41f3c719593076",
     "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-    "submissionKey": "ed279030b75b6902d6d808aa38a6095d8420913451d88d3dfe243d5ce150d901",
-    "enqueuedAt": "2026-12-04T14:32:19.961Z",
+    "submissionKey": "45b3e6ef8e072af1ae7381360ae2242c47dc0d157896880e0af354674a10301f",
+    "enqueuedAt": "2026-12-04T14:33:03.417Z",
     "recoveredJobIds": [
-      "d8a24cd0-b258-402c-9e13-53a32a5ee9fe"
+      "abd4a04b-b371-41fb-afa3-60941509a9c0"
     ],
     "boat": {
-      "memoryReplayOf": "d8a24cd0-b258-402c-9e13-53a32a5ee9fe",
-      "setupLease": 1796400132183,
-      "retryAt": 1796400222183,
-      "assignedAt": 1796400114831,
-      "stagedAt": 1796400138986,
-      "retiredWorkerId": "bx_ey5mbdng",
-      "allocationPinned": true,
+      "memoryReplayOf": "abd4a04b-b371-41fb-afa3-60941509a9c0",
+      "retiredWorkerId": "bx_mgaa9y2t",
       "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
-      "track": "critical-line",
-      "previousRecordId": "charlie-taylor-boundzeta",
-      "issuedAt": 1796400104277,
-      "startedAt": 1796400107967,
-      "workerId": "bx_yktcadfa",
-      "uploaded": true
+      "track": "simple-zeros",
+      "previousRecordId": "hat16-7taper-mixed-simple-714646",
+      "issuedAt": 1796399402016
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-9becf5f5-49f2-4aa3-ba64-87a076eaa89d",
-      "jobId": "9becf5f5-49f2-4aa3-ba64-87a076eaa89d",
-      "proofDigest": "fae0efd90e46099cfa8d82ebfe110ff43862cde587def0dfbc41f3c719593076",
-      "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-      "submissionKey": "45b3e6ef8e072af1ae7381360ae2242c47dc0d157896880e0af354674a10301f",
-      "enqueuedAt": "2026-12-04T14:33:03.417Z",
-      "recoveredJobIds": [
-        "abd4a04b-b371-41fb-afa3-60941509a9c0"
-      ],
-      "boat": {
-        "memoryReplayOf": "abd4a04b-b371-41fb-afa3-60941509a9c0",
-        "retiredWorkerId": "bx_mgaa9y2t",
-        "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
-        "track": "simple-zeros",
-        "previousRecordId": "hat16-7taper-mixed-simple-714646",
-        "issuedAt": 1796399402016
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "79af6820-7522-4f9d-9e1a-12a389f40385",
+      "proofDigest": "961c93005b9bc89fc1e3df2436327dcbea18dd1f3ac0f289dbf86b6cf22c6e13",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-04T19:04:08.261Z",
+      "recoveredJobIds": [
+        "d8a24cd0-b258-402c-9e13-53a32a5ee9fe"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "d8a24cd0-b258-402c-9e13-53a32a5ee9fe"
+    },
     {
       "jobId": "b8b64fd4-ed29-491e-b18d-fe4b0ad847d9",
       "proofDigest": "7e117041b2a01c8f29d5e20cff604fcd39b66aa610a9a972437582916ad6c12f",
