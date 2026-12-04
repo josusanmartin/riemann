@@ -46,6 +46,20 @@
         "previousRecordId": "novarax-seven-taper-distinct-0312",
         "issuedAt": 1796352127119
       }
+    },
+    {
+      "sandboxId": "boat-93d82a25-2bd4-4e6b-9ac4-da4913166f79",
+      "jobId": "93d82a25-2bd4-4e6b-9ac4-da4913166f79",
+      "proofDigest": "b138249112945756b16bc299da57dfe8019a419f26ecd35aa0cc46b869c67c35",
+      "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
+      "submissionKey": "a6015647a849d0da54c9f9be2c174ec5225d1be51362d5262c54b84886ebe12e",
+      "enqueuedAt": "2026-12-04T03:12:26.997Z",
+      "boat": {
+        "baseCommitSha": "3273d3d785d370b6d25a04a55b5e9e36e909faa2",
+        "track": "critical-line",
+        "previousRecordId": "novarax-seven-taper-distinct-0312",
+        "issuedAt": 1796353946996
+      }
     }
   ],
   "completed": [
@@ -2435,7 +2449,8 @@
   "daily": {
     "day": "2026-12-04",
     "attempts": {
-      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2
+      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2,
+      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 1
     }
   }
 }
