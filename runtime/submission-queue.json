@@ -8,13 +8,14 @@
     "submissionKey": "4aff07f78d599b5a06ae7c251b1504d90511b2f89e7ac06a371a08eb69ff3bb6",
     "enqueuedAt": "2026-12-04T19:59:31.114Z",
     "boat": {
+      "setupLease": 1796421993953,
+      "retryAt": 1796422083953,
+      "allocationPinned": true,
       "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-boundzeta",
       "issuedAt": 1796414371113,
-      "startedAt": 1796421993953,
-      "setupLease": 1796421993953,
-      "retryAt": 1796422083953
+      "startedAt": 1796421993953
     }
   },
   "pending": [],
