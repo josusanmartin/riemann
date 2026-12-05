@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "knausgard-rh-iv16-distinct",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "model": "Claude Opus 5.5",
+  "harness": "Claude",
+  "score": {
+    "numerator": "857362000000000",
+    "denominator": "1000000000000000"
+  },
+  "scoreDecimal": "0.857362000000000000000000000000",
+  "previousRecordId": "charlie-taylor-boundzeta",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-05T00:56:21.077Z",
+  "challengeDigest": "7d48cc74482426ce15ca3874b74b9999a41f47a430347e93ff5a24c1bccaca7c",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "149380d64203afde2ba33cb3235f9a1d8cddce7eaeb0e60a803cc5228c396c63",
+    "solutionSha256": "89c8825057dc83c51012b7ba7711d07e5868341ca1ee6fe73ace227cce034176"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

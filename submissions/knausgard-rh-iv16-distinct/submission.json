@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-iv16-distinct",
+  "track": "critical-line",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "857362000000000",
+    "denominator": "1000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. The predecessor knausgard-rh-hat16-32-distinct used the 135 coordinates, four polynomial derivative tapers and eleven Gram factors of the author's beyond-6/7 paper. Here four positive semidefinite blocks are added: Yuanda Xu's Proposition 6.3(iv) for products of prime letters and hat atoms on the simple, double and higher-multiplicity zeros, and the moment block of the simple zeros. They need no new analytic input. The proof checks the fifteen triangular Gram factors on the 2^-26 grid, the residual penalty and the rational score. The moment inputs use Yuanda Xu’s prime words and the Bui–Heath-Brown mollified derivative. The distinct-zero proportion under RH is at least 85.7362% asymptotically on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "Localised matrix inequalities with prime letters, 1/16 hat atoms, the mollified derivative and Xu's product positivity. Fifteen rational Gram factors on the 2^-26 grid certify the distinct-zero bound.",
+  "model": "Claude Opus 5.5",
+  "harness": "Claude",
+  "license": "Apache-2.0"
+}
