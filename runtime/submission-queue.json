@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-c97752e1-b289-46cc-8dfe-aa50a0f1bc18",
     "jobId": "c97752e1-b289-46cc-8dfe-aa50a0f1bc18",
@@ -22,7 +22,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-d5366282-6d68-48f5-ac22-e6ee9f8ee7bf",
+      "jobId": "d5366282-6d68-48f5-ac22-e6ee9f8ee7bf",
+      "proofDigest": "ff571e314fcb4c13782e16d4ea9843312fea080fa2f0ade7485edc39405e1f75",
+      "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
+      "submissionKey": "5b2c1dc5f96ab559732d960360854e9d15e3db773f4030920643eb814357d6d6",
+      "enqueuedAt": "2026-12-05T15:39:03.071Z",
+      "boat": {
+        "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
+        "track": "simple-zeros",
+        "previousRecordId": "typh-rh-hat16-b2full-turbo-simple-714768",
+        "issuedAt": 1796485143070
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "eed3c500-40d7-46d2-84b4-732d9fcb9b33",
@@ -2592,7 +2607,7 @@
   "daily": {
     "day": "2026-12-05",
     "attempts": {
-      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2,
+      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 3,
       "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1,
       "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 1
     }
