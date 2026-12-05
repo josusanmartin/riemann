@@ -8,13 +8,14 @@
     "submissionKey": "268b63750b591ef9ea8211123d952b94f42938f23ded771059172d50ec0a1e43",
     "enqueuedAt": "2026-12-05T03:05:48.610Z",
     "boat": {
+      "setupLease": 1796444789945,
+      "retryAt": 1796444879945,
+      "allocationPinned": true,
       "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
       "track": "simple-zeros",
       "previousRecordId": "hat16-7taper-mixed-simple-714646",
       "issuedAt": 1796439948609,
-      "startedAt": 1796444789945,
-      "setupLease": 1796444789945,
-      "retryAt": 1796444879945
+      "startedAt": 1796444789945
     }
   },
   "pending": [],
