@@ -15,6 +15,7 @@
       "setupLease": 1796448288914,
       "retryAt": 1796448385121,
       "assignedAt": 1796448295121,
+      "stagedAt": 1796448300348,
       "retiredWorkerId": "bx_y3krw7z5",
       "allocationPinned": true,
       "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
@@ -22,7 +23,8 @@
       "previousRecordId": "hat16-7taper-mixed-simple-714646",
       "issuedAt": 1796448285741,
       "startedAt": 1796448288914,
-      "workerId": "bx_z49bxgf3"
+      "workerId": "bx_z49bxgf3",
+      "uploaded": true
     }
   },
   "pending": [],
