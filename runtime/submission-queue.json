@@ -16,7 +16,10 @@
       "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
       "track": "simple-zeros",
       "previousRecordId": "hat16-7taper-mixed-simple-714646",
-      "issuedAt": 1796448285741
+      "issuedAt": 1796448285741,
+      "startedAt": 1796448288914,
+      "setupLease": 1796448288914,
+      "retryAt": 1796448378914
     }
   },
   "pending": [],
