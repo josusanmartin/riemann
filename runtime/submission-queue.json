@@ -15,6 +15,7 @@
       "setupLease": 1796463559565,
       "retryAt": 1796463649565,
       "assignedAt": 1796463463057,
+      "stagedAt": 1796463564506,
       "retiredWorkerId": "bx_a28jrevx",
       "allocationPinned": true,
       "baseCommitSha": "1b2cd1b5df0b6a3cf6981e893b54483c7efac274",
@@ -22,7 +23,8 @@
       "previousRecordId": "typh-rh-hat16-b2full-turbo-distinct-857384",
       "issuedAt": 1796463452984,
       "startedAt": 1796463456504,
-      "workerId": "bx_8jmpgytb"
+      "workerId": "bx_8jmpgytb",
+      "uploaded": true
     }
   },
   "pending": [],
