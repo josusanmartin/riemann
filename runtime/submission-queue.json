@@ -1,49 +1,35 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-be0b83a0-e437-4c56-ba69-4e6448f609d3",
-    "jobId": "be0b83a0-e437-4c56-ba69-4e6448f609d3",
-    "proofDigest": "ff571e314fcb4c13782e16d4ea9843312fea080fa2f0ade7485edc39405e1f75",
-    "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-    "submissionKey": "5b2c1dc5f96ab559732d960360854e9d15e3db773f4030920643eb814357d6d6",
-    "enqueuedAt": "2026-12-05T15:39:03.071Z",
-    "recoveredJobIds": [
-      "d5366282-6d68-48f5-ac22-e6ee9f8ee7bf"
-    ],
+    "sandboxId": "boat-3321b278-4a8a-4e8c-862f-006f2fe4b268",
+    "jobId": "3321b278-4a8a-4e8c-862f-006f2fe4b268",
+    "proofDigest": "0f90b89f274069e0bcf593dfef9474d3c026ff2f7d098298c2151f261a32744d",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "d20aeff1c1306a2bca3178e7ddcf68642ac769d71f4971ff4805817cb5171cb8",
+    "enqueuedAt": "2026-12-05T21:14:58.977Z",
     "boat": {
-      "memoryReplayOf": "d5366282-6d68-48f5-ac22-e6ee9f8ee7bf",
-      "setupLease": 1796497654723,
-      "retryAt": 1796497744723,
-      "assignedAt": 1796497637722,
-      "stagedAt": 1796497660207,
-      "retiredWorkerId": "bx_6zjz4xvm",
-      "allocationPinned": true,
-      "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
-      "track": "simple-zeros",
-      "previousRecordId": "typh-rh-hat16-b2full-turbo-simple-714768",
-      "issuedAt": 1796488611521,
-      "startedAt": 1796497631148,
-      "workerId": "bx_zhmfy262",
-      "uploaded": true
+      "baseCommitSha": "76641724e09ad9aea867d5630fd45373018a8c67",
+      "track": "critical-line",
+      "previousRecordId": "typh-rh-hat16-b2full-turbo-distinct-857393",
+      "issuedAt": 1796505298977
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-3321b278-4a8a-4e8c-862f-006f2fe4b268",
-      "jobId": "3321b278-4a8a-4e8c-862f-006f2fe4b268",
-      "proofDigest": "0f90b89f274069e0bcf593dfef9474d3c026ff2f7d098298c2151f261a32744d",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "d20aeff1c1306a2bca3178e7ddcf68642ac769d71f4971ff4805817cb5171cb8",
-      "enqueuedAt": "2026-12-05T21:14:58.977Z",
-      "boat": {
-        "baseCommitSha": "76641724e09ad9aea867d5630fd45373018a8c67",
-        "track": "critical-line",
-        "previousRecordId": "typh-rh-hat16-b2full-turbo-distinct-857393",
-        "issuedAt": 1796505298977
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "be0b83a0-e437-4c56-ba69-4e6448f609d3",
+      "proofDigest": "ff571e314fcb4c13782e16d4ea9843312fea080fa2f0ade7485edc39405e1f75",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/709e3716c76f63042d8f948becacb2d05ee8be64/submissions/typh-rh-hat16-b2full-turbo-simple-714786",
+      "completedAt": "2026-12-05T21:24:27.981Z",
+      "recoveredJobIds": [
+        "d5366282-6d68-48f5-ac22-e6ee9f8ee7bf"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "d5366282-6d68-48f5-ac22-e6ee9f8ee7bf"
+    },
     {
       "jobId": "e451de4e-d2e4-4496-9223-12ed286338d9",
       "proofDigest": "cb0fb82226275a33e1418da199eb9825442c60e3ae17c41652493561d912905d",
