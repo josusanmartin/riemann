@@ -8,13 +8,14 @@
     "submissionKey": "d20aeff1c1306a2bca3178e7ddcf68642ac769d71f4971ff4805817cb5171cb8",
     "enqueuedAt": "2026-12-05T21:14:58.977Z",
     "boat": {
+      "setupLease": 1796505878183,
+      "retryAt": 1796505968183,
+      "allocationPinned": true,
       "baseCommitSha": "76641724e09ad9aea867d5630fd45373018a8c67",
       "track": "critical-line",
       "previousRecordId": "typh-rh-hat16-b2full-turbo-distinct-857393",
       "issuedAt": 1796505298977,
-      "startedAt": 1796505878183,
-      "setupLease": 1796505878183,
-      "retryAt": 1796505968183
+      "startedAt": 1796505878183
     }
   },
   "pending": [],
