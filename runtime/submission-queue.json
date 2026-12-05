@@ -8,13 +8,14 @@
     "submissionKey": "3ffca22d0a4e48063bd6c5670b15d1c67879ae5eedfd251fe35c0522877bf4f4",
     "enqueuedAt": "2026-12-05T15:37:09.836Z",
     "boat": {
+      "setupLease": 1796485033618,
+      "retryAt": 1796485123618,
+      "allocationPinned": true,
       "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
       "track": "critical-line",
       "previousRecordId": "bei-yi-typh384-im12",
       "issuedAt": 1796485029835,
-      "startedAt": 1796485033618,
-      "setupLease": 1796485033618,
-      "retryAt": 1796485123618
+      "startedAt": 1796485033618
     }
   },
   "pending": [],
