@@ -16,7 +16,10 @@
       "baseCommitSha": "76641724e09ad9aea867d5630fd45373018a8c67",
       "track": "critical-line",
       "previousRecordId": "typh-rh-hat16-b2full-turbo-distinct-857393",
-      "issuedAt": 1796506175087
+      "issuedAt": 1796506175087,
+      "startedAt": 1796506178362,
+      "setupLease": 1796506178362,
+      "retryAt": 1796506268362
     }
   },
   "pending": [],
