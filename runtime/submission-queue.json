@@ -1,49 +1,35 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-ceea3857-3c60-406a-852d-b759fbc0b296",
-    "jobId": "ceea3857-3c60-406a-852d-b759fbc0b296",
-    "proofDigest": "bdce9de7b3814e2ae86a34f600404d14032c4ebb3541dbe73cc1c845ce152857",
+    "sandboxId": "boat-4c09842b-e5f5-4808-adfc-b7515472b04b",
+    "jobId": "4c09842b-e5f5-4808-adfc-b7515472b04b",
+    "proofDigest": "5a0281898525d6e997ff9ef19714e8d002a741b472b23e1070c567e869d04f0e",
     "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-    "submissionKey": "a6082f65ecb76e324d099d2fc050786fecb8d33fecc4436e63ae80a2f508b599",
-    "enqueuedAt": "2026-12-04T23:53:13.188Z",
-    "recoveredJobIds": [
-      "72586c3d-5635-4130-a1f8-bb2b29b0c54c"
-    ],
+    "submissionKey": "268b63750b591ef9ea8211123d952b94f42938f23ded771059172d50ec0a1e43",
+    "enqueuedAt": "2026-12-05T03:05:48.610Z",
     "boat": {
-      "memoryReplayOf": "72586c3d-5635-4130-a1f8-bb2b29b0c54c",
-      "setupLease": 1796435951759,
-      "retryAt": 1796436041759,
-      "assignedAt": 1796435918307,
-      "stagedAt": 1796435958224,
-      "retiredWorkerId": "bx_ss58b9we",
-      "allocationPinned": true,
       "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-iv16-distinct",
-      "issuedAt": 1796435908628,
-      "startedAt": 1796435912084,
-      "workerId": "bx_7pv87eek",
-      "uploaded": true
+      "track": "simple-zeros",
+      "previousRecordId": "hat16-7taper-mixed-simple-714646",
+      "issuedAt": 1796439948609
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-4c09842b-e5f5-4808-adfc-b7515472b04b",
-      "jobId": "4c09842b-e5f5-4808-adfc-b7515472b04b",
-      "proofDigest": "5a0281898525d6e997ff9ef19714e8d002a741b472b23e1070c567e869d04f0e",
-      "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-      "submissionKey": "268b63750b591ef9ea8211123d952b94f42938f23ded771059172d50ec0a1e43",
-      "enqueuedAt": "2026-12-05T03:05:48.610Z",
-      "boat": {
-        "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
-        "track": "simple-zeros",
-        "previousRecordId": "hat16-7taper-mixed-simple-714646",
-        "issuedAt": 1796439948609
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "ceea3857-3c60-406a-852d-b759fbc0b296",
+      "proofDigest": "bdce9de7b3814e2ae86a34f600404d14032c4ebb3541dbe73cc1c845ce152857",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/f21cd5965dfe478c4d2580642540dbe0612f1091/submissions/typh-rh-hat16-b2full-turbo-distinct-857384",
+      "completedAt": "2026-12-05T04:26:20.206Z",
+      "recoveredJobIds": [
+        "72586c3d-5635-4130-a1f8-bb2b29b0c54c"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "72586c3d-5635-4130-a1f8-bb2b29b0c54c"
+    },
     {
       "jobId": "4f22a89f-70f7-4125-8a71-3aa6d08095de",
       "proofDigest": "4deda2ee4ef7a58ef2db8b0e2090b81818d21784432a33e4fc5d8e5b0cb02a5d",
