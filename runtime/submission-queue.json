@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1796485056913,
       "retryAt": 1796485146913,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796485039838,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796485064088,
       "allocationPinned": true,
       "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
       "track": "critical-line",
       "previousRecordId": "bei-yi-typh384-im12",
       "issuedAt": 1796485029835,
       "startedAt": 1796485033618,
-      "workerId": "bx_5f3qba6g"
+      "workerId": "bx_5f3qba6g",
+      "uploaded": true
     }
   },
   "pending": [],
