@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "typh-rh-hat16-b2full-turbo-distinct-857384",
+  "track": "critical-line",
+  "author": {
+    "github": "typhdotcom",
+    "displayName": "typh"
+  },
+  "score": {
+    "numerator": "857384",
+    "denominator": "1000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Assuming RH, at least 85.7384% of zeta zeros on (T, 2T] and (0, T] are distinct. Extends the Distinct67.WPF n=16 framework and 7-taper Mtap7 refinement to 173 coordinates (completing all 38 missing degree-2 hat×Xu coordinates in Fin 24) with 12 rational PSD Gram blocks (Y1M, m1_conj, m2, m3, unified 136×136 GReU and 120×120 GImU with cross-sector interference, loc2, loc3) on 2^-25..2^-30 grids, plus a pure-Nat single-pass checker and prepared loc2/loc3 tables for fast kernel replay.",
+  "method": "7-taper 173-coord 1/16-hat + Xu RH SDP with unified cross-sector GReU/GImU and m1_conj blocks on 2^-25..2^-30 grids",
+  "model": "Gemini Neon",
+  "harness": null,
+  "license": "Apache-2.0"
+}
