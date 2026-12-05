@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-05T03:05:48.610Z",
     "boat": {
       "setupLease": 1796444789945,
-      "retryAt": 1796444879945,
+      "retryAt": 1796444886670,
+      "assignedAt": 1796444796670,
       "allocationPinned": true,
       "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
       "track": "simple-zeros",
       "previousRecordId": "hat16-7taper-mixed-simple-714646",
       "issuedAt": 1796439948609,
-      "startedAt": 1796444789945
+      "startedAt": 1796444789945,
+      "workerId": "bx_y3krw7z5"
     }
   },
   "pending": [],
