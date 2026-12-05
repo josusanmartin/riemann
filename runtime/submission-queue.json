@@ -12,8 +12,8 @@
     ],
     "boat": {
       "memoryReplayOf": "968c39c0-d66e-4444-a671-af11c477ac28",
-      "setupLease": 1796463456504,
-      "retryAt": 1796463553057,
+      "setupLease": 1796463559565,
+      "retryAt": 1796463649565,
       "assignedAt": 1796463463057,
       "retiredWorkerId": "bx_a28jrevx",
       "allocationPinned": true,
