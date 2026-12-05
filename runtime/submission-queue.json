@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-4c09842b-e5f5-4808-adfc-b7515472b04b",
-    "jobId": "4c09842b-e5f5-4808-adfc-b7515472b04b",
+    "sandboxId": "boat-842bc510-885d-4865-a128-2b8f7d982eb1",
+    "jobId": "842bc510-885d-4865-a128-2b8f7d982eb1",
     "proofDigest": "5a0281898525d6e997ff9ef19714e8d002a741b472b23e1070c567e869d04f0e",
     "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
     "submissionKey": "268b63750b591ef9ea8211123d952b94f42938f23ded771059172d50ec0a1e43",
     "enqueuedAt": "2026-12-05T03:05:48.610Z",
+    "recoveredJobIds": [
+      "4c09842b-e5f5-4808-adfc-b7515472b04b"
+    ],
     "boat": {
-      "setupLease": 1796444813681,
-      "retryAt": 1796444903681,
-      "assignedAt": 1796444796670,
-      "stagedAt": 1796444819102,
-      "allocationPinned": true,
+      "memoryReplayOf": "4c09842b-e5f5-4808-adfc-b7515472b04b",
+      "retiredWorkerId": "bx_y3krw7z5",
       "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
       "track": "simple-zeros",
       "previousRecordId": "hat16-7taper-mixed-simple-714646",
-      "issuedAt": 1796439948609,
-      "startedAt": 1796444789945,
-      "workerId": "bx_y3krw7z5",
-      "uploaded": true
+      "issuedAt": 1796448285741
     }
   },
   "pending": [],
