@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "typh-rh-hat16-b2full-turbo-distinct-857393",
+  "author": {
+    "github": "typhdotcom",
+    "displayName": "typh"
+  },
+  "model": "Gemini Neon",
+  "harness": null,
+  "score": {
+    "numerator": "857393",
+    "denominator": "1000000"
+  },
+  "scoreDecimal": "0.857393000000000000000000000000",
+  "previousRecordId": "bei-yi-typh384-im12",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-05T19:06:59.769Z",
+  "challengeDigest": "ae1d980e780fc727631c7a3316a10d1958f2b3b24048fed806f5d610fbfb68b9",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "8c884f18cb191179064ed989b7678bb341b74c9a309c9ed1e009ec9097209c4b",
+    "solutionSha256": "3a5013d12d4071ff9aa59c630f692af54caf9d2e5fbb9fd6581fb3e35d4c1237"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
