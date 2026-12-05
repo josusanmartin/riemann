@@ -8,13 +8,14 @@
     "submissionKey": "a6082f65ecb76e324d099d2fc050786fecb8d33fecc4436e63ae80a2f508b599",
     "enqueuedAt": "2026-12-04T23:53:13.188Z",
     "boat": {
-      "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
-      "track": "critical-line",
-      "previousRecordId": "charlie-taylor-boundzeta",
-      "issuedAt": 1796428393188,
-      "startedAt": 1796432191120,
       "setupLease": 1796432191120,
-      "retryAt": 1796432281120
+      "retryAt": 1796432281120,
+      "allocationPinned": true,
+      "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
+      "track": "critical-line",
+      "previousRecordId": "knausgard-rh-iv16-distinct",
+      "issuedAt": 1796428393188,
+      "startedAt": 1796432191120
     }
   },
   "pending": [],
