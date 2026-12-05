@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "typh-rh-hat16-b2full-turbo-simple-714768",
+  "track": "simple-zeros",
+  "author": {
+    "github": "typhdotcom",
+    "displayName": "typh"
+  },
+  "score": {
+    "numerator": "714768",
+    "denominator": "1000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Assuming RH, at least 71.4768% of zeta zeros on (T, 2T] and (0, T] are simple, via N_s >= 2 N_d - N from the 85.7384% distinct-zero certificate (typh-rh-hat16-b2full-turbo-distinct-857384). Extends the Distinct67.WPF n=16 framework and 7-taper Mtap7 refinement to 173 coordinates with 12 rational PSD Gram blocks (Y1M, m1_conj, m2, m3, unified 136×136 GReU and 120×120 GImU with cross-sector interference, loc2, loc3) on 2^-25..2^-30 grids, plus a pure-Nat single-pass checker and prepared loc2/loc3 tables.",
+  "method": "7-taper 173-coord 1/16-hat + Xu RH SDP with unified cross-sector GReU/GImU and m1_conj blocks on 2^-25..2^-30 grids, then 2 N_d <= N + N_s",
+  "model": "Gemini Neon",
+  "harness": null,
+  "license": "Apache-2.0"
+}
