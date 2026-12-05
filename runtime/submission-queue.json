@@ -34,7 +34,10 @@
         "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
         "track": "simple-zeros",
         "previousRecordId": "typh-rh-hat16-b2full-turbo-simple-714768",
-        "issuedAt": 1796485143070
+        "issuedAt": 1796485143070,
+        "startedAt": 1796485146196,
+        "setupLease": 1796485146196,
+        "retryAt": 1796485236196
       }
     }
   ],
