@@ -11,7 +11,10 @@
       "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
       "track": "critical-line",
       "previousRecordId": "bei-yi-typh384-im12",
-      "issuedAt": 1796485029835
+      "issuedAt": 1796485029835,
+      "startedAt": 1796485033618,
+      "setupLease": 1796485033618,
+      "retryAt": 1796485123618
     }
   },
   "pending": [],
