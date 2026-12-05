@@ -1,49 +1,35 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-4f22a89f-70f7-4125-8a71-3aa6d08095de",
-    "jobId": "4f22a89f-70f7-4125-8a71-3aa6d08095de",
-    "proofDigest": "4deda2ee4ef7a58ef2db8b0e2090b81818d21784432a33e4fc5d8e5b0cb02a5d",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "4aff07f78d599b5a06ae7c251b1504d90511b2f89e7ac06a371a08eb69ff3bb6",
-    "enqueuedAt": "2026-12-04T19:59:31.114Z",
-    "recoveredJobIds": [
-      "0477c2ce-8aaa-4ad7-a2de-07d63f03d664"
-    ],
+    "sandboxId": "boat-72586c3d-5635-4130-a1f8-bb2b29b0c54c",
+    "jobId": "72586c3d-5635-4130-a1f8-bb2b29b0c54c",
+    "proofDigest": "bdce9de7b3814e2ae86a34f600404d14032c4ebb3541dbe73cc1c845ce152857",
+    "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
+    "submissionKey": "a6082f65ecb76e324d099d2fc050786fecb8d33fecc4436e63ae80a2f508b599",
+    "enqueuedAt": "2026-12-04T23:53:13.188Z",
     "boat": {
-      "memoryReplayOf": "0477c2ce-8aaa-4ad7-a2de-07d63f03d664",
-      "setupLease": 1796423118619,
-      "retryAt": 1796423208619,
-      "assignedAt": 1796423101230,
-      "stagedAt": 1796423124389,
-      "retiredWorkerId": "bx_vkjgj73c",
-      "allocationPinned": true,
       "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
       "track": "critical-line",
       "previousRecordId": "charlie-taylor-boundzeta",
-      "issuedAt": 1796423091372,
-      "startedAt": 1796423094881,
-      "workerId": "bx_y9g4ezn9",
-      "uploaded": true
+      "issuedAt": 1796428393188
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-72586c3d-5635-4130-a1f8-bb2b29b0c54c",
-      "jobId": "72586c3d-5635-4130-a1f8-bb2b29b0c54c",
-      "proofDigest": "bdce9de7b3814e2ae86a34f600404d14032c4ebb3541dbe73cc1c845ce152857",
-      "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-      "submissionKey": "a6082f65ecb76e324d099d2fc050786fecb8d33fecc4436e63ae80a2f508b599",
-      "enqueuedAt": "2026-12-04T23:53:13.188Z",
-      "boat": {
-        "baseCommitSha": "af018367df3e690b457338775f0003b1157e757b",
-        "track": "critical-line",
-        "previousRecordId": "charlie-taylor-boundzeta",
-        "issuedAt": 1796428393188
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "4f22a89f-70f7-4125-8a71-3aa6d08095de",
+      "proofDigest": "4deda2ee4ef7a58ef2db8b0e2090b81818d21784432a33e4fc5d8e5b0cb02a5d",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e85c416cf470efc0dac064ba2b885470cfc8401a/submissions/knausgard-rh-iv16-distinct",
+      "completedAt": "2026-12-05T00:56:21.316Z",
+      "recoveredJobIds": [
+        "0477c2ce-8aaa-4ad7-a2de-07d63f03d664"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "0477c2ce-8aaa-4ad7-a2de-07d63f03d664"
+    },
     {
       "jobId": "9becf5f5-49f2-4aa3-ba64-87a076eaa89d",
       "proofDigest": "fae0efd90e46099cfa8d82ebfe110ff43862cde587def0dfbc41f3c719593076",
