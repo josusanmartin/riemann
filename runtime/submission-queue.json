@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-05T15:37:09.836Z",
     "boat": {
       "setupLease": 1796485033618,
-      "retryAt": 1796485123618,
+      "retryAt": 1796485129838,
+      "assignedAt": 1796485039838,
       "allocationPinned": true,
       "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
       "track": "critical-line",
       "previousRecordId": "bei-yi-typh384-im12",
       "issuedAt": 1796485029835,
-      "startedAt": 1796485033618
+      "startedAt": 1796485033618,
+      "workerId": "bx_5f3qba6g"
     }
   },
   "pending": [],
