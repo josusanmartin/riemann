@@ -2683,5 +2683,31 @@
     "pullRequestUrl": null,
     "summary": "Based on Typh’s seven-taper certificate with unified cross-sector blocks, extending Knausgård’s 1/16 hat framework and Xu’s moment method. Two integer factor edits in GImU1 and GImU2 preserve the Gram factorization and reduce the exact merged residual. The bound applies to both required windows. Original and upstream credits are retained.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "typh-rh-hat16-b2full-turbo-distinct-857393",
+    "track": "critical-line",
+    "date": "2026-12-05",
+    "author": "typh",
+    "github": "typhdotcom",
+    "title": "Certified critical-line bound 0.857393000000000000000000000000",
+    "method": "7-taper 173-coord 1/16-hat + Xu RH SDP pushed to converged ceiling with sparser unified GReU/GImU and m1_conj blocks on 2^-27..2^-31 grids",
+    "model": "Gemini Neon",
+    "harness": null,
+    "scoreDecimal": "0.857393000000000000000000000000",
+    "scorePercent": "85.7393000000000000000000000000",
+    "exactRational": {
+      "numerator": "857393",
+      "denominator": "1000000"
+    },
+    "exactExpression": "(857393 : ℝ) / 1000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/b0c6bf90ab236116d8269ceae630dc88256713d1/submissions/typh-rh-hat16-b2full-turbo-distinct-857393/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/b0c6bf90ab236116d8269ceae630dc88256713d1/submissions/typh-rh-hat16-b2full-turbo-distinct-857393/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, at least 85.7393% of zeta zeros on (T, 2T] and (0, T] are distinct. Pushes the 173-coordinate Level B2-FULL 7-taper Distinct67.WPF SDP to its converged ceiling (0.85739404 continuous, 0.85739323 bit-exact, EI = 9.75e-7) with 12 sparser rational PSD Gram blocks (Y1M, m1_conj, m2, m3, unified 136x136 GReU and 120x120 GImU, loc2, loc3) on 2^-27..2^-31 grids, pure-Nat single-pass checker, and prepared loc2/loc3 tables.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
