@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "bei-yi-typh384-im12",
+  "track": "critical-line",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "score": {
+    "numerator": "8573841211458329798",
+    "denominator": "10000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Based on Typh’s seven-taper certificate with unified cross-sector blocks, extending Knausgård’s 1/16 hat framework and Xu’s moment method. Two integer factor edits in GImU1 and GImU2 preserve the Gram factorization and reduce the exact merged residual. The bound applies to both required windows. Original and upstream credits are retained.",
+  "method": "Two lattice factor edits to Typh’s seven-taper 173-coordinate certificate",
+  "model": null,
+  "harness": "OpenAI Codex",
+  "license": "Apache-2.0"
+}

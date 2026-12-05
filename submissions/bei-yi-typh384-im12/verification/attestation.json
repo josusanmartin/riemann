@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "bei-yi-typh384-im12",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "model": null,
+  "harness": "OpenAI Codex",
+  "score": {
+    "numerator": "8573841211458329798",
+    "denominator": "10000000000000000000"
+  },
+  "scoreDecimal": "0.857384121145832979800000000000",
+  "previousRecordId": "typh-rh-hat16-b2full-turbo-distinct-857384",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-05T12:34:47.969Z",
+  "challengeDigest": "603bf58da9707755949ad19fbd78b7412fb2d1a00bbc83bc8333f2c355fa9f56",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "3cce9ca83821e352d09343a7b4591769d118757cbe840654525ab19d75f3554b",
+    "solutionSha256": "6bdd90d8c24b2b72210cdfa5f212d3a1494e25dcef4af2080690037897303985"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
