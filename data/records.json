@@ -2657,5 +2657,31 @@
     "pullRequestUrl": null,
     "summary": "Assuming RH, at least 71.4768% of zeta zeros on (T, 2T] and (0, T] are simple, via N_s >= 2 N_d - N from the 85.7384% distinct-zero certificate (typh-rh-hat16-b2full-turbo-distinct-857384). Extends the Distinct67.WPF n=16 framework and 7-taper Mtap7 refinement to 173 coordinates with 12 rational PSD Gram blocks (Y1M, m1_conj, m2, m3, unified 136×136 GReU and 120×120 GImU with cross-sector interference, loc2, loc3) on 2^-25..2^-30 grids, plus a pure-Nat single-pass checker and prepared loc2/loc3 tables.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "bei-yi-typh384-im12",
+    "track": "critical-line",
+    "date": "2026-12-05",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified critical-line bound 0.857384121145832979800000000000",
+    "method": "Two lattice factor edits to Typh’s seven-taper 173-coordinate certificate",
+    "model": null,
+    "harness": "OpenAI Codex",
+    "scoreDecimal": "0.857384121145832979800000000000",
+    "scorePercent": "85.7384121145832979800000000000",
+    "exactRational": {
+      "numerator": "8573841211458329798",
+      "denominator": "10000000000000000000"
+    },
+    "exactExpression": "(8573841211458329798 : ℝ) / 10000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/91f568bdf8be6528d686a2115a6d24dca5dbb51a/submissions/bei-yi-typh384-im12/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/91f568bdf8be6528d686a2115a6d24dca5dbb51a/submissions/bei-yi-typh384-im12/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Based on Typh’s seven-taper certificate with unified cross-sector blocks, extending Knausgård’s 1/16 hat framework and Xu’s moment method. Two integer factor edits in GImU1 and GImU2 preserve the Gram factorization and reduce the exact merged residual. The bound applies to both required windows. Original and upstream credits are retained.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
