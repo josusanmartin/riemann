@@ -1,29 +1,31 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-eed3c500-40d7-46d2-84b4-732d9fcb9b33",
-    "jobId": "eed3c500-40d7-46d2-84b4-732d9fcb9b33",
-    "proofDigest": "1fb901e40f591c05e21b7cfdc18c7895ff99487708c93b979a8638cd60456401",
-    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-    "submissionKey": "d1a15db79bceb1e154798a5bc03f05616cf770720756b2b1f3d2675e7b33182f",
-    "enqueuedAt": "2026-12-05T09:56:11.716Z",
-    "boat": {
-      "setupLease": 1796474121195,
-      "retryAt": 1796474211195,
-      "assignedAt": 1796474105683,
-      "stagedAt": 1796474126757,
-      "allocationPinned": true,
-      "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
-      "track": "critical-line",
-      "previousRecordId": "bei-yi-typh384-im12",
-      "issuedAt": 1796464571716,
-      "startedAt": 1796474098494,
-      "workerId": "bx_79uqkhgk",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "eed3c500-40d7-46d2-84b4-732d9fcb9b33",
+      "proofDigest": "1fb901e40f591c05e21b7cfdc18c7895ff99487708c93b979a8638cd60456401",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+      "feedback": {
+        "code": "lean-elaboration-failed",
+        "stage": "lean-compilation",
+        "title": "Lean could not elaborate the proof",
+        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
+        "retryable": false,
+        "location": {
+          "file": "Solution.lean",
+          "line": 719,
+          "column": 53
+        }
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-05T13:14:34.422Z",
+      "logArchived": true
+    },
     {
       "jobId": "77e51a42-caeb-4baf-8b8d-de0b383aa61b",
       "proofDigest": "ea64a40e0caaf356d593d0a47676d58cdd7ffd2d12b297c407c00424e5176989",
