@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-04T23:53:13.188Z",
     "boat": {
       "setupLease": 1796432191120,
-      "retryAt": 1796432281120,
+      "retryAt": 1796432287844,
+      "assignedAt": 1796432197844,
       "allocationPinned": true,
       "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-iv16-distinct",
       "issuedAt": 1796428393188,
-      "startedAt": 1796432191120
+      "startedAt": 1796432191120,
+      "workerId": "bx_ss58b9we"
     }
   },
   "pending": [],
