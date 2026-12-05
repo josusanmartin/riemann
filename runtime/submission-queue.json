@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-842bc510-885d-4865-a128-2b8f7d982eb1",
-    "jobId": "842bc510-885d-4865-a128-2b8f7d982eb1",
-    "proofDigest": "5a0281898525d6e997ff9ef19714e8d002a741b472b23e1070c567e869d04f0e",
-    "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-    "submissionKey": "268b63750b591ef9ea8211123d952b94f42938f23ded771059172d50ec0a1e43",
-    "enqueuedAt": "2026-12-05T03:05:48.610Z",
-    "recoveredJobIds": [
-      "4c09842b-e5f5-4808-adfc-b7515472b04b"
-    ],
-    "boat": {
-      "memoryReplayOf": "4c09842b-e5f5-4808-adfc-b7515472b04b",
-      "setupLease": 1796448288914,
-      "retryAt": 1796448385121,
-      "assignedAt": 1796448295121,
-      "stagedAt": 1796448300348,
-      "retiredWorkerId": "bx_y3krw7z5",
-      "allocationPinned": true,
-      "baseCommitSha": "c97a30801565d426fdda9cd8e57d5b35234dfc9b",
-      "track": "simple-zeros",
-      "previousRecordId": "hat16-7taper-mixed-simple-714646",
-      "issuedAt": 1796448285741,
-      "startedAt": 1796448288914,
-      "workerId": "bx_z49bxgf3",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "842bc510-885d-4865-a128-2b8f7d982eb1",
+      "proofDigest": "5a0281898525d6e997ff9ef19714e8d002a741b472b23e1070c567e869d04f0e",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0d956200892e4c1e4482bc5e18ff194d39c0763d/submissions/typh-rh-hat16-b2full-turbo-simple-714768",
+      "completedAt": "2026-12-05T07:26:49.358Z",
+      "recoveredJobIds": [
+        "4c09842b-e5f5-4808-adfc-b7515472b04b"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "4c09842b-e5f5-4808-adfc-b7515472b04b"
+    },
     {
       "jobId": "ceea3857-3c60-406a-852d-b759fbc0b296",
       "proofDigest": "bdce9de7b3814e2ae86a34f600404d14032c4ebb3541dbe73cc1c845ce152857",
