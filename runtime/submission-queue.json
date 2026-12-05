@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-127e2efd-086e-4b9f-8337-6c09beb9bd43",
-    "jobId": "127e2efd-086e-4b9f-8337-6c09beb9bd43",
-    "proofDigest": "0f90b89f274069e0bcf593dfef9474d3c026ff2f7d098298c2151f261a32744d",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "d20aeff1c1306a2bca3178e7ddcf68642ac769d71f4971ff4805817cb5171cb8",
-    "enqueuedAt": "2026-12-05T21:14:58.977Z",
-    "recoveredJobIds": [
-      "3321b278-4a8a-4e8c-862f-006f2fe4b268"
-    ],
-    "boat": {
-      "memoryReplayOf": "3321b278-4a8a-4e8c-862f-006f2fe4b268",
-      "setupLease": 1796506202847,
-      "retryAt": 1796506292847,
-      "assignedAt": 1796506185101,
-      "stagedAt": 1796506208576,
-      "retiredWorkerId": "bx_uekkpz2q",
-      "allocationPinned": true,
-      "baseCommitSha": "76641724e09ad9aea867d5630fd45373018a8c67",
-      "track": "critical-line",
-      "previousRecordId": "typh-rh-hat16-b2full-turbo-distinct-857393",
-      "issuedAt": 1796506175087,
-      "startedAt": 1796506178362,
-      "workerId": "bx_8kcw3avv",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "127e2efd-086e-4b9f-8337-6c09beb9bd43",
+      "proofDigest": "0f90b89f274069e0bcf593dfef9474d3c026ff2f7d098298c2151f261a32744d",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/f5318ba95c75e4c15599b59de5d051149371901b/submissions/knausgard-rh-ivstva16-distinct",
+      "completedAt": "2026-12-05T23:16:54.126Z",
+      "recoveredJobIds": [
+        "3321b278-4a8a-4e8c-862f-006f2fe4b268"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "3321b278-4a8a-4e8c-862f-006f2fe4b268"
+    },
     {
       "jobId": "be0b83a0-e437-4c56-ba69-4e6448f609d3",
       "proofDigest": "ff571e314fcb4c13782e16d4ea9843312fea080fa2f0ade7485edc39405e1f75",
