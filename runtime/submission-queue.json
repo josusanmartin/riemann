@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-c97752e1-b289-46cc-8dfe-aa50a0f1bc18",
-    "jobId": "c97752e1-b289-46cc-8dfe-aa50a0f1bc18",
+    "sandboxId": "boat-e451de4e-d2e4-4496-9223-12ed286338d9",
+    "jobId": "e451de4e-d2e4-4496-9223-12ed286338d9",
     "proofDigest": "cb0fb82226275a33e1418da199eb9825442c60e3ae17c41652493561d912905d",
     "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
     "submissionKey": "3ffca22d0a4e48063bd6c5670b15d1c67879ae5eedfd251fe35c0522877bf4f4",
     "enqueuedAt": "2026-12-05T15:37:09.836Z",
+    "recoveredJobIds": [
+      "c97752e1-b289-46cc-8dfe-aa50a0f1bc18"
+    ],
     "boat": {
-      "setupLease": 1796485056913,
-      "retryAt": 1796485146913,
-      "assignedAt": 1796485039838,
-      "stagedAt": 1796485064088,
-      "allocationPinned": true,
+      "memoryReplayOf": "c97752e1-b289-46cc-8dfe-aa50a0f1bc18",
+      "retiredWorkerId": "bx_5f3qba6g",
       "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
       "track": "critical-line",
       "previousRecordId": "bei-yi-typh384-im12",
-      "issuedAt": 1796485029835,
-      "startedAt": 1796485033618,
-      "workerId": "bx_5f3qba6g",
-      "uploaded": true
+      "issuedAt": 1796488852837
     }
   },
   "pending": [
