@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "c97752e1-b289-46cc-8dfe-aa50a0f1bc18",
+      "setupLease": 1796488856153,
+      "retryAt": 1796488946153,
       "retiredWorkerId": "bx_5f3qba6g",
+      "allocationPinned": true,
       "baseCommitSha": "c5f655d8626791ed592eb8199e8ef0becc096a7b",
       "track": "critical-line",
       "previousRecordId": "bei-yi-typh384-im12",
       "issuedAt": 1796488852837,
-      "startedAt": 1796488856153,
-      "setupLease": 1796488856153,
-      "retryAt": 1796488946153
+      "startedAt": 1796488856153
     }
   },
   "pending": [
