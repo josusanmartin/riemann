@@ -1,24 +1,25 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-26897bed-a7f9-4d0f-9cec-4647a56206f6",
-    "jobId": "26897bed-a7f9-4d0f-9cec-4647a56206f6",
-    "proofDigest": "39dc1c7607ad76c3b09a71720b20200540a82ff0299f24284deaa0d3ba02fcd9",
-    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-    "submissionKey": "0b0a114e3db95b5d0dfaedb0f5df827ebec5b17608e4f0304daccb22c68a8e28",
-    "enqueuedAt": "2026-12-06T07:00:19.768Z",
-    "boat": {
-      "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-ivstva16-distinct",
-      "issuedAt": 1796540419767,
-      "startedAt": 1796549023361,
-      "setupLease": 1796549023361,
-      "retryAt": 1796549113361
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "26897bed-a7f9-4d0f-9cec-4647a56206f6",
+      "proofDigest": "39dc1c7607ad76c3b09a71720b20200540a82ff0299f24284deaa0d3ba02fcd9",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-06T09:23:47.781Z"
+    },
     {
       "jobId": "e509bbc4-8b0c-4e3d-90ed-350c25bcd891",
       "proofDigest": "9847ba504ab5aff4f2032b1bdc24dc36369d5802081343822fe016e6ee3b88a1",
