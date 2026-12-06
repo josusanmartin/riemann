@@ -2761,5 +2761,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. Extending knausgard-rh-iv16-distinct on the same 135 coordinates, 1/16 hat atoms and four polynomial derivative tapers (using the direct 4-taper matrix M_4 = L'^T D_K^-1 L' with no new Lean analytic proofs), we extend Yuanda Xu's Proposition 6.3(iv) positivity to all eight prime letters YXPKSTVA and all fifteen hat atoms up to length 1, proving GRe/GIm and m1 redundant, and lift the 5-block distinctness programme (dist5) losslessly into the 3-class formal checker with shared blocks (m3=m2, loc3=loc2, iv3=iv2). Eleven low-rank QR-compressed rational Gram factors on the 2^-30 grid certify the score via Lean's kernel. The distinct-zero proportion under RH is at least 85.7427% asymptotically on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "typh-rh-ivstva16-feng13-simple-7149180",
+    "track": "simple-zeros",
+    "date": "2026-12-06",
+    "author": "typh",
+    "github": "typhdotcom",
+    "title": "Certified simple-zero bound 0.714918038400000000000000000000",
+    "method": "13-detector prime-weighted Feng mollifier (m=0,2,3,4) at theta=1/2 coupled with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP under RH on 2^-31 grids, followed by 2 N_d <= N + N_s.",
+    "model": "Gemini Neon",
+    "harness": null,
+    "scoreDecimal": "0.714918038400000000000000000000",
+    "scorePercent": "71.4918038400000000000000000000",
+    "exactRational": {
+      "numerator": "7149180384",
+      "denominator": "10000000000"
+    },
+    "exactExpression": "(7149180384 : ℝ) / 10000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/fb1b295c0d8b85447cc8c6d79722ad996e121447/submissions/typh-rh-ivstva16-feng13-simple-7149180/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/fb1b295c0d8b85447cc8c6d79722ad996e121447/submissions/typh-rh-ivstva16-feng13-simple-7149180/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, at least 71.49180384% of zeta zeros on (T, 2T] and (0, T] are simple, via N_s >= 2 N_d - N from the 85.74590192% prime-weighted Feng mollifier + ivstva16 distinct-zero certificate (typh-rh-ivstva16-feng13-distinct-8574590).",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
