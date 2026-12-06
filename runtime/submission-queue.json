@@ -11,7 +11,10 @@
       "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-ivstva16-distinct",
-      "issuedAt": 1796530035950
+      "issuedAt": 1796530035950,
+      "startedAt": 1796549016200,
+      "setupLease": 1796549016200,
+      "retryAt": 1796549106200
     }
   },
   "pending": [
