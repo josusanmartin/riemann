@@ -2787,5 +2787,31 @@
     "pullRequestUrl": null,
     "summary": "Assuming RH, at least 71.49180384% of zeta zeros on (T, 2T] and (0, T] are simple, via N_s >= 2 N_d - N from the 85.74590192% prime-weighted Feng mollifier + ivstva16 distinct-zero certificate (typh-rh-ivstva16-feng13-distinct-8574590).",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "typh-rh-ivstva16-feng13-distinct-8574590",
+    "track": "critical-line",
+    "date": "2026-12-06",
+    "author": "typh",
+    "github": "typhdotcom",
+    "title": "Certified critical-line bound 0.857459019200000000000000000000",
+    "method": "13-detector prime-weighted Feng mollifier (m=0,2,3,4) at theta=1/2 coupled with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP under RH on 2^-31 grids, verified via decide +kernel.",
+    "model": "Gemini Neon",
+    "harness": null,
+    "scoreDecimal": "0.857459019200000000000000000000",
+    "scorePercent": "85.7459019200000000000000000000",
+    "exactRational": {
+      "numerator": "8574590192",
+      "denominator": "10000000000"
+    },
+    "exactExpression": "(8574590192 : ℝ) / 10000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/cd0a18e59f39fc7b3a9323bb06a6c922d6f6578f/submissions/typh-rh-ivstva16-feng13-distinct-8574590/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/cd0a18e59f39fc7b3a9323bb06a6c922d6f6578f/submissions/typh-rh-ivstva16-feng13-distinct-8574590/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, at least 85.74590192% of zeta zeros on (T, 2T] and (0, T] are distinct. Combines a newly formalized 13-detector prime-weighted Feng mollifier MtapFeng at theta=1/2 (7 standard polynomials X..X^7 plus 6 prime-weighted detectors with m=2,3,4 and k-fold Lambda convolutions) with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP (all 8 prime letters YXPKSTVA and 15 1/16 hat atoms, shared blocks m3=m2, loc3=loc2, iv3=iv2) on 2^-31 grids.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
