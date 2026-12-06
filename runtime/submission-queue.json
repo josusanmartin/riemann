@@ -8,13 +8,14 @@
     "submissionKey": "8a7e5184a7aebcd545d7a13797e22e365c1875ddc7f98530041ec6509139300c",
     "enqueuedAt": "2026-12-06T02:48:55.878Z",
     "boat": {
+      "setupLease": 1796525339352,
+      "retryAt": 1796525429352,
+      "allocationPinned": true,
       "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-ivstva16-distinct",
       "issuedAt": 1796525335878,
-      "startedAt": 1796525339352,
-      "setupLease": 1796525339352,
-      "retryAt": 1796525429352
+      "startedAt": 1796525339352
     }
   },
   "pending": [],
