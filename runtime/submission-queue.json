@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-e509bbc4-8b0c-4e3d-90ed-350c25bcd891",
-    "jobId": "e509bbc4-8b0c-4e3d-90ed-350c25bcd891",
-    "proofDigest": "9847ba504ab5aff4f2032b1bdc24dc36369d5802081343822fe016e6ee3b88a1",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "40a865de9a26221d36e1d5eec281e35210f909bd4626dc4026fcb4ef032a6a29",
-    "enqueuedAt": "2026-12-06T04:07:15.951Z",
+    "sandboxId": "boat-26897bed-a7f9-4d0f-9cec-4647a56206f6",
+    "jobId": "26897bed-a7f9-4d0f-9cec-4647a56206f6",
+    "proofDigest": "39dc1c7607ad76c3b09a71720b20200540a82ff0299f24284deaa0d3ba02fcd9",
+    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
+    "submissionKey": "0b0a114e3db95b5d0dfaedb0f5df827ebec5b17608e4f0304daccb22c68a8e28",
+    "enqueuedAt": "2026-12-06T07:00:19.768Z",
     "boat": {
       "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-ivstva16-distinct",
-      "issuedAt": 1796530035950,
-      "startedAt": 1796549016200,
-      "setupLease": 1796549016200,
-      "retryAt": 1796549106200
+      "issuedAt": 1796540419767
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-26897bed-a7f9-4d0f-9cec-4647a56206f6",
-      "jobId": "26897bed-a7f9-4d0f-9cec-4647a56206f6",
-      "proofDigest": "39dc1c7607ad76c3b09a71720b20200540a82ff0299f24284deaa0d3ba02fcd9",
-      "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-      "submissionKey": "0b0a114e3db95b5d0dfaedb0f5df827ebec5b17608e4f0304daccb22c68a8e28",
-      "enqueuedAt": "2026-12-06T07:00:19.768Z",
-      "boat": {
-        "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-ivstva16-distinct",
-        "issuedAt": 1796540419767
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "e509bbc4-8b0c-4e3d-90ed-350c25bcd891",
+      "proofDigest": "9847ba504ab5aff4f2032b1bdc24dc36369d5802081343822fe016e6ee3b88a1",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-06T09:23:40.610Z"
+    },
     {
       "jobId": "37d95fce-8b13-49bd-b3a8-508e0047a206",
       "proofDigest": "199b3cf39c5800b431d6cd33bc9b6dbf4b8253f53c458da3c5c5287e55ff2c4e",
