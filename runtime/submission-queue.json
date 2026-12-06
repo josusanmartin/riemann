@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-17f31879-0149-4c13-9c6f-a4b3093a11ef",
+    "jobId": "17f31879-0149-4c13-9c6f-a4b3093a11ef",
+    "proofDigest": "199b3cf39c5800b431d6cd33bc9b6dbf4b8253f53c458da3c5c5287e55ff2c4e",
+    "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
+    "submissionKey": "8a7e5184a7aebcd545d7a13797e22e365c1875ddc7f98530041ec6509139300c",
+    "enqueuedAt": "2026-12-06T02:48:55.878Z",
+    "boat": {
+      "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
+      "track": "critical-line",
+      "previousRecordId": "knausgard-rh-ivstva16-distinct",
+      "issuedAt": 1796525335878
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2611,12 +2624,9 @@
     }
   ],
   "daily": {
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "attempts": {
-      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 3,
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1,
-      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 1,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
+      "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 1
     }
   }
 }
