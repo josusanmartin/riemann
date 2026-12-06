@@ -1,29 +1,31 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-42d25aa7-c223-43d6-a86e-2a1c0b2fa153",
-    "jobId": "42d25aa7-c223-43d6-a86e-2a1c0b2fa153",
-    "proofDigest": "a2bc3ececeb3942446e204c33f4e0863f3c2f6f15f3b176011d8b44129a83f87",
-    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-    "submissionKey": "0b0a114e3db95b5d0dfaedb0f5df827ebec5b17608e4f0304daccb22c68a8e28",
-    "enqueuedAt": "2026-12-06T18:10:58.359Z",
-    "boat": {
-      "setupLease": 1796580662080,
-      "retryAt": 1796580759199,
-      "assignedAt": 1796580669199,
-      "stagedAt": 1796580675317,
-      "allocationPinned": true,
-      "baseCommitSha": "98e1e7d5f914aa067ae51f8a8dc84cfd9194da5c",
-      "track": "critical-line",
-      "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574590",
-      "issuedAt": 1796580658358,
-      "startedAt": 1796580662080,
-      "workerId": "bx_mn5b7z7s",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "42d25aa7-c223-43d6-a86e-2a1c0b2fa153",
+      "proofDigest": "a2bc3ececeb3942446e204c33f4e0863f3c2f6f15f3b176011d8b44129a83f87",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+      "feedback": {
+        "code": "lean-elaboration-failed",
+        "stage": "lean-compilation",
+        "title": "Lean could not elaborate the proof",
+        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
+        "retryable": false,
+        "location": {
+          "file": "Solution.lean",
+          "line": 855,
+          "column": 0
+        }
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-06T19:38:35.216Z",
+      "logArchived": true
+    },
     {
       "jobId": "26897bed-a7f9-4d0f-9cec-4647a56206f6",
       "proofDigest": "39dc1c7607ad76c3b09a71720b20200540a82ff0299f24284deaa0d3ba02fcd9",
