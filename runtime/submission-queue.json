@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "e29d8bfe-dd5a-4109-b3d7-6186a20c5d78",
       "setupLease": 1796532096530,
-      "retryAt": 1796532186530,
+      "retryAt": 1796532192672,
+      "assignedAt": 1796532102672,
       "retiredWorkerId": "bx_cxvvtu9x",
       "allocationPinned": true,
       "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
       "track": "simple-zeros",
       "previousRecordId": "typh-rh-hat16-b2full-turbo-simple-714786",
       "issuedAt": 1796532093449,
-      "startedAt": 1796532096530
+      "startedAt": 1796532096530,
+      "workerId": "bx_e8ws3bc5"
     }
   },
   "pending": [
