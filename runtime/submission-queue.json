@@ -31,13 +31,14 @@
       "submissionKey": "081909799f79187b480f9e9461ef52f0e31cd22aa47290c8c13b9e6854ead762",
       "enqueuedAt": "2026-12-06T02:49:43.508Z",
       "boat": {
+        "setupLease": 1796525386871,
+        "retryAt": 1796525476871,
+        "allocationPinned": true,
         "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
         "track": "simple-zeros",
         "previousRecordId": "typh-rh-hat16-b2full-turbo-simple-714786",
         "issuedAt": 1796525383508,
-        "startedAt": 1796525386871,
-        "setupLease": 1796525386871,
-        "retryAt": 1796525476871
+        "startedAt": 1796525386871
       }
     }
   ],
