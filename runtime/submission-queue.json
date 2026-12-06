@@ -14,9 +14,8 @@
       "memoryReplayOf": "e29d8bfe-dd5a-4109-b3d7-6186a20c5d78",
       "setupLease": 1796532117469,
       "retryAt": 1796532207469,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796532102672,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796532122768,
       "retiredWorkerId": "bx_cxvvtu9x",
       "allocationPinned": true,
       "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
@@ -24,7 +23,8 @@
       "previousRecordId": "typh-rh-hat16-b2full-turbo-simple-714786",
       "issuedAt": 1796532093449,
       "startedAt": 1796532096530,
-      "workerId": "bx_e8ws3bc5"
+      "workerId": "bx_e8ws3bc5",
+      "uploaded": true
     }
   },
   "pending": [
