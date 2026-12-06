@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "typh-rh-ivstva16-feng13-simple-7149180",
+  "track": "simple-zeros",
+  "author": {
+    "github": "typhdotcom",
+    "displayName": "typh"
+  },
+  "score": {
+    "numerator": "7149180384",
+    "denominator": "10000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Assuming RH, at least 71.49180384% of zeta zeros on (T, 2T] and (0, T] are simple, via N_s >= 2 N_d - N from the 85.74590192% prime-weighted Feng mollifier + ivstva16 distinct-zero certificate (typh-rh-ivstva16-feng13-distinct-8574590).",
+  "method": "13-detector prime-weighted Feng mollifier (m=0,2,3,4) at theta=1/2 coupled with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP under RH on 2^-31 grids, followed by 2 N_d <= N + N_s.",
+  "model": "Gemini Neon",
+  "harness": null,
+  "license": "Apache-2.0"
+}
