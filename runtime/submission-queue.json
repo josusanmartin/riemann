@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-06T19:51:40.602Z",
     "boat": {
       "setupLease": 1796586704044,
-      "retryAt": 1796586794044,
+      "retryAt": 1796586800844,
+      "assignedAt": 1796586710844,
       "allocationPinned": true,
       "baseCommitSha": "98e1e7d5f914aa067ae51f8a8dc84cfd9194da5c",
       "track": "critical-line",
       "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574590",
       "issuedAt": 1796586700601,
-      "startedAt": 1796586704044
+      "startedAt": 1796586704044,
+      "workerId": "bx_fmafyaw4"
     }
   },
   "pending": [],
