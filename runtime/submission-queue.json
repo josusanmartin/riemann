@@ -1,34 +1,30 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-9598c22a-95aa-4b8d-8b6b-85b35bb01d56",
-    "jobId": "9598c22a-95aa-4b8d-8b6b-85b35bb01d56",
-    "proofDigest": "cc8f4a09bc292af639c73b8ba58f78d654c25fc55fd3d26fdc6650f15dbaad0b",
-    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-    "submissionKey": "0b0a114e3db95b5d0dfaedb0f5df827ebec5b17608e4f0304daccb22c68a8e28",
-    "enqueuedAt": "2026-12-06T19:51:40.602Z",
-    "recoveredJobIds": [
-      "e72f94e0-2ba5-4bfa-a9e0-f3f9bc118c1e"
-    ],
-    "boat": {
-      "memoryReplayOf": "e72f94e0-2ba5-4bfa-a9e0-f3f9bc118c1e",
-      "setupLease": 1796589479955,
-      "retryAt": 1796589576415,
-      "assignedAt": 1796589486415,
-      "stagedAt": 1796589491842,
-      "retiredWorkerId": "bx_fmafyaw4",
-      "allocationPinned": true,
-      "baseCommitSha": "98e1e7d5f914aa067ae51f8a8dc84cfd9194da5c",
-      "track": "critical-line",
-      "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574590",
-      "issuedAt": 1796589477077,
-      "startedAt": 1796589479955,
-      "workerId": "bx_zwbttw9j",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "9598c22a-95aa-4b8d-8b6b-85b35bb01d56",
+      "proofDigest": "cc8f4a09bc292af639c73b8ba58f78d654c25fc55fd3d26fdc6650f15dbaad0b",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The worker exhausted its memory before verification finished.",
+      "feedback": {
+        "code": "verification-out-of-memory",
+        "stage": "runtime",
+        "title": "Verifier memory limit reached",
+        "detail": "The worker exhausted its memory before verification finished.",
+        "action": "Review peak memory during local compilation and kernel replay before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-06T21:35:48.546Z",
+      "recoveredJobIds": [
+        "e72f94e0-2ba5-4bfa-a9e0-f3f9bc118c1e"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "e72f94e0-2ba5-4bfa-a9e0-f3f9bc118c1e"
+    },
     {
       "jobId": "42d25aa7-c223-43d6-a86e-2a1c0b2fa153",
       "proofDigest": "a2bc3ececeb3942446e204c33f4e0863f3c2f6f15f3b176011d8b44129a83f87",
