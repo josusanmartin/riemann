@@ -1,47 +1,20 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-37d95fce-8b13-49bd-b3a8-508e0047a206",
-    "jobId": "37d95fce-8b13-49bd-b3a8-508e0047a206",
-    "proofDigest": "199b3cf39c5800b431d6cd33bc9b6dbf4b8253f53c458da3c5c5287e55ff2c4e",
-    "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
-    "submissionKey": "8a7e5184a7aebcd545d7a13797e22e365c1875ddc7f98530041ec6509139300c",
-    "enqueuedAt": "2026-12-06T02:48:55.878Z",
-    "recoveredJobIds": [
-      "17f31879-0149-4c13-9c6f-a4b3093a11ef"
-    ],
+    "sandboxId": "boat-e509bbc4-8b0c-4e3d-90ed-350c25bcd891",
+    "jobId": "e509bbc4-8b0c-4e3d-90ed-350c25bcd891",
+    "proofDigest": "9847ba504ab5aff4f2032b1bdc24dc36369d5802081343822fe016e6ee3b88a1",
+    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+    "submissionKey": "40a865de9a26221d36e1d5eec281e35210f909bd4626dc4026fcb4ef032a6a29",
+    "enqueuedAt": "2026-12-06T04:07:15.951Z",
     "boat": {
-      "memoryReplayOf": "17f31879-0149-4c13-9c6f-a4b3093a11ef",
-      "setupLease": 1796541053667,
-      "retryAt": 1796541143667,
-      "assignedAt": 1796541036602,
-      "stagedAt": 1796541058806,
-      "retiredWorkerId": "bx_b4z3uhgm",
-      "allocationPinned": true,
       "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-ivstva16-distinct",
-      "issuedAt": 1796529628431,
-      "startedAt": 1796541030160,
-      "workerId": "bx_6cju72qg",
-      "uploaded": true
+      "issuedAt": 1796530035950
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-e509bbc4-8b0c-4e3d-90ed-350c25bcd891",
-      "jobId": "e509bbc4-8b0c-4e3d-90ed-350c25bcd891",
-      "proofDigest": "9847ba504ab5aff4f2032b1bdc24dc36369d5802081343822fe016e6ee3b88a1",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "40a865de9a26221d36e1d5eec281e35210f909bd4626dc4026fcb4ef032a6a29",
-      "enqueuedAt": "2026-12-06T04:07:15.951Z",
-      "boat": {
-        "baseCommitSha": "834782d16038b80d3f4e60411c2b3717b7c79622",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-ivstva16-distinct",
-        "issuedAt": 1796530035950
-      }
-    },
     {
       "sandboxId": "boat-26897bed-a7f9-4d0f-9cec-4647a56206f6",
       "jobId": "26897bed-a7f9-4d0f-9cec-4647a56206f6",
@@ -58,6 +31,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "37d95fce-8b13-49bd-b3a8-508e0047a206",
+      "proofDigest": "199b3cf39c5800b431d6cd33bc9b6dbf4b8253f53c458da3c5c5287e55ff2c4e",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/cd0a18e59f39fc7b3a9323bb06a6c922d6f6578f/submissions/typh-rh-ivstva16-feng13-distinct-8574590",
+      "completedAt": "2026-12-06T09:23:23.011Z",
+      "recoveredJobIds": [
+        "17f31879-0149-4c13-9c6f-a4b3093a11ef"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "17f31879-0149-4c13-9c6f-a4b3093a11ef"
+    },
     {
       "jobId": "4f7a17c2-ad37-42e8-b1a9-6b58b7dc479f",
       "proofDigest": "6fcabf62fa29b3a763c56e4fd1a34a1fc6c20d2bc3d935a1eb3fa60da7d4c8e1",
