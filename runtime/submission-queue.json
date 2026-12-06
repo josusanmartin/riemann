@@ -15,6 +15,7 @@
       "setupLease": 1796589479955,
       "retryAt": 1796589576415,
       "assignedAt": 1796589486415,
+      "stagedAt": 1796589491842,
       "retiredWorkerId": "bx_fmafyaw4",
       "allocationPinned": true,
       "baseCommitSha": "98e1e7d5f914aa067ae51f8a8dc84cfd9194da5c",
@@ -22,7 +23,8 @@
       "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574590",
       "issuedAt": 1796589477077,
       "startedAt": 1796589479955,
-      "workerId": "bx_zwbttw9j"
+      "workerId": "bx_zwbttw9j",
+      "uploaded": true
     }
   },
   "pending": [],
