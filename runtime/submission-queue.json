@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-e72f94e0-2ba5-4bfa-a9e0-f3f9bc118c1e",
+    "jobId": "e72f94e0-2ba5-4bfa-a9e0-f3f9bc118c1e",
+    "proofDigest": "cc8f4a09bc292af639c73b8ba58f78d654c25fc55fd3d26fdc6650f15dbaad0b",
+    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
+    "submissionKey": "0b0a114e3db95b5d0dfaedb0f5df827ebec5b17608e4f0304daccb22c68a8e28",
+    "enqueuedAt": "2026-12-06T19:51:40.602Z",
+    "boat": {
+      "baseCommitSha": "98e1e7d5f914aa067ae51f8a8dc84cfd9194da5c",
+      "track": "critical-line",
+      "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574590",
+      "issuedAt": 1796586700601
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2700,7 +2713,7 @@
     "attempts": {
       "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2,
       "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1,
-      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 2
+      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 3
     }
   }
 }
