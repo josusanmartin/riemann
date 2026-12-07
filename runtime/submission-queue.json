@@ -1,33 +1,30 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-9de75f95-53dc-4208-aff3-0ab7fd30a1b2",
-    "jobId": "9de75f95-53dc-4208-aff3-0ab7fd30a1b2",
-    "proofDigest": "422c362ed7b5f1f7b10fa240d650de4108e55732370d20889a49f26b9020b4c2",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "19e33d565d329c6c79b078492bf6e1ba3befc36232968f8432dc105751315f9b",
-    "enqueuedAt": "2026-12-07T18:16:20.119Z",
-    "recoveredJobIds": [
-      "17c67f35-4870-4969-b05c-a422e59f5fd9"
-    ],
-    "boat": {
-      "memoryReplayOf": "17c67f35-4870-4969-b05c-a422e59f5fd9",
-      "setupLease": 1796667970931,
-      "retryAt": 1796668060931,
-      "setupIssue": "Transfer proof files: Boat request timed out",
-      "assignedAt": 1796667785278,
-      "retiredWorkerId": "bx_qf67hcc4",
-      "allocationPinned": true,
-      "baseCommitSha": "546d7c8e320b83b1bfcd3fd13e440aa859365692",
-      "track": "critical-line",
-      "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574767",
-      "issuedAt": 1796667773879,
-      "startedAt": 1796667777850,
-      "workerId": "bx_fhed43z5"
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "9de75f95-53dc-4208-aff3-0ab7fd30a1b2",
+      "proofDigest": "422c362ed7b5f1f7b10fa240d650de4108e55732370d20889a49f26b9020b4c2",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "Boat proof upload timed out.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Boat proof upload timed out",
+        "detail": "The verifier could not finish this setup step within the three-minute setup window. No proof verdict was recorded. Transfer proof files: Boat request timed out",
+        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-07T18:26:24.202Z",
+      "recoveredJobIds": [
+        "17c67f35-4870-4969-b05c-a422e59f5fd9"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "17c67f35-4870-4969-b05c-a422e59f5fd9"
+    },
     {
       "jobId": "82a201f1-41e5-42a4-9116-fceeab5bd509",
       "proofDigest": "422c362ed7b5f1f7b10fa240d650de4108e55732370d20889a49f26b9020b4c2",
