@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "26bb07a2-6124-47d3-993e-bba9dbbe2e5b",
       "setupLease": 1796648756033,
-      "retryAt": 1796648846033,
+      "retryAt": 1796648853902,
+      "assignedAt": 1796648763902,
       "retiredWorkerId": "bx_t2wguqvz",
       "allocationPinned": true,
       "baseCommitSha": "546d7c8e320b83b1bfcd3fd13e440aa859365692",
       "track": "critical-line",
       "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574767",
       "issuedAt": 1796648752166,
-      "startedAt": 1796648756033
+      "startedAt": 1796648756033,
+      "workerId": "bx_u2dxsmty"
     }
   },
   "pending": [],
