@@ -16,7 +16,10 @@
       "baseCommitSha": "546d7c8e320b83b1bfcd3fd13e440aa859365692",
       "track": "critical-line",
       "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574767",
-      "issuedAt": 1796667773879
+      "issuedAt": 1796667773879,
+      "startedAt": 1796667777850,
+      "setupLease": 1796667777850,
+      "retryAt": 1796667867850
     }
   },
   "pending": [],
