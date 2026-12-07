@@ -33,6 +33,7 @@
       "boat": {
         "setupLease": 1796629985046,
         "retryAt": 1796630075046,
+        "allocationPinned": true,
         "baseCommitSha": "98e1e7d5f914aa067ae51f8a8dc84cfd9194da5c",
         "track": "simple-zeros",
         "previousRecordId": "typh-rh-ivstva16-feng13-simple-7149180",
