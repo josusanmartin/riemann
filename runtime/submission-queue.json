@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1796682658193,
       "retryAt": 1796682748193,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796682640766,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796682664370,
       "allocationPinned": true,
       "baseCommitSha": "546d7c8e320b83b1bfcd3fd13e440aa859365692",
       "track": "critical-line",
       "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574767",
       "issuedAt": 1796682629553,
       "startedAt": 1796682633697,
-      "workerId": "bx_vv5gczhd"
+      "workerId": "bx_vv5gczhd",
+      "uploaded": true
     }
   },
   "pending": [],
