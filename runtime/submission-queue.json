@@ -9,7 +9,8 @@
     "enqueuedAt": "2026-12-07T18:16:20.119Z",
     "boat": {
       "setupLease": 1796667384188,
-      "retryAt": 1796667481212,
+      "retryAt": 1796667410978,
+      "setupIssue": "Transfer proof files: Boat request timed out",
       "assignedAt": 1796667391211,
       "allocationPinned": true,
       "baseCommitSha": "546d7c8e320b83b1bfcd3fd13e440aa859365692",
