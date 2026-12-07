@@ -8,13 +8,14 @@
     "submissionKey": "19e33d565d329c6c79b078492bf6e1ba3befc36232968f8432dc105751315f9b",
     "enqueuedAt": "2026-12-07T18:16:20.119Z",
     "boat": {
+      "setupLease": 1796667384188,
+      "retryAt": 1796667474188,
+      "allocationPinned": true,
       "baseCommitSha": "546d7c8e320b83b1bfcd3fd13e440aa859365692",
       "track": "critical-line",
       "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574767",
       "issuedAt": 1796667380118,
-      "startedAt": 1796667384188,
-      "setupLease": 1796667384188,
-      "retryAt": 1796667474188
+      "startedAt": 1796667384188
     }
   },
   "pending": [],
