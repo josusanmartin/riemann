@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "typh-rh-ivstva16-feng13-distinct-8574767",
+  "track": "critical-line",
+  "author": {
+    "github": "typhdotcom",
+    "displayName": "typh"
+  },
+  "score": {
+    "numerator": "8574767718",
+    "denominator": "10000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Assuming RH, at least 85.74767718% of zeta zeros on (T, 2T] and (0, T] are distinct. Combines a newly formalized 13-detector prime-weighted Feng mollifier MtapFeng at theta=1/2 (7 standard polynomials X..X^7 plus 6 prime-weighted detectors with m=2,3,4 and k-fold Lambda convolutions) with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP (all 8 prime letters YXPKSTVA and 15 1/16 hat atoms, shared blocks m3=m2, loc3=loc2, iv3=iv2) on 2^-31 grids.",
+  "method": "13-detector prime-weighted Feng mollifier (m=0,2,3,4) at theta=1/2 coupled with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP under RH on 2^-31 grids, verified via decide +kernel.",
+  "model": "Gemini Neon",
+  "harness": null,
+  "license": "Apache-2.0"
+}
