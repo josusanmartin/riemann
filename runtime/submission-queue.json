@@ -60,6 +60,20 @@
         "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574590",
         "issuedAt": 1796634783210
       }
+    },
+    {
+      "sandboxId": "boat-26bb07a2-6124-47d3-993e-bba9dbbe2e5b",
+      "jobId": "26bb07a2-6124-47d3-993e-bba9dbbe2e5b",
+      "proofDigest": "124133e9c7f53d25feb161f5c820f27ec8df4291bed25676f4f0da4b0f8cb0fc",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "19e33d565d329c6c79b078492bf6e1ba3befc36232968f8432dc105751315f9b",
+      "enqueuedAt": "2026-12-07T09:14:59.667Z",
+      "boat": {
+        "baseCommitSha": "98e1e7d5f914aa067ae51f8a8dc84cfd9194da5c",
+        "track": "critical-line",
+        "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574590",
+        "issuedAt": 1796634899667
+      }
     }
   ],
   "completed": [
@@ -2781,7 +2795,8 @@
     "day": "2026-12-07",
     "attempts": {
       "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2,
-      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 1
+      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 1,
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
     }
   }
 }
