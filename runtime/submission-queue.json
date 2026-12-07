@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "b9447393-6f84-474b-93b5-bd188f9345ed",
+      "setupLease": 1796640790509,
+      "retryAt": 1796640880509,
       "retiredWorkerId": "bx_nq97nynx",
+      "allocationPinned": true,
       "baseCommitSha": "98e1e7d5f914aa067ae51f8a8dc84cfd9194da5c",
       "track": "simple-zeros",
       "previousRecordId": "typh-rh-ivstva16-feng13-simple-7149180",
       "issuedAt": 1796631797049,
-      "startedAt": 1796640790509,
-      "setupLease": 1796640790509,
-      "retryAt": 1796640880509
+      "startedAt": 1796640790509
     }
   },
   "pending": [
