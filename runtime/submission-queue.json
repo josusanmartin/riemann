@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-1c231936-5263-4c07-bf0b-6c9453e7ae80",
-    "jobId": "1c231936-5263-4c07-bf0b-6c9453e7ae80",
+    "sandboxId": "boat-70ac6c8e-c4a5-4154-a9e0-ea36490c34e4",
+    "jobId": "70ac6c8e-c4a5-4154-a9e0-ea36490c34e4",
     "proofDigest": "1f1e72cd101488d555776367e83dd631f95d0ac59b6543e0441ea0b11b6671c5",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
     "submissionKey": "19e33d565d329c6c79b078492bf6e1ba3befc36232968f8432dc105751315f9b",
     "enqueuedAt": "2026-12-07T22:30:29.554Z",
+    "recoveredJobIds": [
+      "1c231936-5263-4c07-bf0b-6c9453e7ae80"
+    ],
     "boat": {
-      "setupLease": 1796682658193,
-      "retryAt": 1796682748193,
-      "assignedAt": 1796682640766,
-      "stagedAt": 1796682664370,
-      "allocationPinned": true,
+      "memoryReplayOf": "1c231936-5263-4c07-bf0b-6c9453e7ae80",
+      "retiredWorkerId": "bx_vv5gczhd",
       "baseCommitSha": "546d7c8e320b83b1bfcd3fd13e440aa859365692",
       "track": "critical-line",
       "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574767",
-      "issuedAt": 1796682629553,
-      "startedAt": 1796682633697,
-      "workerId": "bx_vv5gczhd",
-      "uploaded": true
+      "issuedAt": 1796683164411
     }
   },
   "pending": [],
