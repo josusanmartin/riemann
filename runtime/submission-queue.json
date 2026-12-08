@@ -14,9 +14,8 @@
       "memoryReplayOf": "17870e73-99af-40e6-a259-e5d4696df760",
       "setupLease": 1796769145353,
       "retryAt": 1796769235353,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1796769127872,
-      "lastProviderStatus": 400,
+      "stagedAt": 1796769151048,
       "retiredWorkerId": "bx_289zn8e9",
       "allocationPinned": true,
       "baseCommitSha": "546d7c8e320b83b1bfcd3fd13e440aa859365692",
@@ -24,7 +23,8 @@
       "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574767",
       "issuedAt": 1796769116564,
       "startedAt": 1796769120124,
-      "workerId": "bx_p8d65z2c"
+      "workerId": "bx_p8d65z2c",
+      "uploaded": true
     }
   },
   "pending": [],
