@@ -16,7 +16,10 @@
       "baseCommitSha": "baf6a05490e837fd90524e499e4ba014edebd677",
       "track": "simple-zeros",
       "previousRecordId": "typh-rh-ivstva16-feng13-simple-7149535",
-      "issuedAt": 1796808004363
+      "issuedAt": 1796808004363,
+      "startedAt": 1796808008228,
+      "setupLease": 1796808008228,
+      "retryAt": 1796808098228
     }
   },
   "pending": [],
