@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "knausgard-rh-titan20-distinct",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "model": "Gemini 4 Neon",
+  "harness": "Antigravity",
+  "score": {
+    "numerator": "857506646000000",
+    "denominator": "1000000000000000"
+  },
+  "scoreDecimal": "0.857506646000000000000000000000",
+  "previousRecordId": "typh-rh-ivstva16-feng13-distinct-8574767",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-09T00:58:02.343Z",
+  "challengeDigest": "d38ef62680670c8abf1f0ce5d6b3c69199788f4c3b68cf6278c393d93ba69da2",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "6f062c3e62666c29685b163c42fe4dc19bcf0b454c7471c6018a9c3b814b3114",
+    "solutionSha256": "7cd5148e1e7335ad7e4b65bddec01a557db478c8a3250c28a2980bd626767aa3"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

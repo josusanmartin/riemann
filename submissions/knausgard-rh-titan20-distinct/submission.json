@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-titan20-distinct",
+  "track": "critical-line",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "857506646000000",
+    "denominator": "1000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. Extending knausgard-rh-s9parity16-distinct, we refine the localised explicit-formula hat basis to grid resolution 1/20 (19 hats, 20 windows), adjoin 68 continuum-ranked degree-3 hat words (249 coordinates, 259 raw words, 696 proven norm keys, full Lean 4.35 moment/detector/transform soundness), and expand the direct mollified-derivative detector from 4 to 6 tapers (M_6, taper loss 5.4e-8). Class-asymmetric parity-split Hermitian positivity uses merged ivm(1/2) on m>=2 (Ue2/Uo2: 135+117 rows) and iv(1/2) + GRe/GIm(Y1) on s (Ue1/Uo1: 105+91), with lossless 3-class dist5 lifting (16 PSD blocks, 4 shared: m3=m2, loc3=loc2, Ue3=Ue2, Uo3=Uo2) and 112,304 unique QR low-rank Gram entries on the 2^-31 grid, verified completely in Lean's kernel. The distinct-zero proportion under RH is at least 85.7506646% on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=20 hat grid + 68 continuum-ranked degree-3 hat words (249 coords), 6 tapers (M_6), parity-split merged ivm(1/2) + dist5 3-class lift (16 blocks, 4 shared), QR 2^-31 factors.",
+  "model": "Gemini 4 Neon",
+  "harness": "Antigravity",
+  "license": "Apache-2.0"
+}
