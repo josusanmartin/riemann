@@ -8,13 +8,14 @@
     "submissionKey": "80437fd47b52a9c4b1f7075ee00d03058311791a74e949cdb7c78704b92f6936",
     "enqueuedAt": "2026-12-09T09:08:34.860Z",
     "boat": {
+      "setupLease": 1796807319323,
+      "retryAt": 1796807409323,
+      "allocationPinned": true,
       "baseCommitSha": "baf6a05490e837fd90524e499e4ba014edebd677",
       "track": "simple-zeros",
       "previousRecordId": "typh-rh-ivstva16-feng13-simple-7149535",
       "issuedAt": 1796807314860,
-      "startedAt": 1796807319323,
-      "setupLease": 1796807319323,
-      "retryAt": 1796807409323
+      "startedAt": 1796807319323
     }
   },
   "pending": [],
