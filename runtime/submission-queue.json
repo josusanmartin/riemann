@@ -16,7 +16,10 @@
       "baseCommitSha": "4707b656e61e6c167fd97765374477ad3f781b3f",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-titan20-distinct",
-      "issuedAt": 1797012020164
+      "issuedAt": 1797012020164,
+      "startedAt": 1797012023630,
+      "setupLease": 1797012023630,
+      "retryAt": 1797012113630
     }
   },
   "pending": [],
