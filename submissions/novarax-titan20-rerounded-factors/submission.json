@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "novarax-titan20-rerounded-factors",
+  "track": "critical-line",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz (NovaraX)"
+  },
+  "score": {
+    "numerator": "857507252917251",
+    "denominator": "1000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Strict improvement over the record knausgard-rh-titan20-distinct (85.7506646%). The Lean proof, the basis (249 coordinates), the six tapers, the multipliers and all analytic theorems are the published work of Kristian Muri Knausgård, who deserves full credit. We changed only the integer entries of the QR low-rank Gram factors, on the same 2^-31 grid, by exact-gradient coordinate descent. This lowers the certified rounding penalty EI from 9.93e-7 to 3.93e-7; bpLit, eiLit and the claimed bound were recomputed exactly (kappa = 0.857507252917251). We replayed this proof on our own copy of the verifier (Lean kernel and nanoda): accepted, peak 20.3 GiB, 110 minutes. Apache-2.0, change notice in the file header.",
+  "method": "Knausgård titan20 certificate (Apache-2.0) with its integer QR-factor entries re-rounded on the same 2^-31 grid; same Lean proof, recomputed bpLit and eiLit.",
+  "model": null,
+  "harness": null,
+  "license": "Apache-2.0"
+}
