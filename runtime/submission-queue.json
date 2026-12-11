@@ -11,6 +11,7 @@
       "setupLease": 1797011196093,
       "retryAt": 1797011286093,
       "setupIssue": "Resolve leaderboard target: The service could not complete the setup step",
+      "allocationPinned": true,
       "baseCommitSha": "4707b656e61e6c167fd97765374477ad3f781b3f",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-titan20-distinct",
