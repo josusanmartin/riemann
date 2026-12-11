@@ -14,9 +14,8 @@
       "memoryReplayOf": "38b99fa0-1f5d-473a-a75c-6f72e68a1603",
       "setupLease": 1797026515263,
       "retryAt": 1797026605263,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1797026497927,
-      "lastProviderStatus": 400,
+      "stagedAt": 1797026520245,
       "retiredWorkerId": "bx_7fcz4kg6",
       "allocationPinned": true,
       "baseCommitSha": "8a1bd99711dbbf34718d4f1ceaff0167999f5f45",
@@ -24,7 +23,8 @@
       "previousRecordId": "knausgard-rh-titan20-simple",
       "issuedAt": 1797026487348,
       "startedAt": 1797026490995,
-      "workerId": "bx_8hyd4a9h"
+      "workerId": "bx_8hyd4a9h",
+      "uploaded": true
     }
   },
   "pending": [],
