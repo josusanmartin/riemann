@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-11T21:49:50.650Z",
     "boat": {
       "setupLease": 1797025795334,
-      "retryAt": 1797025885334,
+      "retryAt": 1797025893145,
+      "assignedAt": 1797025803145,
       "allocationPinned": true,
       "baseCommitSha": "8a1bd99711dbbf34718d4f1ceaff0167999f5f45",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-titan20-simple",
       "issuedAt": 1797025790649,
-      "startedAt": 1797025795334
+      "startedAt": 1797025795334,
+      "workerId": "bx_7fcz4kg6"
     }
   },
   "pending": [],
