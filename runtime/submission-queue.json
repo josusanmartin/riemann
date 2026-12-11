@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-38b99fa0-1f5d-473a-a75c-6f72e68a1603",
+    "jobId": "38b99fa0-1f5d-473a-a75c-6f72e68a1603",
+    "proofDigest": "e5c2285ac36b5e5144a3491a06e97a3eb012616d125d531e5fa6345648317ef8",
+    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+    "submissionKey": "b0f0bd98ae8f832c0f7585564824d1a189e445caed1c40946c800c24a868b072",
+    "enqueuedAt": "2026-12-11T21:49:50.650Z",
+    "boat": {
+      "baseCommitSha": "8a1bd99711dbbf34718d4f1ceaff0167999f5f45",
+      "track": "simple-zeros",
+      "previousRecordId": "knausgard-rh-titan20-simple",
+      "issuedAt": 1797025790649
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2895,7 +2908,7 @@
   "daily": {
     "day": "2026-12-11",
     "attempts": {
-      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 2
     }
   }
 }
