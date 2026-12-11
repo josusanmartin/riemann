@@ -9,14 +9,15 @@
     "enqueuedAt": "2026-12-11T17:46:14.671Z",
     "boat": {
       "setupLease": 1797011196093,
-      "retryAt": 1797011286093,
-      "setupIssue": "Resolve leaderboard target: The service could not complete the setup step",
+      "retryAt": 1797011293568,
+      "assignedAt": 1797011203568,
       "allocationPinned": true,
       "baseCommitSha": "4707b656e61e6c167fd97765374477ad3f781b3f",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-titan20-distinct",
       "issuedAt": 1797011174671,
-      "startedAt": 1797011178435
+      "startedAt": 1797011178435,
+      "workerId": "bx_82y9sa8x"
     }
   },
   "pending": [],
