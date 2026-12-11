@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-38b99fa0-1f5d-473a-a75c-6f72e68a1603",
-    "jobId": "38b99fa0-1f5d-473a-a75c-6f72e68a1603",
+    "sandboxId": "boat-21c35a27-2135-4850-a746-8fd8dc060b11",
+    "jobId": "21c35a27-2135-4850-a746-8fd8dc060b11",
     "proofDigest": "e5c2285ac36b5e5144a3491a06e97a3eb012616d125d531e5fa6345648317ef8",
     "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
     "submissionKey": "b0f0bd98ae8f832c0f7585564824d1a189e445caed1c40946c800c24a868b072",
     "enqueuedAt": "2026-12-11T21:49:50.650Z",
+    "recoveredJobIds": [
+      "38b99fa0-1f5d-473a-a75c-6f72e68a1603"
+    ],
     "boat": {
-      "setupLease": 1797025821566,
-      "retryAt": 1797025911566,
-      "assignedAt": 1797025803145,
-      "stagedAt": 1797025827781,
-      "allocationPinned": true,
+      "memoryReplayOf": "38b99fa0-1f5d-473a-a75c-6f72e68a1603",
+      "retiredWorkerId": "bx_7fcz4kg6",
       "baseCommitSha": "8a1bd99711dbbf34718d4f1ceaff0167999f5f45",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-titan20-simple",
-      "issuedAt": 1797025790649,
-      "startedAt": 1797025795334,
-      "workerId": "bx_7fcz4kg6",
-      "uploaded": true
+      "issuedAt": 1797026487348
     }
   },
   "pending": [],
