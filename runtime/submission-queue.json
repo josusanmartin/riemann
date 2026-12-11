@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "29af1e42-90b1-465f-8edd-fb3b6a591fa5",
+      "setupLease": 1797012023630,
+      "retryAt": 1797012113630,
       "retiredWorkerId": "bx_82y9sa8x",
+      "allocationPinned": true,
       "baseCommitSha": "4707b656e61e6c167fd97765374477ad3f781b3f",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-titan20-distinct",
       "issuedAt": 1797012020164,
-      "startedAt": 1797012023630,
-      "setupLease": 1797012023630,
-      "retryAt": 1797012113630
+      "startedAt": 1797012023630
     }
   },
   "pending": [],
