@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-6f7c3870-9212-4845-9efd-6d2fffe50b8b",
-    "jobId": "6f7c3870-9212-4845-9efd-6d2fffe50b8b",
-    "proofDigest": "7c21bcdc809e7bbbe648da0cb031a7131c4ab93c1f4b40cc953bf57f35e54c1c",
-    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "1e9ee9b16b7c62af1122389b81ae544e09db6bb2446179c45a75d455579eda49",
-    "enqueuedAt": "2026-12-11T17:46:14.671Z",
-    "recoveredJobIds": [
-      "29af1e42-90b1-465f-8edd-fb3b6a591fa5"
-    ],
-    "boat": {
-      "memoryReplayOf": "29af1e42-90b1-465f-8edd-fb3b6a591fa5",
-      "setupLease": 1797012048298,
-      "retryAt": 1797012138298,
-      "assignedAt": 1797012030514,
-      "stagedAt": 1797012054265,
-      "retiredWorkerId": "bx_82y9sa8x",
-      "allocationPinned": true,
-      "baseCommitSha": "4707b656e61e6c167fd97765374477ad3f781b3f",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-titan20-distinct",
-      "issuedAt": 1797012020164,
-      "startedAt": 1797012023630,
-      "workerId": "bx_hnx7rk8y",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "6f7c3870-9212-4845-9efd-6d2fffe50b8b",
+      "proofDigest": "7c21bcdc809e7bbbe648da0cb031a7131c4ab93c1f4b40cc953bf57f35e54c1c",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/cdab6707304b122f06b2a7dd6d94476930e91b29/submissions/novarax-titan20-rerounded-factors",
+      "completedAt": "2026-12-11T20:11:28.253Z",
+      "recoveredJobIds": [
+        "29af1e42-90b1-465f-8edd-fb3b6a591fa5"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "29af1e42-90b1-465f-8edd-fb3b6a591fa5"
+    },
     {
       "jobId": "84d95ac6-0a2b-403e-af0d-adc2ee745be2",
       "proofDigest": "bbd5dad2f77db97a46dac4af5fc2e5b05033017aee91c374da7228fcc994df2e",
