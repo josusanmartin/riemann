@@ -11,7 +11,10 @@
       "baseCommitSha": "8a1bd99711dbbf34718d4f1ceaff0167999f5f45",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-titan20-simple",
-      "issuedAt": 1797025790649
+      "issuedAt": 1797025790649,
+      "startedAt": 1797025795334,
+      "setupLease": 1797025795334,
+      "retryAt": 1797025885334
     }
   },
   "pending": [],
