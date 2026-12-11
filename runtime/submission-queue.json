@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1797011222112,
       "retryAt": 1797011312112,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1797011203568,
-      "lastProviderStatus": 400,
+      "stagedAt": 1797011227983,
       "allocationPinned": true,
       "baseCommitSha": "4707b656e61e6c167fd97765374477ad3f781b3f",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-titan20-distinct",
       "issuedAt": 1797011174671,
       "startedAt": 1797011178435,
-      "workerId": "bx_82y9sa8x"
+      "workerId": "bx_82y9sa8x",
+      "uploaded": true
     }
   },
   "pending": [],
