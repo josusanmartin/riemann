@@ -16,7 +16,10 @@
       "baseCommitSha": "6d40e298154d79d5c2ef92f4791c3e23b2d8a81c",
       "track": "critical-line",
       "previousRecordId": "novarax-titan20-rerounded-factors",
-      "issuedAt": 1797076351344
+      "issuedAt": 1797076351344,
+      "startedAt": 1797076354455,
+      "setupLease": 1797076354455,
+      "retryAt": 1797076444455
     }
   },
   "pending": [],
