@@ -2943,5 +2943,31 @@
     "pullRequestUrl": null,
     "summary": "Strict improvement over the record knausgard-rh-titan20-distinct (85.7506646%). The Lean proof, the basis (249 coordinates), the six tapers, the multipliers and all analytic theorems are the published work of Kristian Muri Knausgård, who deserves full credit. We changed only the integer entries of the QR low-rank Gram factors, on the same 2^-31 grid, by exact-gradient coordinate descent. This lowers the certified rounding penalty EI from 9.93e-7 to 3.93e-7; bpLit, eiLit and the claimed bound were recomputed exactly (kappa = 0.857507252917251). We replayed this proof on our own copy of the verifier (Lean kernel and nanoda): accepted, peak 20.3 GiB, 110 minutes. Apache-2.0, change notice in the file header.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "novarax-titan20-simple-rerounded-factors",
+    "track": "simple-zeros",
+    "date": "2026-12-12",
+    "author": "Rafał Wiktorowicz (NovaraX)",
+    "github": "onlypositivetravelvibes-dotcom",
+    "title": "Certified simple-zero bound 0.715014505834502000000000000000",
+    "method": "Knausgård titan20 simple-zero certificate (Apache-2.0) with its integer QR-factor entries re-rounded on the same 2^-31 grid; same Lean proof, recomputed bpLit and eiLit.",
+    "model": null,
+    "harness": null,
+    "scoreDecimal": "0.715014505834502000000000000000",
+    "scorePercent": "71.5014505834502000000000000000",
+    "exactRational": {
+      "numerator": "715014505834502",
+      "denominator": "1000000000000000"
+    },
+    "exactExpression": "(715014505834502 : ℝ) / 1000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/e55fbb7f89a5be50c6c500030f382e73a396e10a/submissions/novarax-titan20-simple-rerounded-factors/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/e55fbb7f89a5be50c6c500030f382e73a396e10a/submissions/novarax-titan20-simple-rerounded-factors/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Strict improvement over the simple-zeros record knausgard-rh-titan20-simple (71.5013292%). The Lean proof, the basis (249 coordinates), the six tapers, the multipliers, the argument N_s >= 2N_d - N and all analytic theorems are the published work of Kristian Muri Knausgård, who deserves full credit. We changed only the integer entries of the QR low-rank Gram factors, on the same 2^-31 grid, by exact-gradient coordinate descent, which lowers the certified rounding penalty from 9.93e-7 to 3.93e-7. The distinct bound becomes 0.857507252917251 and the simple bound 2*0.857507252917251 - 1 = 0.715014505834502. The distinct-zero version of this file passed the Lean kernel and nanoda on our own copy of the verifier. Apache-2.0, change notice in the file header.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
