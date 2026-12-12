@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-12T11:45:07.964Z",
     "boat": {
       "setupLease": 1797075911779,
-      "retryAt": 1797076001779,
+      "retryAt": 1797076007938,
+      "assignedAt": 1797075917938,
       "allocationPinned": true,
       "baseCommitSha": "6d40e298154d79d5c2ef92f4791c3e23b2d8a81c",
       "track": "critical-line",
       "previousRecordId": "novarax-titan20-rerounded-factors",
       "issuedAt": 1797075907964,
-      "startedAt": 1797075911779
+      "startedAt": 1797075911779,
+      "workerId": "bx_f88tmudx"
     }
   },
   "pending": [],
