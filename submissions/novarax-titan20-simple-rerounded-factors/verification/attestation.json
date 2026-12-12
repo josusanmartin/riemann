@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-zeros",
+  "submissionId": "novarax-titan20-simple-rerounded-factors",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz (NovaraX)"
+  },
+  "model": null,
+  "harness": null,
+  "score": {
+    "numerator": "715014505834502",
+    "denominator": "1000000000000000"
+  },
+  "scoreDecimal": "0.715014505834502000000000000000",
+  "previousRecordId": "knausgard-rh-titan20-simple",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-12T00:01:32.917Z",
+  "challengeDigest": "8550cbc5708f342d9858604e5ecf2ef413054946e170b274bd2211bd5cca3b0b",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "eaf6e2812be2ea10c0ef86c5b5d8aa00a58ba6830979d9b89dbda931744c1d96",
+    "solutionSha256": "ee2266af160390abb0642e7f3832c433fdd2bbec05f4487bb56489c97e377b1b"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
