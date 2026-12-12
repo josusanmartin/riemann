@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-21c35a27-2135-4850-a746-8fd8dc060b11",
-    "jobId": "21c35a27-2135-4850-a746-8fd8dc060b11",
-    "proofDigest": "e5c2285ac36b5e5144a3491a06e97a3eb012616d125d531e5fa6345648317ef8",
-    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "b0f0bd98ae8f832c0f7585564824d1a189e445caed1c40946c800c24a868b072",
-    "enqueuedAt": "2026-12-11T21:49:50.650Z",
-    "recoveredJobIds": [
-      "38b99fa0-1f5d-473a-a75c-6f72e68a1603"
-    ],
-    "boat": {
-      "memoryReplayOf": "38b99fa0-1f5d-473a-a75c-6f72e68a1603",
-      "setupLease": 1797026515263,
-      "retryAt": 1797026605263,
-      "assignedAt": 1797026497927,
-      "stagedAt": 1797026520245,
-      "retiredWorkerId": "bx_7fcz4kg6",
-      "allocationPinned": true,
-      "baseCommitSha": "8a1bd99711dbbf34718d4f1ceaff0167999f5f45",
-      "track": "simple-zeros",
-      "previousRecordId": "knausgard-rh-titan20-simple",
-      "issuedAt": 1797026487348,
-      "startedAt": 1797026490995,
-      "workerId": "bx_8hyd4a9h",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "21c35a27-2135-4850-a746-8fd8dc060b11",
+      "proofDigest": "e5c2285ac36b5e5144a3491a06e97a3eb012616d125d531e5fa6345648317ef8",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e55fbb7f89a5be50c6c500030f382e73a396e10a/submissions/novarax-titan20-simple-rerounded-factors",
+      "completedAt": "2026-12-12T00:01:33.118Z",
+      "recoveredJobIds": [
+        "38b99fa0-1f5d-473a-a75c-6f72e68a1603"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "38b99fa0-1f5d-473a-a75c-6f72e68a1603"
+    },
     {
       "jobId": "6f7c3870-9212-4845-9efd-6d2fffe50b8b",
       "proofDigest": "7c21bcdc809e7bbbe648da0cb031a7131c4ab93c1f4b40cc953bf57f35e54c1c",
@@ -2907,15 +2895,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-08-13T10:15:56.694Z"
-    },
-    {
-      "jobId": "dc46e536-abfa-4fe5-ac79-98108d3d05b6",
-      "proofDigest": "3d0b3380dc9e8c747a0646410ffcc1ea411c0474f36a8c6a4cfaafe832462f94",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The formal verifier exited with status 1.",
-      "evidenceUrl": null,
-      "completedAt": "2026-08-12T13:14:02.590Z"
     }
   ],
   "daily": {
