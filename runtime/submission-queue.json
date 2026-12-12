@@ -1,34 +1,30 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-9c32f882-d68b-42b8-a4f2-9bd0146fdf9b",
-    "jobId": "9c32f882-d68b-42b8-a4f2-9bd0146fdf9b",
-    "proofDigest": "5807f7c31ff920f98631e21bca1efb35ee3a53a8c37b98b3421c10a75b2084f7",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "52e204d5b10d658e16797557d39b1a712cb9104e71cc8ddc9969b666a8a3ad67",
-    "enqueuedAt": "2026-12-12T11:45:07.964Z",
-    "recoveredJobIds": [
-      "4fff7d24-173d-48a0-b978-8f8ea2ba28e6"
-    ],
-    "boat": {
-      "memoryReplayOf": "4fff7d24-173d-48a0-b978-8f8ea2ba28e6",
-      "setupLease": 1797076376827,
-      "retryAt": 1797076466827,
-      "assignedAt": 1797076360261,
-      "stagedAt": 1797076382146,
-      "retiredWorkerId": "bx_f88tmudx",
-      "allocationPinned": true,
-      "baseCommitSha": "6d40e298154d79d5c2ef92f4791c3e23b2d8a81c",
-      "track": "critical-line",
-      "previousRecordId": "novarax-titan20-rerounded-factors",
-      "issuedAt": 1797076351344,
-      "startedAt": 1797076354455,
-      "workerId": "bx_tx3xbt6z",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "9c32f882-d68b-42b8-a4f2-9bd0146fdf9b",
+      "proofDigest": "5807f7c31ff920f98631e21bca1efb35ee3a53a8c37b98b3421c10a75b2084f7",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-12T14:55:04.682Z",
+      "recoveredJobIds": [
+        "4fff7d24-173d-48a0-b978-8f8ea2ba28e6"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "4fff7d24-173d-48a0-b978-8f8ea2ba28e6"
+    },
     {
       "jobId": "21c35a27-2135-4850-a746-8fd8dc060b11",
       "proofDigest": "e5c2285ac36b5e5144a3491a06e97a3eb012616d125d531e5fa6345648317ef8",
@@ -2904,23 +2900,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-08-26T04:57:13.297Z"
-    },
-    {
-      "jobId": "bf0b7089-744d-4d90-b81c-ad14c389bf97",
-      "proofDigest": "d11ab92c330f18d8b92791168b285260d8e28426234327fb59750840854f77b4",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The trusted checker environment failed before it could produce a mathematical verdict. This does not show that the submitted proof is wrong.",
-      "feedback": {
-        "code": "verifier-infrastructure",
-        "stage": "infrastructure",
-        "title": "Verifier infrastructure failed",
-        "detail": "The trusted checker environment failed before it could produce a mathematical verdict. This does not show that the submitted proof is wrong.",
-        "action": "Retry later. If the same digest fails again, send the digest to the maintainers so they can inspect the private operational logs.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-08-13T10:15:56.694Z"
     }
   ],
   "daily": {
