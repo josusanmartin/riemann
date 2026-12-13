@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "knausgard-rh-marked9m-compact-distinct",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "model": "OpenAI GPT-6.2 Astra, Anthropic Fable 5.2, and Google Gemini 4 Neon",
+  "harness": "Codex, Claude, and Antigravity",
+  "score": {
+    "numerator": "857560454520031",
+    "denominator": "1000000000000000"
+  },
+  "scoreDecimal": "0.857560454520031000000000000000",
+  "previousRecordId": "novarax-titan20-rerounded-factors",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-13T17:11:48.401Z",
+  "challengeDigest": "aeb5c5d141202fe4d13746b6da1a7bf8e8e312f5a6e97d3f966f8f44095aaeae",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "bc8afae8db1cb751d65a1d79ebd8fd4f6d51d22db49ea58e16fb1ebfa0f28876",
+    "solutionSha256": "e786567c8f6059f305f2bddd482d08e96f13ffb563976676a9f6631ec5daaf66"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

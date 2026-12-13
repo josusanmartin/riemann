@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-marked9m-compact-distinct",
+  "track": "critical-line",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "857560454520031",
+    "denominator": "1000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. The lower bound for distinct critical-line zeros is 85.7560454520031% on (T, 2T] and (0, T]. The proof extends the Bui–Heath-Brown and Xu moment estimates to marked coefficients. It uses a mixed localiser at 4/20 and integer QR factors on the 2^-32 grid. The six standard tapers and nine marked detectors share proved rational operations. Checks for fixed mark degree are grouped by the word index modulo three. The certificate retains all 181 coordinates and all entries of the 15 × 15 Gram matrix. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=20 hat grid, 181 coordinates, six tapers and nine one-mark Feng detectors. Grouped exact checks and a three-class lift with 16 PSD blocks.",
+  "model": "OpenAI GPT-6.2 Astra, Anthropic Fable 5.2, and Google Gemini 4 Neon",
+  "harness": "Codex, Claude, and Antigravity",
+  "license": "Apache-2.0"
+}
