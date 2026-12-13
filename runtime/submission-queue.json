@@ -14,9 +14,8 @@
       "memoryReplayOf": "abbf97ad-2685-4f67-b989-b6b11e738549",
       "setupLease": 1797182961258,
       "retryAt": 1797183051258,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1797182944724,
-      "lastProviderStatus": 400,
+      "stagedAt": 1797182966544,
       "retiredWorkerId": "bx_6tr86apk",
       "allocationPinned": true,
       "baseCommitSha": "658e201d02a36d607fa03213dec1d2a6ed58c472",
@@ -24,7 +23,8 @@
       "previousRecordId": "novarax-titan20-simple-rerounded-factors",
       "issuedAt": 1797182935863,
       "startedAt": 1797182938592,
-      "workerId": "bx_ay3mrdxe"
+      "workerId": "bx_ay3mrdxe",
+      "uploaded": true
     }
   },
   "pending": [],
