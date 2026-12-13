@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-0698d803-c53a-430e-84f1-0eabf1caf757",
-    "jobId": "0698d803-c53a-430e-84f1-0eabf1caf757",
+    "sandboxId": "boat-69b56ab9-5ca4-47b7-9898-58581ebda8ba",
+    "jobId": "69b56ab9-5ca4-47b7-9898-58581ebda8ba",
     "proofDigest": "5791d512640021ab486b69ac6926d8eb95a8fdce9b78f94187ef65161ba5f090",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
     "submissionKey": "bb7727fd1e912117ffbc8f5d0a39f11958a9aaec76db71e4fed728859a6b245b",
     "enqueuedAt": "2026-12-13T10:49:19.209Z",
+    "recoveredJobIds": [
+      "0698d803-c53a-430e-84f1-0eabf1caf757"
+    ],
     "boat": {
-      "setupLease": 1797158985161,
-      "retryAt": 1797159075161,
-      "assignedAt": 1797158968579,
-      "stagedAt": 1797158990453,
-      "allocationPinned": true,
+      "memoryReplayOf": "0698d803-c53a-430e-84f1-0eabf1caf757",
+      "retiredWorkerId": "bx_4c8pub4c",
       "baseCommitSha": "6d40e298154d79d5c2ef92f4791c3e23b2d8a81c",
       "track": "critical-line",
       "previousRecordId": "novarax-titan20-rerounded-factors",
-      "issuedAt": 1797158959209,
-      "startedAt": 1797158962712,
-      "workerId": "bx_4c8pub4c",
-      "uploaded": true
+      "issuedAt": 1797159222486
     }
   },
   "pending": [],
