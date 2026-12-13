@@ -11,7 +11,10 @@
       "baseCommitSha": "658e201d02a36d607fa03213dec1d2a6ed58c472",
       "track": "simple-zeros",
       "previousRecordId": "novarax-titan20-simple-rerounded-factors",
-      "issuedAt": 1797182547633
+      "issuedAt": 1797182547633,
+      "startedAt": 1797182551002,
+      "setupLease": 1797182551002,
+      "retryAt": 1797182641002
     }
   },
   "pending": [],
