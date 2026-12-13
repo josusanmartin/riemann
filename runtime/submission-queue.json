@@ -8,13 +8,14 @@
     "submissionKey": "4f9b33ca7fbf589f9af4fc0f751f9f0541def9c5db6c89eb79f5aff172014d43",
     "enqueuedAt": "2026-12-13T17:22:27.633Z",
     "boat": {
+      "setupLease": 1797182551002,
+      "retryAt": 1797182641002,
+      "allocationPinned": true,
       "baseCommitSha": "658e201d02a36d607fa03213dec1d2a6ed58c472",
       "track": "simple-zeros",
       "previousRecordId": "novarax-titan20-simple-rerounded-factors",
       "issuedAt": 1797182547633,
-      "startedAt": 1797182551002,
-      "setupLease": 1797182551002,
-      "retryAt": 1797182641002
+      "startedAt": 1797182551002
     }
   },
   "pending": [],
