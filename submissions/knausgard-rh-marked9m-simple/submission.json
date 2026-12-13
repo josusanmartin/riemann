@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-marked9m-simple",
+  "track": "simple-zeros",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "715120909040062",
+    "denominator": "1000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. Extends knausgard-rh-titan20-simple using the distinct-zero certificate knausgard-rh-marked9m-distinct. The marked estimates extend the mollified derivative argument of Bui and Heath-Brown and the mixed moments of Xu. Six standard tapers and nine one-mark Feng detectors are combined with a mixed localised explicit-formula test at 4/20 and a three-class certificate on the 2^-32 grid. The distinct-zero bound is 85.7560454520031%. Each multiple zero contributes at least twice to N, so N_s ≥ 2N_d − N gives at least 71.5120909040062% simple zeros asymptotically under RH on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=20 hat grid, six standard tapers and nine one-mark Feng detectors, mixed localiser at 4/20, three-class lift on the 2^-32 grid, followed by N_s ≥ 2N_d − N.",
+  "model": "OpenAI GPT-6.2 Astra, Anthropic Fable 5.2, and Google Gemini 4 Neon",
+  "harness": "Codex, Claude, and Antigravity",
+  "license": "Apache-2.0"
+}
