@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-abbf97ad-2685-4f67-b989-b6b11e738549",
-    "jobId": "abbf97ad-2685-4f67-b989-b6b11e738549",
+    "sandboxId": "boat-8b991128-5b53-40b6-bd62-1ea0096af8f5",
+    "jobId": "8b991128-5b53-40b6-bd62-1ea0096af8f5",
     "proofDigest": "4e8a0e22e91b25b1bdf44fc361413673a49ba4622db1e7f8fc0866015138b412",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
     "submissionKey": "4f9b33ca7fbf589f9af4fc0f751f9f0541def9c5db6c89eb79f5aff172014d43",
     "enqueuedAt": "2026-12-13T17:22:27.633Z",
+    "recoveredJobIds": [
+      "abbf97ad-2685-4f67-b989-b6b11e738549"
+    ],
     "boat": {
-      "setupLease": 1797182572979,
-      "retryAt": 1797182662979,
-      "assignedAt": 1797182557297,
-      "stagedAt": 1797182577709,
-      "allocationPinned": true,
+      "memoryReplayOf": "abbf97ad-2685-4f67-b989-b6b11e738549",
+      "retiredWorkerId": "bx_6tr86apk",
       "baseCommitSha": "658e201d02a36d607fa03213dec1d2a6ed58c472",
       "track": "simple-zeros",
       "previousRecordId": "novarax-titan20-simple-rerounded-factors",
-      "issuedAt": 1797182547633,
-      "startedAt": 1797182551002,
-      "workerId": "bx_6tr86apk",
-      "uploaded": true
+      "issuedAt": 1797182935863
     }
   },
   "pending": [],
