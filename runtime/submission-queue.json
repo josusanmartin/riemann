@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "abbf97ad-2685-4f67-b989-b6b11e738549",
+      "setupLease": 1797182938592,
+      "retryAt": 1797183028592,
       "retiredWorkerId": "bx_6tr86apk",
+      "allocationPinned": true,
       "baseCommitSha": "658e201d02a36d607fa03213dec1d2a6ed58c472",
       "track": "simple-zeros",
       "previousRecordId": "novarax-titan20-simple-rerounded-factors",
       "issuedAt": 1797182935863,
-      "startedAt": 1797182938592,
-      "setupLease": 1797182938592,
-      "retryAt": 1797183028592
+      "startedAt": 1797182938592
     }
   },
   "pending": [],
