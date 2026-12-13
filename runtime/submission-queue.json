@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1797182572979,
       "retryAt": 1797182662979,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1797182557297,
-      "lastProviderStatus": 400,
+      "stagedAt": 1797182577709,
       "allocationPinned": true,
       "baseCommitSha": "658e201d02a36d607fa03213dec1d2a6ed58c472",
       "track": "simple-zeros",
       "previousRecordId": "novarax-titan20-simple-rerounded-factors",
       "issuedAt": 1797182547633,
       "startedAt": 1797182551002,
-      "workerId": "bx_6tr86apk"
+      "workerId": "bx_6tr86apk",
+      "uploaded": true
     }
   },
   "pending": [],
