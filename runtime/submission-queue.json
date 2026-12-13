@@ -13,8 +13,10 @@
     "boat": {
       "memoryReplayOf": "abbf97ad-2685-4f67-b989-b6b11e738549",
       "setupLease": 1797182938592,
-      "retryAt": 1797183034724,
+      "retryAt": 1797182958662,
+      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1797182944724,
+      "lastProviderStatus": 400,
       "retiredWorkerId": "bx_6tr86apk",
       "allocationPinned": true,
       "baseCommitSha": "658e201d02a36d607fa03213dec1d2a6ed58c472",
