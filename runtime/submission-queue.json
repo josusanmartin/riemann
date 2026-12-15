@@ -11,7 +11,10 @@
       "baseCommitSha": "826322d6239038f5962d3c6b762aac2bce353297",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-marked9m-simple",
-      "issuedAt": 1797332230963
+      "issuedAt": 1797332230963,
+      "startedAt": 1797332234856,
+      "setupLease": 1797332234856,
+      "retryAt": 1797332324856
     }
   },
   "pending": [],
