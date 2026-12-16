@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "01e4c3a1-a2fb-4569-a3ba-002d82b2c97e",
       "setupLease": 1797398309987,
-      "retryAt": 1797398399987,
+      "retryAt": 1797398405980,
+      "assignedAt": 1797398315980,
       "retiredWorkerId": "bx_ftqwsy74",
       "allocationPinned": true,
       "baseCommitSha": "826322d6239038f5962d3c6b762aac2bce353297",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-marked9m-compact-distinct",
       "issuedAt": 1797398306558,
-      "startedAt": 1797398309987
+      "startedAt": 1797398309987,
+      "workerId": "bx_bhh3kyap"
     }
   },
   "pending": [],
