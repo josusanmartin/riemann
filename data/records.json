@@ -3047,5 +3047,31 @@
     "pullRequestUrl": null,
     "summary": "Under the site RH foundation, the proposed simple bound is the 200-digit Farey-optimal rational lower bound (~0.715123501694364390) on (T,2T] and (0,T]. Adapted from Kristian Muri Knausgård, knausgard-rh-marked9m-compact-distinct and knausgard-rh-marked9m-simple, Apache-2.0. Extends the detector basis to 24 with folded integer mixed moments, 77-column Y1M, split BP/EI verification, and 2^-33 refined 13-block integer factors minimizing residual error EI.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "yi-liu-r87c-k24-s33-f200-distinct",
+    "track": "critical-line",
+    "date": "2026-12-16",
+    "author": "Yi Liu",
+    "github": "xbx61",
+    "title": "Certified critical-line bound 0.857561750847182195131540955433",
+    "method": "K=24 exact Gram, 77-col Y1M, 2^-33 13-block factor grid, bilinear folded moments, split BP/EI, 200-digit Farey optimal bound.",
+    "model": "Google Gemini 4 Neon, OpenAI GPT-6.2 Astra, DeepSeek, Doubao",
+    "harness": "Antigravity",
+    "scoreDecimal": "0.857561750847182195131540955433",
+    "scorePercent": "85.7561750847182195131540955433",
+    "exactRational": {
+      "numerator": "54092001652512406729753237518753662494685797947416143921995577471154541391019255041214288380813111176442353299894758857036899269209981588193733768828933557404115591162769237136663321535455195639328752",
+      "denominator": "63076509183245534468691594652207849847286315942551259498009760593934087002419914650491788232947292103627990975014635013553312531413754675967829518622029006039966923308376802361948967648482512165963109"
+    },
+    "exactExpression": "(54092001652512406729753237518753662494685797947416143921995577471154541391019255041214288380813111176442353299894758857036899269209981588193733768828933557404115591162769237136663321535455195639328752 : ℝ) / 63076509183245534468691594652207849847286315942551259498009760593934087002419914650491788232947292103627990975014635013553312531413754675967829518622029006039966923308376802361948967648482512165963109",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/90b11f08839c5f4a8c2e53b8f789f7310050ad87/submissions/yi-liu-r87c-k24-s33-f200-distinct/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/90b11f08839c5f4a8c2e53b8f789f7310050ad87/submissions/yi-liu-r87c-k24-s33-f200-distinct/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Under the site RH foundation, the proposed distinct critical-line bound is the 200-digit Farey-optimal rational lower bound (~0.857561750847182195) on (T,2T] and (0,T]. Adapted from Kristian Muri Knausgård, knausgard-rh-marked9m-compact-distinct and knausgard-rh-marked9m-simple, Apache-2.0. Extends the detector basis to 24 with folded integer mixed moments, 77-column Y1M, split BP/EI verification, and 2^-33 refined 13-block integer factors minimizing residual error EI.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
