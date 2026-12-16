@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-01e4c3a1-a2fb-4569-a3ba-002d82b2c97e",
+    "jobId": "01e4c3a1-a2fb-4569-a3ba-002d82b2c97e",
+    "proofDigest": "7450ff77998db0712c73b7a4c8a6897e8156156b24a41d7956b41a50b47d4153",
+    "ownerKey": "110bdd30cf0eaebc4ca8066214b5ab92e2eefd0431fd53a4ab2d252ef4eac0ab",
+    "submissionKey": "1f965108c7b8d2f0e776c1dc568d44cbf331064a689b674711e9c416bd1457f2",
+    "enqueuedAt": "2026-12-16T05:12:13.305Z",
+    "boat": {
+      "baseCommitSha": "826322d6239038f5962d3c6b762aac2bce353297",
+      "track": "critical-line",
+      "previousRecordId": "knausgard-rh-marked9m-compact-distinct",
+      "issuedAt": 1797397933304
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2927,7 +2940,7 @@
   "daily": {
     "day": "2026-12-16",
     "attempts": {
-      "110bdd30cf0eaebc4ca8066214b5ab92e2eefd0431fd53a4ab2d252ef4eac0ab": 2
+      "110bdd30cf0eaebc4ca8066214b5ab92e2eefd0431fd53a4ab2d252ef4eac0ab": 3
     }
   }
 }
