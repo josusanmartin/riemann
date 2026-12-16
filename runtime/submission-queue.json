@@ -1,34 +1,35 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-7fb601ac-8b73-476b-a257-210fc3e8124c",
-    "jobId": "7fb601ac-8b73-476b-a257-210fc3e8124c",
-    "proofDigest": "77f432996e7fa2e714a51dc93a8c18a9cf9a349605bc796813030a4f23386bf4",
-    "ownerKey": "110bdd30cf0eaebc4ca8066214b5ab92e2eefd0431fd53a4ab2d252ef4eac0ab",
-    "submissionKey": "366be3414e3d9e5ee9d5b406b65caec88a39e6085d604476d795d019bff85462",
-    "enqueuedAt": "2026-12-16T01:58:10.805Z",
-    "recoveredJobIds": [
-      "98856ed2-6004-45b5-be06-9336c04eabd1"
-    ],
-    "boat": {
-      "memoryReplayOf": "98856ed2-6004-45b5-be06-9336c04eabd1",
-      "setupLease": 1797386643998,
-      "retryAt": 1797386733998,
-      "assignedAt": 1797386626835,
-      "stagedAt": 1797386649015,
-      "retiredWorkerId": "bx_p848qg9y",
-      "allocationPinned": true,
-      "baseCommitSha": "826322d6239038f5962d3c6b762aac2bce353297",
-      "track": "simple-zeros",
-      "previousRecordId": "knausgard-rh-marked9m-simple",
-      "issuedAt": 1797386617671,
-      "startedAt": 1797386620712,
-      "workerId": "bx_a3j9mtgg",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "7fb601ac-8b73-476b-a257-210fc3e8124c",
+      "proofDigest": "77f432996e7fa2e714a51dc93a8c18a9cf9a349605bc796813030a4f23386bf4",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+      "feedback": {
+        "code": "lean-elaboration-failed",
+        "stage": "lean-compilation",
+        "title": "Lean could not elaborate the proof",
+        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
+        "retryable": false,
+        "location": {
+          "file": "Solution.lean",
+          "line": 6,
+          "column": 0
+        }
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-16T02:53:39.148Z",
+      "recoveredJobIds": [
+        "98856ed2-6004-45b5-be06-9336c04eabd1"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "98856ed2-6004-45b5-be06-9336c04eabd1"
+    },
     {
       "jobId": "f0b97b41-edc5-4cb6-ab0e-e34a1b9a4e32",
       "proofDigest": "71f532000965d1ce43ac7ee92ba4a40a73be5a2c22f0d4fa242ef96762884191",
@@ -2916,15 +2917,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b57e53906576a17f87f812b2a86268c2de16246c/submissions/five-point-pyramid",
       "completedAt": "2026-10-01T11:35:52.279Z"
-    },
-    {
-      "jobId": "40cc5f7c-2afa-4738-ab4a-845a0022e615",
-      "proofDigest": "84e24554f1870d22faf749f353edcd9015e0dc329a250a5f36348632a25bd4a0",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/958b0501e5840199bcfc85d4dd1a672d9a8a9ce6/submissions/attempt-002",
-      "completedAt": "2026-10-01T01:47:03.775Z"
     }
   ],
   "daily": {
