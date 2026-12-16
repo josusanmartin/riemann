@@ -14,9 +14,8 @@
       "memoryReplayOf": "01e4c3a1-a2fb-4569-a3ba-002d82b2c97e",
       "setupLease": 1797398332389,
       "retryAt": 1797398422389,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1797398315980,
-      "lastProviderStatus": 400,
+      "stagedAt": 1797398337674,
       "retiredWorkerId": "bx_ftqwsy74",
       "allocationPinned": true,
       "baseCommitSha": "826322d6239038f5962d3c6b762aac2bce353297",
@@ -24,7 +23,8 @@
       "previousRecordId": "knausgard-rh-marked9m-compact-distinct",
       "issuedAt": 1797398306558,
       "startedAt": 1797398309987,
-      "workerId": "bx_bhh3kyap"
+      "workerId": "bx_bhh3kyap",
+      "uploaded": true
     }
   },
   "pending": [],
