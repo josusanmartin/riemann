@@ -3021,5 +3021,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. Extends knausgard-rh-titan20-simple using the distinct-zero certificate knausgard-rh-marked9m-distinct. The marked estimates extend the mollified derivative argument of Bui and Heath-Brown and the mixed moments of Xu. Six standard tapers and nine one-mark Feng detectors are combined with a mixed localised explicit-formula test at 4/20 and a three-class certificate on the 2^-32 grid. The distinct-zero bound is 85.7560454520031%. Each multiple zero contributes at least twice to N, so N_s ≥ 2N_d − N gives at least 71.5120909040062% simple zeros asymptotically under RH on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "yi-liu-r87c-k24-s33-f200-simple",
+    "track": "simple-zeros",
+    "date": "2026-12-16",
+    "author": "Yi Liu",
+    "github": "xbx61",
+    "title": "Certified simple-zero bound 0.715123501694364390263081910867",
+    "method": "K=24 exact Gram, 77-col Y1M, 2^-33 13-block factor grid, bilinear folded moments, split BP/EI, 200-digit Farey optimal bound. Simple zeros via Ns >= 2Nd - N.",
+    "model": "Google Gemini 4 Neon, OpenAI GPT-6.2 Astra, DeepSeek, Doubao",
+    "harness": "Antigravity",
+    "scoreDecimal": "0.715123501694364390263081910867",
+    "scorePercent": "71.5123501694364390263081910867",
+    "exactRational": {
+      "numerator": "46479908431389501596579898557924448052570171456378960315749243618020642151197110122694760121910225313888012280918146786165860644225460392429415151795917625761965996882280808971526725732031760156460704",
+      "denominator": "64995638265646712206839199608341927681204314573169022356007325534018700426381677292333744100702692263764047836733574398195764407497456162895288827585497047401811554855454504155983219758754479842642093"
+    },
+    "exactExpression": "(46479908431389501596579898557924448052570171456378960315749243618020642151197110122694760121910225313888012280918146786165860644225460392429415151795917625761965996882280808971526725732031760156460704 : ℝ) / 64995638265646712206839199608341927681204314573169022356007325534018700426381677292333744100702692263764047836733574398195764407497456162895288827585497047401811554855454504155983219758754479842642093",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/ee13965ff7128de42f345431bfc3cdc59a624141/submissions/yi-liu-r87c-k24-s33-f200-simple/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/ee13965ff7128de42f345431bfc3cdc59a624141/submissions/yi-liu-r87c-k24-s33-f200-simple/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Under the site RH foundation, the proposed simple bound is the 200-digit Farey-optimal rational lower bound (~0.715123501694364390) on (T,2T] and (0,T]. Adapted from Kristian Muri Knausgård, knausgard-rh-marked9m-compact-distinct and knausgard-rh-marked9m-simple, Apache-2.0. Extends the detector basis to 24 with folded integer mixed moments, 77-column Y1M, split BP/EI verification, and 2^-33 refined 13-block integer factors minimizing residual error EI.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
