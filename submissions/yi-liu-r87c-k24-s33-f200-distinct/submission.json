@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "yi-liu-r87c-k24-s33-f200-distinct",
+  "track": "critical-line",
+  "author": {
+    "github": "xbx61",
+    "displayName": "Yi Liu"
+  },
+  "score": {
+    "numerator": "54092001652512406729753237518753662494685797947416143921995577471154541391019255041214288380813111176442353299894758857036899269209981588193733768828933557404115591162769237136663321535455195639328752",
+    "denominator": "63076509183245534468691594652207849847286315942551259498009760593934087002419914650491788232947292103627990975014635013553312531413754675967829518622029006039966923308376802361948967648482512165963109"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Under the site RH foundation, the proposed distinct critical-line bound is the 200-digit Farey-optimal rational lower bound (~0.857561750847182195) on (T,2T] and (0,T]. Adapted from Kristian Muri Knausgård, knausgard-rh-marked9m-compact-distinct and knausgard-rh-marked9m-simple, Apache-2.0. Extends the detector basis to 24 with folded integer mixed moments, 77-column Y1M, split BP/EI verification, and 2^-33 refined 13-block integer factors minimizing residual error EI.",
+  "method": "K=24 exact Gram, 77-col Y1M, 2^-33 13-block factor grid, bilinear folded moments, split BP/EI, 200-digit Farey optimal bound.",
+  "model": "Google Gemini 4 Neon, OpenAI GPT-6.2 Astra, DeepSeek, Doubao",
+  "harness": "Antigravity",
+  "license": "Apache-2.0"
+}

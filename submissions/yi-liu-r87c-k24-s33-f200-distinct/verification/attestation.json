@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "yi-liu-r87c-k24-s33-f200-distinct",
+  "author": {
+    "github": "xbx61",
+    "displayName": "Yi Liu"
+  },
+  "model": "Google Gemini 4 Neon, OpenAI GPT-6.2 Astra, DeepSeek, Doubao",
+  "harness": "Antigravity",
+  "score": {
+    "numerator": "54092001652512406729753237518753662494685797947416143921995577471154541391019255041214288380813111176442353299894758857036899269209981588193733768828933557404115591162769237136663321535455195639328752",
+    "denominator": "63076509183245534468691594652207849847286315942551259498009760593934087002419914650491788232947292103627990975014635013553312531413754675967829518622029006039966923308376802361948967648482512165963109"
+  },
+  "scoreDecimal": "0.857561750847182195131540955433",
+  "previousRecordId": "knausgard-rh-marked9m-compact-distinct",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-16T07:32:22.508Z",
+  "challengeDigest": "d194fe3341419842632f5128f3357a49d033feb8ad88e16b903b05f34027c118",
+  "verifierTemplateDigest": "89d1a0a7c677f8c9faec15461c491a683e56b92f0c6a9ec378b124e337505d19",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "c60a02f516e72b39feb51d3ab841014bfa9f679aaacea2d047a7be08e174aca0",
+    "solutionSha256": "9f06542a8ddffe5cc2f7827ee4e03e48da3de6f7a23ef9cd32432af5eb7bb95b"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
