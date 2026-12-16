@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-10e6e7dc-fbf4-4691-8e88-6792ee90b19b",
-    "jobId": "10e6e7dc-fbf4-4691-8e88-6792ee90b19b",
-    "proofDigest": "7450ff77998db0712c73b7a4c8a6897e8156156b24a41d7956b41a50b47d4153",
-    "ownerKey": "110bdd30cf0eaebc4ca8066214b5ab92e2eefd0431fd53a4ab2d252ef4eac0ab",
-    "submissionKey": "1f965108c7b8d2f0e776c1dc568d44cbf331064a689b674711e9c416bd1457f2",
-    "enqueuedAt": "2026-12-16T05:12:13.305Z",
-    "recoveredJobIds": [
-      "01e4c3a1-a2fb-4569-a3ba-002d82b2c97e"
-    ],
-    "boat": {
-      "memoryReplayOf": "01e4c3a1-a2fb-4569-a3ba-002d82b2c97e",
-      "setupLease": 1797398332389,
-      "retryAt": 1797398422389,
-      "assignedAt": 1797398315980,
-      "stagedAt": 1797398337674,
-      "retiredWorkerId": "bx_ftqwsy74",
-      "allocationPinned": true,
-      "baseCommitSha": "826322d6239038f5962d3c6b762aac2bce353297",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-marked9m-compact-distinct",
-      "issuedAt": 1797398306558,
-      "startedAt": 1797398309987,
-      "workerId": "bx_bhh3kyap",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "10e6e7dc-fbf4-4691-8e88-6792ee90b19b",
+      "proofDigest": "7450ff77998db0712c73b7a4c8a6897e8156156b24a41d7956b41a50b47d4153",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/90b11f08839c5f4a8c2e53b8f789f7310050ad87/submissions/yi-liu-r87c-k24-s33-f200-distinct",
+      "completedAt": "2026-12-16T07:32:22.789Z",
+      "recoveredJobIds": [
+        "01e4c3a1-a2fb-4569-a3ba-002d82b2c97e"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "01e4c3a1-a2fb-4569-a3ba-002d82b2c97e"
+    },
     {
       "jobId": "1ac1b60c-23b0-4788-9df3-ff41336eb3f9",
       "proofDigest": "d1f8fc26cb60fa5a6a41203faa6cd9b0a3cced51ef555964759c71431f81e11f",
@@ -2926,28 +2914,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/166dd32a9480d4b99d3757a973fb948188e2daa7/submissions/attempt-005",
       "completedAt": "2026-10-01T21:44:36.249Z"
-    },
-    {
-      "jobId": "d711892c-9fda-46d0-bd58-d91cd717a60a",
-      "proofDigest": "8880fb6c2dec138484fc51fa9b9e1f53cd79eb0e230420a69d3b719dc257b645",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-      "feedback": {
-        "code": "lean-elaboration-failed",
-        "stage": "lean-compilation",
-        "title": "Lean could not elaborate the proof",
-        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
-        "retryable": false,
-        "location": {
-          "file": "Solution.lean",
-          "line": 5197,
-          "column": 31
-        }
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-10-01T19:03:43.505Z"
     }
   ],
   "daily": {
