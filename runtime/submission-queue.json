@@ -8,13 +8,14 @@
     "submissionKey": "1f965108c7b8d2f0e776c1dc568d44cbf331064a689b674711e9c416bd1457f2",
     "enqueuedAt": "2026-12-16T05:12:13.305Z",
     "boat": {
+      "setupLease": 1797397936719,
+      "retryAt": 1797398026719,
+      "allocationPinned": true,
       "baseCommitSha": "826322d6239038f5962d3c6b762aac2bce353297",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-marked9m-compact-distinct",
       "issuedAt": 1797397933304,
-      "startedAt": 1797397936719,
-      "setupLease": 1797397936719,
-      "retryAt": 1797398026719
+      "startedAt": 1797397936719
     }
   },
   "pending": [],
