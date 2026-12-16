@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-98856ed2-6004-45b5-be06-9336c04eabd1",
+    "jobId": "98856ed2-6004-45b5-be06-9336c04eabd1",
+    "proofDigest": "77f432996e7fa2e714a51dc93a8c18a9cf9a349605bc796813030a4f23386bf4",
+    "ownerKey": "110bdd30cf0eaebc4ca8066214b5ab92e2eefd0431fd53a4ab2d252ef4eac0ab",
+    "submissionKey": "366be3414e3d9e5ee9d5b406b65caec88a39e6085d604476d795d019bff85462",
+    "enqueuedAt": "2026-12-16T01:58:10.805Z",
+    "boat": {
+      "baseCommitSha": "826322d6239038f5962d3c6b762aac2bce353297",
+      "track": "simple-zeros",
+      "previousRecordId": "knausgard-rh-marked9m-simple",
+      "issuedAt": 1797386290805
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2902,7 +2915,7 @@
     }
   ],
   "daily": {
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "attempts": {
       "110bdd30cf0eaebc4ca8066214b5ab92e2eefd0431fd53a4ab2d252ef4eac0ab": 1
     }
