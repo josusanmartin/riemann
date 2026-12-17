@@ -1,6 +1,6 @@
 import { expect, it } from "vitest";
 import { getRecords, records } from "./records";
-import { competitionIncumbent } from "./challenge";
+import { boardIds, boardRules, competitionIncumbent } from "./challenge";
 import { assertCurrentRecord, buildRecordEntry } from "./github-promotion";
 import { prepareDirectSubmission } from "./direct-submission";
 import { GET } from "../app/api/leaderboard/route";
@@ -47,7 +47,7 @@ it("generates different trusted Lean statements from the same claimed score", as
   const { join, resolve } = await import("node:path");
   const root = mkdtempSync(join(tmpdir(), "riemann-tracks-"));
   try {
-    for (const track of ["critical-line", "simple-zeros"] as const) {
+    for (const track of boardIds) {
       const dir = join(root, track);
       const out = join(dir, "out");
       mkdirSync(join(dir, "proof"), { recursive: true });
@@ -62,9 +62,14 @@ it("generates different trusted Lean statements from the same claimed score", as
       const reference = readFileSync(join(out, "comparator/Challenge/Candidate.lean"), "utf8");
       const meta = JSON.parse(readFileSync(join(out, "verification-artifacts/bound.prepared.json"), "utf8"));
       expect(meta).toMatchObject({ track, previousRecordId: incumbent.id });
-      const count = track === "simple-zeros" ? "Zeta23.Nsimple" : "N0star";
-      expect(reference).toContain("≤ " + count + " T (2 * T)");
-      expect(reference).toContain("≤ " + count + " 0 T");
+      const template = readFileSync(join("challenge/templates", boardRules[track].template), "utf8");
+      expect(reference).toBe(template);
+      const spec = readFileSync(join(out, "comparator/ChallengeDeps/CandidateSpec.lean"), "utf8");
+      expect(spec.includes("import Main")).toBe(track !== "unconditional");
+      expect(spec.includes("import Multiplicity")).toBe(["simple-or-double", "second-moment"].includes(track));
+      expect(spec).toContain(incumbent.exactExpression);
+      if (track === "second-moment") expect(reference).toContain("(RiemannCounts.second 0 T : ℝ) ≤ Zeta23.Ncount 0 T");
+      if (track === "simple-or-double") expect(reference).toContain("≤ RiemannCounts.low T (2 * T)");
     }
   } finally { rmSync(root, { recursive: true, force: true }); }
 });

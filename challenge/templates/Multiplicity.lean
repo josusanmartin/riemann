@@ -21,10 +21,10 @@ theorem two_low_of_second (a b : ℝ) :
     Finset.mul_sum, ← Finset.sum_add_distrib]
   refine Finset.sum_le_sum fun ρ _ => ?_
   by_cases hm : zeroMult ρ ≤ 2
-  · rw [if_pos hm]
+  · rw [ite_eq_left hm]
     have h : zeroMult ρ ≤ zeroMult ρ ^ 2 := Nat.le_self_pow (by decide) _
     omega
-  · rw [if_neg hm, mul_zero, zero_add, pow_two]
+  · rw [ite_eq_right hm, mul_zero, zero_add, pow_two]
     exact Nat.mul_le_mul_right _ (by omega)
 
 theorem two_low_of_distinct (a b : ℝ) :
@@ -60,6 +60,31 @@ theorem low_benchmark {a b ε : ℝ}
     (h : (second a b : ℝ) ≤ (1651/1250 + 2*ε) * (Ncount a b : ℝ)) :
     (2099/2500 - ε) * (Ncount a b : ℝ) ≤ low a b := by
   linarith [low_of_second h]
+
+/-- Convert a reciprocal second-moment score directly to a lower bound. -/
+theorem low_of_reciprocal {a b k : ℝ} (hk : 0 < k)
+    (h : k * (second a b : ℝ) ≤ Ncount a b) :
+    ((3 - 1/k)/2) * (Ncount a b : ℝ) ≤ low a b := by
+  apply low_of_second
+  rw [one_div, le_inv_mul_iff₀ hk]
+  exact h
+
+/-- A moment bound with vanishing error gives a reciprocal score with vanishing error.
+    This algebraic step works separately in either interval. -/
+theorem reciprocal_bound {a b c ε : ℝ} (hc : 1 ≤ c) (hε : 0 < ε)
+    (h : (second a b : ℝ) ≤ (c + ε) * (Ncount a b : ℝ)) :
+    (1/c - ε) * (second a b : ℝ) ≤ Ncount a b := by
+  have hn : 0 ≤ (Ncount a b : ℝ) := Nat.cast_nonneg _
+  rcases le_total (1/c) ε with hsmall | hlarge
+  · exact (mul_nonpos_of_nonpos_of_nonneg (sub_nonpos.mpr hsmall) (Nat.cast_nonneg _)).trans hn
+  have hc0 : 0 < c := by linarith
+  have hcoeff : (1/c - ε) * (c + ε) ≤ 1 := by
+    have hinv : 1/c ≤ 1 := by rw [div_le_iff₀ hc0]; simpa using hc
+    nlinarith [one_div_mul_cancel hc0.ne', mul_le_mul_of_nonneg_right (hinv.trans hc) hε.le]
+  calc
+    _ ≤ (1/c - ε) * ((c + ε) * (Ncount a b : ℝ)) :=
+      mul_le_mul_of_nonneg_left h (sub_nonneg.mpr hlarge)
+    _ ≤ _ := by rw [← mul_assoc]; exact mul_le_of_le_one_left hn hcoeff
 
 end RiemannCounts
 end

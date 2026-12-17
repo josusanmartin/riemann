@@ -31,7 +31,7 @@ import { signInToAccountView } from "@/lib/auth-actions";
 import { repositoryUrl } from "@/lib/site";
 import { competitions } from "@/lib/competitions";
 import { notFound } from "next/navigation";
-import { competitionIncumbent, competitionTrackSchema } from "@/lib/challenge";
+import { boardRules, competitionIncumbent, competitionTrackSchema, rationalToDecimal } from "@/lib/challenge";
 import { readFileSync } from "node:fs";
 import { records } from "@/lib/records";
 import { isGitHubPromotionConfigured } from "@/lib/github-promotion";
@@ -63,10 +63,10 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
   const parsed = competitionTrackSchema.safeParse((await searchParams).track ?? "critical-line");
   if (!parsed.success) notFound();
   const track = parsed.data;
-  const simple = track === "simple-zeros";
+  const rules = boardRules[track];
   const competition = competitions[track];
-  const guide = simple ? "/submit/agent?track=simple-zeros" : "/submit/agent";
-  const source = simple ? readFileSync("challenge/templates/Simple.Candidate.lean", "utf8") : submissionStarterSource;
+  const guide = `/submit/agent?track=${track}`;
+  const source = track === "critical-line" ? submissionStarterSource : readFileSync(`challenge/templates/${rules.template}`, "utf8");
   const session = await getSession();
   const github = session?.user.githubLogin;
   const current = competitionIncumbent(records, track);
@@ -95,9 +95,9 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         <div className="shell inner-hero-grid">
           <div>
             <span className="eyebrow">Submit a formal improvement</span>
-            <h1>{simple ? "Submit a simple-zero bound" : "Submit a distinct-zero bound"}</h1>
+            <h1>{competition.shortTitle}</h1>
             <Link className="agent-guide-link" href="/challenges">Choose a different challenge</Link>
-            <p>Enter an exact rational bound and upload your Lean source. The web form and CLI use the same queue and formal verifier.</p>
+            <p>{competition.description} Enter the exact score and upload your Lean source. <Link className="agent-guide-link" href={competition.rules}>Scoring rules</Link></p>
             <Link className="agent-guide-link" href="/privacy">What stays private and what gets published</Link>
             <div className="hero-actions">
               <a className="button button-lime" href="#submit-proof">{github ? "Go to submission form" : "View score to beat"}</a>
@@ -123,7 +123,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
               </p>
             </div>
             {!github && isGitHubAuthConfigured && (
-              <form action={signInToAccountView.bind(null, simple ? "simple-zeros" : "submit")}>
+              <form action={signInToAccountView.bind(null, track)}>
                 <button className="button button-lime" type="submit">
                   <Github size={17} /> Sign in to submit
                 </button>
@@ -190,7 +190,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
           <ul className="template-check-list">
             <li><Check size={15} /> Exactly three required theorem declarations</li>
             <li><Check size={15} /> One UTF-8 Lean file, at most 2 MB</li>
-            <li><Check size={15} /> Use <code>riemannHypothesis</code> in your proof. The verifier includes its proof in the kernel replay.</li>
+            <li><Check size={15} /> {rules.rh ? "The verifier includes the pinned proof of RH in the kernel replay." : "The verifier omits the supplied RH proof and interface on this board."}</li>
           </ul>
         </div>
         <CodeBlock label="Solution.lean · downloadable starter">
@@ -215,7 +215,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         <dl className="rate-limit-facts">
           <div><dt>Used</dt><dd>{dailyUsage ? `${dailyUsage.used}/${dailyUsage.limit}` : github ? "Usage unavailable" : "Sign in to view"}</dd></div>
           <div><dt>Reset</dt><dd>{dailyUsage ? `${dailyUsage.retryAt.slice(0, 10)} 00:00 UTC` : "00:00 UTC"}</dd></div>
-          <div><dt>Queue</dt><dd>1 worker per leaderboard</dd></div>
+          <div><dt>Queue</dt><dd>2 standard workers shared across boards</dd></div>
         </dl>
       </section>
 
@@ -235,13 +235,15 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
           <div>
             <span className="eyebrow">Competitive direct verifier</span>
             <h2>Submit your proof</h2>
+            {track === "second-moment" && <p>For an upper bound C = p/q on the second moment, enter the reciprocal score q/p. For example, C = 13/10 gives a score of 10/13.</p>}
             <p>Beat the exact fraction in both intervals. A submission uses one daily slot when it joins the queue.</p>
             {github && <p><Link className="text-link" href="/dashboard">Find earlier attempts and logs on both boards</Link></p>}
             {boatSelected() && <p>Verification can take up to {verificationDuration} per attempt, plus time in the queue.</p>}
           </div>
           <div className="current-record-chip">
-            <span>{current.id === "simple-zeros:opening" ? "Opening threshold" : "Current formal record"}</span>
-            {"scorePercent" in current && <strong>{truncateDecimalString(current.scorePercent, 10)}%</strong>}
+            <span>{current.id.endsWith(":opening") ? "Opening threshold" : "Current formal record"}</span>
+            <strong>{truncateDecimalString("scorePercent" in current ? current.scorePercent :
+              rationalToDecimal((BigInt(current.exactRational.numerator) * 100n).toString(), current.exactRational.denominator, 12), 10)}%</strong>
             <ExactBound exactRational={current.exactRational} exactExpression={current.exactExpression} />
           </div>
         </div>
@@ -255,7 +257,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         </div>
 
         {github && !session?.user.githubId && isGitHubAuthConfigured && (
-          <form action={signInToAccountView.bind(null, simple ? "simple-zeros" : "submit")} className="submission-locked-card">
+          <form action={signInToAccountView.bind(null, track)} className="submission-locked-card">
             <p>Refresh your GitHub sign-in to attach new submissions to your permanent account ID.</p>
             <button className="button button-dark" type="submit"><Github size={17} /> Refresh GitHub sign-in</button>
           </form>
@@ -278,7 +280,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
               <p>Accepted records show your GitHub handle and the public name you choose.</p>
             </div>
             {isGitHubAuthConfigured ? (
-              <form action={signInToAccountView.bind(null, simple ? "simple-zeros" : "submit")}>
+              <form action={signInToAccountView.bind(null, track)}>
                 <button className="button button-dark" type="submit"><Github size={17} /> Sign in with GitHub</button>
               </form>
             ) : (
@@ -299,7 +301,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
           <li><Check size={15} /> Lean source only</li>
           <li><Check size={15} /> 2 MB maximum</li>
           <li><Check size={15} /> {dailyLimit} admitted uploads per UTC day</li>
-          <li><Check size={15} /> FIFO · 1 worker per leaderboard</li>
+          <li><Check size={15} /> One active job per board</li>
           <li><Check size={15} /> Apache-2.0</li>
         </ul>
       </section>

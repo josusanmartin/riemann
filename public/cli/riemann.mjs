@@ -39,7 +39,7 @@ const help = `Riemann proof submissions · Node.js 22+
   node riemann.mjs whoami
   node riemann.mjs logout
   node riemann.mjs library [--pilot]
-  node riemann.mjs record [--track critical-line|simple-zeros]
+  node riemann.mjs record [--track critical-line|simple-zeros|simple-or-double|unconditional|second-moment]
   Add --track simple-zeros to submit to the simple-zero leaderboard.
   node riemann.mjs submit Solution.lean --metadata candidate.json --dry-run
   node riemann.mjs submit Solution.lean --metadata candidate.json --accept-license [--receipt FILE]
@@ -391,8 +391,8 @@ async function login({ manual, finish }) {
 
 function trackQuery(track) {
   if (track === undefined || track === "critical-line") return "";
-  if (track === "simple-zeros") return "?track=simple-zeros";
-  fail("Choose --track critical-line or --track simple-zeros.");
+  if (["simple-zeros", "simple-or-double", "unconditional", "second-moment"].includes(track)) return "?track=" + track;
+  fail("Choose a supported --track from riemann help.");
 }
 
 async function main() {

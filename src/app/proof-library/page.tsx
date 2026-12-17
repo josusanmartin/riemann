@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CodeBlock } from "@/components/code-block";
+import { boardIds } from "@/lib/challenge";
+import { competitions } from "@/lib/competitions";
 import { publicRecords } from "@/lib/records";
 import { acceptedProofExamples } from "@/lib/accepted-proof-examples";
 import { truncateDecimalString } from "@/components/format";
@@ -56,10 +58,11 @@ export default function Library() {
     </section>
     <section id="accepted"><h2>Accepted proof examples</h2>
       <p>Each new leaderboard record appears here when its source and receipt are published. Read or adapt the Lean source and credit its authors. For a compiled module you can import by name, use the ranked catalog below.</p>
-      {(["critical-line", "simple-zeros"] as const).map(track => {
+      {boardIds.map(track => {
         const examples = accepted.filter(example => example.track === track);
+        if (!examples.length) return null;
         return <div key={track}>
-          <h3>{track === "critical-line" ? "Distinct zeros" : "Simple zeros"} ({examples.length})</h3>
+          <h3>{competitions[track].shortTitle} ({examples.length})</h3>
           <SourceList examples={examples.slice(0, 3)} />
           {examples.length > 3 && <details><summary>Show {examples.length - 3} earlier examples</summary>
             <SourceList examples={examples.slice(3)} />

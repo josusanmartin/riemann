@@ -1,13 +1,11 @@
 import { z } from "zod";
 
-export const trackSchema = z.enum([
-  "critical-line",
-  "simple-zeros",
-  "simple-critical-line",
-  "distinct-zeros",
-]);
+import boards from "../../challenge/templates/boards.json";
 
-export const competitionTrackSchema = z.enum(["critical-line", "simple-zeros"]);
+export const boardRules = boards;
+export const boardIds = Object.keys(boards) as (keyof typeof boards)[];
+export const competitionTrackSchema = z.enum(boardIds);
+export const trackSchema = z.enum([...boardIds, "simple-critical-line", "distinct-zeros"] as const);
 export type CompetitionTrack = z.infer<typeof competitionTrackSchema>;
 
 export type Track = z.infer<typeof trackSchema>;
@@ -105,9 +103,10 @@ export type RecordEntry = z.infer<typeof recordSchema>;
 export function competitionIncumbent(records: RecordEntry[], track: CompetitionTrack) {
   const current = records.filter(record => record.track === track && record.status === "kernel-verified").at(-1);
   if (current) return current;
-  if (track === "simple-zeros") return {
-    id: "simple-zeros:opening", track, exactExpression: "(2 : ℝ) / 3",
-    exactRational: { numerator: "2", denominator: "3" },
+  const opening = boardRules[track].opening;
+  if (opening) return {
+    id: `${track}:opening`, track, exactRational: opening,
+    exactExpression: `(${opening.numerator} : ℝ) / ${opening.denominator}`,
   };
   throw new Error("No kernel-verified current record is available");
 }

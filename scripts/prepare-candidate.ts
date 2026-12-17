@@ -3,6 +3,7 @@ import { basename, join, relative, resolve, sep } from "node:path";
 import contractJson from "../challenge/contract.json";
 import {
   contractSchema,
+  boardRules,
   compareRationals,
   competitionIncumbent,
   rationalToDecimal,
@@ -82,7 +83,17 @@ const solution = await readFile(solutionPath, "utf8");
 
 await writeFile(join(workspace, "comparator", "Main.lean"), await readTemplate("Main.lean"));
 
-const candidateSpec = (await readTemplate("CandidateSpec.lean.tmpl"))
+const rules = boardRules[submission.track];
+let specTemplate = await readTemplate("CandidateSpec.lean.tmpl");
+if (!rules.rh) {
+  specTemplate = specTemplate.replace("import Main\n", "");
+  await writeFile(join(workspace, "comparator", "no-rh"), "1\n");
+}
+if (rules.multiplicity) {
+  await writeFile(join(workspace, "comparator", "Multiplicity.lean"), await readTemplate("Multiplicity.lean"));
+  specTemplate = "import Multiplicity\n" + specTemplate;
+}
+const candidateSpec = specTemplate
   .replace("{{CURRENT_EXPRESSION}}", currentRecord.exactExpression)
   .replace("{{NUMERATOR}}", submission.score.numerator)
   .replace("{{DENOMINATOR}}", submission.score.denominator);
@@ -99,14 +110,14 @@ await writeFile(
 );
 await writeFile(
   join(workspace, "comparator", "Challenge", "Candidate.lean"),
-  await readTemplate(submission.track === "simple-zeros" ? "Simple.Candidate.lean" : "Challenge.Candidate.lean"),
+  await readTemplate(rules.template),
 );
 await writeFile(join(workspace, "comparator", "Solution", "Candidate.lean"), solution);
 // Some valid legacy sources spell the statements directly instead of importing
 // CandidateSpec. Always export the trusted premise alongside the exact source.
 await writeFile(
   join(workspace, "comparator", "Solution", "ExportBundle.lean"),
-  "import Main\nimport Solution.Candidate\n",
+  (rules.rh ? "import Main\n" : "") + "import Solution.Candidate\n",
 );
 
 await writeFile(

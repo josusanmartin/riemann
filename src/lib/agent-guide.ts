@@ -36,7 +36,7 @@ riemann login --finish`,
     },
     {
       heading: "Get the current record and starter",
-      text: "The commands below use your selected challenge. The record command is public. Use the exact rational in its JSON response when comparing bounds.",
+      text: `Use the exact rational returned by the public record command. ${competitions[track].description}`,
       code: `riemann record ${flag}
 curl -fsSLo candidate.json ${host}/cli/candidate.example.json
 curl -fsSLo Solution.lean ${host}${competitions[track].starter}`,

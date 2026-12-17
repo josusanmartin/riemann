@@ -2,23 +2,28 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { CodeBlock } from "@/components/code-block";
 import { cliSource, cliLicense } from "@/lib/cli-release";
+import { notFound } from "next/navigation";
+import { boardIds, competitionTrackSchema } from "@/lib/challenge";
 import { competitions } from "@/lib/competitions";
 import { agentSteps, apiReference, guideIntro } from "@/lib/agent-guide";
 
 export const metadata: Metadata = { title: "Submit from an agent", description: guideIntro };
 
 export default async function AgentGuide({ searchParams }: { searchParams: Promise<{track?: string}> }) {
-  const track = (await searchParams).track === "simple-zeros" ? "simple-zeros" : "critical-line";
+  const parsed = competitionTrackSchema.safeParse((await searchParams).track ?? "critical-line");
+  if (!parsed.success) notFound();
+  const track = parsed.data;
   return (
     <main id="main-content" className="submission-history agent-guide">
       <header className="history-heading">
         <Link href={`/submit?track=${track}`} className="history-back">← Submit a proof</Link>
         <h1>Submit from an agent</h1>
+        <p>Selected challenge · {competitions[track].title}</p>
         <p>{guideIntro}</p>
       </header>
       <nav className="guide-tracks" aria-label="Choose CLI challenge">
-        <Link className="text-link" aria-current={track === "critical-line" ? "page" : undefined} href="/submit/agent">Distinct zeros</Link>
-        <Link className="text-link" aria-current={track === "simple-zeros" ? "page" : undefined} href="/submit/agent?track=simple-zeros">Simple zeros</Link>
+        {boardIds.map(id => <Link key={id} className="text-link" aria-current={track === id ? "page" : undefined}
+          href={`/submit/agent?track=${id}`}>{competitions[id].shortTitle}</Link>)}
       </nav>
       <nav aria-label="Agent resources">
         <a className="text-link" href="/cli/riemann.mjs" download>Download CLI</a>

@@ -165,8 +165,7 @@ export type QueuedVerificationJob = z.infer<typeof queuedVerificationJobSchema>;
 export type QueueCompletionReceipt = z.infer<typeof queueCompletionReceiptSchema>;
 export type SubmissionQueueState = z.infer<typeof submissionQueueStateSchema>;
 
-// Keep the persisted FIFO compatible with existing admissions. The first job of
-// each board can run; a larger retry or legacy worker reserves both slots.
+// Two standard workers can serve different boards. Large retries and legacy jobs run alone.
 export function orderedJobs(state: SubmissionQueueState): QueuedVerificationJob[] {
   return state.active ? [state.active, ...state.pending] : [...state.pending];
 }
@@ -202,7 +201,8 @@ function queuePosition(state: SubmissionQueueState, job: QueuedVerificationJob):
     if (exclusive(entry)) blockers = index + 1;
     else if ((entry.boat?.track ?? "critical-line") === (job.boat?.track ?? "critical-line")) blockers++;
   }
-  return blockers;
+  // When two other tracks occupy the pool, the next distinct board must wait too.
+  return Math.max(1, blockers, ahead.length - 1);
 }
 
 function updateLiveJob(state: SubmissionQueueState, originalId: string, replacement: QueuedVerificationJob) {

@@ -43,3 +43,13 @@ pins, receipt = (json.loads(pathlib.Path(p).read_text()) for p in sys.argv[1:])
 if receipt["nanoda"] != {"version": pins["version"], "sha256": pins["linuxX64Sha256"]}:
     raise ValueError("Positive control used a different independent checker")
 PY
+# The no-RH mode checks exactly three roots. The supplied Main must be unavailable.
+touch prepared/comparator/no-rh
+echo 'import ChallengeDeps' > prepared/comparator/ChallengeDeps/CandidateSpec.lean
+sed 's/:= riemannHypothesis/:= True.intro/' original.lean > prepared/comparator/Challenge/Candidate.lean
+cp prepared/comparator/Challenge/Candidate.lean prepared/comparator/Solution/Candidate.lean
+bash "$here/run-job.sh" "$PWD/prepared" "$PWD/runtime" "$prefix" 12G "$PWD/no-rh.json"
+grep -q '"foundation": "unconditional"' no-rh.json
+{ echo 'import Main'; cat original.lean; } > prepared/comparator/Solution/Candidate.lean
+if bash "$here/run-job.sh" "$PWD/prepared" "$PWD/runtime" "$prefix" 12G "$PWD/rh-leak.json"; then exit 32; fi
+test ! -e rh-leak.json

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { competitionIncumbent, competitionTrackSchema } from "@/lib/challenge";
+import { boardRules, competitionIncumbent, competitionTrackSchema } from "@/lib/challenge";
 import { getRecords } from "@/lib/records";
 
 export function GET(request: Request): NextResponse {
@@ -12,13 +12,15 @@ export function GET(request: Request): NextResponse {
       schemaVersion: 1,
       track: track.data,
       direction: "higher",
+      metric: track.data === "second-moment" ? "N / sum(m²)" : "proportion",
+      includesRH: boardRules[track.data].rh,
       current: records.find(record => record.id === incumbent.id) ?? null,
       entryThreshold: incumbent.exactRational,
       records,
     },
     {
       headers: {
-        "Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=3600",
+        "Cache-Control": "public, max-age=0, must-revalidate",
       },
     },
   );

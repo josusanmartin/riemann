@@ -1,5 +1,6 @@
 "use server";
 
+import { competitionTrackSchema } from "./challenge";
 import { signIn, signOut } from "@/auth";
 
 export async function signInWithGitHub(): Promise<void> {
@@ -7,7 +8,9 @@ export async function signInWithGitHub(): Promise<void> {
 }
 
 export async function signInToAccountView(view: string): Promise<void> {
-  const redirectTo = view === "simple-zeros" ? "/submit?track=simple-zeros" : view === "admin" ? "/admin" : view === "dashboard" ? "/dashboard" : "/submit";
+  const track = competitionTrackSchema.safeParse(view);
+  const redirectTo = track.success ? `/submit?track=${track.data}` :
+    view === "admin" || view === "dashboard" ? `/${view}` : "/submit";
   await signIn("github", { redirectTo });
 }
 

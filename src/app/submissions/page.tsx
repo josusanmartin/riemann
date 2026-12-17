@@ -73,7 +73,7 @@ export default async function SubmissionsIndexPage({ searchParams }: { searchPar
                 <span className="submissions-year">{record.date.slice(0, 4)}</span>
                 <span className="submissions-main">
                   <strong>{record.formalVerification ? record.author : record.title}</strong>
-                  <small>{record.track === "simple-zeros" ? "Simple zeros" : "Distinct zeros"} · {record.formalVerification ? "" : record.author + " · "}{record.method}</small>
+                  <small>{competitions[competitionTrackSchema.parse(record.track)].shortTitle} · {record.formalVerification ? "" : record.author + " · "}{record.method}</small>
                 </span>
                 <span className="submissions-score">
                   {truncateDecimalString(record.scorePercent, record.formalVerification ? 10 : 4)}%
