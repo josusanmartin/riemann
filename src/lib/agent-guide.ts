@@ -68,8 +68,8 @@ curl -fsSLo Solution.lean ${host}${competitions[track].starter}`,
     },
     {
       heading: "Recover an interrupted submission",
-      text: "The private receipt under ~/.riemannzeta/jobs/ holds the signed job handle. Use --receipt FILE to choose a new private receipt file when submitting or recovering. Keep it out of chat and version control. If the upload response was interrupted or you changed machines, active looks up one active or queued attempt for your GitHub identity and saves a fresh receipt when found. Check its submissionId and digest. Your web submission history also includes completed attempts. Check both before resubmitting an uncertain upload.",
-      code: "riemann active",
+      text: "The private receipt under ~/.riemannzeta/jobs/ holds the signed job handle. Use --receipt FILE to choose a new private receipt file when submitting or recovering. Keep it out of chat and version control. If the upload response was interrupted or you changed machines, active looks up one active or queued attempt for your GitHub identity on this board and saves a fresh receipt when found. Check its submissionId and digest. Your web submission history also includes completed attempts. Check both before resubmitting an uncertain upload.",
+      code: `riemann active ${flag}`,
     },
     {
       heading: "Sign out or use an existing token",

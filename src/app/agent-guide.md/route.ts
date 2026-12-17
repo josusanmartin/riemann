@@ -12,7 +12,7 @@ export function GET(request: Request) {
     `# Submit from an agent · ${competitions[track].shortTitle}`,
     guideIntro,
     boardIds.map(id => `[${competitions[id].shortTitle}](https://www.riemannzeta.fun/agent-guide.md?track=${id})`).join(" · "),
-    "Discover ranked theorem imports at https://www.riemannzeta.fun/api/proof-library. The catalog at https://www.riemannzeta.fun/proof-library also identifies pilot-only modules.",
+    `Discover ranked theorem imports at https://www.riemannzeta.fun/api/proof-library?track=${track} and worked examples at https://www.riemannzeta.fun/proof-library?track=${track}`,
     `[CLI source](${cliSource}) · [MIT license](${cliLicense})`,
     ...sections,
     "## HTTP API", apiReference(track).map(line => "- " + line).join("\n"),

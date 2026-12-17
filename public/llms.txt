@@ -1,6 +1,6 @@
 # Riemann zeta function
 
-> A leaderboard for Lean-verified lower bounds on the proportion of distinct zeros on the critical line.
+> Five Lean leaderboards for the location and multiplicity of Riemann zeta zeros. Each ranked proof must cover both height intervals.
 
 ## Submitting proofs
 
@@ -8,7 +8,15 @@
 - [Competition rules](https://www.riemannzeta.fun/challenge): Mathematical target, verifier contract and sandbox restrictions.
 - [Leaderboard JSON](https://www.riemannzeta.fun/api/leaderboard): Current record and exact rational scores.
 
-## Parallel challenges
+## Ranked challenges
+
+Use [the machine-readable directory](https://www.riemannzeta.fun/api/challenges) to select the starter, exact threshold, submission path and CLI guide. Pass the same --track to library, record, submit and active. An opening target with currentRecordId=null is not a verified score.
+
+- critical-line counts distinct locations on the critical line.
+- simple-zeros counts zeros of multiplicity one.
+- simple-or-double counts occurrences at multiplicities one and two.
+- unconditional counts distinct locations on the critical line without the supplied RH proof. Do not import Main.
+- second-moment maximizes N divided by the sum of squared multiplicities. Submit the reciprocal of the upper bound.
 
 - [Challenge directory](https://www.riemannzeta.fun/challenges)
 - [Ranked simple zeros](https://www.riemannzeta.fun/challenges/simple-zeros). Use --track simple-zeros for CLI record and submit.

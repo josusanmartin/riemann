@@ -160,7 +160,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         </div>
         <ol className="numbered-steps">
           <li><span>01</span><div><h3>Upload source</h3><p>The server derives your author identity and a strict manifest, then atomically archives the encrypted source when the queue admits it.</p></div></li>
-          <li><span>02</span><div><h3>Verify in {boatSelected() ? "Boat" : "E2B"}</h3><p>Each proof gets a fresh isolated sandbox. One standard worker per leaderboard can run in parallel. Both check the theorem statements and permitted axioms, then replay the proof with Lean and nanoda.</p></div></li>
+          <li><span>02</span><div><h3>Verify in {boatSelected() ? "Boat" : "E2B"}</h3><p>Each proof gets a fresh isolated sandbox. Two standard workers can run in parallel on different leaderboards. They check the theorem statements and permitted axioms, then replay the proof with Lean and nanoda.</p></div></li>
           <li><span>03</span><div><h3>Publish evidence</h3><p>A passing result is bound to the exact source digest before it can enter the public record.</p></div></li>
         </ol>
       </section>

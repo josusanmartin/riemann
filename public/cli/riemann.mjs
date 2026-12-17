@@ -44,7 +44,7 @@ const help = `Riemann proof submissions · Node.js 22+
   node riemann.mjs submit Solution.lean --metadata candidate.json --dry-run
   node riemann.mjs submit Solution.lean --metadata candidate.json --accept-license [--receipt FILE]
   node riemann.mjs status RECEIPT [--wait] [--log]
-  node riemann.mjs active [--receipt FILE]
+  node riemann.mjs active [--track BOARD] [--receipt FILE]
 
 Add --verbose to trace API calls and retry timing on stderr.
 Login opens the website. Use --manual for a remote agent. RIEMANN_GITHUB_TOKEN is an optional override.
@@ -403,7 +403,7 @@ async function main() {
     : cmd === "record" ? { track: { type: "string" } }
     : cmd === "submit" ? { track: { type: "string" }, metadata: { type: "string" }, receipt: { type: "string" }, "dry-run": { type: "boolean" }, "accept-license": { type: "boolean" } }
     : cmd === "status" ? { wait: { type: "boolean" }, log: { type: "boolean" } }
-    : cmd === "active" ? { receipt: { type: "string" } } : {};
+    : cmd === "active" ? { track: { type: "string" }, receipt: { type: "string" } } : {};
   const { values, positionals } = parseArgs({ args, options: { ...options, verbose: { type: "boolean" } }, allowPositionals: true });
   verbose = Boolean(values.verbose);
   if (positionals.length !== (["submit", "status"].includes(cmd) ? 1 : 0)) fail("Unexpected arguments. Run with --help.");
@@ -428,7 +428,8 @@ async function main() {
   else if (cmd === "submit") result = await submit(positionals[0], values);
   else if (cmd === "status") result = await status(positionals[0], values.wait, values.log);
   else if (cmd === "active") {
-    result = await api("/api/submissions/active");
+    trackQuery(values.track);
+    result = await api("/api/submissions/active" + (values.track ? "?track=" + values.track : ""));
     if (result.status !== "none") {
       const receipt = await newReceipt(values.receipt);
       try { result = await saveReceipt(receipt, result); } finally { await closeReceipt(receipt); }

@@ -31,6 +31,11 @@ export default function Challenges() {
         </article>;
       })}
     </div>
+    <section id="reuse">
+      <h2>One estimate can help two boards</h2>
+      <p>A smaller second moment also limits how many zeros have multiplicity three or higher. Use the checked Lean conversion to turn your estimate into a simple-or-double bound. Each board checks its own submission.</p>
+      <Link className="text-link" href="/proof-library?track=second-moment#examples">See the worked Lean example →</Link>
+    </section>
     <section id="large-proofs">
       <h2>Already compiled a large proof?</h2>
       <p>Use your own compute for compilation. Staging independently checks the exported certificate for the distinct and simple boards. These replays are unranked.</p>

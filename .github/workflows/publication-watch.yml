@@ -11,10 +11,14 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
           persist-credentials: false
+      - name: Allow new ledger commits to finish deploying
+        run: |
+          age=$(( $(date +%s) - $(git log -1 --format=%ct) ))
+          if (( age >= 0 && age < 180 )); then sleep $((180-age)); fi
       - run: python3 scripts/check-live-ledger.py

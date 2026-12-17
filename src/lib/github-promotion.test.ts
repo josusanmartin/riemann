@@ -8,7 +8,7 @@ import {
   records,
 } from "@/lib/records";
 import { prepareDirectSubmission } from "@/lib/direct-submission";
-import { rationalToDecimal, type VerificationAttestation } from "@/lib/challenge";
+import { boardIds, boardRules, competitionIncumbent, rationalToDecimal, type CompetitionTrack, type VerificationAttestation } from "@/lib/challenge";
 import type { E2BVerificationResult } from "@/lib/e2b-verifier";
 import {
   promoteVerifiedSubmission,
@@ -27,8 +27,6 @@ function sha(value: string): string {
 }
 
 const canonicalRecordsSnapshot = `${JSON.stringify(records, null, 2)}\n`;
-
-const candidateScore = improvingFixtureScore(getCurrentRecord().exactRational);
 
 type Comparison = {
   status: "ahead" | "behind" | "identical" | "diverged";
@@ -105,7 +103,9 @@ function fakeGitHub(
   return { fetchImplementation, requests, blobs, getHead: () => head };
 }
 
-async function fixture(recordsSnapshot = canonicalRecordsSnapshot) {
+async function fixture(recordsSnapshot = canonicalRecordsSnapshot, track: CompetitionTrack = "critical-line") {
+  const current = competitionIncumbent(records, track);
+  const candidateScore = improvingFixtureScore(current.exactRational);
   const prepared = prepareDirectSubmission(
     {
       id: "direct-record-test",
@@ -119,7 +119,7 @@ async function fixture(recordsSnapshot = canonicalRecordsSnapshot) {
       acceptLicense: true,
     },
     "direct-solver",
-    getCurrentRecord(),
+    current, track,
   );
   const verifiedAt = new Date().toISOString();
   const attestation: VerificationAttestation = {
@@ -130,7 +130,8 @@ async function fixture(recordsSnapshot = canonicalRecordsSnapshot) {
     harness: prepared.submission.harness,
     score: prepared.submission.score,
     scoreDecimal: rationalToDecimal(candidateScore.numerator, candidateScore.denominator, 30),
-    previousRecordId: getCurrentRecord().id,
+    previousRecordId: current.id,
+    track,
     upstreamCommit: contract.trustedUpstream.commit,
     theoremNames: [
       contract.theorems.strictImprovement,
@@ -149,7 +150,8 @@ async function fixture(recordsSnapshot = canonicalRecordsSnapshot) {
       contract.trustedPaths,
     ),
     kernels: ["lean", "nanoda"],
-    permittedAxioms: contract.permittedAxioms, rhFoundationCommit: contract.trustedUpstream.rh.commit,
+    permittedAxioms: contract.permittedAxioms,
+    ...(boardRules[track].rh ? { rhFoundationCommit: contract.trustedUpstream.rh.commit } : {}),
         compactReplay: { policyVersion: 3, nanoda: {version: nanodaRelease.version, sha256: nanodaRelease.linuxX64Sha256}, referenceSha256: "b".repeat(64), solutionSha256: "c".repeat(64) },
   };
   const result: Extract<E2BVerificationResult, { status: "verified" }> = {
@@ -165,14 +167,14 @@ async function fixture(recordsSnapshot = canonicalRecordsSnapshot) {
 }
 
 describe("automatic GitHub record promotion", () => {
-  it("publishes evidence and the ledger through one non-forced ref update", async () => {
+  it.each(boardIds)("publishes %s evidence and its ledger through one non-forced ref update", async track => {
     const baseCommitSha = "a".repeat(40);
     const github = fakeGitHub(baseCommitSha);
-    const { prepared, result } = await fixture();
+    const { prepared, result } = await fixture(canonicalRecordsSnapshot, track);
     const promotion = await promoteVerifiedSubmission(
       {
         baseCommitSha,
-        previousRecordId: getCurrentRecord().id,
+        previousRecordId: competitionIncumbent(records, track).id,
         proofDigest: prepared.proofDigest,
         issuedAt: Date.now() - 1_000,
         manifest: prepared.manifest,
@@ -211,6 +213,8 @@ describe("automatic GitHub record promotion", () => {
       }
     });
     const promoted = JSON.parse(recordsBlob ?? "[]").at(-1);
+    expect(promoted.track).toBe(track);
+    expect(promoted.rhFoundationCommit).toBe(boardRules[track].rh ? contract.trustedUpstream.rh.commit : undefined);
     expect(promoted.sourceUrl).toContain(promotion.evidenceCommitSha);
     expect(promoted.pullRequestUrl).toBeNull();
     expect(promoted.model).toBe("Test Model");
