@@ -19,20 +19,15 @@ vi.mock("@/lib/submission-queue", async (original) => ({
 import { POST } from "./route";
 import { QueueCommitUncertainError, DailySubmissionLimitError } from "@/lib/submission-queue";
 import { competitionIncumbent, type CompetitionTrack } from "@/lib/challenge";
-import { getCurrentRecord, records } from "@/lib/records";
+import { improvingFixtureScore } from "../../../../scripts/fixture-score";
+import { records } from "@/lib/records";
 
 const job = { jobId: "00000000-0000-4000-8000-000000000001", sandboxId: "sandbox-1234567890" };
-// Production promotions append to data/records.json, so derive a score that
-// strictly beats the current record instead of hardcoding one that goes stale.
-const currentRational = getCurrentRecord().exactRational;
-const score = currentRational
-  ? {
-    numerator: (BigInt(currentRational.numerator) * 10n + 1n).toString(),
-    denominator: (BigInt(currentRational.denominator) * 10n).toString(),
-  }
-  : { numerator: "672500704", denominator: "1000000000" };
+function scoreFor(track: CompetitionTrack) {
+  return improvingFixtureScore(competitionIncumbent(records, track).exactRational);
+}
 const input = {
-  id: "audit-proof", displayName: "Audit Solver", score,
+  id: "audit-proof", displayName: "Audit Solver", score: scoreFor("critical-line"),
   summary: "An explicitly noncompetitive audit fixture.", method: "Audit fixture", solution: "-- source", acceptLicense: true,
 };
 function request(body: unknown = input, query = "") {
@@ -118,6 +113,16 @@ describe("official submission admission", () => {
     expect(await response.json()).toMatchObject({ error: "verifier_unavailable" });
     expect(mocks.enqueue).not.toHaveBeenCalled();
   });
+  it("accepts a strict improvement at 200 digits and rejects a 201-digit score", async () => {
+    const denominator = "9".repeat(200);
+    const score = improvingFixtureScore({ numerator: "9".repeat(199) + "7", denominator });
+    expect(score).toEqual({ numerator: "9".repeat(199) + "8", denominator });
+    expect((await POST(request({ ...input, score }))).status).toBe(202);
+    const oversized = { numerator: score.numerator + "0", denominator: denominator + "0" };
+    const rejected = await POST(request({ ...input, score: oversized }));
+    expect(rejected.status).toBe(400);
+    expect(mocks.enqueue).toHaveBeenCalledTimes(1);
+  });
   it("names each invalid input field without echoing the uploaded source", async () => {
     const response = await POST(request({ ...input, solution: "private fixture", summary: "tiny", score: { numerator: 42, denominator: "0" } }));
     const body = await response.json();
@@ -135,7 +140,7 @@ describe("official submission admission", () => {
     expect(mocks.stage).not.toHaveBeenCalled();
   });
   it("archives the selected simple-zero target and uses the shared quota", async () => {
-    const response = await POST(request(input, "?track=simple-zeros"));
+    const response = await POST(request({ ...input, score: scoreFor("simple-zeros") }, "?track=simple-zeros"));
     expect(response.ok).toBe(true);
     const [job, , archive] = mocks.enqueue.mock.calls[0];
     expect(job.boat.track).toBe("simple-zeros");

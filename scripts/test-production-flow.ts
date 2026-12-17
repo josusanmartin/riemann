@@ -3,6 +3,7 @@
  * The optional negative control consumes ONE of the caller's five daily slots.
  * Requires the maintainer's GitHub login for the positive operator-only replay.
  */
+import { improvingFixtureScore } from "./fixture-score";
 import { execFileSync } from "node:child_process";
 import { readFile, mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -74,12 +75,7 @@ const before = await request("/api/leaderboard");
 // records keep advancing, so claim one just above whatever is current now.
 const currentRational = (before.current as { exactRational?: { numerator: string; denominator: string } | null })
   .exactRational;
-const negativeControlScore = currentRational
-  ? {
-    numerator: (BigInt(currentRational.numerator) * 10n + 1n).toString(),
-    denominator: (BigInt(currentRational.denominator) * 10n).toString(),
-  }
-  : { numerator: "672500704", denominator: "1000000000" };
+const negativeControlScore = improvingFixtureScore(currentRational ?? null);
 const health = await request("/api/health");
 const identity = health.verifierIdentity as { configured?: boolean } | undefined;
 if (health.directSubmissionsConfigured !== true || identity?.configured !== true) {
