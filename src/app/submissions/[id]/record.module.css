@@ -127,10 +127,6 @@
   line-height: 1.45;
   overflow-wrap: anywhere;
 }
-.facts .exact {
-  font-family: ui-monospace, monospace;
-  font-size: 0.8rem;
-}
 .body a {
   text-decoration: underline;
   text-underline-offset: 3px;

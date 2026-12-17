@@ -1,3 +1,4 @@
+import { ExactBound } from "@/components/exact-bound";
 import { verificationDuration, workerDuration } from "@/lib/verification-duration";
 import nanodaRelease from "../../../boat/compact/nanoda-release.json";
 import type { Metadata } from "next";
@@ -7,6 +8,7 @@ import {
   Check,
   FileLock2,
 } from "lucide-react";
+import { truncateDecimalString } from "@/components/format";
 import { CodeBlock } from "@/components/code-block";
 import { contract, getCurrentRecord } from "@/lib/records";
 
@@ -45,9 +47,9 @@ export default function ChallengePage() {
           </div>
           <aside className="challenge-score-card" aria-label="Current score to beat">
             <span>Current record</span>
-            <strong>{current.scoreDecimal}…</strong>
-            <code>{current.exactExpression}</code>
-            <p>A new submission must be strictly greater; equality does not qualify.</p>
+            <strong>{truncateDecimalString(current.scorePercent, 10)}%</strong>
+            <ExactBound exactRational={current.exactRational} exactExpression={current.exactExpression} />
+            <p>Your claim must beat the exact fraction. The percentage is truncated for display.</p>
           </aside>
         </div>
       </section>

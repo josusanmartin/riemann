@@ -1,3 +1,4 @@
+import { ExactBound } from "@/components/exact-bound";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -63,10 +64,6 @@ export default async function SubmissionPage({ params }: PageProps) {
   const { score, heading, status } = recordPresentation(record);
   const verifiedAt = recordVerifiedAt(record);
   const Badge = record.formalVerification ? BadgeCheck : BookOpen;
-  const fraction = record.exactRational;
-  const powerOfTen = fraction && /^10{7,}$/.test(fraction.denominator)
-    ? fraction.denominator.length - 1
-    : null;
   const certificateUrl = compactCertificateUrl(record);
   const sourceIsManifest = record.sourceUrl.endsWith("/submission.json");
 
@@ -121,16 +118,8 @@ export default async function SubmissionPage({ params }: PageProps) {
         <div className={styles.body}>
           <dl className={styles.facts}>
             <div>
-              <dt>Exact bound κ</dt>
-              <dd className={styles.exact}>
-                {fraction ? (
-                  <span>
-                    {fraction.numerator} / {powerOfTen === null
-                      ? fraction.denominator
-                      : <>10<sup>{powerOfTen}</sup></>}
-                  </span>
-                ) : record.exactExpression}
-              </dd>
+              <dt>Bound κ</dt>
+              <dd><ExactBound exactRational={record.exactRational} exactExpression={record.exactExpression} /></dd>
             </div>
             <div>
               <dt>Method</dt>

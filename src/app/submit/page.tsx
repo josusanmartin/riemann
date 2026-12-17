@@ -1,3 +1,5 @@
+import { truncateDecimalString } from "@/components/format";
+import { ExactBound } from "@/components/exact-bound";
 import { verificationDuration } from "@/lib/verification-duration";
 import { compactRuntimePinned } from "@/lib/compact-runtime";
 import { boatSelected,boatConfigured } from "@/lib/boat-worker";
@@ -63,6 +65,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
   const track = parsed.data;
   const simple = track === "simple-zeros";
   const competition = competitions[track];
+  const guide = simple ? "/submit/agent?track=simple-zeros" : "/submit/agent";
   const source = simple ? readFileSync("challenge/templates/Simple.Candidate.lean", "utf8") : submissionStarterSource;
   const session = await getSession();
   const github = session?.user.githubLogin;
@@ -96,13 +99,17 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
             <Link className="agent-guide-link" href="/challenges">Choose a different challenge</Link>
             <p>Enter an exact rational bound and upload your Lean source. The web form and CLI use the same queue and formal verifier.</p>
             <Link className="agent-guide-link" href="/privacy">What stays private and what gets published</Link>
+            <div className="hero-actions">
+              <a className="button button-lime" href="#submit-proof">{github ? "Go to submission form" : "View score to beat"}</a>
+              <a className="button button-ghost-light" href={competition.starter} download="Solution.lean">Download starter</a>
+            </div>
             <div className="submit-resources">
               <section className="submit-agent-panel" aria-labelledby="agent-option">
                 <h2 id="agent-option"><Terminal aria-hidden="true" size={21} />Submit with your AI agent</h2>
                 <p>Give your agent the open-source Riemann CLI instructions to submit your proof and track the verdict.</p>
                 <div className="agent-actions">
                   <CopyAgentInstructions track={track} />
-                  <Link className="agent-guide-link" href="/submit/agent">Open CLI guide <ChevronRight aria-hidden="true" size={16} /></Link>
+                  <Link className="agent-guide-link" href={guide}>Open CLI guide <ChevronRight aria-hidden="true" size={16} /></Link>
                 </div>
               </section>
               <nav className="submit-resource-nav" aria-label="Submission resources">
@@ -206,7 +213,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
           </p>
         </div>
         <dl className="rate-limit-facts">
-          <div><dt>Used</dt><dd>{dailyUsage ? `${dailyUsage.used}/${dailyUsage.limit}` : "Sign in to view"}</dd></div>
+          <div><dt>Used</dt><dd>{dailyUsage ? `${dailyUsage.used}/${dailyUsage.limit}` : github ? "Usage unavailable" : "Sign in to view"}</dd></div>
           <div><dt>Reset</dt><dd>{dailyUsage ? `${dailyUsage.retryAt.slice(0, 10)} 00:00 UTC` : "00:00 UTC"}</dd></div>
           <div><dt>Queue</dt><dd>1 worker per leaderboard</dd></div>
         </dl>
@@ -223,25 +230,19 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         />
       )}
 
-      <section className="shell direct-submit-section">
+      <section className="shell direct-submit-section" id="submit-proof">
         <div className="direct-submit-heading">
           <div>
             <span className="eyebrow">Competitive direct verifier</span>
-            <h2>Submit a real record improvement</h2>
-            <p>
-              This form consumes a daily slot after queue admission. The complete
-              <code> 1/3 → 2/3 </code> test proof belongs in the noncompetitive
-              flow-test lane above, not here.
-            </p>
-            {boatSelected() && <p>The standard 16 GB worker verified the 85.4225% record in 89 minutes, including setup. Each proof has up to {verificationDuration} for verification. Time spent in the queue is additional.</p>}
+            <h2>Submit your proof</h2>
+            <p>Beat the exact fraction in both intervals. A submission uses one daily slot when it joins the queue.</p>
+            {github && <p><Link className="text-link" href="/dashboard">Find earlier attempts and logs on both boards</Link></p>}
+            {boatSelected() && <p>Verification can take up to {verificationDuration} per attempt, plus time in the queue.</p>}
           </div>
           <div className="current-record-chip">
             <span>{current.id === "simple-zeros:opening" ? "Opening threshold" : "Current formal record"}</span>
-            <code>
-              {current.exactRational
-                ? `${current.exactRational.numerator}/${current.exactRational.denominator}`
-                : current.exactExpression}
-            </code>
+            {"scorePercent" in current && <strong>{truncateDecimalString(current.scorePercent, 10)}%</strong>}
+            <ExactBound exactRational={current.exactRational} exactExpression={current.exactExpression} />
           </div>
         </div>
 
@@ -249,7 +250,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
           <span><Terminal aria-hidden="true" size={18} />Prefer to submit with your agent?</span>
           <div className="agent-actions">
             <CopyAgentInstructions track={track} />
-            <Link className="agent-guide-link" href="/submit/agent">CLI guide <ChevronRight aria-hidden="true" size={15} /></Link>
+            <Link className="agent-guide-link" href={guide}>CLI guide <ChevronRight aria-hidden="true" size={15} /></Link>
           </div>
         </div>
 
@@ -261,6 +262,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         )}
         {github ? (
           <DirectSubmissionForm
+            key={track}
             github={github}
             verifierConfigured={verifierConfigured}
             track={track}
@@ -273,7 +275,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
             <ShieldCheck size={28} />
             <div>
               <h3>Sign in before uploading proof code</h3>
-              <p>The authenticated GitHub login becomes the immutable public author field.</p>
+              <p>Accepted records show your GitHub handle and the public name you choose.</p>
             </div>
             {isGitHubAuthConfigured ? (
               <form action={signInToAccountView.bind(null, simple ? "simple-zeros" : "submit")}>

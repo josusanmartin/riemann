@@ -2,7 +2,8 @@ import { compactCertificateUrl } from "@/lib/compact-replay";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, BookOpen, UploadCloud, UserCheck } from "lucide-react";
-import { displayRecordTitle } from "@/lib/record-times";
+import { competitionTrackSchema } from "@/lib/challenge";
+import { competitions } from "@/lib/competitions";
 import { publicRecords as allRecords } from "@/lib/records";
 import { truncateDecimalString } from "@/components/format";
 
@@ -12,27 +13,67 @@ export const metadata: Metadata = {
     "Every accepted challenge record, newest first, with immutable proof evidence.",
 };
 
-export default function SubmissionsIndexPage() {
-  const records = [...allRecords].reverse();
+type Filters = { q?: string; track?: string; page?: string };
+const pageSize = 20;
+
+function normalizeSearch(text: string) {
+  return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+}
+
+export default async function SubmissionsIndexPage({ searchParams }: { searchParams: Promise<Filters> }) {
+  const params = await searchParams;
+  const query = typeof params.q === "string" ? params.q.trim().slice(0, 120) : "";
+  const track = competitionTrackSchema.safeParse(params.track).data;
+  const terms = normalizeSearch(query).split(/\s+/).map(term => term.replace(/^@|%$/g, ""));
+  const matches = allRecords.filter(record => {
+    if (track && track !== record.track) return false;
+    const searchable = normalizeSearch([
+      record.author, record.github, record.id, record.title, record.method,
+      record.scorePercent, record.model, record.harness,
+    ].join(" "));
+    return terms.every(term => searchable.includes(term));
+  }).reverse();
+  const pages = Math.max(1, Math.ceil(matches.length / pageSize));
+  const page = Math.min(pages, Math.max(1, Number.parseInt(params.page ?? "", 10) || 1));
+  const offset = (page - 1) * pageSize;
+  const records = matches.slice(offset, offset + pageSize);
+  function pageLink(number: number) {
+    const search = new URLSearchParams({ page: String(number) });
+    if (query) search.set("q", query);
+    if (track) search.set("track", track);
+    return `/submissions?${search}#results`;
+  }
 
   return (
     <main id="main-content">
       <section className="shell section-space submissions-index">
         <span className="eyebrow">Record ledger</span>
-        <h1>Every accepted record</h1>
-        <p className="submissions-lede">
-          Newest first. Each entry links to its evidence; values are truncated,
-          never rounded up. Uploads remain private while verification runs and
-          become public only when both kernels accept a strict improvement.
-        </p>
-        <ol className="submissions-list">
+        <h1>Record archive</h1>
+        <p className="submissions-lede">Browse both leaderboards, newest first. Open a record for its exact bound and evidence.</p>
+        <form className="archive-search" method="get" action="/submissions#results" role="search">
+          <label>Search records
+            <input key={query} type="search" name="q" placeholder="Author, method, score or ID" defaultValue={query} maxLength={120} />
+          </label>
+          <label>Challenge
+            <select key={track ?? "all"} name="track" defaultValue={track ?? ""}>
+              <option value="">Both challenges</option>
+              {competitionTrackSchema.options.map(key => <option value={key} key={key}>{competitions[key].shortTitle}</option>)}
+            </select>
+          </label>
+          <button className="button button-dark" type="submit">Search</button>
+          {(query || track) && <Link className="text-link" href="/submissions">Clear filters</Link>}
+        </form>
+        <p id="results">{matches.length
+          ? `Showing ${offset + 1}–${offset + records.length} of ${matches.length}`
+          : "No matching records. Try a shorter search or clear the filters."}</p>
+        <ol className="submissions-list" start={offset + 1}>
           {records.map((record) => (
             <li key={record.id}>
               <Link href={`/submissions/${record.id}`} className="submissions-item">
                 <span className="submissions-year">{record.date.slice(0, 4)}</span>
                 <span className="submissions-main">
-                  <strong>{displayRecordTitle(record)}</strong>
-                  <small>{record.track === "simple-zeros" ? "Simple zeros" : "Distinct zeros"} · {record.author} · {record.method}</small>
+                  <strong>{record.formalVerification ? record.author : record.title}</strong>
+                  <small>{record.track === "simple-zeros" ? "Simple zeros" : "Distinct zeros"} · {record.formalVerification ? "" : record.author + " · "}{record.method}</small>
                 </span>
                 <span className="submissions-score">
                   {truncateDecimalString(record.scorePercent, record.formalVerification ? 10 : 4)}%
@@ -50,14 +91,19 @@ export default function SubmissionsIndexPage() {
             </li>
           ))}
         </ol>
+        {pages > 1 && <nav aria-label="Record pages" className="archive-pages">
+          {page > 1 && <Link href={pageLink(page - 1)} className="text-link">← Newer</Link>}
+          <span>Page {page} of {pages}</span>
+          {page < pages && <Link href={pageLink(page + 1)} className="text-link">Older →</Link>}
+        </nav>}
         <div className="submissions-open">
           <UploadCloud size={20} />
           <p>
             <strong>Working on a candidate?</strong> Submit one Lean file directly;
             no repository fork or pull request is required.
           </p>
-          <Link className="button button-dark" href="/submit">
-            Submit a proof <ArrowRight size={15} />
+          <Link className="button button-dark" href={track ? `/submit?track=${track}` : "/challenges"}>
+            {track ? "Submit a proof" : "Choose a challenge"} <ArrowRight size={15} />
           </Link>
         </div>
       </section>

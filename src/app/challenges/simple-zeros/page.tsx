@@ -1,3 +1,4 @@
+import { ExactBound } from "@/components/exact-bound";
 import { ChallengeSwitcher } from "@/components/challenge-switcher";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -11,17 +12,24 @@ export const metadata: Metadata = { title: "Simple-zero leaderboard", descriptio
 export default function SimpleZeros() {
   const records = getRecords("simple-zeros").filter(record => record.status === "kernel-verified");
   const opening = records[0];
+  const current = records.at(-1);
   return <main id="main-content"><ChallengeSwitcher selected="simple-zeros" />
     <div className={`shell section-space ${styles.directory}`}>
     <Link href="/challenges" className="text-link">← All challenges</Link>
     <h1>Simple zeros</h1>
     <p className={styles.lede}>Prove that a larger proportion of the nontrivial zeros of ζ have multiplicity one. Count every zero with multiplicity in the denominator.</p>
+    {current && <aside className="current-record-chip" aria-label="Current simple-zero record">
+      <span>Current verified lower bound</span>
+      <strong>{truncateDecimalString(current.scorePercent, 10)}%</strong>
+      <ExactBound exactRational={current.exactRational} exactExpression={current.exactExpression} />
+    </aside>}
     <div className={styles.actions}>
       <Link className="button button-dark" href="/submit?track=simple-zeros">Submit a ranked proof</Link>
       <a className="text-link" href="/templates/Simple.lean" download>Download the Lean starter</a>
+      <Link className="text-link" href="#rules">Scoring rules</Link>
     </div>
     {records.length ? <Leaderboard records={records} /> : <section id="leaderboard"><h2>Leaderboard</h2><p>The first record is open. Submit an exact rational above ⅔ and prove it in both intervals. Accepted entries appear here after Lean and nanoda replay the proof.</p></section>}
-    <section><h2>What earns a record?</h2>
+    <section id="rules"><h2>What earns a record?</h2>
       <p>For every ε &gt; 0, prove that the fraction of simple zeros is at least κ − ε for all sufficiently large T, both in (T, 2T] and in (0, T]. Use Zeta23’s <code>Nsimple</code> and <code>Ncount</code>. A zero of multiplicity three contributes zero to the numerator and three to the denominator.</p>
       <p>{opening ? <>The board opened at <Link className="text-link" href={`/submissions/${opening.id}`}>{truncateDecimalString(opening.scorePercent, 14)}%</Link>. New entries must beat the current verified simple-zero record.</> : "The first submission must beat ⅔."} The pinned RH proof, axiom policy and shared five-upload daily allowance apply to both leaderboards. <Link className="text-link" href="/challenge#sandbox">Sandbox limits</Link></p>
     </section>
