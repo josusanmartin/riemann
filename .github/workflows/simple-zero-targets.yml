@@ -42,3 +42,4 @@ jobs:
           lean Ranked.lean
           lean XuSimpleZeros.lean
           python3 "$GITHUB_WORKSPACE/scripts/check-library-examples.py" "$GITHUB_WORKSPACE/data/proof-library.json"
+          bash "$GITHUB_WORKSPACE/scripts/check-multiplicity.sh"
