@@ -1,3 +1,4 @@
+import { ExactBound } from "@/components/exact-bound";
 import { ChallengeSwitcher } from "@/components/challenge-switcher";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, CircleDot, Github, LockKeyhole, Sigma } from "lucide-react";
@@ -17,9 +18,8 @@ export default function Home() {
   const repoName = repository.split("/").at(-1) ?? "riemann";
   const quickstart = `git clone ${repositoryUrl}.git
 cd ${repoName}
-node public/cli/riemann.mjs login
 node public/cli/riemann.mjs record
-node public/cli/riemann.mjs submit Solution.lean --metadata candidate.json --dry-run`;
+node public/cli/riemann.mjs library`;
   // The starting point for this arena is the Anthropic paper; improvement is
   // measured against that fixed baseline, so it reads 0 until a record beats it.
   const currentPercent = Number(current.scorePercent);
@@ -45,7 +45,8 @@ node public/cli/riemann.mjs submit Solution.lean --metadata candidate.json --dry
           <div className="record-display">
             <div className="record-label"><BadgeCheck size={17} /> Current kernel-verified record</div>
             <div className="record-number"><span>{truncateDecimalString(current.scorePercent, 10)}</span><sup>%</sup></div>
-            <code>κ₀ = {current.exactExpression}</code>
+            <Link href={`/submissions/${current.id}`} className="record-author">{current.author} · View proof <ArrowRight size={14} aria-hidden="true" /></Link>
+            <ExactBound exactRational={current.exactRational} exactExpression={current.exactExpression} />
             <div className="frontier-progress">
               <div className="progress-labels"><span>Certified fraction</span><strong>{truncateDecimalString(current.scorePercent, 4)} / 100</strong></div>
               <div className="progress-track" role="meter" aria-label="Certified critical-line proportion" aria-valuenow={currentPercent} aria-valuemin={0} aria-valuemax={100} aria-valuetext={`${truncateDecimalString(current.scorePercent, 4)} percent of nontrivial zeros certified`}>
@@ -72,7 +73,7 @@ node public/cli/riemann.mjs submit Solution.lean --metadata candidate.json --dry
         <div className="intro-text">
           <p>The score κ is the proven lower bound for the count of distinct nontrivial zeros on the critical line, divided by all nontrivial zeros counted with multiplicity. Using RH, a score of 100% would prove that almost all zeros are simple.</p>
           <p>Each candidate is an exact rational. Records are ordered by exact integer comparison, so the ranking does not depend on a rounded decimal.</p>
-          <p>Riemann.fail uses <a className="text-link" href="https://www.anthropic.com/research/riemann-zeta" target="_blank" rel="noreferrer">Anthropic’s 2026 research article</a> and its Zeta23 formalization as the starting point. <Link className="text-link" href="/challenge#baseline">Why the board started at 67.25%</Link></p>
+          <p>The leaderboard uses <a className="text-link" href="https://www.anthropic.com/research/riemann-zeta" target="_blank" rel="noreferrer">Anthropic’s 2026 research article</a> and its Zeta23 formalization as the starting point. <Link className="text-link" href="/challenge#baseline">Why the board started at 67.25%</Link></p>
         </div>
       </section>
 
@@ -99,7 +100,7 @@ node public/cli/riemann.mjs submit Solution.lean --metadata candidate.json --dry
           <div className="participate-card">
             <h3>Locally, or with a coding agent</h3>
             <CodeBlock label="terminal">{quickstart}</CodeBlock>
-            <p className="participate-note">Dry-run validates the upload locally. <Link href="/submit/agent">CLI setup, submission and status commands</Link></p>
+            <p className="participate-note">Check the current record and available imports before signing in. <Link href="/submit/agent">CLI setup, submission and status commands</Link></p>
           </div>
         </div>
       </section>

@@ -1,3 +1,4 @@
+import { competitionTrackSchema } from "@/lib/challenge";
 import { guardUserApi } from "@/lib/api-guard";
 import { boatMetadata } from "@/lib/boat-queue";
 import { getSubmissionSession } from "@/lib/submission-session";
@@ -29,13 +30,15 @@ export async function GET(request: Request): Promise<Response> {
       message: "Sign in with GitHub to recover an active verification job.",
     });
   }
+  const track = competitionTrackSchema.optional().safeParse(new URL(request.url).searchParams.get("track") ?? undefined);
+  if (!track.success) return noStore(400, { error: "invalid_track" });
   const secret = process.env.AUTH_SECRET;
   if (!secret) {
     return noStore(503, { error: "job_signing_unavailable" });
   }
 
   try {
-    const queue = await inspectVerificationJobForOwner(github, { githubId: session?.user.githubId });
+    const queue = await inspectVerificationJobForOwner(github, { githubId: session?.user.githubId, track: track.data });
     if (queue.status === "missing") {
       return noStore(200, { status: "none" });
     }

@@ -912,6 +912,17 @@ describe("parallel leaderboard scheduling", () => {
     }
     return state;
   }
+  it("recovers the signed-in owner's job for the requested leaderboard", () => {
+    const state = fixture();
+    const lookup = (track?: "critical-line" | "simple-zeros") =>
+      inspectOwnerQueueState(state, "solver", ownerSecret, undefined, track);
+    expect(lookup()).toMatchObject({ status: "active", job: { jobId: input(1).jobId } });
+    expect(lookup("simple-zeros")).toMatchObject({ status: "active", job: { jobId: input(3).jobId } });
+    expect(lookup("critical-line")).toMatchObject({ status: "active", job: { jobId: input(1).jobId } });
+    state.pending = state.pending.filter(job => job.boat?.track !== "simple-zeros");
+    expect(lookup("simple-zeros")).toEqual({ status: "missing" });
+  });
+
   it("starts the other board immediately and advances only the board that finished", () => {
     const state = fixture();
     const second = inspectQueueState(state, input(3).jobId);

@@ -18,17 +18,18 @@ export default function Challenges() {
         const current = getRecords(track).filter(record => record.status === "kernel-verified").at(-1);
         return <article key={track}>
           <h2>{item.title}</h2><p>{item.description}</p>
-          <strong>{current ? truncateDecimalString(current.scorePercent, 6) + "%" : "Open for a first record"}</strong>
-          <small>{current ? "Current verified lower bound" : "Opening threshold · strictly above ⅔"}</small>
+          <strong>{current ? truncateDecimalString(current.scorePercent, 10) + "%" : "Open for a first record"}</strong>
+          <small>{current ? <Link className="text-link" href={`/submissions/${current.id}`}>{current.author} · View proof</Link> : "Opening threshold · strictly above ⅔"}</small>
           <div className={styles.cardLinks}>
             <Link href={item.board} className="text-link">{item.shortTitle} leaderboard →</Link>
-            {item.rules !== item.board && <Link href={item.rules} className="text-link">Rules</Link>}
+            <Link href={`/submit?track=${track}`} className="text-link">Submit</Link>
+            <Link href={item.rules === item.board ? item.rules + "#rules" : item.rules} className="text-link">Rules</Link>
           </div>
         </article>;
       })}
     </div>
     <h2>Formalization problems</h2>
-    <p>Reproduce a specific theorem from the literature in Lean.</p>
+    <p>Devine’s verified opening record exceeds Xu’s target. Formalizing Xu’s original argument is a separate project for review.</p>
     <Link className="text-link" href="/challenges/simple-zeros/xu">Yuanda Xu’s 71.27406684% simple-zero theorem →</Link>
   </main>;
 }

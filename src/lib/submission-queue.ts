@@ -582,10 +582,12 @@ export function inspectOwnerQueueState(
   github: string,
   ownerSecret: string,
   githubId?: string,
+  track?: CompetitionTrack,
 ): OwnerQueueInspection {
   const parsed = submissionQueueStateSchema.parse(state);
   const owners = historyOwnerKeys(github, githubId, ownerSecret);
-  const matches = (job: QueuedVerificationJob) => owners.includes(job.ownerKey);
+  const matches = (job: QueuedVerificationJob) =>
+    owners.includes(job.ownerKey) && (!track || (job.boat?.track ?? "critical-line") === track);
   const job = runnableJobs(parsed).find(matches) ?? parsed.pending.find(matches);
   if (!job) return { status: "missing" };
   const position = queuePosition(parsed, job);
@@ -1112,7 +1114,7 @@ export async function inspectVerificationJob(
 
 export async function inspectVerificationJobForOwner(
   github: string,
-  options: QueueOptions = {},
+  options: QueueOptions & { track?: CompetitionTrack } = {},
 ): Promise<OwnerQueueInspection> {
   const client = new QueueGitHubClient(
     requiredToken(options),
@@ -1125,6 +1127,7 @@ export async function inspectVerificationJobForOwner(
         github,
         requiredOwnerSecret(options),
         options.githubId,
+        options.track,
       )
     : { status: "missing" };
 }

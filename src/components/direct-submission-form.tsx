@@ -147,7 +147,7 @@ export function DirectSubmissionForm({
   const [digest, setDigest] = useState("");
   const [evidenceUrl, setEvidenceUrl] = useState("");
   const pollGeneration = useRef(0);
-  const storageKey = `${ACTIVE_JOB_STORAGE_PREFIX}:${github.toLowerCase()}`;
+  const storageKey = `${ACTIVE_JOB_STORAGE_PREFIX}:${github.toLowerCase()}:${track}`;
   const excerpt = phase === "rejected" ? privateDiagnostic(log) : undefined;
   const busy = ["starting", "queued", "allocation", "staging", "running"].includes(phase);
 
@@ -178,6 +178,7 @@ export function DirectSubmissionForm({
         const requestId = response.headers.get("x-vercel-id");
         lastCheck = `Status check returned HTTP ${response.status}.${requestId ? ` Request ID ${requestId}.` : ""}`;
         const payload = (await response.json()) as StatusPayload;
+        if (pollGeneration.current !== generation) return;
         if (payload.jobId) setJobId(payload.jobId);
         if (response.status === 429) {
           delayMs = Math.max(10_000, Math.min(60_000, Number(response.headers.get("retry-after")) * 1000 || 60_000));
@@ -244,6 +245,7 @@ export function DirectSubmissionForm({
         }
         return;
       } catch {
+        if (pollGeneration.current !== generation) return;
         transientFailures += 1;
         delayMs = Math.min(60_000, 5_000 * 2 ** Math.min(transientFailures, 4));
         setMessage(`${lastCheck} Retrying in ${delayMs / 1000}s. Your job handle is saved.`);
@@ -253,6 +255,7 @@ export function DirectSubmissionForm({
 
   useEffect(() => {
     let cancelled = false;
+    const generation = pollGeneration.current;
     const restore = async () => {
       // A queued or running job (possibly started on another device) wins
       // over the remembered handle, which may belong to a finished job.
@@ -260,10 +263,11 @@ export function DirectSubmissionForm({
       let recoveredStatus: "queued" | "running" | "latest" = "latest";
       let queuePosition: number | undefined;
       try {
-        const response = await fetch("/api/submissions/active", {
+        const response = await fetch(`/api/submissions/active?track=${track}`, {
           cache: "no-store",
         });
         const payload = (await response.json()) as RecoveryPayload;
+        if (cancelled || pollGeneration.current !== generation) return;
         if (
           response.ok &&
           payload.status !== "none" &&
@@ -282,7 +286,7 @@ export function DirectSubmissionForm({
       } catch {
         // Fall back to the remembered handle below.
       }
-      if (cancelled || !storedJob) return;
+      if (cancelled || pollGeneration.current !== generation || !storedJob) return;
       setDigest(storedJob.proofDigest);
       setPhase(recoveredStatus === "queued" ? "queued" : "running");
       setMessage(
@@ -300,7 +304,7 @@ export function DirectSubmissionForm({
       window.clearTimeout(restoreTimer);
       pollGeneration.current += 1;
     };
-  }, [poll, storageKey]);
+  }, [poll, storageKey, track]);
 
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -344,6 +348,7 @@ export function DirectSubmissionForm({
       return;
     }
 
+    pollGeneration.current += 1;
     setPhase("starting");
     setMessage("Uploading the proof and saving a private copy in the queue. Larger files can take longer.");
     const form = new FormData(event.currentTarget);

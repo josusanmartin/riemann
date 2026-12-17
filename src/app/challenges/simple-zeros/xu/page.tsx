@@ -11,7 +11,7 @@ export default function XuTheorem() {
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>
     <Link href="/challenges/simple-zeros" className="text-link">← Simple zeros</Link>
     <h1>Formalize Xu’s simple-zero theorem</h1>
-    <p className={styles.lede}>Assuming RH, at least 71.27406684% of nontrivial zeta zeros are simple in the cumulative limit. The challenge is to formalize this theorem in Lean.</p>
+    <p className={styles.lede}>Assuming RH, at least 71.27406684% of nontrivial zeta zeros are simple in the cumulative limit. A stronger bound is already verified. You can also submit a formalization of Xu’s original argument for review.</p>
     <div className={styles.actions}><a className="button button-dark" href={`${repositoryUrl}/issues/new?template=simple-zeros.yml`}>Submit a project for review</a>
       <a className="text-link" href="/templates/XuSimpleZeros.lean" download>Download the Lean statement</a></div>
     <h2>Opening verified record</h2>

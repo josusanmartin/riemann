@@ -45,8 +45,3 @@ export function formatRecordTime(record: RecordEntry, verifiedAt: string | null)
   }
   return dateFormat.format(new Date(`${record.date}T00:00:00Z`));
 }
-
-/** Titles carry a 30-digit decimal; trailing zeros add width, not precision. */
-export function displayRecordTitle(record: RecordEntry): string {
-  return record.title.replace(/(\.\d*?[1-9])0+$/, "$1");
-}
