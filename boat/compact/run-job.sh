@@ -38,11 +38,21 @@ ln -s "$runtime/deps/zeta/ChallengeDeps.olean" "$work/spec/ChallengeDeps.olean"
 { echo 'import LegacyFinsetSyntax'; cat "$prepared/comparator/ChallengeDeps/CandidateSpec.lean"; } > "$work/spec/ChallengeDeps/CandidateSpec.lean"
 install -m 444 "$prepared/comparator/Challenge/Candidate.lean" "$work/ref/Reference.lean"
 base="$runtime/compat:$(find "$runtime/deps" -mindepth 1 -maxdepth 1 -type d | sort | paste -sd:):$prefix/lib/lean"
+foundation=compact
 clean="$work/spec:$runtime/interface:$base"
+if [[ -f "$prepared/comparator/no-rh" ]]; then
+  foundation=unconditional
+  clean="$work/spec:$base"
+fi
+if [[ -f "$prepared/comparator/Multiplicity.lean" ]]; then
+  install -m 444 "$prepared/comparator/Multiplicity.lean" "$work/spec/Multiplicity.lean"
+  (cd "$work/spec" && LEAN_PATH="$clean" lean -j2 -o Multiplicity.olean Multiplicity.lean)
+fi
 # Build the independent reference before any candidate code executes.
 (cd "$work/spec" && LEAN_PATH="$clean" lean -j2 -o ChallengeDeps/CandidateSpec.olean ChallengeDeps/CandidateSpec.lean)
 read -ra primitives < "$here/required-targets.txt"
-targets=(riemannHypothesis candidate_strict_improvement candidate_critical_line_bound candidate_critical_line_bound_cumulative)
+targets=(candidate_strict_improvement candidate_critical_line_bound candidate_critical_line_bound_cumulative)
+if [[ "$foundation" == compact ]]; then targets=(riemannHypothesis "${targets[@]}"); fi
 (cd "$work/ref" && LEAN_PATH="$clean" lean -j2 -o Reference.olean Reference.lean)
 (cd "$work/ref" && LEAN_PATH="$work/ref:$clean" leanexport Reference -- "${primitives[@]}" "${targets[@]}") > "$work/reference.ndjson"
 
@@ -91,18 +101,22 @@ else:
 ' "$work/spec/write-probe"
 rm "$work/spec/write-probe"
 # This directory is the only persistent write destination of the submitted Lean program.
-echo 'Compiling the submitted source against the RH interface.'
+echo "Compiling the submitted source ($foundation)."
 isolated proofcheck "$work/input" -p "BindPaths=$work/candidate" -p "ReadWritePaths=$work/candidate" -- \
   env LEAN_PATH="$clean" lean -j2 --tstack=400000 -o "$work/candidate/Uploaded.olean" Solution/Candidate.lean
 # lean encodes the input module name in its olean. Keep its name and expose only that regular file.
 install -d -m 755 "$work/link/Solution"
 [[ -f "$work/candidate/Uploaded.olean" && ! -L "$work/candidate/Uploaded.olean" ]]
 install -m 444 "$work/candidate/Uploaded.olean" "$work/link/Solution/Candidate.olean"
-printf 'import Main\nimport Solution.Candidate\n' > "$work/link/Bundle.lean"
+linked="$work/link:$work/spec:$base"
+if [[ "$foundation" == compact ]]; then
+  linked="$runtime/foundation:$linked"
+  echo 'import Main' > "$work/link/Bundle.lean"
+fi
+echo 'import Solution.Candidate' >> "$work/link/Bundle.lean"
 # Untrusted olean initialization is isolated too. Its output is only certificate data.
 install -d -m 700 -o proofcheck "$work/bundle"
-linked="$runtime/foundation:$work/link:$work/spec:$base"
-echo 'Linking the compact proof of RH.'
+echo "Linking the proof bundle ($foundation)."
 isolated proofcheck "$work/link" -p "BindPaths=$work/bundle" -p "ReadWritePaths=$work/bundle" -- \
   env LEAN_PATH="$linked" lean -j1 -o "$work/bundle/Bundle.olean" Bundle.lean
 [[ -f "$work/bundle/Bundle.olean" && ! -L "$work/bundle/Bundle.olean" ]]
@@ -112,8 +126,8 @@ isolated proofcheck "$work/link" -- env LEAN_PATH="$linked" leanexport Bundle --
 chmod 444 "$work"/*.ndjson
 echo 'Comparing both interval statements and replaying the sealed proof with nanoda and Lean.'
 isolated referee "$work" -- /bin/bash "$here/check-export.sh" \
-  "$work/reference.ndjson" "$work/solution.ndjson" "$runtime/checker/matchrunner"
-python3 - "$work" "$receipt" "$here/nanoda-release.json" <<'PYTHON'
+  "$work/reference.ndjson" "$work/solution.ndjson" "$runtime/checker/matchrunner" "$foundation"
+python3 - "$work" "$receipt" "$here/nanoda-release.json" "$foundation" <<'PYTHON'
 import hashlib, json, pathlib, sys
 work = pathlib.Path(sys.argv[1])
 def digest(name):
@@ -124,7 +138,7 @@ def digest(name):
         return checksum.hexdigest()
 pins = json.loads(pathlib.Path(sys.argv[3]).read_text())
 with open(sys.argv[2], "x") as out:
-    json.dump({"policyVersion": 3, "nanoda": {"version": pins["version"], "sha256": pins["linuxX64Sha256"]},
+    json.dump({"foundation": sys.argv[4], "policyVersion": 3, "nanoda": {"version": pins["version"], "sha256": pins["linuxX64Sha256"]},
                "referenceSha256": digest("reference.ndjson"),
                "solutionSha256": digest("solution.ndjson")}, out)
 PYTHON

@@ -82,7 +82,7 @@ export async function POST(request: Request): Promise<Response> {
   }
 
   const selected = competitionTrackSchema.safeParse(new URL(request.url).searchParams.get("track") ?? "critical-line");
-  if (!selected.success) return noStore(400, { error: "invalid_track", message: "Choose critical-line or simple-zeros." });
+  if (!selected.success) return noStore(400, { error: "invalid_track", message: "Choose a ranked challenge at /challenges." });
   const track = selected.data;
   const currentRecord = competitionIncumbent(records, track);
   try {

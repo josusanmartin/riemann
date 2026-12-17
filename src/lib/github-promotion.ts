@@ -271,7 +271,7 @@ export function buildRecordEntry(
     date: attestation.verifiedAt.slice(0, 10),
     author: submission.author.displayName,
     github: submission.author.github,
-    title: `Certified ${submission.track === "simple-zeros" ? "simple-zero" : "critical-line"} bound ${scoreDecimal}`,
+    title: `Certified ${submission.track === "simple-zeros" ? "simple-zero" : submission.track} bound ${scoreDecimal}`,
     method: submission.method,
     model: submission.model,
     harness: submission.harness,

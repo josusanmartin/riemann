@@ -1,5 +1,6 @@
 "use client";
 
+import type { CompetitionTrack } from "@/lib/challenge";
 import { isPublicationMismatch } from "@/lib/publication-feedback";
 import { privateDiagnostic } from "@/lib/private-diagnostic";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -131,7 +132,7 @@ export function DirectSubmissionForm({
   flowTestSource,
   flowTestAvailable,
 }: {
-  track: "critical-line" | "simple-zeros";
+  track: CompetitionTrack;
   github: string;
   verifierConfigured: boolean;
   starterSource: string;

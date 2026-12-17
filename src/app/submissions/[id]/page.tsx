@@ -1,3 +1,5 @@
+import { competitions } from "@/lib/competitions";
+import { competitionTrackSchema } from "@/lib/challenge";
 import { ExactBound } from "@/components/exact-bound";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -62,6 +64,7 @@ export default async function SubmissionPage({ params }: PageProps) {
   const record = getRecord((await params).id);
   if (!record) notFound();
   const { score, heading, status } = recordPresentation(record);
+  const board = competitions[competitionTrackSchema.parse(record.track)].board.split("#")[0];
   const verifiedAt = recordVerifiedAt(record);
   const Badge = record.formalVerification ? BadgeCheck : BookOpen;
   const certificateUrl = compactCertificateUrl(record);
@@ -69,7 +72,7 @@ export default async function SubmissionPage({ params }: PageProps) {
 
   return (
     <main id="main-content" className={`submission-sheet ${styles.sheet}`}>
-      <Link className={styles.back} href={record.track === "simple-zeros" ? "/challenges/simple-zeros#leaderboard" : "/#leaderboard"}>
+      <Link className={styles.back} href={`${board}#leaderboard`}>
         <ArrowLeft size={14} /> Leaderboard
       </Link>
       <article className={styles.card}>

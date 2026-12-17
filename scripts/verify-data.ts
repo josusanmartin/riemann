@@ -49,6 +49,12 @@ const installer = await readFile(resolve("boat/compact/install-toolchain.sh"), "
 for (const pin of Object.values(contract.verifier)) {
   if (!installer.includes(pin)) throw new Error("The compact installer differs from the release pins");
 }
+const boatScript = await readFile(resolve("boat/verify-job.sh"), "utf8");
+if (!boatScript.includes("cp e2b/runtime/package.json e2b/runtime/package-lock.json .") ||
+    !contract.trustedPaths.includes("e2b/runtime") || !contract.trustedPaths.includes("tsconfig.json")) {
+  throw new Error("Boat must use the pinned standalone verifier dependencies and compiler configuration");
+}
+
 const judge = await readFile(resolve("boat/compact/run-job.sh"), "utf8");
 for (const boundary of ["ProtectSystem=strict", "PrivateNetwork=yes", "SystemCallArchitectures=native",
   "SystemCallFilter=~@network-io", "NoNewPrivileges=yes", "MemorySwapMax=0", "isolated referee"]) {

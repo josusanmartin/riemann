@@ -8,7 +8,7 @@
   "properties": {
     "schemaVersion": { "const": 1 },
     "id": { "type": "string", "maxLength": 80, "pattern": "^[a-z0-9][a-z0-9-]*$" },
-    "track": { "enum": ["critical-line", "simple-zeros"] },
+    "track": { "enum": ["critical-line", "simple-zeros", "simple-or-double", "unconditional", "second-moment"] },
     "author": {
       "type": "object",
       "additionalProperties": false,

@@ -30,7 +30,11 @@ with TemporaryDirectory() as tmp:
             continue
         if entry["availability"] != "ranked" or entry["kind"] != "foundation":
             raise ValueError("Ranked record modules require a verified release in the worker")
-        if "/" + foundation_pins[module] not in entry["sourceUrl"]:
+        if module == "Multiplicity":
+            source = repo / "challenge/templates/Multiplicity.lean"
+            if hashlib.sha256(source.read_bytes()).hexdigest() != entry["sourceSha256"]:
+                raise ValueError("The catalog must pin the checked counting module")
+        elif "/" + foundation_pins[module] not in entry["sourceUrl"]:
             raise ValueError(f"Source revision differs from the pinned runtime for {module}")
         statements = [f'import {entry["module"]}']
         for theorem in entry["theorems"]:

@@ -32,11 +32,11 @@ riemann login --finish`,
     {
       heading: "Find theorems you can import",
       text: "Run riemann library to find ranked imports and downloadable worked examples in entries[].examples[].url. Copy the imports and helpers you need into your starter. Follow acceptedExamplesUrl for complete accepted source examples and their verification receipts. The pilot catalog lists experimental modules with separate reproduction instructions.",
-      code: "riemann library\nriemann library --pilot",
+      code: `riemann library ${flag}`,
     },
     {
       heading: "Get the current record and starter",
-      text: "The commands below use your selected challenge. The record command is public. Use the exact rational in its JSON response when comparing bounds.",
+      text: `Use the exact rational returned by the public record command. ${competitions[track].description}`,
       code: `riemann record ${flag}
 curl -fsSLo candidate.json ${host}/cli/candidate.example.json
 curl -fsSLo Solution.lean ${host}${competitions[track].starter}`,
@@ -68,8 +68,8 @@ curl -fsSLo Solution.lean ${host}${competitions[track].starter}`,
     },
     {
       heading: "Recover an interrupted submission",
-      text: "The private receipt under ~/.riemannzeta/jobs/ holds the signed job handle. Use --receipt FILE to choose a new private receipt file when submitting or recovering. Keep it out of chat and version control. If the upload response was interrupted or you changed machines, active looks up one active or queued attempt for your GitHub identity and saves a fresh receipt when found. Check its submissionId and digest. Your web submission history also includes completed attempts. Check both before resubmitting an uncertain upload.",
-      code: "riemann active",
+      text: "The private receipt under ~/.riemannzeta/jobs/ holds the signed job handle. Use --receipt FILE to choose a new private receipt file when submitting or recovering. Keep it out of chat and version control. If the upload response was interrupted or you changed machines, active looks up one active or queued attempt for your GitHub identity on this board and saves a fresh receipt when found. Check its submissionId and digest. Your web submission history also includes completed attempts. Check both before resubmitting an uncertain upload.",
+      code: `riemann active ${flag}`,
     },
     {
       heading: "Sign out or use an existing token",

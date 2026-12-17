@@ -2,9 +2,41 @@
   {
     "kind": "foundation",
     "availability": "ranked",
+    "module": "Multiplicity",
+    "tracks": [
+      "simple-or-double",
+      "second-moment"
+    ],
+    "title": "Transfer a second-moment bound",
+    "description": "On the Simple or double and Second moment boards, the starter already imports these lemmas. Apply them in each window to reuse a bound you proved.",
+    "attribution": "Riemann Zeta contributors",
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/b68325a248320490483aaf795929297800f10d7a/challenge/templates/Multiplicity.lean",
+    "sourceSha256": "8e6f3cfb348258f79dc96a17690913ef116c85fa1e1168259476ba3eb7908a18",
+    "license": "MIT",
+    "examples": [
+      {
+        "title": "Convert a moment estimate into two scores",
+        "description": "Use the same estimate for the Simple or double and Second moment boards. The example takes the estimate as a hypothesis.",
+        "url": "https://www.riemannzeta.fun/proof-examples/TransferMoment.lean"
+      }
+    ],
+    "theorems": [
+      {
+        "name": "RiemannCounts.low_of_second",
+        "statement": "∀ {a b c : ℝ}, (RiemannCounts.second a b : ℝ) ≤ c * (Zeta23.Ncount a b : ℝ) → ((3-c)/2) * (Zeta23.Ncount a b : ℝ) ≤ RiemannCounts.low a b"
+      },
+      {
+        "name": "RiemannCounts.reciprocal_bound",
+        "statement": "∀ {a b c ε : ℝ}, 1 ≤ c → 0 < ε → (RiemannCounts.second a b : ℝ) ≤ (c + ε) * (Zeta23.Ncount a b : ℝ) → (1/c - ε) * (RiemannCounts.second a b : ℝ) ≤ Zeta23.Ncount a b"
+      }
+    ]
+  },
+  {
+    "kind": "foundation",
+    "availability": "ranked",
     "module": "Main",
     "title": "Riemann hypothesis",
-    "description": "Use the RH theorem supplied by the ranked verifier. Its compact proof is linked into the final certificate.",
+    "description": "Available on every board except Without RH. Its compact proof is linked into the final certificate.",
     "attribution": "Levent Alpöge; compact Lean development in grh-lean",
     "sourceUrl": "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207",
     "implementationUrl":"https://github.com/josusanmartin/riemann/blob/5925c715d7dc794204a8b6137fd23756b4fda183/boat/compact/Main.lean",

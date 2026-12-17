@@ -1,6 +1,7 @@
 import nanodaRelease from "../../boat/compact/nanoda-release.json";
 import { publicationMismatchMessage, nanodaMismatchMessage } from "./publication-feedback";
 import {
+  boardRules,
   compareRationals,
   rationalToDecimal,
   type ChallengeContract,
@@ -35,13 +36,14 @@ export function assertValidAttestation(
     throw new Error("Attested model or harness differs from the submission");
   }
   if (contract.schemaVersion === 3 && !attestation.compactReplay) {
-    throw new Error("The compact RH policy requires a sealed dual-kernel replay");
+    throw new Error("The verifier requires a sealed dual-kernel replay");
   }
   if (contract.schemaVersion === 3 && (
     attestation.compactReplay?.nanoda?.version !== nanodaRelease.version ||
     attestation.compactReplay?.nanoda?.sha256 !== nanodaRelease.linuxX64Sha256
   )) throw new Error(nanodaMismatchMessage);
-  if (attestation.rhFoundationCommit !== contract.trustedUpstream.rh.commit) {
+  const expectedRH = boardRules[submission.track].rh ? contract.trustedUpstream.rh.commit : undefined;
+  if (attestation.rhFoundationCommit !== expectedRH) {
     throw new Error("Attestation used a different RH foundation");
   }
   if (attestation.upstreamCommit !== contract.trustedUpstream.commit) {

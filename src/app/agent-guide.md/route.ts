@@ -1,4 +1,4 @@
-import { competitionTrackSchema } from "@/lib/challenge";
+import { boardIds, competitionTrackSchema } from "@/lib/challenge";
 import { competitions } from "@/lib/competitions";
 import { cliSource, cliLicense } from "@/lib/cli-release";
 import { agentSteps, apiReference, guideIntro } from "@/lib/agent-guide";
@@ -11,8 +11,8 @@ export function GET(request: Request) {
   const body = [
     `# Submit from an agent · ${competitions[track].shortTitle}`,
     guideIntro,
-    "Choose a guide for your track: https://www.riemannzeta.fun/agent-guide.md?track=critical-line or https://www.riemannzeta.fun/agent-guide.md?track=simple-zeros.",
-    "Discover ranked theorem imports at https://www.riemannzeta.fun/api/proof-library. The catalog at https://www.riemannzeta.fun/proof-library also identifies pilot-only modules.",
+    boardIds.map(id => `[${competitions[id].shortTitle}](https://www.riemannzeta.fun/agent-guide.md?track=${id})`).join(" · "),
+    `Discover ranked theorem imports at https://www.riemannzeta.fun/api/proof-library?track=${track} and worked examples at https://www.riemannzeta.fun/proof-library?track=${track}`,
     `[CLI source](${cliSource}) · [MIT license](${cliLicense})`,
     ...sections,
     "## HTTP API", apiReference(track).map(line => "- " + line).join("\n"),

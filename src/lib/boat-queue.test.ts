@@ -52,6 +52,8 @@ const id = "bx_23456789";
 let job: QueuedVerificationJob;
 afterEach(() => vi.unstubAllEnvs());
 beforeEach(() => {
+  vi.stubEnv("RIEMANN_BASE_COMMIT_SHA", "f".repeat(40));
+  vi.stubEnv("VERCEL_GIT_COMMIT_SHA", "f".repeat(40));
   vi.stubEnv("AUTH_SECRET", "test-only-key");
   vi.resetAllMocks();
   job = {
@@ -302,4 +304,20 @@ it("pins a higher queued claim to the new record and keeps the same target acros
   m.promote.mockResolvedValue({status:"promoted", evidenceUrl:"https://example.com/evidence"});
   await reconcileBoat(job);
   expect(m.promote).toHaveBeenCalledWith(expect.objectContaining({baseCommitSha:revision, previousRecordId:incumbent.id, manifest, solution, proofDigest}));
+});
+
+it("waits for the publisher before spending compute on a retargeted claim", async () => {
+  job.boat!.track = "simple-zeros";
+  const revision = "b".repeat(40);
+  m.published.mockResolvedValue({ revision, incumbent: { id: "advanced", exactRational: { numerator: "7", denominator: "10" } } });
+  const waiting = await ensureBoatWorker(job);
+  expect(waiting.boat?.setupIssue).toContain("Waiting for the new record");
+  expect(waiting.boat?.startedAt).toBeUndefined();
+  expect(m.create).not.toHaveBeenCalled();
+  vi.stubEnv("RIEMANN_BASE_COMMIT_SHA", revision);
+  vi.stubEnv("VERCEL_GIT_COMMIT_SHA", revision);
+  job.boat!.retryAt = 0;
+  await ensureBoatWorker(job);
+  expect(m.create).toHaveBeenCalledOnce();
+  expect(job.boat?.baseCommitSha).toBe(revision);
 });

@@ -38,13 +38,13 @@ const help = `Riemann proof submissions · Node.js 22+
   node riemann.mjs login [--manual | --finish]
   node riemann.mjs whoami
   node riemann.mjs logout
-  node riemann.mjs library [--pilot]
-  node riemann.mjs record [--track critical-line|simple-zeros]
+  node riemann.mjs library [--track BOARD] [--pilot]
+  node riemann.mjs record [--track critical-line|simple-zeros|simple-or-double|unconditional|second-moment]
   Add --track simple-zeros to submit to the simple-zero leaderboard.
   node riemann.mjs submit Solution.lean --metadata candidate.json --dry-run
   node riemann.mjs submit Solution.lean --metadata candidate.json --accept-license [--receipt FILE]
   node riemann.mjs status RECEIPT [--wait] [--log]
-  node riemann.mjs active [--receipt FILE]
+  node riemann.mjs active [--track BOARD] [--receipt FILE]
 
 Add --verbose to trace API calls and retry timing on stderr.
 Login opens the website. Use --manual for a remote agent. RIEMANN_GITHUB_TOKEN is an optional override.
@@ -391,25 +391,31 @@ async function login({ manual, finish }) {
 
 function trackQuery(track) {
   if (track === undefined || track === "critical-line") return "";
-  if (track === "simple-zeros") return "?track=simple-zeros";
-  fail("Choose --track critical-line or --track simple-zeros.");
+  if (["simple-zeros", "simple-or-double", "unconditional", "second-moment"].includes(track)) return "?track=" + track;
+  fail("Choose a supported --track from riemann help.");
 }
 
 async function main() {
   const [cmd, ...args] = process.argv.slice(2);
   if (!cmd || cmd === "--help" || cmd === "help" || args.includes("--help")) { console.log(help); return; }
   const options = cmd === "login" ? { manual: { type: "boolean" }, finish: { type: "boolean" } }
-    : cmd === "library" ? { pilot: { type: "boolean" } }
+    : cmd === "library" ? { pilot: { type: "boolean" }, track: { type: "string" } }
     : cmd === "record" ? { track: { type: "string" } }
     : cmd === "submit" ? { track: { type: "string" }, metadata: { type: "string" }, receipt: { type: "string" }, "dry-run": { type: "boolean" }, "accept-license": { type: "boolean" } }
     : cmd === "status" ? { wait: { type: "boolean" }, log: { type: "boolean" } }
-    : cmd === "active" ? { receipt: { type: "string" } } : {};
+    : cmd === "active" ? { track: { type: "string" }, receipt: { type: "string" } } : {};
   const { values, positionals } = parseArgs({ args, options: { ...options, verbose: { type: "boolean" } }, allowPositionals: true });
   verbose = Boolean(values.verbose);
   if (positionals.length !== (["submit", "status"].includes(cmd) ? 1 : 0)) fail("Unexpected arguments. Run with --help.");
   let result;
   if (cmd === "login") result = await login(values);
-  else if (cmd === "library") result = await api("/api/proof-library" + (values.pilot ? "?status=pilot" : ""), { authenticated: false });
+  else if (cmd === "library") {
+    trackQuery(values.track);
+    const query = new URLSearchParams();
+    if (values.track) query.set("track", values.track);
+    if (values.pilot) query.set("status", "pilot");
+    result = await api("/api/proof-library" + (query.size ? "?" + query : ""), { authenticated: false });
+  }
   else if (cmd === "whoami") result = await api("/api/cli/session");
   else if (cmd === "logout") {
     await Promise.all(["session.json", "pending.json"].map(name => rm(join(configDir(), name), { force: true })));
@@ -422,7 +428,8 @@ async function main() {
   else if (cmd === "submit") result = await submit(positionals[0], values);
   else if (cmd === "status") result = await status(positionals[0], values.wait, values.log);
   else if (cmd === "active") {
-    result = await api("/api/submissions/active");
+    trackQuery(values.track);
+    result = await api("/api/submissions/active" + (values.track ? "?track=" + values.track : ""));
     if (result.status !== "none") {
       const receipt = await newReceipt(values.receipt);
       try { result = await saveReceipt(receipt, result); } finally { await closeReceipt(receipt); }

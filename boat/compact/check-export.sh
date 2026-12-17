@@ -13,8 +13,14 @@ work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 cd "$work"
 prefix=$(lean --print-prefix)
+roots=(candidate_strict_improvement candidate_critical_line_bound candidate_critical_line_bound_cumulative)
+case "${4:-compact}" in
+  compact) roots=(riemannHypothesis "${roots[@]}") ;;
+  unconditional) ;;
+  *) exit 2 ;;
+esac
 LD_LIBRARY_PATH="$prefix/lib/lean:$prefix/lib" "$matcher" "$reference" "$solution" \
-  riemannHypothesis candidate_strict_improvement candidate_critical_line_bound candidate_critical_line_bound_cumulative
+  "${roots[@]}"
 python3 - "$solution" <<'PY'
 import json
 import sys
