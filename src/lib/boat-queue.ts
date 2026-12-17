@@ -6,6 +6,7 @@ import { setupLimitMs, setupRetryMs, boatProgress } from "./boat-progress";
 import { randomUUID } from "node:crypto";
 import { compareRationals } from "./challenge";
 import { computeDirectProofDigest } from "./direct-submission";
+import { deploymentVerifierCommit } from "./verifier-identity";
 import { readSubmissionArchive } from "./submission-archive-store";
 import { claimBoatSetup, inspectVerificationJob, readPublishedTarget, retryBoatAfterOom, updateBoatJob, type QueuedVerificationJob } from "./submission-queue";
 import {
@@ -160,6 +161,13 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
                 evidenceUrl: null, message: feedback.detail, feedback });
               throw new BoatSetupFinished(feedback.detail);
             }
+          }
+          // Only retarget a waiting job onto a revision this publisher has actually loaded.
+          if (changed && revision !== deploymentVerifierCommit()) {
+            return updateBoatJob(job.jobId, lease, {
+              startedAt: undefined, retryAt: Date.now() + setupRetryMs,
+              setupIssue: "Waiting for the new record to reach the deployed verifier",
+            });
           }
           // Commit the target before the provider call: a lost create response
           // can be retried with the same idempotency key and identical checkout.

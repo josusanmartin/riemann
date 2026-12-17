@@ -49,7 +49,7 @@ export default async function SubmissionsIndexPage({ searchParams }: { searchPar
       <section className="shell section-space submissions-index">
         <span className="eyebrow">Record ledger</span>
         <h1>Record archive</h1>
-        <p className="submissions-lede">Browse both leaderboards, newest first. Open a record for its exact bound and evidence.</p>
+        <p className="submissions-lede">Browse all leaderboards, newest first. Open a record for its exact bound and evidence.</p>
         <form className="archive-search" method="get" action="/submissions#results" role="search">
           <label>Search records
             <input key={query} type="search" name="q" placeholder="Author, method, score or ID" defaultValue={query} maxLength={120} />

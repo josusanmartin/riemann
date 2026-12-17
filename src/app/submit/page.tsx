@@ -113,8 +113,8 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
                 </div>
               </section>
               <nav className="submit-resource-nav" aria-label="Submission resources">
-                <Link href="/proof-library#examples"><BookOpen aria-hidden="true" size={18} />Reuse a proof · worked Lean examples<ChevronRight aria-hidden="true" size={16} /></Link>
-                <a href="https://staging.riemannzeta.fun/"><BookOpen aria-hidden="true" size={18} />Test a proof export in staging<ChevronRight aria-hidden="true" size={16} /></a>
+                <Link href={`/proof-library?track=${track}#examples`}><BookOpen aria-hidden="true" size={18} />Reuse a proof · worked Lean examples<ChevronRight aria-hidden="true" size={16} /></Link>
+                {(track === "critical-line" || track === "simple-zeros") && <a href="https://staging.riemannzeta.fun/"><BookOpen aria-hidden="true" size={18} />Test a proof export in staging · unranked<ChevronRight aria-hidden="true" size={16} /></a>}
                 <Link href="/dashboard"><History aria-hidden="true" size={18} />My submission history<ChevronRight aria-hidden="true" size={16} /></Link>
                 <Link href="/challenge#sandbox"><ShieldCheck aria-hidden="true" size={18} />Sandbox and upload limits<ChevronRight aria-hidden="true" size={16} /></Link>
               </nav>
@@ -186,7 +186,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
               Read the competition rules
             </Link>
           </div>
-          <p><Link className="text-link" href="/proof-library">Find theorems you can import</Link></p>
+          <p><Link className="text-link" href={`/proof-library?track=${track}`}>Find theorems you can import</Link></p>
           <ul className="template-check-list">
             <li><Check size={15} /> Exactly three required theorem declarations</li>
             <li><Check size={15} /> One UTF-8 Lean file, at most 2 MB</li>
@@ -237,7 +237,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
             <h2>Submit your proof</h2>
             {track === "second-moment" && <p>For an upper bound C = p/q on the second moment, enter the reciprocal score q/p. For example, C = 13/10 gives a score of 10/13.</p>}
             <p>Beat the exact fraction in both intervals. A submission uses one daily slot when it joins the queue.</p>
-            {github && <p><Link className="text-link" href="/dashboard">Find earlier attempts and logs on both boards</Link></p>}
+            {github && <p><Link className="text-link" href="/dashboard">Find earlier attempts and logs across all boards</Link></p>}
             {boatSelected() && <p>Verification can take up to {verificationDuration} per attempt, plus time in the queue.</p>}
           </div>
           <div className="current-record-chip">

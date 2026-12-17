@@ -26,6 +26,7 @@ const securityHeaders = [
 
 const trustedPromotionRuntimeFiles = [
   "publication-material.bin",
+  "tsconfig.json",
   ".github/workflows/build-e2b-template.yml",
   ".github/workflows/verifier-smoke.yml",
   "challenge/**/*",
@@ -46,13 +47,14 @@ const verifierTemplateBuildFiles = [
   "node_modules/glob/**/*",
   "node_modules/tar/**/*",
   "node_modules/undici/**/*",
-  "tsconfig.json",
 ];
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   turbopack: { root: process.cwd() },
   outputFileTracingIncludes: {
+    "/submit": ["challenge/templates/**/*"],
+    "/templates/[file]": ["challenge/templates/**/*"],
     "/api/submissions": trustedPromotionRuntimeFiles,
     "/api/submissions/flow-test": trustedPromotionRuntimeFiles,
     "/api/submissions/flow-test/status": trustedPromotionRuntimeFiles,

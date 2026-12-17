@@ -39,7 +39,9 @@ enter_stage node-dependencies
 source "$HOME/.nvm/nvm.sh" --no-use
 nvm install 22
 nvm use 22
-npm ci --no-audit --no-fund
+# Install the fingerprinted worker dependencies outside the immutable lock directory.
+cp e2b/runtime/package.json e2b/runtime/package-lock.json .
+npm ci --ignore-scripts --no-audit --no-fund
 enter_stage prepare-worker
 sudo useradd --create-home --shell /usr/sbin/nologin proofcheck
 sudo useradd --create-home --shell /usr/sbin/nologin referee
@@ -60,7 +62,7 @@ if [[ "$kind" == qualification ]]; then
 elif [[ "$kind" == flow ]]; then
   cp challenge/flow-test-records.json "$root/input/trusted-records.json"
 else
-  ./node_modules/.bin/tsx -e 'import {records} from "./src/lib/records";process.stdout.write(JSON.stringify(records,null,2)+"\n")' > "$root/input/trusted-records.json"
+  ./node_modules/.bin/tsx -e 'import {recordsSchema} from "./src/lib/challenge";import data from "./data/records.json";process.stdout.write(JSON.stringify(recordsSchema.parse(data),null,2)+"\n")' > "$root/input/trusted-records.json"
 fi
 enter_stage isolate-proof
 export RIEMANN_RECORDS_PATH="$root/input/trusted-records.json"

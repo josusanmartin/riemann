@@ -1,4 +1,4 @@
-name: Check simple-zero Lean targets
+name: Check Lean targets and imports
 on:
   pull_request:
     paths:
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Elaborate both challenge statements with the released Zeta23 environment
+      - name: Elaborate challenge statements with the released Zeta23 environment
         shell: bash
         run: |
           set -euo pipefail
@@ -41,5 +41,5 @@ jobs:
           lean -o ChallengeDeps/CandidateSpec.olean ChallengeDeps/CandidateSpec.lean
           lean Ranked.lean
           lean XuSimpleZeros.lean
-          python3 "$GITHUB_WORKSPACE/scripts/check-library-examples.py" "$GITHUB_WORKSPACE/data/proof-library.json"
           bash "$GITHUB_WORKSPACE/scripts/check-multiplicity.sh"
+          python3 "$GITHUB_WORKSPACE/scripts/check-library-examples.py" "$GITHUB_WORKSPACE/data/proof-library.json"

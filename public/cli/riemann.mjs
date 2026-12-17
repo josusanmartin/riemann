@@ -38,7 +38,7 @@ const help = `Riemann proof submissions · Node.js 22+
   node riemann.mjs login [--manual | --finish]
   node riemann.mjs whoami
   node riemann.mjs logout
-  node riemann.mjs library [--pilot]
+  node riemann.mjs library [--track BOARD] [--pilot]
   node riemann.mjs record [--track critical-line|simple-zeros|simple-or-double|unconditional|second-moment]
   Add --track simple-zeros to submit to the simple-zero leaderboard.
   node riemann.mjs submit Solution.lean --metadata candidate.json --dry-run
@@ -399,7 +399,7 @@ async function main() {
   const [cmd, ...args] = process.argv.slice(2);
   if (!cmd || cmd === "--help" || cmd === "help" || args.includes("--help")) { console.log(help); return; }
   const options = cmd === "login" ? { manual: { type: "boolean" }, finish: { type: "boolean" } }
-    : cmd === "library" ? { pilot: { type: "boolean" } }
+    : cmd === "library" ? { pilot: { type: "boolean" }, track: { type: "string" } }
     : cmd === "record" ? { track: { type: "string" } }
     : cmd === "submit" ? { track: { type: "string" }, metadata: { type: "string" }, receipt: { type: "string" }, "dry-run": { type: "boolean" }, "accept-license": { type: "boolean" } }
     : cmd === "status" ? { wait: { type: "boolean" }, log: { type: "boolean" } }
@@ -409,7 +409,13 @@ async function main() {
   if (positionals.length !== (["submit", "status"].includes(cmd) ? 1 : 0)) fail("Unexpected arguments. Run with --help.");
   let result;
   if (cmd === "login") result = await login(values);
-  else if (cmd === "library") result = await api("/api/proof-library" + (values.pilot ? "?status=pilot" : ""), { authenticated: false });
+  else if (cmd === "library") {
+    trackQuery(values.track);
+    const query = new URLSearchParams();
+    if (values.track) query.set("track", values.track);
+    if (values.pilot) query.set("status", "pilot");
+    result = await api("/api/proof-library" + (query.size ? "?" + query : ""), { authenticated: false });
+  }
   else if (cmd === "whoami") result = await api("/api/cli/session");
   else if (cmd === "logout") {
     await Promise.all(["session.json", "pending.json"].map(name => rm(join(configDir(), name), { force: true })));

@@ -92,3 +92,7 @@ jobs:
       - name: Confirm the live publisher fingerprints
         if: github.ref == 'refs/heads/main'
         run: python3 scripts/check-publication-release.py publication-material.bin
+
+      - name: Confirm leaderboard history, exact scores and evidence links
+        if: github.ref == 'refs/heads/main'
+        run: python3 scripts/check-live-ledger.py
