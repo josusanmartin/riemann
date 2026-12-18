@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-f7e49467-03fa-41d8-b2b7-eb948fd37845",
+    "jobId": "f7e49467-03fa-41d8-b2b7-eb948fd37845",
+    "proofDigest": "f9954c5091db0d55e020d0a4924081d5ecdc89d2f969a95371d67569ded71c54",
+    "ownerKey": "19583b53a9d153af2b57d0629d9d8ad38136e359575497be64d69adff324942f",
+    "submissionKey": "7ee9450ec1e6697682ee9d6bafae8e4619770a5cc6c67b16578580143493b9c0",
+    "enqueuedAt": "2026-12-18T12:00:27.142Z",
+    "boat": {
+      "baseCommitSha": "e396f8505829b8c845f9bcff05d3b164c24a00f6",
+      "track": "simple-or-double",
+      "previousRecordId": "simple-or-double:opening",
+      "issuedAt": 1797595227141
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2917,9 +2930,9 @@
     }
   ],
   "daily": {
-    "day": "2026-12-16",
+    "day": "2026-12-18",
     "attempts": {
-      "110bdd30cf0eaebc4ca8066214b5ab92e2eefd0431fd53a4ab2d252ef4eac0ab": 3
+      "19583b53a9d153af2b57d0629d9d8ad38136e359575497be64d69adff324942f": 1
     }
   }
 }
