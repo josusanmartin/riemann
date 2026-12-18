@@ -3073,5 +3073,31 @@
     "pullRequestUrl": null,
     "summary": "Under the site RH foundation, the proposed distinct critical-line bound is the 200-digit Farey-optimal rational lower bound (~0.857561750847182195) on (T,2T] and (0,T]. Adapted from Kristian Muri Knausgård, knausgard-rh-marked9m-compact-distinct and knausgard-rh-marked9m-simple, Apache-2.0. Extends the detector basis to 24 with folded integer mixed moments, 77-column Y1M, split BP/EI verification, and 2^-33 refined 13-block integer factors minimizing residual error EI.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "ajp88-rh-simple-or-double-r87c",
+    "track": "simple-or-double",
+    "date": "2026-12-18",
+    "author": "ajp88",
+    "github": "ajp88",
+    "title": "Certified simple-or-double bound 0.857561750847182195131540955433",
+    "method": "Yi Liu's K=24 certificate (after Knausgård), unchanged, read with the weight [m ≤ 2] in place of 1/m: its pointwise bound is 1, 1/2, 0 at multiplicity 1, 2, ≥ 3",
+    "model": "Claude",
+    "harness": "Claude",
+    "scoreDecimal": "0.857561750847182195131540955433",
+    "scorePercent": "85.7561750847182195131540955433",
+    "exactRational": {
+      "numerator": "54092001652512406729753237518753662494685797947416143921995577471154541391019255041214288380813111176442353299894758857036899269209981588193733768828933557404115591162769237136663321535455195639328752",
+      "denominator": "63076509183245534468691594652207849847286315942551259498009760593934087002419914650491788232947292103627990975014635013553312531413754675967829518622029006039966923308376802361948967648482512165963109"
+    },
+    "exactExpression": "(54092001652512406729753237518753662494685797947416143921995577471154541391019255041214288380813111176442353299894758857036899269209981588193733768828933557404115591162769237136663321535455195639328752 : ℝ) / 63076509183245534468691594652207849847286315942551259498009760593934087002419914650491788232947292103627990975014635013553312531413754675967829518622029006039966923308376802361948967648482512165963109",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/399fbbab775f94d38910b3c8240986bcc96fa627/submissions/ajp88-rh-simple-or-double-r87c/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/399fbbab775f94d38910b3c8240986bcc96fa627/submissions/ajp88-rh-simple-or-double-r87c/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Under the site RH foundation, zeros of multiplicity at most two, counted with multiplicity, are at least 85.7561750847% of all zeros on (T,2T] and (0,T]: the same 200-digit rational as the distinct-zeros record. Adapted from Yi Liu's yi-liu-r87c-k24-s33-f200-distinct (2026-12-16, Apache-2.0), itself adapted from Kristian Muri Knausgård's knausgard-rh-marked9m files. The numerical certificate, its tables and its rational are unchanged. Upstream's pointwise certificate is stated with the weight 1/m, but its proof gives 1, 1/2 and 0 at multiplicity 1, 2 and at least 3, so the same certificate bounds the weight [m ≤ 2]. This file replaces 1/m by that weight in the averaging chain, points the count identity at RiemannCounts.low, and adds additivity of that count over adjacent windows for the cumulative statement. No new certificate and no new analytic input. A change notice is at the top of the file; all upstream notices are retained.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
