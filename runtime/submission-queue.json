@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-6d53d21c-54b1-4f80-b6da-2ad633d61dce",
-    "jobId": "6d53d21c-54b1-4f80-b6da-2ad633d61dce",
-    "proofDigest": "f9954c5091db0d55e020d0a4924081d5ecdc89d2f969a95371d67569ded71c54",
-    "ownerKey": "19583b53a9d153af2b57d0629d9d8ad38136e359575497be64d69adff324942f",
-    "submissionKey": "7ee9450ec1e6697682ee9d6bafae8e4619770a5cc6c67b16578580143493b9c0",
-    "enqueuedAt": "2026-12-18T12:29:36.022Z",
-    "recoveredJobIds": [
-      "500cf321-55b7-4a9a-9239-e1bf28a28f17"
-    ],
-    "boat": {
-      "memoryReplayOf": "500cf321-55b7-4a9a-9239-e1bf28a28f17",
-      "setupLease": 1797597336048,
-      "retryAt": 1797597426048,
-      "retiredWorkerId": "bx_6yw84rg6",
-      "allocationPinned": true,
-      "baseCommitSha": "e396f8505829b8c845f9bcff05d3b164c24a00f6",
-      "track": "simple-or-double",
-      "previousRecordId": "simple-or-double:opening",
-      "issuedAt": 1797597332764,
-      "startedAt": 1797597336048
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "6d53d21c-54b1-4f80-b6da-2ad633d61dce",
+      "proofDigest": "f9954c5091db0d55e020d0a4924081d5ecdc89d2f969a95371d67569ded71c54",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "Boat declined worker setup.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Boat declined worker setup",
+        "detail": "The provider declined a setup request. No proof verdict was recorded. Create worker: Boat denied verifier access (HTTP 403)",
+        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-18T12:35:41.981Z",
+      "recoveredJobIds": [
+        "500cf321-55b7-4a9a-9239-e1bf28a28f17"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "500cf321-55b7-4a9a-9239-e1bf28a28f17"
+    },
     {
       "jobId": "885e20bc-cbf9-401d-ae38-972dc45a49b9",
       "proofDigest": "f9954c5091db0d55e020d0a4924081d5ecdc89d2f969a95371d67569ded71c54",
@@ -2940,15 +2940,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/613ceb9699058477e8072180adf2b10ffdebe96b/submissions/weighted-five-point-pyramid",
       "completedAt": "2026-10-02T01:20:33.000Z"
-    },
-    {
-      "jobId": "947130d0-68a2-4bb6-9cf2-502be2a8be41",
-      "proofDigest": "f00f69524d47bbb65d1efd041cf1270a7567585552ab6154d045e556569f18d3",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/64a401595b74814b3ca0722de5e690da0203027c/submissions/five-point-pyramid-2",
-      "completedAt": "2026-10-01T23:26:44.179Z"
     }
   ],
   "daily": {
