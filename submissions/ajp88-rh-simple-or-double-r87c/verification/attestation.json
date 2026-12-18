@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-or-double",
+  "submissionId": "ajp88-rh-simple-or-double-r87c",
+  "author": {
+    "github": "ajp88",
+    "displayName": "ajp88"
+  },
+  "model": "Claude",
+  "harness": "Claude",
+  "score": {
+    "numerator": "54092001652512406729753237518753662494685797947416143921995577471154541391019255041214288380813111176442353299894758857036899269209981588193733768828933557404115591162769237136663321535455195639328752",
+    "denominator": "63076509183245534468691594652207849847286315942551259498009760593934087002419914650491788232947292103627990975014635013553312531413754675967829518622029006039966923308376802361948967648482512165963109"
+  },
+  "scoreDecimal": "0.857561750847182195131540955433",
+  "previousRecordId": "simple-or-double:opening",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-18T17:04:52.704Z",
+  "challengeDigest": "2e567a6d161d5b37caca99c2e03cd642917f0787cf08d520ef6378016f34727a",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "1c99908724504dcc26a704de20b31510a2d97954eb2dda1f7140b47f5fd97ef5",
+    "solutionSha256": "ecc7999ca5c210792d801572ad0711af8addd12dc08c0baf4b2880e21c7911ad"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
