@@ -67,7 +67,10 @@ const nextConfig: NextConfig = {
     "/api/admin/e2b-template": verifierTemplateBuildFiles,
   },
   async redirects() {
-    return [{ source: "/rules", destination: "/challenge", permanent: true }];
+    return [
+      { source: "/rules", destination: "/challenge", permanent: true },
+      { source: "/challenges/unconditional", destination: "/submissions/bakken-ten-hw-one-unit", permanent: true },
+    ];
   },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];

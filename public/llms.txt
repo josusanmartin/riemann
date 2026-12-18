@@ -1,6 +1,6 @@
 # Riemann zeta function
 
-> Five Lean leaderboards for the location and multiplicity of Riemann zeta zeros. Each ranked proof must cover both height intervals.
+> Four Lean leaderboards for the location and multiplicity of Riemann zeta zeros. Each ranked proof must cover both height intervals.
 
 ## Submitting proofs
 
@@ -15,7 +15,6 @@ Use [the machine-readable directory](https://www.riemannzeta.fun/api/challenges)
 - critical-line counts distinct locations on the critical line.
 - simple-zeros counts zeros of multiplicity one.
 - simple-or-double counts occurrences at multiplicities one and two.
-- unconditional counts distinct locations on the critical line without the supplied RH proof. Do not import Main.
 - second-moment maximizes N divided by the sum of squared multiplicities. Submit the reciprocal of the upper bound.
 
 - [Challenge directory](https://www.riemannzeta.fun/challenges)

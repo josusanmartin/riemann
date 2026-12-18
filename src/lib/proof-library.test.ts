@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { GET } from "../app/api/proof-library/route";
+import { boardIds, boardRules } from "./challenge";
 import { proofLibrary } from "./proof-library";
 
 describe("public proof library", () => {
@@ -15,12 +16,12 @@ describe("public proof library", () => {
 });
 
 it("limits imports and examples to the selected worker", async () => {
-  for (const track of ["simple-or-double", "second-moment", "critical-line", "unconditional", "simple-zeros"] as const) {
+  for (const track of boardIds) {
     const catalog = proofLibrary("ranked", track);
     expect(catalog.entries.some(entry => entry.module === "Multiplicity")).toBe(["simple-or-double", "second-moment"].includes(track));
-    expect(catalog.entries.some(entry => entry.module === "Main")).toBe(track !== "unconditional");
+    expect(catalog.entries.some(entry => entry.module === "Main")).toBe(boardRules[track].rh);
     expect(JSON.stringify(catalog)).toContain("DyadicToCumulative.lean");
-    expect(JSON.stringify(catalog).includes("DistinctOnLine.lean")).toBe(track !== "unconditional");
+    expect(JSON.stringify(catalog).includes("DistinctOnLine.lean")).toBe(boardRules[track].rh);
   }
   expect(GET(new Request("https://example.test/api/proof-library?track=invalid")).status).toBe(400);
 });

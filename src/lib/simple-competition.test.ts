@@ -65,11 +65,19 @@ it("generates different trusted Lean statements from the same claimed score", as
       const template = readFileSync(join("challenge/templates", boardRules[track].template), "utf8");
       expect(reference).toBe(template);
       const spec = readFileSync(join(out, "comparator/ChallengeDeps/CandidateSpec.lean"), "utf8");
-      expect(spec.includes("import Main")).toBe(track !== "unconditional");
+      expect(spec.includes("import Main")).toBe(boardRules[track].rh);
       expect(spec.includes("import Multiplicity")).toBe(["simple-or-double", "second-moment"].includes(track));
       expect(spec).toContain(incumbent.exactExpression);
       if (track === "second-moment") expect(reference).toContain("(RiemannCounts.second 0 T : ℝ) ≤ Zeta23.Ncount 0 T");
       if (track === "simple-or-double") expect(reference).toContain("≤ RiemannCounts.low T (2 * T)");
     }
   } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+it("keeps the pre-RH milestone as history without accepting a separate competition", () => {
+  expect(boardIds).not.toContain("unconditional");
+  expect(GET(new Request("https://example.test/api/leaderboard?track=unconditional")).status).toBe(400);
+  expect(records.find(record => record.id === "bakken-ten-hw-one-unit")).toMatchObject({
+    track: "critical-line", status: "kernel-verified",
+  });
 });
