@@ -19,7 +19,10 @@
       "baseCommitSha": "e396f8505829b8c845f9bcff05d3b164c24a00f6",
       "track": "simple-or-double",
       "previousRecordId": "simple-or-double:opening",
-      "issuedAt": 1797604083064
+      "issuedAt": 1797604083064,
+      "startedAt": 1797604138859,
+      "setupLease": 1797604138859,
+      "retryAt": 1797604228859
     }
   },
   "pending": [],
