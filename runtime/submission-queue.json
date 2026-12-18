@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-18T12:00:27.142Z",
     "boat": {
       "setupLease": 1797595231475,
-      "retryAt": 1797595321475,
+      "retryAt": 1797595329173,
+      "assignedAt": 1797595239173,
       "allocationPinned": true,
       "baseCommitSha": "e396f8505829b8c845f9bcff05d3b164c24a00f6",
       "track": "simple-or-double",
       "previousRecordId": "simple-or-double:opening",
       "issuedAt": 1797595227141,
-      "startedAt": 1797595231475
+      "startedAt": 1797595231475,
+      "workerId": "bx_6462wce4"
     }
   },
   "pending": [],
