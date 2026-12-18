@@ -133,10 +133,16 @@ it("discovers ranked and pilot imports through separate public endpoints", () =>
 });
 
 it("filters recovery and worked examples by board even for an explicit default track", () => {
-  for (const track of ["critical-line", "simple-or-double", "unconditional", "second-moment"]) {
+  for (const track of ["critical-line", "simple-or-double", "simple-zeros", "second-moment"]) {
     const recovery = run(["active", "--track", track], "/api/submissions/active?track=" + track, { status: "none" });
     expect(recovery.status, recovery.stderr).toBe(0);
     const catalog = run(["library", "--track", track], "/api/proof-library?track=" + track, { entries: [] }, 200, false);
     expect(catalog.status, catalog.stderr).toBe(0);
   }
+});
+
+it("rejects the retired board before creating a job", () => {
+  const result = run([...submitArgs(), "--dry-run", "--track", "unconditional"]);
+  expect(result.status).toBe(1);
+  expect(result.stderr).toContain("Choose a supported --track");
 });

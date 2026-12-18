@@ -23,7 +23,6 @@ export async function generateMetadata(props: Props) {
 }
 
 function Benchmark({ track }: { track: string }) {
-  if (track === "unconditional") return <p>The opening score comes from the last distinct-zero record verified before the board supplied RH. This track omits the RH interface and compact proof from the verifier. Prove both estimates using Zeta23 and Mathlib. <Link className="text-link" href="/submissions/bakken-ten-hw-one-unit">Original record and source</Link></p>;
   return <>
     {track === "simple-or-double" ? <p>Write L for the number of occurrences at simple and double locations. A triple zero adds zero to L and three to N. Our target is 83.96%. The inequality 2L ≥ 3N − ∑m² turns a second-moment upper bound of 1.3208 into this target.</p> :
       <p>Sum m² once per distinct zero location, where m is its multiplicity. A double zero adds four to this sum and two to N. For an upper bound C on ∑m²/N, submit its reciprocal κ = 1/C. Beat C = 1.3208 by proving a score above 1250/1651. A higher score means a smaller second moment.</p>}

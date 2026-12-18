@@ -11,10 +11,6 @@
     "template": "Low.Candidate.lean", "rh": true, "multiplicity": true,
     "opening": { "numerator": "2099", "denominator": "2500" }
   },
-  "unconditional": {
-    "template": "Challenge.Candidate.lean", "rh": false, "multiplicity": false,
-    "opening": { "numerator": "66732501992025865314318003264831248651423598405947", "denominator": "99062663304046530894651923264741897583007812500000" }
-  },
   "second-moment": {
     "template": "Second.Candidate.lean", "rh": true, "multiplicity": true,
     "opening": { "numerator": "1250", "denominator": "1651" }

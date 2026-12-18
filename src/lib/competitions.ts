@@ -17,11 +17,6 @@ export const competitions = {
     description: "Count simple zeros once and double zeros twice. Higher multiplicities contribute only to the denominator.",
     board: "/challenges/simple-or-double", rules: "/challenges/simple-or-double", starter: "/templates/Low.lean",
   },
-  "unconditional": {
-    title: "Critical line without the RH library", shortTitle: "Without RH",
-    description: "Improve the distinct critical-line bound using the original Zeta23 foundation, with no supplied proof of RH.",
-    board: "/challenges/unconditional", rules: "/challenges/unconditional", starter: "/templates/Unconditional.lean",
-  },
   "second-moment": {
     title: "Multiplicity second moment", shortTitle: "Second moment",
     description: "Tighten the upper bound on the sum of squared multiplicities per zero. The ranked score is its reciprocal.",

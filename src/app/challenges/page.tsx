@@ -6,7 +6,7 @@ import { competitionTrackSchema, competitionIncumbent, rationalToDecimal } from 
 import { getRecords } from "@/lib/records";
 import styles from "./challenges.module.css";
 
-export const metadata: Metadata = { title: "Challenges", description: "Explore five Lean challenges about the location and multiplicity of Riemann zeta zeros." };
+export const metadata: Metadata = { title: "Challenges", description: "Explore four Lean challenges about the location and multiplicity of Riemann zeta zeros." };
 
 export default function Challenges() {
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>

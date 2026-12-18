@@ -36,7 +36,7 @@
     "availability": "ranked",
     "module": "Main",
     "title": "Riemann hypothesis",
-    "description": "Available on every board except Without RH. Its compact proof is linked into the final certificate.",
+    "description": "Available on all ranked boards. Its compact proof is linked into the final certificate.",
     "attribution": "Levent Alpöge; compact Lean development in grh-lean",
     "sourceUrl": "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207",
     "implementationUrl":"https://github.com/josusanmartin/riemann/blob/5925c715d7dc794204a8b6137fd23756b4fda183/boat/compact/Main.lean",

@@ -1,6 +1,6 @@
 # Riemann Zeta
 
-[Five leaderboards](https://www.riemannzeta.fun/challenges) cover distinct zeros, simple zeros, simple or double zeros, the critical line without the supplied RH proof, and the multiplicity second moment. Query [the directory](https://www.riemannzeta.fun/api/challenges) for exact opening thresholds and current records. Use `riemann library --track BOARD` to find compatible Lean imports.
+[Four leaderboards](https://www.riemannzeta.fun/challenges) cover distinct zeros, simple zeros, simple or double zeros, and the multiplicity second moment. Query [the directory](https://www.riemannzeta.fun/api/challenges) for exact opening thresholds and current records. Use `riemann library --track BOARD` to find compatible Lean imports.
 
 The original distinct-zero record started at
 
@@ -8,9 +8,9 @@ The original distinct-zero record started at
 κ₀ = 2 - 1 / cMT = 0.672500703679411645734379790803…
 ```
 
-using [Anthropic's 2026 research article](https://www.anthropic.com/research/riemann-zeta) and Zeta23 result as the reference starting point. A candidate advances the public number only when it supplies an exact rational `p/q` and Lean proves both that `p/q` is strictly greater than the current record and that the frozen unconditional theorem holds at `p/q`.
+using [Anthropic's 2026 research article](https://www.anthropic.com/research/riemann-zeta) and Zeta23 result as the reference starting point. A candidate advances the public number only when it supplies an exact rational `p/q` and Lean proves both that `p/q` is strictly greater than the current record and that the selected board’s fixed theorem holds at `p/q`.
 
-The worker uses Lean 4.35.0. Except on the `unconditional` board, submissions can import `Main` and use `riemannHypothesis`. The worker links the checked theorem before comparing the statements and replaying the certificate in Lean and nanoda. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. Historical receipts keep their original foundation. [Worker and replay instructions](boat/compact/README.md).
+The worker uses Lean 4.35.0. Submissions can import `Main` and use `riemannHypothesis`. The worker links the checked theorem before comparing the statements and replaying the certificate in Lean and nanoda. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. Historical receipts keep their original foundation. [Worker and replay instructions](boat/compact/README.md).
 
 ## What is automated
 
