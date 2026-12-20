@@ -1,29 +1,18 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-66870119-c182-4432-8f7e-a756ae5f10f1",
-    "jobId": "66870119-c182-4432-8f7e-a756ae5f10f1",
-    "proofDigest": "7ee1a01d01a88e7e9851d308ab2d7a686caa698a91f0042e1a5bf74d8af93e4e",
-    "ownerKey": "19583b53a9d153af2b57d0629d9d8ad38136e359575497be64d69adff324942f",
-    "submissionKey": "edf9c6624760ce3859b4ee22ba00d429daf33a998004740e34a01db54f326ee8",
-    "enqueuedAt": "2026-12-20T07:31:36.144Z",
-    "boat": {
-      "setupLease": 1797760952084,
-      "retryAt": 1797761042084,
-      "assignedAt": 1797760938235,
-      "stagedAt": 1797760956492,
-      "allocationPinned": true,
-      "baseCommitSha": "96de7027b437d87a081aa4c49bcbbd1e3173cc5a",
-      "track": "simple-or-double",
-      "previousRecordId": "ajp88-rh-simple-or-double-r87c",
-      "issuedAt": 1797751896143,
-      "startedAt": 1797760931415,
-      "workerId": "bx_qdveqmmm",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "66870119-c182-4432-8f7e-a756ae5f10f1",
+      "proofDigest": "7ee1a01d01a88e7e9851d308ab2d7a686caa698a91f0042e1a5bf74d8af93e4e",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/c3d190257c51cb16e7b659b94cea0a9706a1e967/submissions/ajp88-rh-simple-or-double-second-order",
+      "completedAt": "2026-12-20T11:34:18.236Z",
+      "logArchived": true
+    },
     {
       "jobId": "aa63ecbb-6e88-40da-a4e2-2648d2d286b1",
       "proofDigest": "814acb0b99406f2595fd6c0acdd24afddc8541ff1d0ec8f08ee4ba5052937196",
@@ -2965,15 +2954,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/2a16f9c70e043d4e4fac475e3275200c46cda620/submissions/six-point-convex-basins-2",
       "completedAt": "2026-10-02T08:52:31.539Z"
-    },
-    {
-      "jobId": "c06267ad-8186-43ef-8be0-c30e4814851b",
-      "proofDigest": "25a54128eff53cee56618f1921a1051fb892d81bcb81fb400c84b9c6869e1667",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/cc7ed0d995246ec76214fc50a611f39b36c3948a/submissions/six-point-convex-basins",
-      "completedAt": "2026-10-02T07:31:55.882Z"
     }
   ],
   "daily": {
