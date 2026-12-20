@@ -1,34 +1,30 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-c9b6245a-fed2-4853-ba3e-590af9a81ba7",
-    "jobId": "c9b6245a-fed2-4853-ba3e-590af9a81ba7",
-    "proofDigest": "c047906d6cc9d618c23dbe20a0511b793c816ad048b3ad50720f960615876fbf",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "c4e43a2c7201d28fb3aef8eb58610a09ceb0bf36bf2a6b0747eedb9e7c5f491e",
-    "enqueuedAt": "2026-12-20T12:54:58.217Z",
-    "recoveredJobIds": [
-      "85ac4e26-6bb1-4707-9d2c-0f7f146fc476"
-    ],
-    "boat": {
-      "memoryReplayOf": "85ac4e26-6bb1-4707-9d2c-0f7f146fc476",
-      "setupLease": 1797771560054,
-      "retryAt": 1797771650054,
-      "assignedAt": 1797771544831,
-      "stagedAt": 1797771565602,
-      "retiredWorkerId": "bx_sw744dk5",
-      "allocationPinned": true,
-      "baseCommitSha": "33836c1bcd773b5db4a61bc1d3f826729aa6c4e0",
-      "track": "critical-line",
-      "previousRecordId": "distinct-shared-gram-k24-r146-v2",
-      "issuedAt": 1797771536009,
-      "startedAt": 1797771538926,
-      "workerId": "bx_vp69jxrc",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "c9b6245a-fed2-4853-ba3e-590af9a81ba7",
+      "proofDigest": "c047906d6cc9d618c23dbe20a0511b793c816ad048b3ad50720f960615876fbf",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-20T16:01:04.863Z",
+      "recoveredJobIds": [
+        "85ac4e26-6bb1-4707-9d2c-0f7f146fc476"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "85ac4e26-6bb1-4707-9d2c-0f7f146fc476"
+    },
     {
       "jobId": "66870119-c182-4432-8f7e-a756ae5f10f1",
       "proofDigest": "7ee1a01d01a88e7e9851d308ab2d7a686caa698a91f0042e1a5bf74d8af93e4e",
@@ -2971,15 +2967,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0c1467afafd511d089870d57d68e241b497b0ded/submissions/attempt-010",
       "completedAt": "2026-10-02T19:31:51.765Z"
-    },
-    {
-      "jobId": "32ae8651-584e-4c07-83df-0b4d67b81f08",
-      "proofDigest": "a0c55c4ed35083b50fab2c37d1642e5a70442d5947b820818c9903a51795819e",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/2a16f9c70e043d4e4fac475e3275200c46cda620/submissions/six-point-convex-basins-2",
-      "completedAt": "2026-10-02T08:52:31.539Z"
     }
   ],
   "daily": {
