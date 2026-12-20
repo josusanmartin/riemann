@@ -11,7 +11,10 @@
       "baseCommitSha": "96de7027b437d87a081aa4c49bcbbd1e3173cc5a",
       "track": "simple-or-double",
       "previousRecordId": "ajp88-rh-simple-or-double-r87c",
-      "issuedAt": 1797751896143
+      "issuedAt": 1797751896143,
+      "startedAt": 1797760931415,
+      "setupLease": 1797760931415,
+      "retryAt": 1797761021415
     }
   },
   "pending": [],
