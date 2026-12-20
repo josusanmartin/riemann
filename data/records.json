@@ -3099,5 +3099,31 @@
     "pullRequestUrl": null,
     "summary": "Under the site RH foundation, zeros of multiplicity at most two, counted with multiplicity, are at least 85.7561750847% of all zeros on (T,2T] and (0,T]: the same 200-digit rational as the distinct-zeros record. Adapted from Yi Liu's yi-liu-r87c-k24-s33-f200-distinct (2026-12-16, Apache-2.0), itself adapted from Kristian Muri Knausgård's knausgard-rh-marked9m files. The numerical certificate, its tables and its rational are unchanged. Upstream's pointwise certificate is stated with the weight 1/m, but its proof gives 1, 1/2 and 0 at multiplicity 1, 2 and at least 3, so the same certificate bounds the weight [m ≤ 2]. This file replaces 1/m by that weight in the averaging chain, points the count identity at RiemannCounts.low, and adds additivity of that count over adjacent windows for the cumulative statement. No new certificate and no new analytic input. A change notice is at the top of the file; all upstream notices are retained.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "distinct-shared-gram-k24-r146-v2",
+    "track": "critical-line",
+    "date": "2026-12-20",
+    "author": "Sofia de la Cerda",
+    "github": "SofiaSL",
+    "title": "Certified critical-line bound 0.857561769825000000000000000000",
+    "method": "Append 146 dyadic columns to the shared Gram factor for nonsimple zeros. Reduce the weighted absolute residuals in the 24-detector certificate.",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.857561769825000000000000000000",
+    "scorePercent": "85.7561769825000000000000000000",
+    "exactRational": {
+      "numerator": "34302470793",
+      "denominator": "40000000000"
+    },
+    "exactExpression": "(34302470793 : ℝ) / 40000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/894a360737011dfd2da0af62607e9d673dc302b7/submissions/distinct-shared-gram-k24-r146-v2/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/894a360737011dfd2da0af62607e9d673dc302b7/submissions/distinct-shared-gram-k24-r146-v2/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "The proportion of distinct zeros on the critical line is at least 34302470793/40000000000 asymptotically on both (T, 2T] and (0, T]. This adapts Yi Liu’s R87C proof built on Kristian Muri Knausgård’s marked mollifiers. A positive semidefinite correction on the shared block reduces the error by more than its cost. The 24 detectors and the analytic estimates are unchanged. Lean checks the integer certificate with the pinned RH proof.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
