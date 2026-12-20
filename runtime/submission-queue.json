@@ -16,7 +16,10 @@
       "baseCommitSha": "33836c1bcd773b5db4a61bc1d3f826729aa6c4e0",
       "track": "simple-zeros",
       "previousRecordId": "yi-liu-r87c-k24-s33-f200-simple",
-      "issuedAt": 1797808582543
+      "issuedAt": 1797808582543,
+      "startedAt": 1797808585663,
+      "setupLease": 1797808585663,
+      "retryAt": 1797808675663
     }
   },
   "pending": [],
