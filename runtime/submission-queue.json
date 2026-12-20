@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "c27233b0-c06a-4275-afe6-5f49d0cb10c8",
       "setupLease": 1797750116925,
-      "retryAt": 1797750206925,
+      "retryAt": 1797750212687,
+      "assignedAt": 1797750122687,
       "retiredWorkerId": "bx_4xgb5ur7",
       "allocationPinned": true,
       "baseCommitSha": "96de7027b437d87a081aa4c49bcbbd1e3173cc5a",
       "track": "critical-line",
       "previousRecordId": "yi-liu-r87c-k24-s33-f200-distinct",
       "issuedAt": 1797750114121,
-      "startedAt": 1797750116925
+      "startedAt": 1797750116925,
+      "workerId": "bx_qk2grghx"
     }
   },
   "pending": [],
