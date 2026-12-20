@@ -8,13 +8,14 @@
     "submissionKey": "c4e43a2c7201d28fb3aef8eb58610a09ceb0bf36bf2a6b0747eedb9e7c5f491e",
     "enqueuedAt": "2026-12-20T12:54:58.217Z",
     "boat": {
+      "setupLease": 1797771301639,
+      "retryAt": 1797771391639,
+      "allocationPinned": true,
       "baseCommitSha": "33836c1bcd773b5db4a61bc1d3f826729aa6c4e0",
       "track": "critical-line",
       "previousRecordId": "distinct-shared-gram-k24-r146-v2",
       "issuedAt": 1797771298217,
-      "startedAt": 1797771301639,
-      "setupLease": 1797771301639,
-      "retryAt": 1797771391639
+      "startedAt": 1797771301639
     }
   },
   "pending": [],
