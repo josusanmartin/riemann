@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "distinct-shared-gram-k24-r146-v2",
+  "author": {
+    "github": "SofiaSL",
+    "displayName": "Sofia de la Cerda"
+  },
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "score": {
+    "numerator": "34302470793",
+    "denominator": "40000000000"
+  },
+  "scoreDecimal": "0.857561769825000000000000000000",
+  "previousRecordId": "yi-liu-r87c-k24-s33-f200-distinct",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-20T10:02:01.409Z",
+  "challengeDigest": "7089dcbb51b1fbd568e8c0dc7b6714c163e9e48fc262da3f071c0d7515e820e4",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "cf55aaa5c813cf55a34578c4131d10dbfda27529ca5f0a099327f3a23ced8ce9",
+    "solutionSha256": "085ce2c748c075188b39a2e5ffadccdbe711870831467d4f4ca9a39f6c08e52c"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

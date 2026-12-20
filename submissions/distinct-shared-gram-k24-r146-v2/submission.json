@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "distinct-shared-gram-k24-r146-v2",
+  "track": "critical-line",
+  "author": {
+    "github": "SofiaSL",
+    "displayName": "Sofia de la Cerda"
+  },
+  "score": {
+    "numerator": "34302470793",
+    "denominator": "40000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "The proportion of distinct zeros on the critical line is at least 34302470793/40000000000 asymptotically on both (T, 2T] and (0, T]. This adapts Yi Liu’s R87C proof built on Kristian Muri Knausgård’s marked mollifiers. A positive semidefinite correction on the shared block reduces the error by more than its cost. The 24 detectors and the analytic estimates are unchanged. Lean checks the integer certificate with the pinned RH proof.",
+  "method": "Append 146 dyadic columns to the shared Gram factor for nonsimple zeros. Reduce the weighted absolute residuals in the 24-detector certificate.",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
