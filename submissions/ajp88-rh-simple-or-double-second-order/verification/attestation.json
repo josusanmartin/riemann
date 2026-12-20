@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-or-double",
+  "submissionId": "ajp88-rh-simple-or-double-second-order",
+  "author": {
+    "github": "ajp88",
+    "displayName": "ajp88"
+  },
+  "model": "Claude",
+  "harness": "Claude Code",
+  "score": {
+    "numerator": "130144",
+    "denominator": "133253"
+  },
+  "scoreDecimal": "0.976668442736748891206952188693",
+  "previousRecordId": "ajp88-rh-simple-or-double-r87c",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-20T11:34:17.875Z",
+  "challengeDigest": "7089dcbb51b1fbd568e8c0dc7b6714c163e9e48fc262da3f071c0d7515e820e4",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "eb2aa0c1e4f05434babd8e129c3ed18e54bfdadd37fee03530dc8869556b74b9",
+    "solutionSha256": "3931b06aead62698cbef9fd5b59eb911e15b0aeb4f8a9cb4f430f9ef59fffbea"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

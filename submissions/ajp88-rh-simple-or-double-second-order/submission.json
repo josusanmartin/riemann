@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ajp88-rh-simple-or-double-second-order",
+  "track": "simple-or-double",
+  "author": {
+    "github": "ajp88",
+    "displayName": "ajp88"
+  },
+  "score": {
+    "numerator": "130144",
+    "denominator": "133253"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Under the site RH foundation, zeros of multiplicity at most two, counted with multiplicity, are asymptotically at least 130144/133253 (about 97.67%) of all zeros on (T,2T] and (0,T]. A new second-order certificate replaces the numerical certificate of yi-liu-r87c-k24-s33-f200-distinct (Apache-2.0), whose general theory is kept with the weight and the cost of a double zero changed. Five declarations of the new section are copied from that file. The previous authors' notices are retained.",
+  "method": "Second-order certificate on the general theorem cor63 of the upstream files, with double zeros at full weight: one Fejér letter, one step window, detectors x and x²; bound optimised exactly in t",
+  "model": "Claude",
+  "harness": "Claude Code",
+  "license": "Apache-2.0"
+}
