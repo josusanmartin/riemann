@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "85ac4e26-6bb1-4707-9d2c-0f7f146fc476",
       "setupLease": 1797771538926,
-      "retryAt": 1797771628926,
+      "retryAt": 1797771634831,
+      "assignedAt": 1797771544831,
       "retiredWorkerId": "bx_sw744dk5",
       "allocationPinned": true,
       "baseCommitSha": "33836c1bcd773b5db4a61bc1d3f826729aa6c4e0",
       "track": "critical-line",
       "previousRecordId": "distinct-shared-gram-k24-r146-v2",
       "issuedAt": 1797771536009,
-      "startedAt": 1797771538926
+      "startedAt": 1797771538926,
+      "workerId": "bx_vp69jxrc"
     }
   },
   "pending": [],
