@@ -1,29 +1,18 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-e78f4ea9-899b-4a9b-b2b9-d55441098507",
-    "jobId": "e78f4ea9-899b-4a9b-b2b9-d55441098507",
-    "proofDigest": "b993b623ff077ed87ec0a5e6224c7a68b62a035e403933f0335c70b5ef796221",
-    "ownerKey": "19583b53a9d153af2b57d0629d9d8ad38136e359575497be64d69adff324942f",
-    "submissionKey": "1855946503fd810dd31a015a83fd0bb644c9cdff82d8e52903ed69619947cd4b",
-    "enqueuedAt": "2026-12-21T07:35:45.502Z",
-    "boat": {
-      "setupLease": 1797838570099,
-      "retryAt": 1797838660099,
-      "assignedAt": 1797838556066,
-      "stagedAt": 1797838575360,
-      "allocationPinned": true,
-      "baseCommitSha": "010a756513e1eb501d92ad6054ea7aa9e15b2bdc",
-      "track": "second-moment",
-      "previousRecordId": "second-moment:opening",
-      "issuedAt": 1797838545502,
-      "startedAt": 1797838549843,
-      "workerId": "bx_772m3yk2",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "e78f4ea9-899b-4a9b-b2b9-d55441098507",
+      "proofDigest": "b993b623ff077ed87ec0a5e6224c7a68b62a035e403933f0335c70b5ef796221",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/4cb8c48b2ca6d1605012d4fe97ec546ca8b08800/submissions/ajp88-rh-second-moment-second-order",
+      "completedAt": "2026-12-21T09:46:01.178Z",
+      "logArchived": true
+    },
     {
       "jobId": "9d7e4e56-7f91-4a24-9cf0-e3c604c5386d",
       "proofDigest": "da16f9998183adea88a61289a7a983e14c32be5e352a9849f12a1b2f757a3cfa",
@@ -2984,15 +2973,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6463c3b69998cc489576267ea21b09ac416a4007/submissions/attempt-012",
       "completedAt": "2026-10-03T01:50:33.941Z"
-    },
-    {
-      "jobId": "c05a76b7-b6a8-4022-8cc0-d214ec54cee8",
-      "proofDigest": "1321761536004fb2c9f363784afddf4eb6b2bebfb89093bef18969fae3d5d2d7",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/8e267642a9b1a619fdb84c496af86f773732661d/submissions/six-point-window",
-      "completedAt": "2026-10-03T00:39:32.904Z"
     }
   ],
   "daily": {
