@@ -32,13 +32,15 @@
       "enqueuedAt": "2026-12-21T11:51:21.114Z",
       "boat": {
         "setupLease": 1797853884992,
-        "retryAt": 1797853974992,
+        "retryAt": 1797853983741,
+        "assignedAt": 1797853893741,
         "allocationPinned": true,
         "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-ii-d24-simple",
         "issuedAt": 1797853881113,
-        "startedAt": 1797853884992
+        "startedAt": 1797853884992,
+        "workerId": "bx_mnj44w9c"
       }
     }
   ],
