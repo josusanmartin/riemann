@@ -1,49 +1,35 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-43bf3db0-e402-4ebe-a972-fd0027209917",
-    "jobId": "43bf3db0-e402-4ebe-a972-fd0027209917",
-    "proofDigest": "4ce864c00d492da29e6678743a622a11f7715d7a8f4a2abd5c80275eb25a9a38",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "f24898d5a4cfc6978eb81cadb80738b458bbfcab1a0c4954c3b75d70bca45665",
-    "enqueuedAt": "2026-12-21T14:46:26.498Z",
-    "recoveredJobIds": [
-      "178de508-1984-439c-a712-e93fe8259d6d"
-    ],
+    "sandboxId": "boat-5a202f42-50c2-4b15-868a-81769a23a84d",
+    "jobId": "5a202f42-50c2-4b15-868a-81769a23a84d",
+    "proofDigest": "d8ea8e95d138b368274a5bfe5edc8b0dd5d352fb9e7297b493b19c245447f705",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "84126853bdc472406bd30b4a349fd5af07217503a4f007386994cb32dbc9d056",
+    "enqueuedAt": "2026-12-21T16:14:48.646Z",
     "boat": {
-      "memoryReplayOf": "178de508-1984-439c-a712-e93fe8259d6d",
-      "setupLease": 1797870450559,
-      "retryAt": 1797870540559,
-      "assignedAt": 1797870435590,
-      "stagedAt": 1797870456134,
-      "retiredWorkerId": "bx_adwgt2qc",
-      "allocationPinned": true,
       "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
       "track": "critical-line",
       "previousRecordId": "distinct-shared-gram-k24-r146-v2",
-      "issuedAt": 1797870426154,
-      "startedAt": 1797870429425,
-      "workerId": "bx_3yegn53j",
-      "uploaded": true
+      "issuedAt": 1797869688646
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-5a202f42-50c2-4b15-868a-81769a23a84d",
-      "jobId": "5a202f42-50c2-4b15-868a-81769a23a84d",
-      "proofDigest": "d8ea8e95d138b368274a5bfe5edc8b0dd5d352fb9e7297b493b19c245447f705",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "84126853bdc472406bd30b4a349fd5af07217503a4f007386994cb32dbc9d056",
-      "enqueuedAt": "2026-12-21T16:14:48.646Z",
-      "boat": {
-        "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
-        "track": "critical-line",
-        "previousRecordId": "distinct-shared-gram-k24-r146-v2",
-        "issuedAt": 1797869688646
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "43bf3db0-e402-4ebe-a972-fd0027209917",
+      "proofDigest": "4ce864c00d492da29e6678743a622a11f7715d7a8f4a2abd5c80275eb25a9a38",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/c081db9218574989660c739350a8ab75c82540e3/submissions/beiyi-k24-terminal-t067",
+      "completedAt": "2026-12-21T18:28:28.677Z",
+      "recoveredJobIds": [
+        "178de508-1984-439c-a712-e93fe8259d6d"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "178de508-1984-439c-a712-e93fe8259d6d"
+    },
     {
       "jobId": "dae9c9aa-4591-4b1c-868a-907fee414c46",
       "proofDigest": "b3d6c473f3981aad168c7fdaaff6f38873437a3f066f95b06a91610a8cdd00de",
@@ -3031,15 +3017,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b7ed35c1ca99922b3682147ff524ee80b62f1691/submissions/attempt-013",
       "completedAt": "2026-10-03T21:01:58.862Z"
-    },
-    {
-      "jobId": "24df0173-a5fc-4e24-9949-a17d61460957",
-      "proofDigest": "da27d95896123d6629eecc579f40dec7994bb5f6d5125954233c3d5fe3021229",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/dc788ef833400b4f24901ae0c6d654082e066c5c/submissions/seven-point-optimised-window",
-      "completedAt": "2026-10-03T10:38:04.734Z"
     }
   ],
   "daily": {
