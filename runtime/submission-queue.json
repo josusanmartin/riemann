@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-893d6bfe-a55f-40a3-aee9-89a6c37ddca0",
+    "jobId": "893d6bfe-a55f-40a3-aee9-89a6c37ddca0",
+    "proofDigest": "b3d6c473f3981aad168c7fdaaff6f38873437a3f066f95b06a91610a8cdd00de",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "b5d297566c08cf9e028179e102ac226b0d67f39644bfdaa0e5f548843fc09fd9",
+    "enqueuedAt": "2026-12-21T11:47:07.376Z",
+    "boat": {
+      "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
+      "track": "critical-line",
+      "previousRecordId": "distinct-shared-gram-k24-r146-v2",
+      "issuedAt": 1797853627376
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -2978,7 +2991,8 @@
   "daily": {
     "day": "2026-12-21",
     "attempts": {
-      "19583b53a9d153af2b57d0629d9d8ad38136e359575497be64d69adff324942f": 1
+      "19583b53a9d153af2b57d0629d9d8ad38136e359575497be64d69adff324942f": 1,
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1
     }
   }
 }
