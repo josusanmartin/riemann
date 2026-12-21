@@ -16,7 +16,10 @@
       "baseCommitSha": "fabf6d61a632a211cd488bca894450341381618a",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-terminal-t067",
-      "issuedAt": 1797878236799
+      "issuedAt": 1797878236799,
+      "startedAt": 1797878240142,
+      "setupLease": 1797878240142,
+      "retryAt": 1797878330142
     }
   },
   "pending": [],
