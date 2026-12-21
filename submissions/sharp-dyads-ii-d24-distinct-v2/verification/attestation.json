@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "sharp-dyads-ii-d24-distinct-v2",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "model": "OpenAI ChatGPT",
+  "harness": "Codex",
+  "score": {
+    "numerator": "17151235688052",
+    "denominator": "20000000000000"
+  },
+  "scoreDecimal": "0.857561784402600000000000000000",
+  "previousRecordId": "beiyi-k24-terminal-t067",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-21T21:25:44.584Z",
+  "challengeDigest": "9dd28669f19947382f5b5e53355a76b8b3c237cf5b6082d4663f0fe3d4238d69",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "38840650b3db5efde088fda0b2f2a34549dc045f44cbf041892e810c649ab63f",
+    "solutionSha256": "edb6ef678d5f378fbb7c0b08008d1cffe381d3dd9801e7f9401ee7fb12044dfe"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

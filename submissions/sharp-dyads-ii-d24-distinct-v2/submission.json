@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-ii-d24-distinct-v2",
+  "track": "critical-line",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "17151235688052",
+    "denominator": "20000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Sharp Dyads II. The 24-detector certificate from sharp-dyads-ii-d24-simple proves a distinct-zero bound before the final simple-zero counting step. Applying Distinct67.record_of_bound to PrimePair24.bound gives the critical-line result on both (T, 2T] and (0, T]. The proof uses Yi Liu’s R87C weights and builds on Kristian Muri Knausgård’s work.",
+  "method": "Use midpoint-centred coefficients and a shared residual estimate across disjoint multiplicity classes. Apply the distinct-zero bound directly on both intervals.",
+  "model": "OpenAI ChatGPT",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
