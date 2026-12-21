@@ -3203,5 +3203,31 @@
     "pullRequestUrl": null,
     "summary": "Under the site RH foundation, the sum of the squared multiplicities of the zeros of zeta is asymptotically at most 2463422333/1905120000 (about 1.2931) times the number of zeros counted with multiplicity, on (T,2T] and (0,T]; the score is the reciprocal. A new second-order proof is built on the general theory of yi-liu-r87c-k24-s33-f200-distinct (Apache-2.0), as kept in ajp88-rh-simple-or-double-second-order, and adapts that entry's new section; some declarations are copied from those two files. The previous authors' notices are retained.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "beiyi-k24-terminal-t067",
+    "track": "critical-line",
+    "date": "2026-12-21",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified critical-line bound 0.857561769825329860000364272865",
+    "method": "Tighter rational lower bound from the exact terminal trace and error sums in Sofia de la Cerda's shared Gram certificate.",
+    "model": null,
+    "harness": "Codex",
+    "scoreDecimal": "0.857561769825329860000364272865",
+    "scorePercent": "85.7561769825329860000364272865",
+    "exactRational": {
+      "numerator": "8575617698253298600003642728651046062997",
+      "denominator": "10000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(8575617698253298600003642728651046062997 : ℝ) / 10000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/c081db9218574989660c739350a8ab75c82540e3/submissions/beiyi-k24-terminal-t067/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/c081db9218574989660c739350a8ab75c82540e3/submissions/beiyi-k24-terminal-t067/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Adapted from distinct-shared-gram-k24-r146-v2 by Sofia de la Cerda, building on Yi Liu and Kristian Muri Knausgård. The same 24 detectors and integer data yield a stronger rational bound in both windows. This revision tightens the checked integer comparison and carries it through the two theorems.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
