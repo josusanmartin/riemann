@@ -1,49 +1,43 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-dae9c9aa-4591-4b1c-868a-907fee414c46",
-    "jobId": "dae9c9aa-4591-4b1c-868a-907fee414c46",
-    "proofDigest": "b3d6c473f3981aad168c7fdaaff6f38873437a3f066f95b06a91610a8cdd00de",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "b5d297566c08cf9e028179e102ac226b0d67f39644bfdaa0e5f548843fc09fd9",
-    "enqueuedAt": "2026-12-21T11:47:07.376Z",
-    "recoveredJobIds": [
-      "893d6bfe-a55f-40a3-aee9-89a6c37ddca0"
-    ],
+    "sandboxId": "boat-178de508-1984-439c-a712-e93fe8259d6d",
+    "jobId": "178de508-1984-439c-a712-e93fe8259d6d",
+    "proofDigest": "4ce864c00d492da29e6678743a622a11f7715d7a8f4a2abd5c80275eb25a9a38",
+    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+    "submissionKey": "f24898d5a4cfc6978eb81cadb80738b458bbfcab1a0c4954c3b75d70bca45665",
+    "enqueuedAt": "2026-12-21T14:46:26.498Z",
     "boat": {
-      "memoryReplayOf": "893d6bfe-a55f-40a3-aee9-89a6c37ddca0",
-      "setupLease": 1797865252189,
-      "retryAt": 1797865342189,
-      "assignedAt": 1797865232385,
-      "stagedAt": 1797865257874,
-      "retiredWorkerId": "bx_whvk7c25",
-      "allocationPinned": true,
       "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
       "track": "critical-line",
       "previousRecordId": "distinct-shared-gram-k24-r146-v2",
-      "issuedAt": 1797853960987,
-      "startedAt": 1797865224104,
-      "workerId": "bx_9au3ub5q",
-      "uploaded": true
+      "issuedAt": 1797864386498
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-178de508-1984-439c-a712-e93fe8259d6d",
-      "jobId": "178de508-1984-439c-a712-e93fe8259d6d",
-      "proofDigest": "4ce864c00d492da29e6678743a622a11f7715d7a8f4a2abd5c80275eb25a9a38",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "f24898d5a4cfc6978eb81cadb80738b458bbfcab1a0c4954c3b75d70bca45665",
-      "enqueuedAt": "2026-12-21T14:46:26.498Z",
-      "boat": {
-        "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
-        "track": "critical-line",
-        "previousRecordId": "distinct-shared-gram-k24-r146-v2",
-        "issuedAt": 1797864386498
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "dae9c9aa-4591-4b1c-868a-907fee414c46",
+      "proofDigest": "b3d6c473f3981aad168c7fdaaff6f38873437a3f066f95b06a91610a8cdd00de",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "A required declaration was found, but its exact type or a locked dependency differs from the challenge statement.",
+      "feedback": {
+        "code": "theorem-contract-mismatch",
+        "stage": "theorem-contract",
+        "title": "The theorem contract does not match",
+        "detail": "A required declaration was found, but its exact type or a locked dependency differs from the challenge statement.",
+        "action": "Copy the theorem signatures from the current template exactly and change only the proof bodies and permitted helper lemmas.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-21T16:10:59.804Z",
+      "recoveredJobIds": [
+        "893d6bfe-a55f-40a3-aee9-89a6c37ddca0"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "893d6bfe-a55f-40a3-aee9-89a6c37ddca0"
+    },
     {
       "jobId": "a334e0d1-ba06-4ff1-9f0d-28741ddb66e9",
       "proofDigest": "188ebc4992a999322dd1e5b5e98874c30c87bf309be150ea459681e75016f6ca",
@@ -3018,15 +3012,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/dc788ef833400b4f24901ae0c6d654082e066c5c/submissions/seven-point-optimised-window",
       "completedAt": "2026-10-03T10:38:04.734Z"
-    },
-    {
-      "jobId": "a3c697df-4deb-4a87-ad25-dfa5450481df",
-      "proofDigest": "6c13fd6bb5bc0a4e638754dd342f9c1bba104361021798058ae7d64e4934e902",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/8b017e8d3c4367217058ca2226b86bcb0b5f25bd/submissions/six-point-optimised-window",
-      "completedAt": "2026-10-03T04:12:20.972Z"
     }
   ],
   "daily": {
