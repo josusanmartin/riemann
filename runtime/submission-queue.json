@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-4008da60-ad3b-4109-be12-c12d051f86fd",
-    "jobId": "4008da60-ad3b-4109-be12-c12d051f86fd",
-    "proofDigest": "d8ea8e95d138b368274a5bfe5edc8b0dd5d352fb9e7297b493b19c245447f705",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "84126853bdc472406bd30b4a349fd5af07217503a4f007386994cb32dbc9d056",
-    "enqueuedAt": "2026-12-21T16:14:48.646Z",
-    "recoveredJobIds": [
-      "5a202f42-50c2-4b15-868a-81769a23a84d"
-    ],
-    "boat": {
-      "memoryReplayOf": "5a202f42-50c2-4b15-868a-81769a23a84d",
-      "setupLease": 1797878264073,
-      "retryAt": 1797878354073,
-      "assignedAt": 1797878246812,
-      "stagedAt": 1797878269629,
-      "retiredWorkerId": "bx_hy632sqx",
-      "allocationPinned": true,
-      "baseCommitSha": "fabf6d61a632a211cd488bca894450341381618a",
-      "track": "critical-line",
-      "previousRecordId": "beiyi-k24-terminal-t067",
-      "issuedAt": 1797878236799,
-      "startedAt": 1797878240142,
-      "workerId": "bx_pmsem4qr",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "4008da60-ad3b-4109-be12-c12d051f86fd",
+      "proofDigest": "d8ea8e95d138b368274a5bfe5edc8b0dd5d352fb9e7297b493b19c245447f705",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/2f0d44dfa86b524c1c7b30878b376ffe21f9c0a2/submissions/sharp-dyads-ii-d24-distinct-v2",
+      "completedAt": "2026-12-21T21:25:44.792Z",
+      "recoveredJobIds": [
+        "5a202f42-50c2-4b15-868a-81769a23a84d"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "5a202f42-50c2-4b15-868a-81769a23a84d"
+    },
     {
       "jobId": "43bf3db0-e402-4ebe-a972-fd0027209917",
       "proofDigest": "4ce864c00d492da29e6678743a622a11f7715d7a8f4a2abd5c80275eb25a9a38",
@@ -3021,15 +3009,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/50e80c1fd273d50a5d65d8d62db0452395a884d2/submissions/attempt-014",
       "completedAt": "2026-10-04T05:32:51.436Z"
-    },
-    {
-      "jobId": "13ad524f-2d71-4511-a4e9-192b9bc403c9",
-      "proofDigest": "1236efdeedb76adb468956d0470a9808de6af69754f4cc611468829a9b7446b5",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b7ed35c1ca99922b3682147ff524ee80b62f1691/submissions/attempt-013",
-      "completedAt": "2026-10-03T21:01:58.862Z"
     }
   ],
   "daily": {
