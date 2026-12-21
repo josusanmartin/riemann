@@ -3177,5 +3177,31 @@
     "pullRequestUrl": null,
     "summary": "Sharp Dyads II. This candidate retains Yi Liu’s R87C prime weights and uses a shared bound on the residual across disjoint multiplicity classes. It targets both the sharp dyadic and cumulative simple-zero bounds. Based on the work of Yi Liu and Kristian Muri Knausgård.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "ajp88-rh-second-moment-second-order",
+    "track": "second-moment",
+    "date": "2026-12-21",
+    "author": "ajp88",
+    "github": "ajp88",
+    "title": "Certified second-moment bound 0.773363127580284058421743633676",
+    "method": "Second-order certificate costed by multiplicity: the local inequality averaged against each zero's own multiplicity; one Fejér letter, one step window, detectors x and x², s = 29/35",
+    "model": "Claude",
+    "harness": "Claude Code",
+    "scoreDecimal": "0.773363127580284058421743633676",
+    "scorePercent": "77.3363127580284058421743633676",
+    "exactRational": {
+      "numerator": "1905120000",
+      "denominator": "2463422333"
+    },
+    "exactExpression": "(1905120000 : ℝ) / 2463422333",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/4cb8c48b2ca6d1605012d4fe97ec546ca8b08800/submissions/ajp88-rh-second-moment-second-order/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/4cb8c48b2ca6d1605012d4fe97ec546ca8b08800/submissions/ajp88-rh-second-moment-second-order/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Under the site RH foundation, the sum of the squared multiplicities of the zeros of zeta is asymptotically at most 2463422333/1905120000 (about 1.2931) times the number of zeros counted with multiplicity, on (T,2T] and (0,T]; the score is the reciprocal. A new second-order proof is built on the general theory of yi-liu-r87c-k24-s33-f200-distinct (Apache-2.0), as kept in ajp88-rh-simple-or-double-second-order, and adapts that entry's new section; some declarations are copied from those two files. The previous authors' notices are retained.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
