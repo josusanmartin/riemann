@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-a334e0d1-ba06-4ff1-9f0d-28741ddb66e9",
-    "jobId": "a334e0d1-ba06-4ff1-9f0d-28741ddb66e9",
-    "proofDigest": "188ebc4992a999322dd1e5b5e98874c30c87bf309be150ea459681e75016f6ca",
+    "sandboxId": "boat-dae9c9aa-4591-4b1c-868a-907fee414c46",
+    "jobId": "dae9c9aa-4591-4b1c-868a-907fee414c46",
+    "proofDigest": "b3d6c473f3981aad168c7fdaaff6f38873437a3f066f95b06a91610a8cdd00de",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "935ab06b28d03d1da81d7317cabd1f709ac08b692748669974243be23b3f0f3c",
-    "enqueuedAt": "2026-12-21T11:51:21.114Z",
+    "submissionKey": "b5d297566c08cf9e028179e102ac226b0d67f39644bfdaa0e5f548843fc09fd9",
+    "enqueuedAt": "2026-12-21T11:47:07.376Z",
     "recoveredJobIds": [
-      "e4c2b7a7-4c0b-4e48-a8ad-8c215a70a48a"
+      "893d6bfe-a55f-40a3-aee9-89a6c37ddca0"
     ],
     "boat": {
-      "memoryReplayOf": "e4c2b7a7-4c0b-4e48-a8ad-8c215a70a48a",
-      "setupLease": 1797854328646,
-      "retryAt": 1797854418646,
-      "assignedAt": 1797854309521,
-      "stagedAt": 1797854334172,
-      "retiredWorkerId": "bx_mnj44w9c",
-      "allocationPinned": true,
+      "memoryReplayOf": "893d6bfe-a55f-40a3-aee9-89a6c37ddca0",
+      "retiredWorkerId": "bx_whvk7c25",
       "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
-      "track": "simple-zeros",
-      "previousRecordId": "sharp-dyads-ii-d24-simple",
-      "issuedAt": 1797854297665,
-      "startedAt": 1797854301383,
-      "workerId": "bx_vvs83ayu",
-      "uploaded": true
+      "track": "critical-line",
+      "previousRecordId": "distinct-shared-gram-k24-r146-v2",
+      "issuedAt": 1797853960987
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-dae9c9aa-4591-4b1c-868a-907fee414c46",
-      "jobId": "dae9c9aa-4591-4b1c-868a-907fee414c46",
-      "proofDigest": "b3d6c473f3981aad168c7fdaaff6f38873437a3f066f95b06a91610a8cdd00de",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "b5d297566c08cf9e028179e102ac226b0d67f39644bfdaa0e5f548843fc09fd9",
-      "enqueuedAt": "2026-12-21T11:47:07.376Z",
-      "recoveredJobIds": [
-        "893d6bfe-a55f-40a3-aee9-89a6c37ddca0"
-      ],
-      "boat": {
-        "memoryReplayOf": "893d6bfe-a55f-40a3-aee9-89a6c37ddca0",
-        "retiredWorkerId": "bx_whvk7c25",
-        "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
-        "track": "critical-line",
-        "previousRecordId": "distinct-shared-gram-k24-r146-v2",
-        "issuedAt": 1797853960987
-      }
-    },
     {
       "sandboxId": "boat-178de508-1984-439c-a712-e93fe8259d6d",
       "jobId": "178de508-1984-439c-a712-e93fe8259d6d",
@@ -63,6 +36,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "a334e0d1-ba06-4ff1-9f0d-28741ddb66e9",
+      "proofDigest": "188ebc4992a999322dd1e5b5e98874c30c87bf309be150ea459681e75016f6ca",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-21T15:00:17.616Z",
+      "recoveredJobIds": [
+        "e4c2b7a7-4c0b-4e48-a8ad-8c215a70a48a"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "e4c2b7a7-4c0b-4e48-a8ad-8c215a70a48a"
+    },
     {
       "jobId": "e78f4ea9-899b-4a9b-b2b9-d55441098507",
       "proofDigest": "b993b623ff077ed87ec0a5e6224c7a68b62a035e403933f0335c70b5ef796221",
@@ -3024,15 +3019,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/8b017e8d3c4367217058ca2226b86bcb0b5f25bd/submissions/six-point-optimised-window",
       "completedAt": "2026-10-03T04:12:20.972Z"
-    },
-    {
-      "jobId": "01dedda9-cab8-4abd-bfb1-f76cdae87dad",
-      "proofDigest": "68fc6eefa11a1b2c93b494bc2f68b8ad9be7be4c554106b07c0f640bccaa0292",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6463c3b69998cc489576267ea21b09ac416a4007/submissions/attempt-012",
-      "completedAt": "2026-10-03T01:50:33.941Z"
     }
   ],
   "daily": {
