@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-21T11:47:07.376Z",
     "boat": {
       "setupLease": 1797853631417,
-      "retryAt": 1797853721417,
+      "retryAt": 1797853728159,
+      "assignedAt": 1797853638159,
       "allocationPinned": true,
       "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
       "track": "critical-line",
       "previousRecordId": "distinct-shared-gram-k24-r146-v2",
       "issuedAt": 1797853627376,
-      "startedAt": 1797853631417
+      "startedAt": 1797853631417,
+      "workerId": "bx_whvk7c25"
     }
   },
   "pending": [],
