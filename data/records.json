@@ -3151,5 +3151,31 @@
     "pullRequestUrl": null,
     "summary": "Under the site RH foundation, zeros of multiplicity at most two, counted with multiplicity, are asymptotically at least 130144/133253 (about 97.67%) of all zeros on (T,2T] and (0,T]. A new second-order certificate replaces the numerical certificate of yi-liu-r87c-k24-s33-f200-distinct (Apache-2.0), whose general theory is kept with the weight and the cost of a double zero changed. Five declarations of the new section are copied from that file. The previous authors' notices are retained.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "sharp-dyads-ii-d24-simple",
+    "track": "simple-zeros",
+    "date": "2026-12-21",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified simple-zero bound 0.715123568805200000000000000000",
+    "method": "Shared residual estimate with midpoint-centred coefficients and 24 detectors.",
+    "model": "OpenAI ChatGPT",
+    "harness": "Codex",
+    "scoreDecimal": "0.715123568805200000000000000000",
+    "scorePercent": "71.5123568805200000000000000000",
+    "exactRational": {
+      "numerator": "7151235688052",
+      "denominator": "10000000000000"
+    },
+    "exactExpression": "(7151235688052 : ℝ) / 10000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/61a2941de2131abe414107c98bf5b02b2fda7990/submissions/sharp-dyads-ii-d24-simple/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/61a2941de2131abe414107c98bf5b02b2fda7990/submissions/sharp-dyads-ii-d24-simple/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Sharp Dyads II. This candidate retains Yi Liu’s R87C prime weights and uses a shared bound on the residual across disjoint multiplicity classes. It targets both the sharp dyadic and cumulative simple-zero bounds. Based on the work of Yi Liu and Kristian Muri Knausgård.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
