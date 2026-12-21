@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ajp88-rh-second-moment-second-order",
+  "track": "second-moment",
+  "author": {
+    "github": "ajp88",
+    "displayName": "ajp88"
+  },
+  "score": {
+    "numerator": "1905120000",
+    "denominator": "2463422333"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Under the site RH foundation, the sum of the squared multiplicities of the zeros of zeta is asymptotically at most 2463422333/1905120000 (about 1.2931) times the number of zeros counted with multiplicity, on (T,2T] and (0,T]; the score is the reciprocal. A new second-order proof is built on the general theory of yi-liu-r87c-k24-s33-f200-distinct (Apache-2.0), as kept in ajp88-rh-simple-or-double-second-order, and adapts that entry's new section; some declarations are copied from those two files. The previous authors' notices are retained.",
+  "method": "Second-order certificate costed by multiplicity: the local inequality averaged against each zero's own multiplicity; one Fejér letter, one step window, detectors x and x², s = 29/35",
+  "model": "Claude",
+  "harness": "Claude Code",
+  "license": "Apache-2.0"
+}

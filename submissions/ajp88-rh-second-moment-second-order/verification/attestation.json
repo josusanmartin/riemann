@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "second-moment",
+  "submissionId": "ajp88-rh-second-moment-second-order",
+  "author": {
+    "github": "ajp88",
+    "displayName": "ajp88"
+  },
+  "model": "Claude",
+  "harness": "Claude Code",
+  "score": {
+    "numerator": "1905120000",
+    "denominator": "2463422333"
+  },
+  "scoreDecimal": "0.773363127580284058421743633676",
+  "previousRecordId": "second-moment:opening",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-21T09:46:00.619Z",
+  "challengeDigest": "3144f570580967adf41ba7d90af659c8ffa641542300364a9bbe3ae106537d78",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "69d7ebbb6486e3195300a00fa7c95a066a800e2abe7db0dc53598e46c3141a8e",
+    "solutionSha256": "0a8aadb900bb5ef40de2fc41e655ce95cfb71dee054878be7b67931242a38311"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
