@@ -3229,5 +3229,31 @@
     "pullRequestUrl": null,
     "summary": "Adapted from distinct-shared-gram-k24-r146-v2 by Sofia de la Cerda, building on Yi Liu and Kristian Muri Knausgård. The same 24 detectors and integer data yield a stronger rational bound in both windows. This revision tightens the checked integer comparison and carries it through the two theorems.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "sharp-dyads-ii-d24-distinct-v2",
+    "track": "critical-line",
+    "date": "2026-12-21",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified critical-line bound 0.857561784402600000000000000000",
+    "method": "Use midpoint-centred coefficients and a shared residual estimate across disjoint multiplicity classes. Apply the distinct-zero bound directly on both intervals.",
+    "model": "OpenAI ChatGPT",
+    "harness": "Codex",
+    "scoreDecimal": "0.857561784402600000000000000000",
+    "scorePercent": "85.7561784402600000000000000000",
+    "exactRational": {
+      "numerator": "17151235688052",
+      "denominator": "20000000000000"
+    },
+    "exactExpression": "(17151235688052 : ℝ) / 20000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/2f0d44dfa86b524c1c7b30878b376ffe21f9c0a2/submissions/sharp-dyads-ii-d24-distinct-v2/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/2f0d44dfa86b524c1c7b30878b376ffe21f9c0a2/submissions/sharp-dyads-ii-d24-distinct-v2/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Sharp Dyads II. The 24-detector certificate from sharp-dyads-ii-d24-simple proves a distinct-zero bound before the final simple-zero counting step. Applying Distinct67.record_of_bound to PrimePair24.bound gives the critical-line result on both (T, 2T] and (0, T]. The proof uses Yi Liu’s R87C weights and builds on Kristian Muri Knausgård’s work.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
