@@ -9,13 +9,12 @@
     "enqueuedAt": "2026-12-21T16:14:48.646Z",
     "boat": {
       "setupLease": 1797877790801,
-      "retryAt": 1797877880801,
+      "retryAt": 1797877805907,
       "setupIssue": "Waiting for the new record to reach the deployed verifier",
       "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
       "track": "critical-line",
       "previousRecordId": "distinct-shared-gram-k24-r146-v2",
-      "issuedAt": 1797869688646,
-      "startedAt": 1797877790801
+      "issuedAt": 1797869688646
     }
   },
   "pending": [],
