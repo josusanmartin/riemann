@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-ii-d24-simple",
+  "track": "simple-zeros",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "7151235688052",
+    "denominator": "10000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Sharp Dyads II. This candidate retains Yi Liu’s R87C prime weights and uses a shared bound on the residual across disjoint multiplicity classes. It targets both the sharp dyadic and cumulative simple-zero bounds. Based on the work of Yi Liu and Kristian Muri Knausgård.",
+  "method": "Shared residual estimate with midpoint-centred coefficients and 24 detectors.",
+  "model": "OpenAI ChatGPT",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
