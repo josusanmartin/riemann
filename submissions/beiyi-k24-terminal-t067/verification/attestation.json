@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "beiyi-k24-terminal-t067",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "model": null,
+  "harness": "Codex",
+  "score": {
+    "numerator": "8575617698253298600003642728651046062997",
+    "denominator": "10000000000000000000000000000000000000000"
+  },
+  "scoreDecimal": "0.857561769825329860000364272865",
+  "previousRecordId": "distinct-shared-gram-k24-r146-v2",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-21T18:28:28.356Z",
+  "challengeDigest": "ffe3ff786c504a599dcf1330fbdfeaa47e93e821702162396b46ad74326ae2e9",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "ce90efa77fd11c98f56f05d3434364864188a54ec063e6d5b5df500e6071e8ae",
+    "solutionSha256": "b25a8628320f8bf493e0e7546d13a5f6512bd4eade8857a7fc693b6fb2d89bd2"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

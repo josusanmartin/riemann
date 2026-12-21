@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "beiyi-k24-terminal-t067",
+  "track": "critical-line",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "score": {
+    "numerator": "8575617698253298600003642728651046062997",
+    "denominator": "10000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Adapted from distinct-shared-gram-k24-r146-v2 by Sofia de la Cerda, building on Yi Liu and Kristian Muri Knausgård. The same 24 detectors and integer data yield a stronger rational bound in both windows. This revision tightens the checked integer comparison and carries it through the two theorems.",
+  "method": "Tighter rational lower bound from the exact terminal trace and error sums in Sofia de la Cerda's shared Gram certificate.",
+  "model": null,
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
