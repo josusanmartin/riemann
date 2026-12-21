@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-5a202f42-50c2-4b15-868a-81769a23a84d",
-    "jobId": "5a202f42-50c2-4b15-868a-81769a23a84d",
+    "sandboxId": "boat-4008da60-ad3b-4109-be12-c12d051f86fd",
+    "jobId": "4008da60-ad3b-4109-be12-c12d051f86fd",
     "proofDigest": "d8ea8e95d138b368274a5bfe5edc8b0dd5d352fb9e7297b493b19c245447f705",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
     "submissionKey": "84126853bdc472406bd30b4a349fd5af07217503a4f007386994cb32dbc9d056",
     "enqueuedAt": "2026-12-21T16:14:48.646Z",
+    "recoveredJobIds": [
+      "5a202f42-50c2-4b15-868a-81769a23a84d"
+    ],
     "boat": {
-      "setupLease": 1797877985011,
-      "retryAt": 1797878075011,
-      "assignedAt": 1797877966211,
-      "stagedAt": 1797877992005,
-      "allocationPinned": true,
+      "memoryReplayOf": "5a202f42-50c2-4b15-868a-81769a23a84d",
+      "retiredWorkerId": "bx_hy632sqx",
       "baseCommitSha": "fabf6d61a632a211cd488bca894450341381618a",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-terminal-t067",
-      "issuedAt": 1797869688646,
-      "startedAt": 1797877957291,
-      "workerId": "bx_hy632sqx",
-      "uploaded": true
+      "issuedAt": 1797878236799
     }
   },
   "pending": [],
