@@ -8,13 +8,14 @@
     "submissionKey": "1855946503fd810dd31a015a83fd0bb644c9cdff82d8e52903ed69619947cd4b",
     "enqueuedAt": "2026-12-21T07:35:45.502Z",
     "boat": {
+      "setupLease": 1797838549843,
+      "retryAt": 1797838639843,
+      "allocationPinned": true,
       "baseCommitSha": "010a756513e1eb501d92ad6054ea7aa9e15b2bdc",
       "track": "second-moment",
       "previousRecordId": "second-moment:opening",
       "issuedAt": 1797838545502,
-      "startedAt": 1797838549843,
-      "setupLease": 1797838549843,
-      "retryAt": 1797838639843
+      "startedAt": 1797838549843
     }
   },
   "pending": [],
