@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "5a202f42-50c2-4b15-868a-81769a23a84d",
       "setupLease": 1797878240142,
-      "retryAt": 1797878330142,
+      "retryAt": 1797878336812,
+      "assignedAt": 1797878246812,
       "retiredWorkerId": "bx_hy632sqx",
       "allocationPinned": true,
       "baseCommitSha": "fabf6d61a632a211cd488bca894450341381618a",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-terminal-t067",
       "issuedAt": 1797878236799,
-      "startedAt": 1797878240142
+      "startedAt": 1797878240142,
+      "workerId": "bx_pmsem4qr"
     }
   },
   "pending": [],
