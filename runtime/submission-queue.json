@@ -11,9 +11,10 @@
       "setupLease": 1797877957291,
       "retryAt": 1797878047291,
       "setupIssue": "Waiting for the new record to reach the deployed verifier",
-      "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
+      "allocationPinned": true,
+      "baseCommitSha": "fabf6d61a632a211cd488bca894450341381618a",
       "track": "critical-line",
-      "previousRecordId": "distinct-shared-gram-k24-r146-v2",
+      "previousRecordId": "beiyi-k24-terminal-t067",
       "issuedAt": 1797869688646,
       "startedAt": 1797877957291
     }
