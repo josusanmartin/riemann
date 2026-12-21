@@ -14,9 +14,8 @@
       "memoryReplayOf": "178de508-1984-439c-a712-e93fe8259d6d",
       "setupLease": 1797870450559,
       "retryAt": 1797870540559,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1797870435590,
-      "lastProviderStatus": 400,
+      "stagedAt": 1797870456134,
       "retiredWorkerId": "bx_adwgt2qc",
       "allocationPinned": true,
       "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
@@ -24,7 +23,8 @@
       "previousRecordId": "distinct-shared-gram-k24-r146-v2",
       "issuedAt": 1797870426154,
       "startedAt": 1797870429425,
-      "workerId": "bx_3yegn53j"
+      "workerId": "bx_3yegn53j",
+      "uploaded": true
     }
   },
   "pending": [
