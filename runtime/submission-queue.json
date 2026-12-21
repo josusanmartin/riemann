@@ -11,7 +11,10 @@
       "baseCommitSha": "010a756513e1eb501d92ad6054ea7aa9e15b2bdc",
       "track": "second-moment",
       "previousRecordId": "second-moment:opening",
-      "issuedAt": 1797838545502
+      "issuedAt": 1797838545502,
+      "startedAt": 1797838549843,
+      "setupLease": 1797838549843,
+      "retryAt": 1797838639843
     }
   },
   "pending": [],
