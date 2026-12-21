@@ -16,7 +16,10 @@
       "baseCommitSha": "629ee207c6b61e93c59e1e2be0a797afd338d88c",
       "track": "critical-line",
       "previousRecordId": "distinct-shared-gram-k24-r146-v2",
-      "issuedAt": 1797870426154
+      "issuedAt": 1797870426154,
+      "startedAt": 1797870429425,
+      "setupLease": 1797870429425,
+      "retryAt": 1797870519425
     }
   },
   "pending": [
