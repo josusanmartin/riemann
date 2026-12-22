@@ -33,16 +33,16 @@
       "boat": {
         "setupLease": 1797955861805,
         "retryAt": 1797955951805,
-        "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
         "assignedAt": 1797955840216,
-        "lastProviderStatus": 400,
+        "stagedAt": 1797955868646,
         "allocationPinned": true,
         "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
         "track": "critical-line",
         "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
         "issuedAt": 1797955826220,
         "startedAt": 1797955831572,
-        "workerId": "bx_g3fq8ccn"
+        "workerId": "bx_g3fq8ccn",
+        "uploaded": true
       }
     }
   ],
