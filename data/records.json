@@ -3255,5 +3255,31 @@
     "pullRequestUrl": null,
     "summary": "Sharp Dyads II. The 24-detector certificate from sharp-dyads-ii-d24-simple proves a distinct-zero bound before the final simple-zero counting step. Applying Distinct67.record_of_bound to PrimePair24.bound gives the critical-line result on both (T, 2T] and (0, T]. The proof uses Yi Liu’s R87C weights and builds on Kristian Muri Knausgård’s work.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "beiyi-k24-shared-midpoint-t069-fast",
+    "track": "critical-line",
+    "date": "2026-12-22",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified critical-line bound 0.857561793725601518626065185956",
+    "method": "Combine Sofia de la Cerda’s 146-column shared Gram correction with N Thomson’s midpoint-centred residual estimates on the same 24 detectors.",
+    "model": null,
+    "harness": "Codex",
+    "scoreDecimal": "0.857561793725601518626065185956",
+    "scorePercent": "85.7561793725601518626065185956",
+    "exactRational": {
+      "numerator": "8575617937256015186260651859561136352871",
+      "denominator": "10000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(8575617937256015186260651859561136352871 : ℝ) / 10000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/a4819ffc3b0de3001cc3b5a9baa02ea72d55c66e/submissions/beiyi-k24-shared-midpoint-t069-fast/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Adapted from Sofia de la Cerda’s distinct-shared-gram-k24-r146-v2 and N Thomson’s sharp-dyads-ii-d24-distinct-v2, based on Yi Liu and Kristian Muri Knausgård. Retain all 146 shared Gram columns, recompute the joint midpoint and residual sums on 31,221 events, and prove the same rational bound on both windows. Smaller proof blocks with compact exact suffix values reduce the cost of checking the midpoint sums.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
