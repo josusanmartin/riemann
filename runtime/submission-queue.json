@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-be9d9149-c3ef-4305-be92-ee64a5a2b50c",
     "jobId": "be9d9149-c3ef-4305-be92-ee64a5a2b50c",
@@ -20,7 +20,22 @@
       "workerId": "bx_366xewcq"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-197802f4-f6dc-4859-b6c6-fa492109a208",
+      "jobId": "197802f4-f6dc-4859-b6c6-fa492109a208",
+      "proofDigest": "68ffeda18fd020d0f3ce2637f05fbfe1181c68adde3b4dc795e27230c13af345",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "c6b82b7f66e0735a81af97e0b6c6c0003a4315f0c9fd9d92901be0136c05363e",
+      "enqueuedAt": "2026-12-22T16:05:13.564Z",
+      "boat": {
+        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
+        "track": "critical-line",
+        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
+        "issuedAt": 1797955513564
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "b97ef9d3-16e1-4af4-9899-4911357b45f6",
@@ -3039,7 +3054,7 @@
     "day": "2026-12-22",
     "attempts": {
       "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2
     }
   }
 }
