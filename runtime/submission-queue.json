@@ -1,28 +1,47 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3",
-    "jobId": "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3",
-    "proofDigest": "a4011a57fc0a1575957def46f90fd31bf0aa86a7c8c195eaf512e9ece37815f6",
+    "sandboxId": "boat-3cc979c8-ee43-4489-b622-224f0452ac86",
+    "jobId": "3cc979c8-ee43-4489-b622-224f0452ac86",
+    "proofDigest": "16224fcdf6be72b56d6874e037d7aa889844f6d1ab06853bc5167be2b3a04185",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "387707b3e268e63a5f375438f006b684c3650e8828fb91c4d90157c6f79c5792",
-    "enqueuedAt": "2026-12-22T19:35:35.475Z",
+    "submissionKey": "89c533a299b6871753c61e94d2c12dcc37323613b835be8c33b6e3c5cda40c77",
+    "enqueuedAt": "2026-12-22T22:23:32.468Z",
     "boat": {
-      "setupLease": 1797978012224,
-      "retryAt": 1797978102224,
-      "assignedAt": 1797977993912,
-      "stagedAt": 1797978018997,
+      "setupLease": 1797978240551,
+      "retryAt": 1797978330551,
+      "assignedAt": 1797978222715,
+      "stagedAt": 1797978246785,
       "allocationPinned": true,
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-      "track": "critical-line",
-      "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-      "issuedAt": 1797968135470,
-      "startedAt": 1797977987410,
-      "workerId": "bx_df4e3t3j",
+      "track": "simple-zeros",
+      "previousRecordId": "sharp-dyads-ii-d24-simple",
+      "issuedAt": 1797978212467,
+      "startedAt": 1797978216437,
+      "workerId": "bx_tmvnae63",
       "uploaded": true
     }
   },
   "pending": [
+    {
+      "sandboxId": "boat-a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
+      "jobId": "a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
+      "proofDigest": "a4011a57fc0a1575957def46f90fd31bf0aa86a7c8c195eaf512e9ece37815f6",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "387707b3e268e63a5f375438f006b684c3650e8828fb91c4d90157c6f79c5792",
+      "enqueuedAt": "2026-12-22T19:35:35.475Z",
+      "recoveredJobIds": [
+        "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3"
+      ],
+      "boat": {
+        "memoryReplayOf": "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3",
+        "retiredWorkerId": "bx_df4e3t3j",
+        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
+        "track": "critical-line",
+        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
+        "issuedAt": 1797978399793
+      }
+    },
     {
       "sandboxId": "boat-a9de7509-d816-498c-b8ce-a171f8c2ddba",
       "jobId": "a9de7509-d816-498c-b8ce-a171f8c2ddba",
@@ -35,28 +54,6 @@
         "track": "critical-line",
         "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
         "issuedAt": 1797970832451
-      }
-    },
-    {
-      "sandboxId": "boat-3cc979c8-ee43-4489-b622-224f0452ac86",
-      "jobId": "3cc979c8-ee43-4489-b622-224f0452ac86",
-      "proofDigest": "16224fcdf6be72b56d6874e037d7aa889844f6d1ab06853bc5167be2b3a04185",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "89c533a299b6871753c61e94d2c12dcc37323613b835be8c33b6e3c5cda40c77",
-      "enqueuedAt": "2026-12-22T22:23:32.468Z",
-      "boat": {
-        "setupLease": 1797978240551,
-        "retryAt": 1797978330551,
-        "assignedAt": 1797978222715,
-        "stagedAt": 1797978246785,
-        "allocationPinned": true,
-        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-ii-d24-simple",
-        "issuedAt": 1797978212467,
-        "startedAt": 1797978216437,
-        "workerId": "bx_tmvnae63",
-        "uploaded": true
       }
     }
   ],
