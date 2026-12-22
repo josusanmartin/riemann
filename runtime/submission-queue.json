@@ -74,6 +74,20 @@
         "previousRecordId": "ajp88-rh-simple-or-double-second-order",
         "issuedAt": 1797978944887
       }
+    },
+    {
+      "sandboxId": "boat-be6616bb-d56f-42a4-8be9-d06259ad215f",
+      "jobId": "be6616bb-d56f-42a4-8be9-d06259ad215f",
+      "proofDigest": "96ea0a9b2bab46b406b6bde06939939798d217001420097cc58770cb5bbabec2",
+      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+      "submissionKey": "ecb2caa95850493a59cc0560928e7d3e3d5c4a54b52668cc8a969696c6f3999b",
+      "enqueuedAt": "2026-12-22T23:06:25.173Z",
+      "boat": {
+        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
+        "track": "simple-zeros",
+        "previousRecordId": "sharp-dyads-ii-d24-simple",
+        "issuedAt": 1797980785172
+      }
     }
   ],
   "completed": [
@@ -3129,7 +3143,7 @@
     "attempts": {
       "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 4,
-      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 2
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 3
     }
   }
 }
