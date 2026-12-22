@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1797921598151,
       "retryAt": 1797921688151,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1797921581517,
-      "lastProviderStatus": 400,
+      "stagedAt": 1797921603544,
       "allocationPinned": true,
       "baseCommitSha": "f4bdfdcb6bd2fb28f9eb5614c77e404e0bc086b2",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-ii-d24-distinct-v2",
       "issuedAt": 1797921570686,
       "startedAt": 1797921575099,
-      "workerId": "bx_m4mxs2mv"
+      "workerId": "bx_m4mxs2mv",
+      "uploaded": true
     }
   },
   "pending": [],
