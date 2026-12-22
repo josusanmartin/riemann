@@ -8,8 +8,8 @@
     "submissionKey": "49b77a141603340af402e5f2895a8bd26e25efc9767a02cee5729385f88960c6",
     "enqueuedAt": "2026-12-22T16:08:49.627Z",
     "boat": {
-      "setupLease": 1797955734187,
-      "retryAt": 1797955761932,
+      "setupLease": 1797955765969,
+      "retryAt": 1797955855969,
       "setupIssue": "Transfer proof files: Boat request timed out",
       "assignedAt": 1797955742173,
       "allocationPinned": true,
