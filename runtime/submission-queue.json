@@ -1,28 +1,26 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-197802f4-f6dc-4859-b6c6-fa492109a208",
-    "jobId": "197802f4-f6dc-4859-b6c6-fa492109a208",
-    "proofDigest": "68ffeda18fd020d0f3ce2637f05fbfe1181c68adde3b4dc795e27230c13af345",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "c6b82b7f66e0735a81af97e0b6c6c0003a4315f0c9fd9d92901be0136c05363e",
-    "enqueuedAt": "2026-12-22T16:05:13.564Z",
-    "boat": {
-      "setupLease": 1797955695174,
-      "retryAt": 1797955785174,
-      "setupIssue": "Transfer proof files: Boat request timed out",
-      "assignedAt": 1797955526047,
-      "allocationPinned": true,
-      "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-      "track": "critical-line",
-      "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-      "issuedAt": 1797955513564,
-      "startedAt": 1797955518470,
-      "workerId": "bx_9fnm43k4"
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "197802f4-f6dc-4859-b6c6-fa492109a208",
+      "proofDigest": "68ffeda18fd020d0f3ce2637f05fbfe1181c68adde3b4dc795e27230c13af345",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "Boat proof upload timed out.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Boat proof upload timed out",
+        "detail": "The verifier could not finish this setup step within the three-minute setup window. No proof verdict was recorded. Transfer proof files: Boat request timed out This setup failure does not use a daily slot.",
+        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-22T16:08:21.805Z",
+      "logArchived": true
+    },
     {
       "jobId": "be9d9149-c3ef-4305-be92-ee64a5a2b50c",
       "proofDigest": "a2e4c54913291cb07a8d6d3e39b333354cb798eb3f98a4adb1fe924e507db679",
@@ -3026,22 +3024,13 @@
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6b3438546f3d4a2af2d802dda347c89123768d73/submissions/attempt-015",
       "completedAt": "2026-10-08T12:51:08.319Z",
       "logArchived": true
-    },
-    {
-      "jobId": "befed329-c0ba-4a9d-8861-53bebb6fc4bc",
-      "proofDigest": "dd6d8b9239c2768a8195d9d53cb27a6f31d12a1483b92863cf33e67de91ce7a9",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d272437e7ebeb17b87c8c3d7cece592aa23785ab/submissions/dani-bound-2026",
-      "completedAt": "2026-10-06T10:28:59.560Z"
     }
   ],
   "daily": {
     "day": "2026-12-22",
     "attempts": {
       "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 0
     }
   }
 }
