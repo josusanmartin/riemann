@@ -8,13 +8,14 @@
     "submissionKey": "387707b3e268e63a5f375438f006b684c3650e8828fb91c4d90157c6f79c5792",
     "enqueuedAt": "2026-12-22T19:35:35.475Z",
     "boat": {
+      "setupLease": 1797977987410,
+      "retryAt": 1797978077410,
+      "allocationPinned": true,
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
       "issuedAt": 1797968135470,
-      "startedAt": 1797977987410,
-      "setupLease": 1797977987410,
-      "retryAt": 1797978077410
+      "startedAt": 1797977987410
     }
   },
   "pending": [
