@@ -1,34 +1,30 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-d9abeeb0-d8d7-4397-a720-ad9844533646",
-    "jobId": "d9abeeb0-d8d7-4397-a720-ad9844533646",
-    "proofDigest": "3d86eb54b78aa97a1af79cbd96acd67089dbd37def55677818c0da5c20322dd8",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "371b141baf4187c98fbf34f04a3b0104cf9ad99284a07f831d3894c30958a767",
-    "enqueuedAt": "2026-12-22T02:52:30.487Z",
-    "recoveredJobIds": [
-      "4d2a5644-0143-48ea-b57c-2ea012c91b3e"
-    ],
-    "boat": {
-      "memoryReplayOf": "4d2a5644-0143-48ea-b57c-2ea012c91b3e",
-      "setupLease": 1797908418893,
-      "retryAt": 1797908508893,
-      "assignedAt": 1797908400703,
-      "stagedAt": 1797908424483,
-      "retiredWorkerId": "bx_j2aj49rt",
-      "allocationPinned": true,
-      "baseCommitSha": "f4bdfdcb6bd2fb28f9eb5614c77e404e0bc086b2",
-      "track": "critical-line",
-      "previousRecordId": "sharp-dyads-ii-d24-distinct-v2",
-      "issuedAt": 1797908391641,
-      "startedAt": 1797908394455,
-      "workerId": "bx_942aqftp",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "d9abeeb0-d8d7-4397-a720-ad9844533646",
+      "proofDigest": "3d86eb54b78aa97a1af79cbd96acd67089dbd37def55677818c0da5c20322dd8",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-22T06:01:26.625Z",
+      "recoveredJobIds": [
+        "4d2a5644-0143-48ea-b57c-2ea012c91b3e"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "4d2a5644-0143-48ea-b57c-2ea012c91b3e"
+    },
     {
       "jobId": "4008da60-ad3b-4109-be12-c12d051f86fd",
       "proofDigest": "d8ea8e95d138b368274a5bfe5edc8b0dd5d352fb9e7297b493b19c245447f705",
@@ -3026,15 +3022,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-10-04T07:50:55.991Z"
-    },
-    {
-      "jobId": "d2090735-a9df-4efa-a6e8-024b0116e6a0",
-      "proofDigest": "c9bf866e5629cd146033754433fb99be7eae3005ff60ddb0883e1e4eecb49914",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/50e80c1fd273d50a5d65d8d62db0452395a884d2/submissions/attempt-014",
-      "completedAt": "2026-10-04T05:32:51.436Z"
     }
   ],
   "daily": {
