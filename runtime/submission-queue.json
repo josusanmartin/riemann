@@ -1,47 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-19292ac5-64eb-499b-82d1-914573c2a92e",
-    "jobId": "19292ac5-64eb-499b-82d1-914573c2a92e",
-    "proofDigest": "846302d8ae4c7ad3bed50971b5c7d6a9e9ecfe44ad0413892cd5a28baf642849",
+    "sandboxId": "boat-823f462d-4f9f-43bd-aa68-8dba540dfa18",
+    "jobId": "823f462d-4f9f-43bd-aa68-8dba540dfa18",
+    "proofDigest": "e0e0b8d71fa27b623e5afd1a546373ba95b0d500fe76105e0aa2ae652e5c7a7e",
     "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "125b3b8a1cb79f407666f9adc7fcd9e1174363045f49f86ab47f507ee9844ef3",
-    "enqueuedAt": "2026-12-22T22:35:44.888Z",
+    "submissionKey": "c3b250b03b15ce07991ebeed55da634c6f3e79fdb0f52f66e881ed4e13dfe657",
+    "enqueuedAt": "2026-12-22T20:20:32.451Z",
+    "recoveredJobIds": [
+      "a9de7509-d816-498c-b8ce-a171f8c2ddba"
+    ],
     "boat": {
-      "setupLease": 1798000543981,
-      "retryAt": 1798000633981,
-      "assignedAt": 1798000520154,
-      "stagedAt": 1798000549230,
-      "allocationPinned": true,
+      "memoryReplayOf": "a9de7509-d816-498c-b8ce-a171f8c2ddba",
+      "retiredWorkerId": "bx_f3awhj7d",
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-      "track": "simple-or-double",
-      "previousRecordId": "ajp88-rh-simple-or-double-second-order",
-      "issuedAt": 1797978944887,
-      "startedAt": 1798000507306,
-      "workerId": "bx_rcjx3v3h",
-      "uploaded": true
+      "track": "critical-line",
+      "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
+      "issuedAt": 1798000819433
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-823f462d-4f9f-43bd-aa68-8dba540dfa18",
-      "jobId": "823f462d-4f9f-43bd-aa68-8dba540dfa18",
-      "proofDigest": "e0e0b8d71fa27b623e5afd1a546373ba95b0d500fe76105e0aa2ae652e5c7a7e",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "c3b250b03b15ce07991ebeed55da634c6f3e79fdb0f52f66e881ed4e13dfe657",
-      "enqueuedAt": "2026-12-22T20:20:32.451Z",
-      "recoveredJobIds": [
-        "a9de7509-d816-498c-b8ce-a171f8c2ddba"
-      ],
-      "boat": {
-        "memoryReplayOf": "a9de7509-d816-498c-b8ce-a171f8c2ddba",
-        "retiredWorkerId": "bx_f3awhj7d",
-        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-        "issuedAt": 1798000819433
-      }
-    },
     {
       "sandboxId": "boat-be6616bb-d56f-42a4-8be9-d06259ad215f",
       "jobId": "be6616bb-d56f-42a4-8be9-d06259ad215f",
@@ -72,6 +50,24 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "19292ac5-64eb-499b-82d1-914573c2a92e",
+      "proofDigest": "846302d8ae4c7ad3bed50971b5c7d6a9e9ecfe44ad0413892cd5a28baf642849",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Worker stopped before returning a verdict",
+        "detail": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+        "action": "Check the recorded output or send the proof digest to the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-23T06:39:59.129Z",
+      "logArchived": true
+    },
     {
       "jobId": "a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
       "proofDigest": "a4011a57fc0a1575957def46f90fd31bf0aa86a7c8c195eaf512e9ece37815f6",
@@ -3109,24 +3105,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6fd487c526acbfb0f76d44772614454b7289f9e6/submissions/shi-exact-window-refinement-2026",
       "completedAt": "2026-10-11T11:06:19.374Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "06d5d45f-1a07-4168-bd46-0cfa5bea3328",
-      "proofDigest": "9bc2d629e1b0476d34dddec23ee1b8173a153ae7c63e2324db8c79f9dd80332e",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-10-10T01:36:26.367Z",
       "logArchived": true
     }
   ],
