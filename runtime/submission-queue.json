@@ -9,7 +9,7 @@
     "enqueuedAt": "2026-12-23T06:48:50.809Z",
     "boat": {
       "setupLease": 1798038349581,
-      "retryAt": 1798038439581,
+      "retryAt": 1798038365333,
       "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798038310518,
       "lastProviderStatus": 400,
