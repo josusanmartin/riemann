@@ -26,7 +26,10 @@
         "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
         "track": "simple-or-double",
         "previousRecordId": "ajp88-rh-simple-or-double-second-order",
-        "issuedAt": 1798014732827
+        "issuedAt": 1798014732827,
+        "startedAt": 1798038287529,
+        "setupLease": 1798038287529,
+        "retryAt": 1798038377529
       }
     },
     {
