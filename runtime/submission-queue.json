@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
-    "jobId": "a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
-    "proofDigest": "a4011a57fc0a1575957def46f90fd31bf0aa86a7c8c195eaf512e9ece37815f6",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "387707b3e268e63a5f375438f006b684c3650e8828fb91c4d90157c6f79c5792",
-    "enqueuedAt": "2026-12-22T19:35:35.475Z",
-    "recoveredJobIds": [
-      "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3"
-    ],
+    "sandboxId": "boat-a9de7509-d816-498c-b8ce-a171f8c2ddba",
+    "jobId": "a9de7509-d816-498c-b8ce-a171f8c2ddba",
+    "proofDigest": "e0e0b8d71fa27b623e5afd1a546373ba95b0d500fe76105e0aa2ae652e5c7a7e",
+    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+    "submissionKey": "c3b250b03b15ce07991ebeed55da634c6f3e79fdb0f52f66e881ed4e13dfe657",
+    "enqueuedAt": "2026-12-22T20:20:32.451Z",
     "boat": {
-      "memoryReplayOf": "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3",
-      "setupLease": 1797989457158,
-      "retryAt": 1797989547158,
-      "assignedAt": 1797989372622,
-      "stagedAt": 1797989462915,
-      "retiredWorkerId": "bx_df4e3t3j",
-      "allocationPinned": true,
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-      "issuedAt": 1797978399793,
-      "startedAt": 1797989366312,
-      "workerId": "bx_qgk5rvvh",
-      "uploaded": true
+      "issuedAt": 1797970832451
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-a9de7509-d816-498c-b8ce-a171f8c2ddba",
-      "jobId": "a9de7509-d816-498c-b8ce-a171f8c2ddba",
-      "proofDigest": "e0e0b8d71fa27b623e5afd1a546373ba95b0d500fe76105e0aa2ae652e5c7a7e",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "c3b250b03b15ce07991ebeed55da634c6f3e79fdb0f52f66e881ed4e13dfe657",
-      "enqueuedAt": "2026-12-22T20:20:32.451Z",
-      "boat": {
-        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-        "issuedAt": 1797970832451
-      }
-    },
     {
       "sandboxId": "boat-19292ac5-64eb-499b-82d1-914573c2a92e",
       "jobId": "19292ac5-64eb-499b-82d1-914573c2a92e",
@@ -86,6 +59,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
+      "proofDigest": "a4011a57fc0a1575957def46f90fd31bf0aa86a7c8c195eaf512e9ece37815f6",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-23T04:34:58.057Z",
+      "recoveredJobIds": [
+        "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3"
+    },
     {
       "jobId": "1d1ef129-d704-4e92-b88a-563fc354db76",
       "proofDigest": "16224fcdf6be72b56d6874e037d7aa889844f6d1ab06853bc5167be2b3a04185",
@@ -3119,16 +3114,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-10-10T01:36:26.367Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "e92b5469-769e-451a-81f1-ca298e0ea8e6",
-      "proofDigest": "f35aac56520709696498942682b5ce79d64fe91fe791facd864bb1c67a80b187",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d95a6d7d11d7836306ec7ec1eb5be3478663718e/submissions/master-of-puppets",
-      "completedAt": "2026-10-09T17:13:58.069Z",
       "logArchived": true
     }
   ],
