@@ -29,6 +29,7 @@
       "boat": {
         "setupLease": 1798000507306,
         "retryAt": 1798000597306,
+        "allocationPinned": true,
         "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
         "track": "simple-or-double",
         "previousRecordId": "ajp88-rh-simple-or-double-second-order",
