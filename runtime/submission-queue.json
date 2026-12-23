@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-5dae70a2-ab94-4065-88e6-d1d4db12f5da",
-    "jobId": "5dae70a2-ab94-4065-88e6-d1d4db12f5da",
-    "proofDigest": "96ea0a9b2bab46b406b6bde06939939798d217001420097cc58770cb5bbabec2",
-    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "ecb2caa95850493a59cc0560928e7d3e3d5c4a54b52668cc8a969696c6f3999b",
-    "enqueuedAt": "2026-12-22T23:06:25.173Z",
-    "recoveredJobIds": [
-      "be6616bb-d56f-42a4-8be9-d06259ad215f"
-    ],
+    "sandboxId": "boat-498bcd2a-0917-4b48-8698-15b1695051f1",
+    "jobId": "498bcd2a-0917-4b48-8698-15b1695051f1",
+    "proofDigest": "1209b052d63395ba3604ffacbcbb4f7d7a7319130201c23da7d39bb98132d5e0",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "9d1f4673c87a2898b6c08afbb4a68828bcca32d21b6ee10350af9149e7e2a022",
+    "enqueuedAt": "2026-12-23T06:48:50.809Z",
     "boat": {
-      "memoryReplayOf": "be6616bb-d56f-42a4-8be9-d06259ad215f",
-      "setupLease": 1798027303501,
-      "retryAt": 1798027393501,
-      "assignedAt": 1798027285521,
-      "stagedAt": 1798027310718,
-      "retiredWorkerId": "bx_v87q6e74",
-      "allocationPinned": true,
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-ii-d24-simple",
-      "issuedAt": 1798019196468,
-      "startedAt": 1798027277807,
-      "workerId": "bx_gd4aqfvp",
-      "uploaded": true
+      "issuedAt": 1798008530809
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-498bcd2a-0917-4b48-8698-15b1695051f1",
-      "jobId": "498bcd2a-0917-4b48-8698-15b1695051f1",
-      "proofDigest": "1209b052d63395ba3604ffacbcbb4f7d7a7319130201c23da7d39bb98132d5e0",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "9d1f4673c87a2898b6c08afbb4a68828bcca32d21b6ee10350af9149e7e2a022",
-      "enqueuedAt": "2026-12-23T06:48:50.809Z",
-      "boat": {
-        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-ii-d24-simple",
-        "issuedAt": 1798008530809
-      }
-    },
     {
       "sandboxId": "boat-b13295d5-1468-40a4-aa98-160322541a6d",
       "jobId": "b13295d5-1468-40a4-aa98-160322541a6d",
@@ -86,6 +59,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "5dae70a2-ab94-4065-88e6-d1d4db12f5da",
+      "proofDigest": "96ea0a9b2bab46b406b6bde06939939798d217001420097cc58770cb5bbabec2",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-23T15:04:39.771Z",
+      "recoveredJobIds": [
+        "be6616bb-d56f-42a4-8be9-d06259ad215f"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "be6616bb-d56f-42a4-8be9-d06259ad215f"
+    },
     {
       "jobId": "80de1570-058b-47cd-aa1a-c783780e932d",
       "proofDigest": "b045b02af4a43bc3d5f8d22316c13380ac9a4f7cf463f773204fa86e80ae2261",
@@ -3143,16 +3138,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/839d0da2316f481c8036f6aa5a94bfd0dbef16ef/submissions/master-of-puppets3",
       "completedAt": "2026-10-12T02:21:21.648Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "89428e20-63a0-4ee2-a853-34bb7be095ab",
-      "proofDigest": "d1a4a0883c110b2c9d7a95a56453b628225987f66e92a4535980635d22c74e6e",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e072ab396e34fd937224ff3f666d3d7a5db9fb18/submissions/attempt-020",
-      "completedAt": "2026-10-11T19:05:05.804Z",
       "logArchived": true
     }
   ],
