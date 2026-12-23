@@ -10,6 +10,7 @@
     "boat": {
       "setupLease": 1798000507305,
       "retryAt": 1798000597305,
+      "allocationPinned": true,
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
@@ -26,13 +27,13 @@
       "submissionKey": "125b3b8a1cb79f407666f9adc7fcd9e1174363045f49f86ab47f507ee9844ef3",
       "enqueuedAt": "2026-12-22T22:35:44.888Z",
       "boat": {
+        "setupLease": 1798000507306,
+        "retryAt": 1798000597306,
         "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
         "track": "simple-or-double",
         "previousRecordId": "ajp88-rh-simple-or-double-second-order",
         "issuedAt": 1797978944887,
-        "startedAt": 1798000507306,
-        "setupLease": 1798000507306,
-        "retryAt": 1798000597306
+        "startedAt": 1798000507306
       }
     },
     {
