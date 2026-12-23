@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-1d1ef129-d704-4e92-b88a-563fc354db76",
-    "jobId": "1d1ef129-d704-4e92-b88a-563fc354db76",
-    "proofDigest": "16224fcdf6be72b56d6874e037d7aa889844f6d1ab06853bc5167be2b3a04185",
+    "sandboxId": "boat-a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
+    "jobId": "a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
+    "proofDigest": "a4011a57fc0a1575957def46f90fd31bf0aa86a7c8c195eaf512e9ece37815f6",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "89c533a299b6871753c61e94d2c12dcc37323613b835be8c33b6e3c5cda40c77",
-    "enqueuedAt": "2026-12-22T22:23:32.468Z",
+    "submissionKey": "387707b3e268e63a5f375438f006b684c3650e8828fb91c4d90157c6f79c5792",
+    "enqueuedAt": "2026-12-22T19:35:35.475Z",
     "recoveredJobIds": [
-      "3cc979c8-ee43-4489-b622-224f0452ac86"
+      "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3"
     ],
     "boat": {
-      "memoryReplayOf": "3cc979c8-ee43-4489-b622-224f0452ac86",
-      "setupLease": 1797978440765,
-      "retryAt": 1797978530765,
-      "assignedAt": 1797978417597,
-      "stagedAt": 1797978447086,
-      "retiredWorkerId": "bx_tmvnae63",
-      "allocationPinned": true,
+      "memoryReplayOf": "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3",
+      "retiredWorkerId": "bx_df4e3t3j",
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-      "track": "simple-zeros",
-      "previousRecordId": "sharp-dyads-ii-d24-simple",
-      "issuedAt": 1797978407870,
-      "startedAt": 1797978411222,
-      "workerId": "bx_v5k996pr",
-      "uploaded": true
+      "track": "critical-line",
+      "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
+      "issuedAt": 1797978399793
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
-      "jobId": "a2d03e3b-6df2-4fe9-ba3e-b9dc749ce5bb",
-      "proofDigest": "a4011a57fc0a1575957def46f90fd31bf0aa86a7c8c195eaf512e9ece37815f6",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "387707b3e268e63a5f375438f006b684c3650e8828fb91c4d90157c6f79c5792",
-      "enqueuedAt": "2026-12-22T19:35:35.475Z",
-      "recoveredJobIds": [
-        "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3"
-      ],
-      "boat": {
-        "memoryReplayOf": "51bfe6d4-3754-4ce7-ad18-fb8fee6fd7f3",
-        "retiredWorkerId": "bx_df4e3t3j",
-        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-        "issuedAt": 1797978399793
-      }
-    },
     {
       "sandboxId": "boat-a9de7509-d816-498c-b8ce-a171f8c2ddba",
       "jobId": "a9de7509-d816-498c-b8ce-a171f8c2ddba",
@@ -105,6 +78,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "1d1ef129-d704-4e92-b88a-563fc354db76",
+      "proofDigest": "16224fcdf6be72b56d6874e037d7aa889844f6d1ab06853bc5167be2b3a04185",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-23T01:29:20.944Z",
+      "recoveredJobIds": [
+        "3cc979c8-ee43-4489-b622-224f0452ac86"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "3cc979c8-ee43-4489-b622-224f0452ac86"
+    },
     {
       "jobId": "7e34a4a2-3b7e-4d62-92c7-00ea82849c55",
       "proofDigest": "a2e4c54913291cb07a8d6d3e39b333354cb798eb3f98a4adb1fe924e507db679",
@@ -3126,29 +3121,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d95a6d7d11d7836306ec7ec1eb5be3478663718e/submissions/master-of-puppets",
       "completedAt": "2026-10-09T17:13:58.069Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "baa4c0f9-9d66-4f7c-ac83-a9f3a9776d2d",
-      "proofDigest": "c4c92d4c21ddc7215d1440c3387b6a4b5cc1ca8c4494c54c3d02615b64522fde",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-      "feedback": {
-        "code": "lean-elaboration-failed",
-        "stage": "lean-compilation",
-        "title": "Lean could not elaborate the proof",
-        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
-        "retryable": false,
-        "location": {
-          "file": "Solution.lean",
-          "line": 2209,
-          "column": 30
-        }
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-10-09T15:48:06.449Z",
       "logArchived": true
     }
   ],
