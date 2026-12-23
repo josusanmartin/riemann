@@ -1,0 +1,1067 @@
+Reference.lean:8:8: warning: declaration uses `sorry`
+Reference.lean:13:8: warning: declaration uses `sorry`
+Reference.lean:19:8: warning: declaration uses `sorry`
+Compiling the submitted source (compact).
+Solution/Candidate.lean:15:0: warning: 
+'Mathlib.Data.Complex.BigOperators' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.BigOperators
+Solution/Candidate.lean (chunk 0):5308:37: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 0):9090:51: warning: Variable name `T₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 0):9090:54: warning: Variable name `T₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 0):9170:41: warning: Variable name `T₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 0):9170:44: warning: Variable name `T₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 0):10891:83: warning: Variable name `hθ'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 0):10910:48: warning: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 0):10962:61: warning: Variable name `hθ'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):5140:5: warning: Variable name `hY` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hY
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):5357:80: warning: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):7692:31: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):8235:35: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):8237:35: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):8810:70: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):9034:29: warning: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):10724:52: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 1):12504:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 2):6415:48: warning: Variable name `hCs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hCs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 2):6415:63: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 2):6416:63: warning: Variable name `hrp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hrp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 3):3943:47: warning: Variable name `hθ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 3):4140:40: warning: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 3):4806:43: warning: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 3):4806:64: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 3):5983:60: warning: Variable name `hθ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 3):12021:35: warning: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 4):323:84: warning: Variable name `hV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 4):3987:47: warning: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Solution/Candidate.lean (chunk 4):8171:10: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spread, Nat.mul_div_cancel _ hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 5):5913:5: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 5):5961:10: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spread, Nat.mul_div_cancel _ hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 5):6324:74: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 5):6368:44: warning: This simp argument is unused:
+  Complex.ofReal_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f, z, reflectedBand,
+    if_pos (show p.Prime ∧ Real.sqrt T < (p : ℝ) ∧ (p : ℝ) ≤ T ^ h from ⟨hpr, hmem⟩), primeTwist, if_pos hpr,
+    Complex.real_smul, Complex.ofReal_mul, Complex.ofReal_div, Complex.ofReal_one, a]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 5):6888:31: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 5):7534:16: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Solution/Candidate.lean (chunk 6):955:26: warning: Variable name `hψ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hψ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):970:45: warning: Variable name `hb'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):972:26: warning: Variable name `hψ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hψ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):1061:86: warning: Variable name `hψ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hψ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):1631:22: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, ← Complex.exp_conj, map_ofNat, Complex.conj_ofReal, Complex.conj_I, Complex.conj_conj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 6):1648:24: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, Complex.conj_conj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Solution/Candidate.lean (chunk 6):2353:13: warning: This simp argument is unused:
+  Function.comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 6):2362:15: warning: This simp argument is unused:
+  Function.comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 6):3545:29: warning: Variable name `ψ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ψ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):3545:31: warning: Variable name `T` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):4911:33: warning: Variable name `hc₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):4911:48: warning: Variable name `hc₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):4911:63: warning: Variable name `hLg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hLg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):4966:54: warning: This simp argument is unused:
+  norm_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 6):5805:29: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 6):7394:61: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+transported 11 declarations (cone 14)
+transported 19 declarations (cone 28)
+transported 32 declarations (cone 49)
+transported 41 declarations (cone 96)
+transported 6 declarations (cone 31)
+transported 31 declarations (cone 70)
+transported 145 declarations (cone 294)
+Solution/Candidate.lean (chunk 7):541:6: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 7):1108:36: warning: This simp argument is unused:
+  g
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 7):2735:26: warning: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 7):2757:52: warning: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 7):6007:28: warning: This simp argument is unused:
+  Rat.mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sumRange]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 7):6012:28: warning: This simp argument is unused:
+  Rat.zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sumRange]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+transported 120 declarations (cone 129)
+transported 2 declarations (cone 64)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+transported 5 declarations (cone 50)
+transported 1 declarations (cone 9)
+transported 90 declarations (cone 99)
+Solution/Candidate.lean (chunk 9):3836:14: warning: This simp argument is unused:
+  rat_natCast_eq_intCast_g15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):4708:10: warning: This simp argument is unused:
+  Real.volume_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):4767:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 9):4776:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 9):4866:19: warning: Variable name `ψ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ψ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 9):4866:21: warning: Variable name `T` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 9):4866:29: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 9):5435:8: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):5437:8: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):8540:8: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):8664:33: warning: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_three, mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):8993:6: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.univ_eq_empty, Finset.prod_empty, if_true, mul_one, one_ne_zero, if_false, add_zero,
+    Nat.zero_add, integral_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):8993:16: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.univ_eq_empty, Finset.prod_empty, if_true, mul_one, one_ne_zero, if_false, zero_mul,
+    Nat.zero_add, integral_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):8993:40: warning: This simp argument is unused:
+  integral_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.univ_eq_empty, Finset.prod_empty, if_true, mul_one, one_ne_zero, if_false, zero_mul,
+    add_zero, Nat.zero_add, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):8993:55: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.univ_eq_empty, Finset.prod_empty, if_true, mul_one, one_ne_zero, if_false, zero_mul,
+    add_zero, Nat.zero_add, integral_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean (chunk 9):9031:52: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean (chunk 9):9035:59: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean:1482:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1482:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1482:103: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1482:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1482:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1482:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1488:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1488:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1488:102: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1488:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1488:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1488:102: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1494:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1494:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1494:104: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1494:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1494:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1494:104: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1500:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1500:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1500:103: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1500:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1500:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1500:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1506:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1506:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1506:102: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1506:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1506:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1506:102: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1512:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1512:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1512:102: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1512:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1512:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1512:102: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1518:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1518:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1518:103: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1518:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1518:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1518:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1524:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1524:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1524:103: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1524:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1524:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1524:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1530:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1530:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1530:104: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1530:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1530:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1530:104: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1536:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1536:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1536:103: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1536:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1536:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1536:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1542:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1542:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1542:107: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1542:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1542:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1542:107: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1548:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1548:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1548:105: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1548:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1548:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1548:105: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1554:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1554:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1554:103: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1554:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1554:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1554:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1560:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1560:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1560:103: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1560:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1560:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1560:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1566:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1566:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1566:105: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1566:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1566:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1566:105: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1572:41: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1572:67: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1572:108: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1572:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1572:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1572:108: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1668:4: warning: Unused tactic linter: `simp [lpKern, sd3_v, sd3_L]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1668:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Solution/Candidate.lean:1687:13: warning: This simp argument is unused:
+  Complex.add_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im, Complex.neg_re,
+    Complex.neg_im, Complex.one_re, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1687:29: warning: This simp argument is unused:
+  Complex.add_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im, Complex.neg_re,
+    Complex.neg_im, Complex.one_re, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1688:20: warning: This simp argument is unused:
+  Complex.neg_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im,
+    Complex.neg_im, Complex.one_re, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1688:36: warning: This simp argument is unused:
+  Complex.neg_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im,
+    Complex.neg_re, Complex.one_re, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1688:52: warning: This simp argument is unused:
+  Complex.one_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im,
+    Complex.neg_re, Complex.neg_im, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1688:68: warning: This simp argument is unused:
+  Complex.one_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im,
+    Complex.neg_re, Complex.neg_im, Complex.one_re, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1695:13: warning: This simp argument is unused:
+  Complex.add_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im, Complex.neg_re,
+    Complex.neg_im, Complex.one_re, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1695:29: warning: This simp argument is unused:
+  Complex.add_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im, Complex.neg_re,
+    Complex.neg_im, Complex.one_re, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1696:20: warning: This simp argument is unused:
+  Complex.neg_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im,
+    Complex.neg_im, Complex.one_re, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1696:36: warning: This simp argument is unused:
+  Complex.neg_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im, Complex.mul_re, Complex.mul_im,
+    Complex.neg_re, Complex.one_re, Complex.one_im, Complex.ofReal_re, Complex.ofReal_im, Complex.conj_re,
+    Complex.conj_im, Complex.star_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1708:21: warning: This simp argument is unused:
+  Complex.add_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im,
+    Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im, Complex.natCast_re,
+    Complex.natCast_im, Complex.sub_im, mul_zero, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1708:69: warning: This simp argument is unused:
+  Complex.mul_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.ofReal_re, Complex.ofReal_im,
+    Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im, Complex.natCast_re,
+    Complex.natCast_im, Complex.sub_im, mul_zero, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1709:4: warning: This simp argument is unused:
+  Complex.ofReal_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im, Complex.natCast_re,
+    Complex.natCast_im, Complex.sub_im, mul_zero, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1709:23: warning: This simp argument is unused:
+  Complex.one_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im, Complex.natCast_re,
+    Complex.natCast_im, Complex.sub_im, mul_zero, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1709:39: warning: This simp argument is unused:
+  Complex.one_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_re, Complex.star_def, Complex.conj_re, Complex.conj_im, Complex.natCast_re,
+    Complex.natCast_im, Complex.sub_im, mul_zero, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1709:90: warning: This simp argument is unused:
+  Complex.conj_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.natCast_re,
+    Complex.natCast_im, Complex.sub_im, mul_zero, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1710:24: warning: This simp argument is unused:
+  Complex.natCast_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im,
+    Complex.natCast_re, Complex.sub_im, mul_zero, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1710:44: warning: This simp argument is unused:
+  Complex.sub_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im,
+    Complex.natCast_re, Complex.natCast_im, mul_zero, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1710:60: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im,
+    Complex.natCast_re, Complex.natCast_im, Complex.sub_im, sub_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1710:70: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im,
+    Complex.natCast_re, Complex.natCast_im, Complex.sub_im, mul_zero, mul_one, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1710:80: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im,
+    Complex.natCast_re, Complex.natCast_im, Complex.sub_im, mul_zero, sub_zero, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1710:89: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sd3_Gr, Complex.add_re, Complex.sub_re, Complex.neg_re, Complex.mul_re, Complex.ofReal_re,
+    Complex.ofReal_im, Complex.one_re, Complex.one_im, Complex.star_def, Complex.conj_re, Complex.conj_im,
+    Complex.natCast_re, Complex.natCast_im, Complex.sub_im, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Solution/Candidate.lean:1969:7: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:1969:7: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Solution/Candidate.lean:2047:117: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:2048:20: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:2047:117: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Solution/Candidate.lean:2048:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Solution/Candidate.lean:2125:67: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Solution/Candidate.lean:2125:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Solution/Candidate.lean:2128:25: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Solution/Candidate.lean:2256:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'candidate_strict_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'candidate_critical_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound, RiemannFoundation.alpogeRH]
+'candidate_critical_line_bound_cumulative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ RiemannFoundation.alpogeRH]
+Linking the proof bundle (compact).
+Comparing both interval statements and replaying the sealed proof with nanoda and Lean.
+Matched target declarations and checked axiom dependencies: #[riemannHypothesis, candidate_strict_improvement, candidate_critical_line_bound, candidate_critical_line_bound_cumulative]; allowlist: #[propext, Classical.choice, Quot.sound]
+nanoda_bin 0.4.32 (upstream 0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929)
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 219661 declarations with no errors
+Lean default kernel accepts the solution
+f111c0789351616b7cce1f615394f67a093769bd88b1b83b7259e1f4fc777810  /var/lib/riemann-compact.DRtWtBIT/reference.ndjson
+5a4928e57db9363e067c59620dfe6609a189c31a486f137aab4ad0804609804c  /var/lib/riemann-compact.DRtWtBIT/solution.ndjson

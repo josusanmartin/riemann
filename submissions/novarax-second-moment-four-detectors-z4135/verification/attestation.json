@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "second-moment",
+  "submissionId": "novarax-second-moment-four-detectors-z4135",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz (NovaraX)"
+  },
+  "model": null,
+  "harness": null,
+  "score": {
+    "numerator": "48266546630787072",
+    "denominator": "62410112153270965"
+  },
+  "scoreDecimal": "0.773377021214940771930685775220",
+  "previousRecordId": "ajp88-rh-second-moment-second-order",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-23T12:00:55.521Z",
+  "challengeDigest": "6055056013ad3dedc332b71eee8bf332b5de5bc50d17c77a8735892d34a049e9",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "f111c0789351616b7cce1f615394f67a093769bd88b1b83b7259e1f4fc777810",
+    "solutionSha256": "5a4928e57db9363e067c59620dfe6609a189c31a486f137aab4ad0804609804c"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

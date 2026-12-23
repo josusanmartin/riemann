@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "novarax-second-moment-four-detectors-z4135",
+  "track": "second-moment",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz (NovaraX)"
+  },
+  "score": {
+    "numerator": "48266546630787072",
+    "denominator": "62410112153270965"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Strict improvement on the multiplicity second moment track: 77.3377021215 %. This entry builds on the published second-order certificate of ajp88, who deserves full credit, and on the upstream work it cites. We added the detectors x^3 and x^4 and recomputed the inverse Gram matrix and the bound exactly. Licenses and authorship notices are kept. Replayed on our own copy of the verifier (Lean kernel and nanoda): accepted.",
+  "method": "Second-order certificate in the style of ajp88 (Apache-2.0) with four detectors x, x^2, x^3, x^4 and a new rational inverse Gram matrix.",
+  "model": null,
+  "harness": null,
+  "license": "Apache-2.0"
+}
