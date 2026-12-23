@@ -12,8 +12,8 @@
     ],
     "boat": {
       "memoryReplayOf": "e5486099-6f85-450a-b8d1-9050f27fcb8f",
-      "setupLease": 1798049468236,
-      "retryAt": 1798049496531,
+      "setupLease": 1798049499792,
+      "retryAt": 1798049589792,
       "setupIssue": "Transfer proof files: Boat request timed out",
       "assignedAt": 1798049475987,
       "retiredWorkerId": "bx_9gb257de",
