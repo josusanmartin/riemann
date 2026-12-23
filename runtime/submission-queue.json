@@ -69,6 +69,20 @@
         "previousRecordId": "sharp-dyads-ii-d24-simple",
         "issuedAt": 1798008530809
       }
+    },
+    {
+      "sandboxId": "boat-b13295d5-1468-40a4-aa98-160322541a6d",
+      "jobId": "b13295d5-1468-40a4-aa98-160322541a6d",
+      "proofDigest": "846302d8ae4c7ad3bed50971b5c7d6a9e9ecfe44ad0413892cd5a28baf642849",
+      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+      "submissionKey": "125b3b8a1cb79f407666f9adc7fcd9e1174363045f49f86ab47f507ee9844ef3",
+      "enqueuedAt": "2026-12-23T08:32:12.827Z",
+      "boat": {
+        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
+        "track": "simple-or-double",
+        "previousRecordId": "ajp88-rh-simple-or-double-second-order",
+        "issuedAt": 1798014732827
+      }
     }
   ],
   "completed": [
@@ -3133,7 +3147,8 @@
   "daily": {
     "day": "2026-12-23",
     "attempts": {
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1,
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1
     }
   }
 }
