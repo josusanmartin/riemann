@@ -30,13 +30,15 @@
       "enqueuedAt": "2026-12-22T22:35:44.888Z",
       "boat": {
         "setupLease": 1798000507306,
-        "retryAt": 1798000597306,
+        "retryAt": 1798000610154,
+        "assignedAt": 1798000520154,
         "allocationPinned": true,
         "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
         "track": "simple-or-double",
         "previousRecordId": "ajp88-rh-simple-or-double-second-order",
         "issuedAt": 1797978944887,
-        "startedAt": 1798000507306
+        "startedAt": 1798000507306,
+        "workerId": "bx_rcjx3v3h"
       }
     },
     {
