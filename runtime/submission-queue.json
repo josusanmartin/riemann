@@ -1,50 +1,28 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-498bcd2a-0917-4b48-8698-15b1695051f1",
-    "jobId": "498bcd2a-0917-4b48-8698-15b1695051f1",
-    "proofDigest": "1209b052d63395ba3604ffacbcbb4f7d7a7319130201c23da7d39bb98132d5e0",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "9d1f4673c87a2898b6c08afbb4a68828bcca32d21b6ee10350af9149e7e2a022",
-    "enqueuedAt": "2026-12-23T06:48:50.809Z",
+    "sandboxId": "boat-b13295d5-1468-40a4-aa98-160322541a6d",
+    "jobId": "b13295d5-1468-40a4-aa98-160322541a6d",
+    "proofDigest": "846302d8ae4c7ad3bed50971b5c7d6a9e9ecfe44ad0413892cd5a28baf642849",
+    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+    "submissionKey": "125b3b8a1cb79f407666f9adc7fcd9e1174363045f49f86ab47f507ee9844ef3",
+    "enqueuedAt": "2026-12-23T08:32:12.827Z",
     "boat": {
-      "setupLease": 1798038470256,
-      "retryAt": 1798038560256,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
-      "assignedAt": 1798038310518,
-      "lastProviderStatus": 400,
+      "setupLease": 1798038317276,
+      "retryAt": 1798038407276,
+      "assignedAt": 1798038298295,
+      "stagedAt": 1798038326698,
       "allocationPinned": true,
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-      "track": "simple-zeros",
-      "previousRecordId": "sharp-dyads-ii-d24-simple",
-      "issuedAt": 1798008530809,
+      "track": "simple-or-double",
+      "previousRecordId": "ajp88-rh-simple-or-double-second-order",
+      "issuedAt": 1798014732827,
       "startedAt": 1798038287529,
-      "workerId": "bx_x5bx3jmx"
+      "workerId": "bx_gbu4yzmn",
+      "uploaded": true
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-b13295d5-1468-40a4-aa98-160322541a6d",
-      "jobId": "b13295d5-1468-40a4-aa98-160322541a6d",
-      "proofDigest": "846302d8ae4c7ad3bed50971b5c7d6a9e9ecfe44ad0413892cd5a28baf642849",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "125b3b8a1cb79f407666f9adc7fcd9e1174363045f49f86ab47f507ee9844ef3",
-      "enqueuedAt": "2026-12-23T08:32:12.827Z",
-      "boat": {
-        "setupLease": 1798038317276,
-        "retryAt": 1798038407276,
-        "assignedAt": 1798038298295,
-        "stagedAt": 1798038326698,
-        "allocationPinned": true,
-        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-        "track": "simple-or-double",
-        "previousRecordId": "ajp88-rh-simple-or-double-second-order",
-        "issuedAt": 1798014732827,
-        "startedAt": 1798038287529,
-        "workerId": "bx_gbu4yzmn",
-        "uploaded": true
-      }
-    },
     {
       "sandboxId": "boat-e5486099-6f85-450a-b8d1-9050f27fcb8f",
       "jobId": "e5486099-6f85-450a-b8d1-9050f27fcb8f",
@@ -75,6 +53,24 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "498bcd2a-0917-4b48-8698-15b1695051f1",
+      "proofDigest": "1209b052d63395ba3604ffacbcbb4f7d7a7319130201c23da7d39bb98132d5e0",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "Boat proof upload timed out.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Boat proof upload timed out",
+        "detail": "The verifier could not finish this setup step within the three-minute setup window. No proof verdict was recorded. Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed) This setup failure does not use a daily slot.",
+        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-23T15:07:53.765Z",
+      "logArchived": true
+    },
     {
       "jobId": "5dae70a2-ab94-4065-88e6-d1d4db12f5da",
       "proofDigest": "96ea0a9b2bab46b406b6bde06939939798d217001420097cc58770cb5bbabec2",
@@ -3145,22 +3141,12 @@
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/431cd7d7e2b799a1f41f86e28e75d7f9cd933d34/submissions/shi-anchor-variance-refinement-2026",
       "completedAt": "2026-10-12T16:01:59.895Z",
       "logArchived": true
-    },
-    {
-      "jobId": "0e95adea-3b8b-4f02-bf6f-345f0a5a13bd",
-      "proofDigest": "99295f9b605d86e562204653b665348049c9bdddd93ebc37ca89f31e29b31d08",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/839d0da2316f481c8036f6aa5a94bfd0dbef16ef/submissions/master-of-puppets3",
-      "completedAt": "2026-10-12T02:21:21.648Z",
-      "logArchived": true
     }
   ],
   "daily": {
     "day": "2026-12-23",
     "attempts": {
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2,
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1,
       "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1,
       "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
     }

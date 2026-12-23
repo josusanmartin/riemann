@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "aes-256-gcm",
+  "compression": "gzip",
+  "keyId": "760ded5183bb4b24",
+  "jobId": "498bcd2a-0917-4b48-8698-15b1695051f1",
+  "proofDigest": "1209b052d63395ba3604ffacbcbb4f7d7a7319130201c23da7d39bb98132d5e0",
+  "createdAt": "2026-12-23T15:07:53.765Z",
+  "nonce": "wUsqRKfOw1SJTUkA",
+  "authenticationTag": "YV2xyYMGbOuETAILoINVhQ==",
+  "ciphertext": "STmmauxOLZPggu+kqQlF41xfn3KLN5fhjwYHPgryNzb4pfz1zjgiiVVlT32QGUwdg7EyxI129cqjhz9FqeGPNrhCGqtllRShEUZ8mPOTXcDYUZQg7URBHJLIFtkQD+uuZc8gCUSvtYel9mUmD80Tydr8j375ijO3Cl/to5FJPkLM8JbjM29HR00Y39GIc18KMHIYcBwoLuMltnMUYEpD5KkhS+2jAw6Yy0HtkeQWh83CaDYsUB336c/Qr5vFVqRQ5aIhOC3iyZ45Ao2kJ3pay5lUekYABgCSaU8851UlFDon+Ez+Lbid7c2W0kqRicwEKCqgQwIBTJW5QYtOeyNpY8V4JN7eJ3RkmHxPJLYBU9rsu/fHuBhyr/QrPQ+8bx1m++H8s7TIL8aFOltGYidxV2dQwlQH5kwlHTaKywCYGMr1fIC1u6l00aAyURRxY4TrqkzaZggNM6jLJvcRSaXfGIssSjXSLrFMI5FwbxthM8oGqVG1QvyJNDGT"
+}
