@@ -11,7 +11,10 @@
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-ii-d24-simple",
-      "issuedAt": 1798008530809
+      "issuedAt": 1798008530809,
+      "startedAt": 1798038287529,
+      "setupLease": 1798038287529,
+      "retryAt": 1798038377529
     }
   },
   "pending": [
@@ -23,13 +26,13 @@
       "submissionKey": "125b3b8a1cb79f407666f9adc7fcd9e1174363045f49f86ab47f507ee9844ef3",
       "enqueuedAt": "2026-12-23T08:32:12.827Z",
       "boat": {
+        "setupLease": 1798038287529,
+        "retryAt": 1798038377529,
         "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
         "track": "simple-or-double",
         "previousRecordId": "ajp88-rh-simple-or-double-second-order",
         "issuedAt": 1798014732827,
-        "startedAt": 1798038287529,
-        "setupLease": 1798038287529,
-        "retryAt": 1798038377529
+        "startedAt": 1798038287529
       }
     },
     {
