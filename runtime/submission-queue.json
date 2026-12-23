@@ -83,6 +83,20 @@
         "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
         "issuedAt": 1798017104060
       }
+    },
+    {
+      "sandboxId": "boat-5b105f27-b7c9-42b0-a83b-6668eba0fc63",
+      "jobId": "5b105f27-b7c9-42b0-a83b-6668eba0fc63",
+      "proofDigest": "027cdf6ec6fa10a3c164daaefbc1e0a4e0feefc4d44582b5f5ee874a12112185",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "c4e43a2c7201d28fb3aef8eb58610a09ceb0bf36bf2a6b0747eedb9e7c5f491e",
+      "enqueuedAt": "2026-12-23T10:47:00.433Z",
+      "boat": {
+        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
+        "track": "critical-line",
+        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
+        "issuedAt": 1798022820433
+      }
     }
   ],
   "completed": [
@@ -3160,7 +3174,8 @@
     "day": "2026-12-23",
     "attempts": {
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2,
-      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1,
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
     }
   }
 }
