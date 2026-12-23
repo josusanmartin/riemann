@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-823f462d-4f9f-43bd-aa68-8dba540dfa18",
-    "jobId": "823f462d-4f9f-43bd-aa68-8dba540dfa18",
-    "proofDigest": "e0e0b8d71fa27b623e5afd1a546373ba95b0d500fe76105e0aa2ae652e5c7a7e",
+    "sandboxId": "boat-be6616bb-d56f-42a4-8be9-d06259ad215f",
+    "jobId": "be6616bb-d56f-42a4-8be9-d06259ad215f",
+    "proofDigest": "96ea0a9b2bab46b406b6bde06939939798d217001420097cc58770cb5bbabec2",
     "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "c3b250b03b15ce07991ebeed55da634c6f3e79fdb0f52f66e881ed4e13dfe657",
-    "enqueuedAt": "2026-12-22T20:20:32.451Z",
-    "recoveredJobIds": [
-      "a9de7509-d816-498c-b8ce-a171f8c2ddba"
-    ],
+    "submissionKey": "ecb2caa95850493a59cc0560928e7d3e3d5c4a54b52668cc8a969696c6f3999b",
+    "enqueuedAt": "2026-12-22T23:06:25.173Z",
     "boat": {
-      "memoryReplayOf": "a9de7509-d816-498c-b8ce-a171f8c2ddba",
-      "setupLease": 1798008027679,
-      "retryAt": 1798008117679,
-      "assignedAt": 1798008009944,
-      "stagedAt": 1798008033132,
-      "retiredWorkerId": "bx_f3awhj7d",
-      "allocationPinned": true,
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-      "track": "critical-line",
-      "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-      "issuedAt": 1798000819433,
-      "startedAt": 1798008003466,
-      "workerId": "bx_qqyhnhqs",
-      "uploaded": true
+      "track": "simple-zeros",
+      "previousRecordId": "sharp-dyads-ii-d24-simple",
+      "issuedAt": 1797980785172
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-be6616bb-d56f-42a4-8be9-d06259ad215f",
-      "jobId": "be6616bb-d56f-42a4-8be9-d06259ad215f",
-      "proofDigest": "96ea0a9b2bab46b406b6bde06939939798d217001420097cc58770cb5bbabec2",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "ecb2caa95850493a59cc0560928e7d3e3d5c4a54b52668cc8a969696c6f3999b",
-      "enqueuedAt": "2026-12-22T23:06:25.173Z",
-      "boat": {
-        "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-ii-d24-simple",
-        "issuedAt": 1797980785172
-      }
-    },
     {
       "sandboxId": "boat-80de1570-058b-47cd-aa1a-c783780e932d",
       "jobId": "80de1570-058b-47cd-aa1a-c783780e932d",
@@ -100,6 +73,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "823f462d-4f9f-43bd-aa68-8dba540dfa18",
+      "proofDigest": "e0e0b8d71fa27b623e5afd1a546373ba95b0d500fe76105e0aa2ae652e5c7a7e",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-23T09:41:33.186Z",
+      "recoveredJobIds": [
+        "a9de7509-d816-498c-b8ce-a171f8c2ddba"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "a9de7509-d816-498c-b8ce-a171f8c2ddba"
+    },
     {
       "jobId": "19292ac5-64eb-499b-82d1-914573c2a92e",
       "proofDigest": "846302d8ae4c7ad3bed50971b5c7d6a9e9ecfe44ad0413892cd5a28baf642849",
@@ -3145,16 +3140,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/4629926451abb1c3fc193bb90e522fc63b9ac6b7/submissions/master-of-puppets2",
       "completedAt": "2026-10-11T16:15:13.287Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "b0f0354a-99b1-4efb-8582-27c90939b363",
-      "proofDigest": "394bceeab2ebad44e0d4317e0ad2a44a623ec7b469fcf75b20d06a7bba2417cb",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6fd487c526acbfb0f76d44772614454b7289f9e6/submissions/shi-exact-window-refinement-2026",
-      "completedAt": "2026-10-11T11:06:19.374Z",
       "logArchived": true
     }
   ],
