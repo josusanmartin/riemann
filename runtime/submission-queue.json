@@ -29,6 +29,7 @@
       "boat": {
         "setupLease": 1798060477493,
         "retryAt": 1798060567493,
+        "allocationPinned": true,
         "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-ii-d24-simple",
