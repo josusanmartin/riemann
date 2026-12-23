@@ -1,48 +1,45 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-be6616bb-d56f-42a4-8be9-d06259ad215f",
-    "jobId": "be6616bb-d56f-42a4-8be9-d06259ad215f",
-    "proofDigest": "96ea0a9b2bab46b406b6bde06939939798d217001420097cc58770cb5bbabec2",
+    "sandboxId": "boat-80de1570-058b-47cd-aa1a-c783780e932d",
+    "jobId": "80de1570-058b-47cd-aa1a-c783780e932d",
+    "proofDigest": "b045b02af4a43bc3d5f8d22316c13380ac9a4f7cf463f773204fa86e80ae2261",
     "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "ecb2caa95850493a59cc0560928e7d3e3d5c4a54b52668cc8a969696c6f3999b",
-    "enqueuedAt": "2026-12-22T23:06:25.173Z",
+    "submissionKey": "deb40f8b0b2c4f5282075abd561ebf88845989245fed385017a0d08db367ec34",
+    "enqueuedAt": "2026-12-22T23:16:27.533Z",
     "boat": {
-      "setupLease": 1798018951049,
-      "retryAt": 1798019041049,
-      "assignedAt": 1798018929170,
-      "stagedAt": 1798018957794,
+      "setupLease": 1798018930031,
+      "retryAt": 1798019020031,
+      "assignedAt": 1798018909294,
+      "stagedAt": 1798018938606,
       "allocationPinned": true,
       "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-      "track": "simple-zeros",
-      "previousRecordId": "sharp-dyads-ii-d24-simple",
-      "issuedAt": 1797980785172,
+      "track": "second-moment",
+      "previousRecordId": "ajp88-rh-second-moment-second-order",
+      "issuedAt": 1797981387533,
       "startedAt": 1798018899140,
-      "workerId": "bx_v87q6e74",
+      "workerId": "bx_tzw3559q",
       "uploaded": true
     }
   },
   "pending": [
     {
-      "sandboxId": "boat-80de1570-058b-47cd-aa1a-c783780e932d",
-      "jobId": "80de1570-058b-47cd-aa1a-c783780e932d",
-      "proofDigest": "b045b02af4a43bc3d5f8d22316c13380ac9a4f7cf463f773204fa86e80ae2261",
+      "sandboxId": "boat-5dae70a2-ab94-4065-88e6-d1d4db12f5da",
+      "jobId": "5dae70a2-ab94-4065-88e6-d1d4db12f5da",
+      "proofDigest": "96ea0a9b2bab46b406b6bde06939939798d217001420097cc58770cb5bbabec2",
       "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "deb40f8b0b2c4f5282075abd561ebf88845989245fed385017a0d08db367ec34",
-      "enqueuedAt": "2026-12-22T23:16:27.533Z",
+      "submissionKey": "ecb2caa95850493a59cc0560928e7d3e3d5c4a54b52668cc8a969696c6f3999b",
+      "enqueuedAt": "2026-12-22T23:06:25.173Z",
+      "recoveredJobIds": [
+        "be6616bb-d56f-42a4-8be9-d06259ad215f"
+      ],
       "boat": {
-        "setupLease": 1798018930031,
-        "retryAt": 1798019020031,
-        "assignedAt": 1798018909294,
-        "stagedAt": 1798018938606,
-        "allocationPinned": true,
+        "memoryReplayOf": "be6616bb-d56f-42a4-8be9-d06259ad215f",
+        "retiredWorkerId": "bx_v87q6e74",
         "baseCommitSha": "dc3aad329a3b11d2b35b129090db2001f584f0a0",
-        "track": "second-moment",
-        "previousRecordId": "ajp88-rh-second-moment-second-order",
-        "issuedAt": 1797981387533,
-        "startedAt": 1798018899140,
-        "workerId": "bx_tzw3559q",
-        "uploaded": true
+        "track": "simple-zeros",
+        "previousRecordId": "sharp-dyads-ii-d24-simple",
+        "issuedAt": 1798019196468
       }
     },
     {
