@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "90b15434-edf6-4600-9233-5d59d1b8c5fb",
       "setupLease": 1798111564299,
-      "retryAt": 1798111654299,
+      "retryAt": 1798111660764,
+      "assignedAt": 1798111570764,
       "retiredWorkerId": "bx_dsm59fj7",
       "allocationPinned": true,
       "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
       "issuedAt": 1798108771566,
-      "startedAt": 1798111564299
+      "startedAt": 1798111564299,
+      "workerId": "bx_wm869jx5"
     }
   },
   "pending": [
