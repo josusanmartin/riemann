@@ -23,27 +23,6 @@
   },
   "pending": [
     {
-      "sandboxId": "boat-31beb920-53bb-4ab8-9b83-0570519cc7a4",
-      "jobId": "31beb920-53bb-4ab8-9b83-0570519cc7a4",
-      "proofDigest": "489761bfaa86c53a4a693613eba9a150d214ce30b388e0a38a81b745a0c32c81",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "3d410cec99a80a68a3ce36b1b71eb5f6dc9b7adae149156f0920a43f96c53101",
-      "enqueuedAt": "2026-12-24T11:27:20.639Z",
-      "boat": {
-        "setupLease": 1798144928195,
-        "retryAt": 1798145018195,
-        "setupIssue": "Transfer proof files: Boat request timed out",
-        "assignedAt": 1798144772226,
-        "allocationPinned": true,
-        "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
-        "track": "second-moment",
-        "previousRecordId": "novarax-second-moment-four-detectors-z4135",
-        "issuedAt": 1798111640639,
-        "startedAt": 1798144743497,
-        "workerId": "bx_7wcjy787"
-      }
-    },
-    {
       "sandboxId": "boat-02ec35ac-0258-45d6-b84f-5a511ab4fa3d",
       "jobId": "02ec35ac-0258-45d6-b84f-5a511ab4fa3d",
       "proofDigest": "aceb0aba58222fe4c79dd216be6bdf23d006cb15b417d8e22a6a5c34ad459698",
@@ -129,6 +108,24 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "31beb920-53bb-4ab8-9b83-0570519cc7a4",
+      "proofDigest": "489761bfaa86c53a4a693613eba9a150d214ce30b388e0a38a81b745a0c32c81",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "Boat proof upload timed out.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Boat proof upload timed out",
+        "detail": "The verifier could not finish this setup step within the three-minute setup window. No proof verdict was recorded. Transfer proof files: Boat request timed out This setup failure does not use a daily slot.",
+        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-24T20:42:20.871Z",
+      "logArchived": true
+    },
     {
       "jobId": "54466574-db34-4106-a283-8c760b08ea56",
       "proofDigest": "81c913313bbe431157807090ad5981a40b866944bde7afb571bf925e57ee6a57",
@@ -3304,16 +3301,6 @@
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/9e6ca6615b9dbfec4a1d722995cff0ffe3abf9bb/submissions/attempt-024",
       "completedAt": "2026-10-15T22:34:14.047Z",
       "logArchived": true
-    },
-    {
-      "jobId": "4b3e1f92-ac3b-4d39-8916-dd1d437dc667",
-      "proofDigest": "f54475a791dcb983af2408e6a7ada80c1a1d5b38c3f016873eb8712620d7a6b4",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e08fce410ba008ff5c5a03215d9b6bfb3ab91200/submissions/ajp88-reweighted-nine-point",
-      "completedAt": "2026-10-15T13:32:53.420Z",
-      "logArchived": true
     }
   ],
   "daily": {
@@ -3321,7 +3308,7 @@
     "attempts": {
       "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912": 1,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 4,
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 3,
       "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 3,
       "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2
     }
