@@ -29,8 +29,8 @@
       "submissionKey": "3d410cec99a80a68a3ce36b1b71eb5f6dc9b7adae149156f0920a43f96c53101",
       "enqueuedAt": "2026-12-24T11:27:20.639Z",
       "boat": {
-        "setupLease": 1798144743497,
-        "retryAt": 1798144759807,
+        "setupLease": 1798144762653,
+        "retryAt": 1798144852653,
         "setupIssue": "Resolve leaderboard target: The service could not complete the setup step",
         "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
         "track": "second-moment",
