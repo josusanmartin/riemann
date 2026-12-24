@@ -33,6 +33,7 @@
         "setupLease": 1798144762653,
         "retryAt": 1798144852653,
         "setupIssue": "Resolve leaderboard target: The service could not complete the setup step",
+        "allocationPinned": true,
         "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
         "track": "second-moment",
         "previousRecordId": "novarax-second-moment-four-detectors-z4135",
