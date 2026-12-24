@@ -1,47 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-68f64105-603b-4111-80db-38000b9f50b9",
-    "jobId": "68f64105-603b-4111-80db-38000b9f50b9",
-    "proofDigest": "6d3db1cb357b02204778e9514d254722c5a229ae40d3c2f2c74a611699e78742",
-    "ownerKey": "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912",
-    "submissionKey": "28408a2e3feb0dc20720a8260a2ca6efe660a1fa3c2feb17ebc119d270d33b2b",
-    "enqueuedAt": "2026-12-24T00:23:30.366Z",
+    "sandboxId": "boat-98355d75-f88a-43d8-b7df-ee492ab1d6bb",
+    "jobId": "98355d75-f88a-43d8-b7df-ee492ab1d6bb",
+    "proofDigest": "424a0873d22627be396b9b327c84c1ecac9f649041d0a11b833f99c5266d0649",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "84e9387aefd1c950b4389e8a9f894db7fc1eaf3b7e897c823a28b3f758a707f9",
+    "enqueuedAt": "2026-12-24T00:25:20.928Z",
+    "recoveredJobIds": [
+      "90b15434-edf6-4600-9233-5d59d1b8c5fb"
+    ],
     "boat": {
-      "setupLease": 1798104933487,
-      "retryAt": 1798105023487,
-      "assignedAt": 1798104910547,
-      "stagedAt": 1798104939094,
-      "allocationPinned": true,
+      "memoryReplayOf": "90b15434-edf6-4600-9233-5d59d1b8c5fb",
+      "retiredWorkerId": "bx_dsm59fj7",
       "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
-      "track": "simple-or-double",
-      "previousRecordId": "ajp88-rh-simple-or-double-second-order",
-      "issuedAt": 1798071810365,
-      "startedAt": 1798104901400,
-      "workerId": "bx_hjrpz7hb",
-      "uploaded": true
+      "track": "critical-line",
+      "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
+      "issuedAt": 1798108771566
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-98355d75-f88a-43d8-b7df-ee492ab1d6bb",
-      "jobId": "98355d75-f88a-43d8-b7df-ee492ab1d6bb",
-      "proofDigest": "424a0873d22627be396b9b327c84c1ecac9f649041d0a11b833f99c5266d0649",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "84e9387aefd1c950b4389e8a9f894db7fc1eaf3b7e897c823a28b3f758a707f9",
-      "enqueuedAt": "2026-12-24T00:25:20.928Z",
-      "recoveredJobIds": [
-        "90b15434-edf6-4600-9233-5d59d1b8c5fb"
-      ],
-      "boat": {
-        "memoryReplayOf": "90b15434-edf6-4600-9233-5d59d1b8c5fb",
-        "retiredWorkerId": "bx_dsm59fj7",
-        "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-        "issuedAt": 1798108771566
-      }
-    },
     {
       "sandboxId": "boat-4c06c3eb-602e-41e3-9b8e-1a98894d1151",
       "jobId": "4c06c3eb-602e-41e3-9b8e-1a98894d1151",
@@ -86,6 +64,16 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "68f64105-603b-4111-80db-38000b9f50b9",
+      "proofDigest": "6d3db1cb357b02204778e9514d254722c5a229ae40d3c2f2c74a611699e78742",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/a62fdf08c84e5d7d6168657b7bfaf96ab421e4a7/submissions/ahrazzle-simple-or-double-four-powers",
+      "completedAt": "2026-12-24T11:25:55.333Z",
+      "logArchived": true
+    },
     {
       "jobId": "31dbe26f-ca74-4914-950f-534a82343525",
       "proofDigest": "509c6570bbc76848a0522b22946a91e3a22488fcef1e26c6a533d46c76c03f5f",
@@ -3224,16 +3212,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/23fac47f0bfb5f9e0445ffa2d26a23f094f0fc21/submissions/master-of-puppets5",
       "completedAt": "2026-10-14T10:55:00.709Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "1e7ad7be-6f0f-4a5b-982a-c0713458e2c5",
-      "proofDigest": "6d99456c2d0904a0bb76b78189a22f2686c71a6c39b6a1b2977345a00fec10f9",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/72e3123e7bf235a697dd97d976738afdefdcf257/submissions/attempt-022",
-      "completedAt": "2026-10-14T07:34:52.295Z",
       "logArchived": true
     }
   ],
