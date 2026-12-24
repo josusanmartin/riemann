@@ -32,13 +32,15 @@
       "enqueuedAt": "2026-12-24T17:26:49.807Z",
       "boat": {
         "setupLease": 1798144956177,
-        "retryAt": 1798145046177,
+        "retryAt": 1798145055001,
+        "assignedAt": 1798144965001,
         "allocationPinned": true,
         "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
         "track": "simple-or-double",
         "previousRecordId": "ahrazzle-simple-or-double-four-powers",
         "issuedAt": 1798133209806,
-        "startedAt": 1798144956177
+        "startedAt": 1798144956177,
+        "workerId": "bx_mrxtp6jk"
       }
     },
     {
