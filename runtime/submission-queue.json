@@ -29,6 +29,7 @@
       "boat": {
         "setupLease": 1798104901401,
         "retryAt": 1798104991401,
+        "allocationPinned": true,
         "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
         "track": "critical-line",
         "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
