@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-98355d75-f88a-43d8-b7df-ee492ab1d6bb",
-    "jobId": "98355d75-f88a-43d8-b7df-ee492ab1d6bb",
-    "proofDigest": "424a0873d22627be396b9b327c84c1ecac9f649041d0a11b833f99c5266d0649",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "84e9387aefd1c950b4389e8a9f894db7fc1eaf3b7e897c823a28b3f758a707f9",
-    "enqueuedAt": "2026-12-24T00:25:20.928Z",
-    "recoveredJobIds": [
-      "90b15434-edf6-4600-9233-5d59d1b8c5fb"
-    ],
+    "sandboxId": "boat-4c06c3eb-602e-41e3-9b8e-1a98894d1151",
+    "jobId": "4c06c3eb-602e-41e3-9b8e-1a98894d1151",
+    "proofDigest": "81c913313bbe431157807090ad5981a40b866944bde7afb571bf925e57ee6a57",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "0918ef47efa2f1e55d71e8609e86fd95409759ead0559a54e9994ed2bb0f97a6",
+    "enqueuedAt": "2026-12-24T11:17:23.743Z",
     "boat": {
-      "memoryReplayOf": "90b15434-edf6-4600-9233-5d59d1b8c5fb",
-      "setupLease": 1798111585676,
-      "retryAt": 1798111675676,
-      "assignedAt": 1798111570764,
-      "stagedAt": 1798111590677,
-      "retiredWorkerId": "bx_dsm59fj7",
-      "allocationPinned": true,
       "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-      "issuedAt": 1798108771566,
-      "startedAt": 1798111564299,
-      "workerId": "bx_wm869jx5",
-      "uploaded": true
+      "issuedAt": 1798111043742
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-4c06c3eb-602e-41e3-9b8e-1a98894d1151",
-      "jobId": "4c06c3eb-602e-41e3-9b8e-1a98894d1151",
-      "proofDigest": "81c913313bbe431157807090ad5981a40b866944bde7afb571bf925e57ee6a57",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "0918ef47efa2f1e55d71e8609e86fd95409759ead0559a54e9994ed2bb0f97a6",
-      "enqueuedAt": "2026-12-24T11:17:23.743Z",
-      "boat": {
-        "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-        "issuedAt": 1798111043742
-      }
-    },
     {
       "sandboxId": "boat-2895fc74-f0ad-4a1a-8485-78bfcf4f7609",
       "jobId": "2895fc74-f0ad-4a1a-8485-78bfcf4f7609",
@@ -86,6 +59,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "98355d75-f88a-43d8-b7df-ee492ab1d6bb",
+      "proofDigest": "424a0873d22627be396b9b327c84c1ecac9f649041d0a11b833f99c5266d0649",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-24T14:27:41.327Z",
+      "recoveredJobIds": [
+        "90b15434-edf6-4600-9233-5d59d1b8c5fb"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "90b15434-edf6-4600-9233-5d59d1b8c5fb"
+    },
     {
       "jobId": "68f64105-603b-4111-80db-38000b9f50b9",
       "proofDigest": "6d3db1cb357b02204778e9514d254722c5a229ae40d3c2f2c74a611699e78742",
@@ -3224,16 +3219,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/23fac47f0bfb5f9e0445ffa2d26a23f094f0fc21/submissions/master-of-puppets5",
       "completedAt": "2026-10-14T11:31:30.445Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "1f2df69d-1034-4f3e-958f-84fd29a10be6",
-      "proofDigest": "5c41e6af91ef0a5ad958885991730677b1d956a522f1ba57078ab0ec0cdd8168",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/23fac47f0bfb5f9e0445ffa2d26a23f094f0fc21/submissions/master-of-puppets5",
-      "completedAt": "2026-10-14T10:55:00.709Z",
       "logArchived": true
     }
   ],
