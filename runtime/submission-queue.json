@@ -8,13 +8,13 @@
     "submissionKey": "9c9db134494fb7a17451edd7a2a9583683724e31e796bd25c85a05dc5b4316b7",
     "enqueuedAt": "2026-12-23T20:10:07.216Z",
     "boat": {
+      "setupLease": 1798082615168,
+      "retryAt": 1798082705168,
       "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
       "issuedAt": 1798056607216,
-      "startedAt": 1798082615168,
-      "setupLease": 1798082615168,
-      "retryAt": 1798082705168
+      "startedAt": 1798082615168
     }
   },
   "pending": [
@@ -29,7 +29,10 @@
         "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-ii-d24-simple",
-        "issuedAt": 1798056612382
+        "issuedAt": 1798056612382,
+        "startedAt": 1798082615169,
+        "setupLease": 1798082615169,
+        "retryAt": 1798082705169
       }
     },
     {
