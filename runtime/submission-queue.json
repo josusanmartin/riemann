@@ -10,9 +10,10 @@
     "boat": {
       "setupLease": 1798144743496,
       "retryAt": 1798144833496,
-      "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
+      "allocationPinned": true,
+      "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "simple-or-double",
-      "previousRecordId": "ajp88-rh-simple-or-double-second-order",
+      "previousRecordId": "ahrazzle-simple-or-double-four-powers",
       "issuedAt": 1798111463204,
       "startedAt": 1798144743496
     }
