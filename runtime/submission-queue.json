@@ -32,7 +32,7 @@
       "enqueuedAt": "2026-12-24T17:27:00.372Z",
       "boat": {
         "setupLease": 1798146884524,
-        "retryAt": 1798146974524,
+        "retryAt": 1798146903491,
         "setupIssue": "Transfer proof files: Boat request timed out",
         "assignedAt": 1798146840647,
         "allocationPinned": true,
