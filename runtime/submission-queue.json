@@ -24,28 +24,6 @@
   },
   "pending": [
     {
-      "sandboxId": "boat-02ec35ac-0258-45d6-b84f-5a511ab4fa3d",
-      "jobId": "02ec35ac-0258-45d6-b84f-5a511ab4fa3d",
-      "proofDigest": "aceb0aba58222fe4c79dd216be6bdf23d006cb15b417d8e22a6a5c34ad459698",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "dfd21cefc73a2100f16e64eb6d56a085f39d29903cbf68ee8c868b6e80c685fb",
-      "enqueuedAt": "2026-12-24T17:26:49.807Z",
-      "boat": {
-        "setupLease": 1798144991343,
-        "retryAt": 1798145081343,
-        "assignedAt": 1798144965001,
-        "stagedAt": 1798144998743,
-        "allocationPinned": true,
-        "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
-        "track": "simple-or-double",
-        "previousRecordId": "ahrazzle-simple-or-double-four-powers",
-        "issuedAt": 1798133209806,
-        "startedAt": 1798144956177,
-        "workerId": "bx_mrxtp6jk",
-        "uploaded": true
-      }
-    },
-    {
       "sandboxId": "boat-348f5331-7dfd-4ff5-be76-977197e56c66",
       "jobId": "348f5331-7dfd-4ff5-be76-977197e56c66",
       "proofDigest": "d4bcd7c550675fcf1dd16be64600a9206651018aeeea6b86999b4af391a4d0c1",
@@ -103,6 +81,29 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "02ec35ac-0258-45d6-b84f-5a511ab4fa3d",
+      "proofDigest": "aceb0aba58222fe4c79dd216be6bdf23d006cb15b417d8e22a6a5c34ad459698",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+      "feedback": {
+        "code": "lean-elaboration-failed",
+        "stage": "lean-compilation",
+        "title": "Lean could not elaborate the proof",
+        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
+        "retryable": false,
+        "location": {
+          "file": "Solution.lean",
+          "line": 584,
+          "column": 49
+        }
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-24T21:13:48.523Z",
+      "logArchived": true
+    },
     {
       "jobId": "68a8da2b-2b2d-4031-b879-a34497e9ebb7",
       "proofDigest": "8497fc0c86245c5a94451c6bd19c6aeee5acce908a574de2c5ddf29e8721337a",
@@ -3285,24 +3286,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-10-17T17:05:15.030Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "7418f79a-0633-444b-907f-dc4c75cd0fe2",
-      "proofDigest": "ab12597c7f2e520799ebcac87102eddec46ffc8bbb739d0f73c64b7708532cd4",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-10-17T16:04:24.772Z",
       "logArchived": true
     }
   ],
