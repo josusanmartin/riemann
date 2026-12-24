@@ -88,6 +88,20 @@
         "previousRecordId": "ahrazzle-simple-or-double-four-powers",
         "issuedAt": 1798133209806
       }
+    },
+    {
+      "sandboxId": "boat-711f68f6-72e6-48ad-8cf7-dc9314ab1ca3",
+      "jobId": "711f68f6-72e6-48ad-8cf7-dc9314ab1ca3",
+      "proofDigest": "a59afd72626e71b442c40fa8ceb0fe5715f9fb44325d183dbee99c835fce1c47",
+      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+      "submissionKey": "0d101856bccc9277422b2a3bc55157ba8a9248b905851c01a8210662381d5b4c",
+      "enqueuedAt": "2026-12-24T17:26:55.166Z",
+      "boat": {
+        "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
+        "track": "simple-zeros",
+        "previousRecordId": "sharp-dyads-ii-d24-simple",
+        "issuedAt": 1798133215166
+      }
     }
   ],
   "completed": [
@@ -3260,7 +3274,7 @@
       "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912": 1,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1,
       "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 4,
-      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 2
     }
   }
 }
