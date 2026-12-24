@@ -9,8 +9,10 @@
     "enqueuedAt": "2026-12-24T17:26:55.166Z",
     "boat": {
       "setupLease": 1798144943694,
-      "retryAt": 1798145040207,
+      "retryAt": 1798144968839,
+      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798144950207,
+      "lastProviderStatus": 400,
       "allocationPinned": true,
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "simple-zeros",
@@ -29,13 +31,13 @@
       "submissionKey": "dfd21cefc73a2100f16e64eb6d56a085f39d29903cbf68ee8c868b6e80c685fb",
       "enqueuedAt": "2026-12-24T17:26:49.807Z",
       "boat": {
+        "setupLease": 1798144956177,
+        "retryAt": 1798145046177,
         "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
         "track": "simple-or-double",
         "previousRecordId": "ahrazzle-simple-or-double-four-powers",
         "issuedAt": 1798133209806,
-        "startedAt": 1798144956177,
-        "setupLease": 1798144956177,
-        "retryAt": 1798145046177
+        "startedAt": 1798144956177
       }
     },
     {
