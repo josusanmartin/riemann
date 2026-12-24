@@ -11,7 +11,10 @@
       "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-      "issuedAt": 1798056607216
+      "issuedAt": 1798056607216,
+      "startedAt": 1798082615168,
+      "setupLease": 1798082615168,
+      "retryAt": 1798082705168
     }
   },
   "pending": [
