@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-289bf2b8-a744-4fa7-8e0f-9b64fa761874",
-    "jobId": "289bf2b8-a744-4fa7-8e0f-9b64fa761874",
-    "proofDigest": "a80186412995cbdcecaf93268e431cf7e8de44ad263f260ec1fce10dccfd0c9d",
+    "sandboxId": "boat-31dbe26f-ca74-4914-950f-534a82343525",
+    "jobId": "31dbe26f-ca74-4914-950f-534a82343525",
+    "proofDigest": "509c6570bbc76848a0522b22946a91e3a22488fcef1e26c6a533d46c76c03f5f",
     "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "9c9db134494fb7a17451edd7a2a9583683724e31e796bd25c85a05dc5b4316b7",
-    "enqueuedAt": "2026-12-23T20:10:07.216Z",
+    "submissionKey": "38e9710e755b8b6802f3a44330e314f59915d191831d79aef5d8aeff8be61d3c",
+    "enqueuedAt": "2026-12-23T20:10:12.382Z",
     "recoveredJobIds": [
-      "fb92ffd9-306a-4181-885b-f38b8b31e196"
+      "7b4c2ec3-d73f-40d7-8cfb-763e40d2f9c7"
     ],
     "boat": {
-      "memoryReplayOf": "fb92ffd9-306a-4181-885b-f38b8b31e196",
-      "setupLease": 1798083029997,
-      "retryAt": 1798083119997,
-      "assignedAt": 1798083012620,
-      "stagedAt": 1798083035390,
-      "retiredWorkerId": "bx_e8xwcw9p",
-      "allocationPinned": true,
+      "memoryReplayOf": "7b4c2ec3-d73f-40d7-8cfb-763e40d2f9c7",
+      "retiredWorkerId": "bx_tbt7p7k5",
       "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
-      "track": "critical-line",
-      "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-      "issuedAt": 1798083002515,
-      "startedAt": 1798083006014,
-      "workerId": "bx_an79fjpe",
-      "uploaded": true
+      "track": "simple-zeros",
+      "previousRecordId": "sharp-dyads-ii-d24-simple",
+      "issuedAt": 1798082859498
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-31dbe26f-ca74-4914-950f-534a82343525",
-      "jobId": "31dbe26f-ca74-4914-950f-534a82343525",
-      "proofDigest": "509c6570bbc76848a0522b22946a91e3a22488fcef1e26c6a533d46c76c03f5f",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "38e9710e755b8b6802f3a44330e314f59915d191831d79aef5d8aeff8be61d3c",
-      "enqueuedAt": "2026-12-23T20:10:12.382Z",
-      "recoveredJobIds": [
-        "7b4c2ec3-d73f-40d7-8cfb-763e40d2f9c7"
-      ],
-      "boat": {
-        "memoryReplayOf": "7b4c2ec3-d73f-40d7-8cfb-763e40d2f9c7",
-        "retiredWorkerId": "bx_tbt7p7k5",
-        "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-ii-d24-simple",
-        "issuedAt": 1798082859498
-      }
-    },
     {
       "sandboxId": "boat-68f64105-603b-4111-80db-38000b9f50b9",
       "jobId": "68f64105-603b-4111-80db-38000b9f50b9",
@@ -77,6 +50,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "289bf2b8-a744-4fa7-8e0f-9b64fa761874",
+      "proofDigest": "a80186412995cbdcecaf93268e431cf7e8de44ad263f260ec1fce10dccfd0c9d",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-24T06:33:11.911Z",
+      "recoveredJobIds": [
+        "fb92ffd9-306a-4181-885b-f38b8b31e196"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "fb92ffd9-306a-4181-885b-f38b8b31e196"
+    },
     {
       "jobId": "7de7b617-b694-449e-8b23-ba1c318f82f2",
       "proofDigest": "027cdf6ec6fa10a3c164daaefbc1e0a4e0feefc4d44582b5f5ee874a12112185",
@@ -3191,16 +3186,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/aa868dc8e4c46e7dda5ac21c47e1c53e1a122b91/submissions/lixiang90-nine-point-refinement",
       "completedAt": "2026-10-14T04:30:44.384Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "267be9fa-81d7-4c09-853f-994ba06412de",
-      "proofDigest": "0d78ae472be62486dab4e2253d09c6207201300229adc71de7453fd4d221fd75",
-      "outcome": "promoted",
-      "promotionStatus": "already-promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/65c71d512f51df92bec4a3d1edb6a795fc1cac63/submissions/master-of-puppets4",
-      "completedAt": "2026-10-12T20:32:24.301Z",
       "logArchived": true
     }
   ],
