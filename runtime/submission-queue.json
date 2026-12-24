@@ -14,9 +14,8 @@
       "memoryReplayOf": "4c06c3eb-602e-41e3-9b8e-1a98894d1151",
       "setupLease": 1798133853882,
       "retryAt": 1798133943882,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798133836648,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798133859418,
       "retiredWorkerId": "bx_zauwrcat",
       "allocationPinned": true,
       "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
@@ -24,7 +23,8 @@
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
       "issuedAt": 1798122910640,
       "startedAt": 1798133830027,
-      "workerId": "bx_g65efd8c"
+      "workerId": "bx_g65efd8c",
+      "uploaded": true
     }
   },
   "pending": [
