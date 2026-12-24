@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-68f64105-603b-4111-80db-38000b9f50b9",
     "jobId": "68f64105-603b-4111-80db-38000b9f50b9",
@@ -24,25 +24,22 @@
   },
   "pending": [
     {
-      "sandboxId": "boat-90b15434-edf6-4600-9233-5d59d1b8c5fb",
-      "jobId": "90b15434-edf6-4600-9233-5d59d1b8c5fb",
+      "sandboxId": "boat-98355d75-f88a-43d8-b7df-ee492ab1d6bb",
+      "jobId": "98355d75-f88a-43d8-b7df-ee492ab1d6bb",
       "proofDigest": "424a0873d22627be396b9b327c84c1ecac9f649041d0a11b833f99c5266d0649",
       "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
       "submissionKey": "84e9387aefd1c950b4389e8a9f894db7fc1eaf3b7e897c823a28b3f758a707f9",
       "enqueuedAt": "2026-12-24T00:25:20.928Z",
+      "recoveredJobIds": [
+        "90b15434-edf6-4600-9233-5d59d1b8c5fb"
+      ],
       "boat": {
-        "setupLease": 1798104936583,
-        "retryAt": 1798105026583,
-        "assignedAt": 1798104913665,
-        "stagedAt": 1798104942538,
-        "allocationPinned": true,
+        "memoryReplayOf": "90b15434-edf6-4600-9233-5d59d1b8c5fb",
+        "retiredWorkerId": "bx_dsm59fj7",
         "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
         "track": "critical-line",
         "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-        "issuedAt": 1798071920928,
-        "startedAt": 1798104901401,
-        "workerId": "bx_dsm59fj7",
-        "uploaded": true
+        "issuedAt": 1798108771566
       }
     }
   ],
