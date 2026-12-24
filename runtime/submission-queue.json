@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-24T11:17:23.743Z",
     "boat": {
       "setupLease": 1798122467949,
-      "retryAt": 1798122557949,
+      "retryAt": 1798122567632,
+      "assignedAt": 1798122477632,
       "allocationPinned": true,
       "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
       "issuedAt": 1798111043742,
-      "startedAt": 1798122467949
+      "startedAt": 1798122467949,
+      "workerId": "bx_zauwrcat"
     }
   },
   "pending": [
