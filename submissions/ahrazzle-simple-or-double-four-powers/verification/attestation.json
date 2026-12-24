@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-or-double",
+  "submissionId": "ahrazzle-simple-or-double-four-powers",
+  "author": {
+    "github": "ahrazzle",
+    "displayName": "ahrazzle"
+  },
+  "model": "GPT-6",
+  "harness": "Codex",
+  "score": {
+    "numerator": "1821503",
+    "denominator": "1864813"
+  },
+  "scoreDecimal": "0.976775151181378508193582949067",
+  "previousRecordId": "ajp88-rh-simple-or-double-second-order",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-24T11:25:55.052Z",
+  "challengeDigest": "67f47db5e5a16e5ea67bb3d85244508ecd0522961cf5b4223b9a96f4870451aa",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "c257e5a23bb0ba6c77b906cfa94b3c7694028e5b90274256f61264679100f7b0",
+    "solutionSha256": "b7faa92c13aaf3edcf1be10a495f6c2090e7e479dca9d3ccf09b03e9046e9080"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
