@@ -31,14 +31,15 @@
       "enqueuedAt": "2026-12-24T11:27:20.639Z",
       "boat": {
         "setupLease": 1798144762653,
-        "retryAt": 1798144852653,
-        "setupIssue": "Resolve leaderboard target: The service could not complete the setup step",
+        "retryAt": 1798144862226,
+        "assignedAt": 1798144772226,
         "allocationPinned": true,
         "baseCommitSha": "060074a2ee10f9dfb315ebae05a6f9e5f8233fbc",
         "track": "second-moment",
         "previousRecordId": "novarax-second-moment-four-detectors-z4135",
         "issuedAt": 1798111640639,
-        "startedAt": 1798144743497
+        "startedAt": 1798144743497,
+        "workerId": "bx_7wcjy787"
       }
     },
     {
