@@ -1,24 +1,23 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-68a8da2b-2b2d-4031-b879-a34497e9ebb7",
-    "jobId": "68a8da2b-2b2d-4031-b879-a34497e9ebb7",
-    "proofDigest": "8497fc0c86245c5a94451c6bd19c6aeee5acce908a574de2c5ddf29e8721337a",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "341534e3381ed2ea4267cdc7358292fe7db0396d664369a9a677c99dbc6993f2",
-    "enqueuedAt": "2026-12-24T11:24:23.205Z",
+    "sandboxId": "boat-711f68f6-72e6-48ad-8cf7-dc9314ab1ca3",
+    "jobId": "711f68f6-72e6-48ad-8cf7-dc9314ab1ca3",
+    "proofDigest": "a59afd72626e71b442c40fa8ceb0fe5715f9fb44325d183dbee99c835fce1c47",
+    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+    "submissionKey": "0d101856bccc9277422b2a3bc55157ba8a9248b905851c01a8210662381d5b4c",
+    "enqueuedAt": "2026-12-24T17:26:55.166Z",
     "boat": {
-      "setupLease": 1798144932534,
-      "retryAt": 1798145022534,
-      "setupIssue": "Transfer proof files: Boat request timed out",
-      "assignedAt": 1798144755585,
+      "setupLease": 1798144943694,
+      "retryAt": 1798145040207,
+      "assignedAt": 1798144950207,
       "allocationPinned": true,
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
-      "track": "simple-or-double",
-      "previousRecordId": "ahrazzle-simple-or-double-four-powers",
-      "issuedAt": 1798111463204,
-      "startedAt": 1798144743496,
-      "workerId": "bx_jgmwsewr"
+      "track": "simple-zeros",
+      "previousRecordId": "sharp-dyads-ii-d24-simple",
+      "issuedAt": 1798133215166,
+      "startedAt": 1798144943694,
+      "workerId": "bx_nwxnsbs3"
     }
   },
   "pending": [
@@ -34,26 +33,6 @@
         "track": "simple-or-double",
         "previousRecordId": "ahrazzle-simple-or-double-four-powers",
         "issuedAt": 1798133209806
-      }
-    },
-    {
-      "sandboxId": "boat-711f68f6-72e6-48ad-8cf7-dc9314ab1ca3",
-      "jobId": "711f68f6-72e6-48ad-8cf7-dc9314ab1ca3",
-      "proofDigest": "a59afd72626e71b442c40fa8ceb0fe5715f9fb44325d183dbee99c835fce1c47",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "0d101856bccc9277422b2a3bc55157ba8a9248b905851c01a8210662381d5b4c",
-      "enqueuedAt": "2026-12-24T17:26:55.166Z",
-      "boat": {
-        "setupLease": 1798144943694,
-        "retryAt": 1798145040207,
-        "assignedAt": 1798144950207,
-        "allocationPinned": true,
-        "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-ii-d24-simple",
-        "issuedAt": 1798133215166,
-        "startedAt": 1798144943694,
-        "workerId": "bx_nwxnsbs3"
       }
     },
     {
@@ -114,6 +93,24 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "68a8da2b-2b2d-4031-b879-a34497e9ebb7",
+      "proofDigest": "8497fc0c86245c5a94451c6bd19c6aeee5acce908a574de2c5ddf29e8721337a",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "Boat proof upload timed out.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Boat proof upload timed out",
+        "detail": "The verifier could not finish this setup step within the three-minute setup window. No proof verdict was recorded. Transfer proof files: Boat request timed out This setup failure does not use a daily slot.",
+        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-24T20:42:25.217Z",
+      "logArchived": true
+    },
     {
       "jobId": "31beb920-53bb-4ab8-9b83-0570519cc7a4",
       "proofDigest": "489761bfaa86c53a4a693613eba9a150d214ce30b388e0a38a81b745a0c32c81",
@@ -3297,16 +3294,6 @@
       "evidenceUrl": null,
       "completedAt": "2026-10-17T16:04:24.772Z",
       "logArchived": true
-    },
-    {
-      "jobId": "06978b3d-1eb1-405c-b7fe-aab10f6ba0ec",
-      "proofDigest": "5b1376061513d36fb09132f1bb6f00c42793aa5f36c2265d8e69aadb7301e40d",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/9e6ca6615b9dbfec4a1d722995cff0ffe3abf9bb/submissions/attempt-024",
-      "completedAt": "2026-10-15T22:34:14.047Z",
-      "logArchived": true
     }
   ],
   "daily": {
@@ -3314,7 +3301,7 @@
     "attempts": {
       "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912": 1,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 3,
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 2,
       "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 3,
       "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0": 2
     }
