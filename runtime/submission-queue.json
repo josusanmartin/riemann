@@ -74,6 +74,20 @@
         "previousRecordId": "novarax-second-moment-four-detectors-z4135",
         "issuedAt": 1798111640639
       }
+    },
+    {
+      "sandboxId": "boat-02ec35ac-0258-45d6-b84f-5a511ab4fa3d",
+      "jobId": "02ec35ac-0258-45d6-b84f-5a511ab4fa3d",
+      "proofDigest": "aceb0aba58222fe4c79dd216be6bdf23d006cb15b417d8e22a6a5c34ad459698",
+      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+      "submissionKey": "dfd21cefc73a2100f16e64eb6d56a085f39d29903cbf68ee8c868b6e80c685fb",
+      "enqueuedAt": "2026-12-24T17:26:49.807Z",
+      "boat": {
+        "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
+        "track": "simple-or-double",
+        "previousRecordId": "ahrazzle-simple-or-double-four-powers",
+        "issuedAt": 1798133209806
+      }
     }
   ],
   "completed": [
@@ -3245,7 +3259,8 @@
     "attempts": {
       "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912": 1,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 4
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 4,
+      "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1
     }
   }
 }
