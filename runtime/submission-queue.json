@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-ff9a50f5-aae5-4b4a-a343-02a041adbee3",
-    "jobId": "ff9a50f5-aae5-4b4a-a343-02a041adbee3",
-    "proofDigest": "4644884484452e9dc21d1a6ebd894970fb7ecefde0a84fcb341a4d12e5a68306",
+    "sandboxId": "boat-660fd8c8-014f-4fc2-b6fe-2a76309156e1",
+    "jobId": "660fd8c8-014f-4fc2-b6fe-2a76309156e1",
+    "proofDigest": "6e79aa3371685e637f8e5a867ed7018f0a5619efd37fc1dfa34260320ea95bd1",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "3d410cec99a80a68a3ce36b1b71eb5f6dc9b7adae149156f0920a43f96c53101",
-    "enqueuedAt": "2026-12-25T18:55:15.617Z",
+    "submissionKey": "0918ef47efa2f1e55d71e8609e86fd95409759ead0559a54e9994ed2bb0f97a6",
+    "enqueuedAt": "2026-12-25T18:51:40.593Z",
     "recoveredJobIds": [
-      "dda82ed8-c9bd-41b0-b7db-286b7b7c4232"
+      "88832dc6-f485-423e-8b7c-f2677f0bfce4"
     ],
     "boat": {
-      "memoryReplayOf": "dda82ed8-c9bd-41b0-b7db-286b7b7c4232",
-      "setupLease": 1798228283474,
-      "retryAt": 1798228373474,
-      "assignedAt": 1798228266925,
-      "stagedAt": 1798228288973,
-      "retiredWorkerId": "bx_q92t6yur",
-      "allocationPinned": true,
+      "memoryReplayOf": "88832dc6-f485-423e-8b7c-f2677f0bfce4",
+      "retiredWorkerId": "bx_tq5rhn7t",
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
-      "track": "second-moment",
-      "previousRecordId": "novarax-second-moment-four-detectors-z4135",
-      "issuedAt": 1798228257745,
-      "startedAt": 1798228260582,
-      "workerId": "bx_xfhndjy3",
-      "uploaded": true
+      "track": "critical-line",
+      "previousRecordId": "novarax-z4265-critical-line",
+      "issuedAt": 1798227896141
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-660fd8c8-014f-4fc2-b6fe-2a76309156e1",
-      "jobId": "660fd8c8-014f-4fc2-b6fe-2a76309156e1",
-      "proofDigest": "6e79aa3371685e637f8e5a867ed7018f0a5619efd37fc1dfa34260320ea95bd1",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "0918ef47efa2f1e55d71e8609e86fd95409759ead0559a54e9994ed2bb0f97a6",
-      "enqueuedAt": "2026-12-25T18:51:40.593Z",
-      "recoveredJobIds": [
-        "88832dc6-f485-423e-8b7c-f2677f0bfce4"
-      ],
-      "boat": {
-        "memoryReplayOf": "88832dc6-f485-423e-8b7c-f2677f0bfce4",
-        "retiredWorkerId": "bx_tq5rhn7t",
-        "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
-        "track": "critical-line",
-        "previousRecordId": "novarax-z4265-critical-line",
-        "issuedAt": 1798227896141
-      }
-    },
     {
       "sandboxId": "boat-d1c1da70-d27a-4f55-b273-68071571391c",
       "jobId": "d1c1da70-d27a-4f55-b273-68071571391c",
@@ -91,6 +64,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "ff9a50f5-aae5-4b4a-a343-02a041adbee3",
+      "proofDigest": "4644884484452e9dc21d1a6ebd894970fb7ecefde0a84fcb341a4d12e5a68306",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-25T22:59:02.002Z",
+      "recoveredJobIds": [
+        "dda82ed8-c9bd-41b0-b7db-286b7b7c4232"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "dda82ed8-c9bd-41b0-b7db-286b7b7c4232"
+    },
     {
       "jobId": "c963aaf8-5a33-44b6-a089-b4f8cf6c4507",
       "proofDigest": "f3baac220798c738ef43290ab8d33a69d6f8cd3f90888ed4c19fa517563b26e5",
@@ -3312,16 +3307,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/9ab832ca9c2414b086c39dd9e5a4e4ee45bd5f61/submissions/lixiang90-w9a2-hw-rounding-v12-20261021",
       "completedAt": "2026-10-21T02:52:42.913Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "5050cde6-f37a-434a-8c5b-c2417241ac62",
-      "proofDigest": "ae77ffd4ed67f169691b4cb9d2be8d08f27bfe7ec05f2a1073be4b61543e1430",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/94954faf2713ae9628d6fbca0ae24fe64370507c/submissions/attempt-030",
-      "completedAt": "2026-10-20T17:32:09.081Z",
       "logArchived": true
     }
   ],
