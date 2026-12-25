@@ -14,9 +14,8 @@
       "memoryReplayOf": "8f685bc9-0a48-4265-a76d-39c21f8e5194",
       "setupLease": 1798206662359,
       "retryAt": 1798206752359,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798206648002,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798206667548,
       "retiredWorkerId": "bx_b2bkquhw",
       "allocationPinned": true,
       "baseCommitSha": "d8d03b82df1529c083a042098a5bd9ed3799ed9a",
@@ -24,7 +23,8 @@
       "previousRecordId": "novarax-z4265-critical-line",
       "issuedAt": 1798204830177,
       "startedAt": 1798206641990,
-      "workerId": "bx_aab2vgcd"
+      "workerId": "bx_aab2vgcd",
+      "uploaded": true
     }
   },
   "pending": [],
