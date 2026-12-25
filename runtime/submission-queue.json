@@ -9,8 +9,9 @@
     "enqueuedAt": "2026-12-24T18:03:57.161Z",
     "boat": {
       "setupLease": 1798169418033,
-      "retryAt": 1798169508033,
-      "setupIssue": "Waiting for the new record to reach the deployed verifier",
+      "retryAt": 1798169435292,
+      "setupIssue": "Create worker: Boat API returned HTTP 503 (service_unavailable)",
+      "lastProviderStatus": 503,
       "allocationPinned": true,
       "baseCommitSha": "d8d03b82df1529c083a042098a5bd9ed3799ed9a",
       "track": "critical-line",
