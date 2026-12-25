@@ -16,7 +16,10 @@
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "second-moment",
       "previousRecordId": "novarax-second-moment-four-detectors-z4135",
-      "issuedAt": 1798171644500
+      "issuedAt": 1798171644500,
+      "startedAt": 1798171986282,
+      "setupLease": 1798171986282,
+      "retryAt": 1798172076282
     }
   },
   "pending": [
