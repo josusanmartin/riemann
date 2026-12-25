@@ -1,34 +1,30 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-c963aaf8-5a33-44b6-a089-b4f8cf6c4507",
-    "jobId": "c963aaf8-5a33-44b6-a089-b4f8cf6c4507",
-    "proofDigest": "f3baac220798c738ef43290ab8d33a69d6f8cd3f90888ed4c19fa517563b26e5",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "e484c02759b7b4b6e606d921f308c66b02483c63b818d6cf19fc6b516072839c",
-    "enqueuedAt": "2026-12-25T04:20:27.911Z",
-    "recoveredJobIds": [
-      "8f685bc9-0a48-4265-a76d-39c21f8e5194"
-    ],
-    "boat": {
-      "memoryReplayOf": "8f685bc9-0a48-4265-a76d-39c21f8e5194",
-      "setupLease": 1798206662359,
-      "retryAt": 1798206752359,
-      "assignedAt": 1798206648002,
-      "stagedAt": 1798206667548,
-      "retiredWorkerId": "bx_b2bkquhw",
-      "allocationPinned": true,
-      "baseCommitSha": "d8d03b82df1529c083a042098a5bd9ed3799ed9a",
-      "track": "critical-line",
-      "previousRecordId": "novarax-z4265-critical-line",
-      "issuedAt": 1798204830177,
-      "startedAt": 1798206641990,
-      "workerId": "bx_aab2vgcd",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "c963aaf8-5a33-44b6-a089-b4f8cf6c4507",
+      "proofDigest": "f3baac220798c738ef43290ab8d33a69d6f8cd3f90888ed4c19fa517563b26e5",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-25T16:52:10.976Z",
+      "recoveredJobIds": [
+        "8f685bc9-0a48-4265-a76d-39c21f8e5194"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "8f685bc9-0a48-4265-a76d-39c21f8e5194"
+    },
     {
       "jobId": "d6886656-a5ec-4870-890a-0d757f0842d7",
       "proofDigest": "8dd8a026d89c8dd12fb6d66a1316eb7c9b27e9b79f68e313d335d6437956d51c",
@@ -3238,29 +3234,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/94954faf2713ae9628d6fbca0ae24fe64370507c/submissions/attempt-030",
       "completedAt": "2026-10-20T17:32:09.081Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "9a7ec7a8-fb76-4ab6-8e35-90926fc3de8d",
-      "proofDigest": "fb457eecc550ce09bee528294dfff90137631c08e95fa26ffba1e99ec4e11bd4",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-      "feedback": {
-        "code": "lean-elaboration-failed",
-        "stage": "lean-compilation",
-        "title": "Lean could not elaborate the proof",
-        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
-        "retryable": false,
-        "location": {
-          "file": "Solution.lean",
-          "line": 2057,
-          "column": 30
-        }
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-10-20T15:36:04.310Z",
       "logArchived": true
     }
   ],
