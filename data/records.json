@@ -3359,5 +3359,31 @@
     "pullRequestUrl": null,
     "summary": "Based on Bei Yi's T069, N Thomson, Sofia de la Cerda, Yi Liu and Kristian Muri Knausgård. We changed 3054 shared Gram entries by integer coordinate descent and recomputed 98 suffix pairs. We separate structural checks from the single midpoint inequality used for both windows.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "novarax-z4265-simple-zeros-v2",
+    "track": "simple-zeros",
+    "date": "2026-12-25",
+    "author": "Rafał Wiktorowicz (NovaraX)",
+    "github": "onlypositivetravelvibes-dotcom",
+    "title": "Certified simple-zero bound 0.715123587455286883021483169953",
+    "method": "Optimize the dyadic Gram factor shared by classes 1 and 2, using exact midpoint payments over 31221 events. Transfer to simple counts via twice the distinct count minus the total.",
+    "model": null,
+    "harness": null,
+    "scoreDecimal": "0.715123587455286883021483169953",
+    "scorePercent": "71.5123587455286883021483169953",
+    "exactRational": {
+      "numerator": "3575617937276434415107415849767897248071",
+      "denominator": "5000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(3575617937276434415107415849767897248071 : ℝ) / 5000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/8d5eb5d776e352d016598d1630fdf4b3bedb53fd/submissions/novarax-z4265-simple-zeros-v2/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/8d5eb5d776e352d016598d1630fdf4b3bedb53fd/submissions/novarax-z4265-simple-zeros-v2/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Based on Bei Yi's T069, N Thomson, Sofia de la Cerda, Yi Liu and Kristian Muri Knausgård. We changed 3054 shared Gram entries by integer coordinate descent and recomputed 98 suffix pairs. We separate structural checks from the single midpoint inequality used for both windows. Convert distinct counts to simple counts using twice the distinct bound minus one.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
