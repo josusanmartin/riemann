@@ -11,7 +11,10 @@
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-four-powers",
-      "issuedAt": 1798147270449
+      "issuedAt": 1798147270449,
+      "startedAt": 1798198328292,
+      "setupLease": 1798198328292,
+      "retryAt": 1798198418292
     }
   },
   "pending": [
@@ -23,13 +26,13 @@
       "submissionKey": "e484c02759b7b4b6e606d921f308c66b02483c63b818d6cf19fc6b516072839c",
       "enqueuedAt": "2026-12-25T04:20:27.911Z",
       "boat": {
+        "setupLease": 1798198328293,
+        "retryAt": 1798198418293,
         "baseCommitSha": "d8d03b82df1529c083a042098a5bd9ed3799ed9a",
         "track": "critical-line",
         "previousRecordId": "novarax-z4265-critical-line",
         "issuedAt": 1798172427906,
-        "startedAt": 1798198328293,
-        "setupLease": 1798198328293,
-        "retryAt": 1798198418293
+        "startedAt": 1798198328293
       }
     }
   ],
