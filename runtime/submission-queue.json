@@ -74,6 +74,20 @@
         "previousRecordId": "novarax-z4265-simple-or-double-v2",
         "issuedAt": 1798225289537
       }
+    },
+    {
+      "sandboxId": "boat-fc0cc2a4-ab15-414c-8ff3-471494317150",
+      "jobId": "fc0cc2a4-ab15-414c-8ff3-471494317150",
+      "proofDigest": "2516221a6a3e01e8bda820a92964fd9c2d85d5a80af7bc0158ff02a1898572eb",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "5d70fcdf3cf8b8049d2512e5f4f61ed1afd8f27ee0132472b713a07bb4739122",
+      "enqueuedAt": "2026-12-25T20:40:15.033Z",
+      "boat": {
+        "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
+        "track": "critical-line",
+        "previousRecordId": "novarax-z4265-critical-line",
+        "issuedAt": 1798231215033
+      }
     }
   ],
   "completed": [
@@ -3315,7 +3329,7 @@
     "day": "2026-12-25",
     "attempts": {
       "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53": 1,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1,
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2,
       "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 4
     }
   }
