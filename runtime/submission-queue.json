@@ -26,7 +26,10 @@
         "baseCommitSha": "d8d03b82df1529c083a042098a5bd9ed3799ed9a",
         "track": "critical-line",
         "previousRecordId": "novarax-z4265-critical-line",
-        "issuedAt": 1798172427906
+        "issuedAt": 1798172427906,
+        "startedAt": 1798198328293,
+        "setupLease": 1798198328293,
+        "retryAt": 1798198418293
       }
     }
   ],
