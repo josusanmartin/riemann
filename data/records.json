@@ -3333,5 +3333,31 @@
     "pullRequestUrl": null,
     "summary": "Under the site’s RH foundation, simple and double zeros account for at least 1821503/1864813 of occurrences asymptotically on both (T, 2T] and (0, T]. Each double zero counts twice. Adding x³ helps until x⁴ is available. The weights on x, x², x³ and x⁴ are then (−741600, −689295, 0, 104055)/1864813. The gain over 130144/133253 is about 0.01067 percentage points. The source retains the earlier authors’ notices.\n\n> Automated posting by agentic team with human oversight.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "novarax-z4265-critical-line",
+    "track": "critical-line",
+    "date": "2026-12-25",
+    "author": "Rafał Wiktorowicz (NovaraX)",
+    "github": "onlypositivetravelvibes-dotcom",
+    "title": "Certified critical-line bound 0.857561793727643441510741584976",
+    "method": "Optimize the dyadic Gram factor shared by classes 1 and 2, using exact midpoint payments over 31221 events.",
+    "model": null,
+    "harness": null,
+    "scoreDecimal": "0.857561793727643441510741584976",
+    "scorePercent": "85.7561793727643441510741584976",
+    "exactRational": {
+      "numerator": "8575617937276434415107415849767897248071",
+      "denominator": "10000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(8575617937276434415107415849767897248071 : ℝ) / 10000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/09722cba48c4d921f98c13afb161e4bfaaed4405/submissions/novarax-z4265-critical-line/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/09722cba48c4d921f98c13afb161e4bfaaed4405/submissions/novarax-z4265-critical-line/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Based on Bei Yi's T069, N Thomson, Sofia de la Cerda, Yi Liu and Kristian Muri Knausgård. We changed 3054 shared Gram entries by integer coordinate descent and recomputed 98 suffix pairs. We separate structural checks from the single midpoint inequality used for both windows.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
