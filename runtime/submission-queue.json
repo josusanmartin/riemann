@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-85050ed0-ba87-44da-82ee-292d8f1fd466",
     "jobId": "85050ed0-ba87-44da-82ee-292d8f1fd466",
@@ -24,6 +24,25 @@
   },
   "pending": [
     {
+      "sandboxId": "boat-d5fe35cb-0fc3-4d2b-acb2-ab69fb15ca9b",
+      "jobId": "d5fe35cb-0fc3-4d2b-acb2-ab69fb15ca9b",
+      "proofDigest": "23c1181dbb74e59a5cd24e5f467ffedeec76f816b00ab90a8470bafe1a0e2edb",
+      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
+      "submissionKey": "7050b75b5b33598f07a2c3eaeafaf105221ce11e04e3d26ca927d5531fe48f5c",
+      "enqueuedAt": "2026-12-25T03:26:41.797Z",
+      "recoveredJobIds": [
+        "fb8720fb-be76-4dd0-ad7f-94fbc7dd3145"
+      ],
+      "boat": {
+        "memoryReplayOf": "fb8720fb-be76-4dd0-ad7f-94fbc7dd3145",
+        "retiredWorkerId": "bx_79afb2ya",
+        "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
+        "track": "simple-zeros",
+        "previousRecordId": "sharp-dyads-ii-d24-simple",
+        "issuedAt": 1798175576842
+      }
+    },
+    {
       "sandboxId": "boat-d6886656-a5ec-4870-890a-0d757f0842d7",
       "jobId": "d6886656-a5ec-4870-890a-0d757f0842d7",
       "proofDigest": "8dd8a026d89c8dd12fb6d66a1316eb7c9b27e9b79f68e313d335d6437956d51c",
@@ -35,28 +54,6 @@
         "track": "simple-or-double",
         "previousRecordId": "ahrazzle-simple-or-double-four-powers",
         "issuedAt": 1798147270449
-      }
-    },
-    {
-      "sandboxId": "boat-fb8720fb-be76-4dd0-ad7f-94fbc7dd3145",
-      "jobId": "fb8720fb-be76-4dd0-ad7f-94fbc7dd3145",
-      "proofDigest": "23c1181dbb74e59a5cd24e5f467ffedeec76f816b00ab90a8470bafe1a0e2edb",
-      "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-      "submissionKey": "7050b75b5b33598f07a2c3eaeafaf105221ce11e04e3d26ca927d5531fe48f5c",
-      "enqueuedAt": "2026-12-25T03:26:41.797Z",
-      "boat": {
-        "setupLease": 1798172447820,
-        "retryAt": 1798172537820,
-        "assignedAt": 1798172426350,
-        "stagedAt": 1798172453218,
-        "allocationPinned": true,
-        "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-ii-d24-simple",
-        "issuedAt": 1798169201796,
-        "startedAt": 1798172417789,
-        "workerId": "bx_79afb2ya",
-        "uploaded": true
       }
     },
     {
