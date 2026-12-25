@@ -9,7 +9,7 @@
     "enqueuedAt": "2026-12-24T18:03:57.161Z",
     "boat": {
       "setupLease": 1798169486019,
-      "retryAt": 1798169576019,
+      "retryAt": 1798169499002,
       "setupIssue": "Create worker: Boat API returned HTTP 503 (service_unavailable)",
       "lastProviderStatus": 503,
       "allocationPinned": true,
