@@ -10,6 +10,7 @@
     "boat": {
       "setupLease": 1798172417788,
       "retryAt": 1798172507788,
+      "allocationPinned": true,
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-four-powers",
