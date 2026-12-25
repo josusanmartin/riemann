@@ -8,8 +8,8 @@
     "submissionKey": "80a73435add33b56908dd67e8ccd5035be4d2b66dc14576cc6e8fbd813810bf4",
     "enqueuedAt": "2026-12-24T18:03:57.161Z",
     "boat": {
-      "setupLease": 1798169566525,
-      "retryAt": 1798169583782,
+      "setupLease": 1798169586711,
+      "retryAt": 1798169676711,
       "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798169569855,
       "lastProviderStatus": 400,
