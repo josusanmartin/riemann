@@ -9,15 +9,15 @@
     "enqueuedAt": "2026-12-24T18:03:57.161Z",
     "boat": {
       "setupLease": 1798169566525,
-      "retryAt": 1798169656525,
-      "setupIssue": "Create worker: Boat API returned HTTP 503 (service_unavailable)",
-      "lastProviderStatus": 503,
+      "retryAt": 1798169659855,
+      "assignedAt": 1798169569855,
       "allocationPinned": true,
       "baseCommitSha": "d8d03b82df1529c083a042098a5bd9ed3799ed9a",
       "track": "critical-line",
       "previousRecordId": "novarax-z4265-critical-line",
       "issuedAt": 1798135437160,
-      "startedAt": 1798169418033
+      "startedAt": 1798169418033,
+      "workerId": "bx_v3dwd6gn"
     }
   },
   "pending": [
