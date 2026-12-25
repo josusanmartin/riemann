@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "dda82ed8-c9bd-41b0-b7db-286b7b7c4232",
       "setupLease": 1798228260582,
-      "retryAt": 1798228350582,
+      "retryAt": 1798228356925,
+      "assignedAt": 1798228266925,
       "retiredWorkerId": "bx_q92t6yur",
       "allocationPinned": true,
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
       "track": "second-moment",
       "previousRecordId": "novarax-second-moment-four-detectors-z4135",
       "issuedAt": 1798228257745,
-      "startedAt": 1798228260582
+      "startedAt": 1798228260582,
+      "workerId": "bx_xfhndjy3"
     }
   },
   "pending": [
