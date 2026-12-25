@@ -3385,5 +3385,31 @@
     "pullRequestUrl": null,
     "summary": "Based on Bei Yi's T069, N Thomson, Sofia de la Cerda, Yi Liu and Kristian Muri Knausgård. We changed 3054 shared Gram entries by integer coordinate descent and recomputed 98 suffix pairs. We separate structural checks from the single midpoint inequality used for both windows. Convert distinct counts to simple counts using twice the distinct bound minus one.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "novarax-z4265-simple-or-double-v2",
+    "track": "simple-or-double",
+    "date": "2026-12-25",
+    "author": "Rafał Wiktorowicz (NovaraX)",
+    "github": "onlypositivetravelvibes-dotcom",
+    "title": "Certified simple-or-double bound 0.976787112601162867161831543014",
+    "method": "Optimize a quadratic with x, x^2, the marked detector (1,2), and x^4. Check ten upper triangular entries of the four-by-four Gram matrix.",
+    "model": null,
+    "harness": null,
+    "scoreDecimal": "0.976787112601162867161831543014",
+    "scorePercent": "97.6787112601162867161831543014",
+    "exactRational": {
+      "numerator": "5872578967643",
+      "denominator": "6012138051253"
+    },
+    "exactExpression": "(5872578967643 : ℝ) / 6012138051253",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/2bb258b19a549e5a237283b739d907098e7c24b7/submissions/novarax-z4265-simple-or-double-v2/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/2bb258b19a549e5a237283b739d907098e7c24b7/submissions/novarax-z4265-simple-or-double-v2/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Based on ahrazzle's four-powers proof and ajp88's second-order argument. Replace x^3 with a one-mark detector, prove its two moments by integration and use the exact principal Gram matrix. The same optimized rational bound applies to both windows.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
