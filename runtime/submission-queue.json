@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-8ac6216a-162f-4a20-bdb3-486217687d33",
-    "jobId": "8ac6216a-162f-4a20-bdb3-486217687d33",
-    "proofDigest": "d4bcd7c550675fcf1dd16be64600a9206651018aeeea6b86999b4af391a4d0c1",
-    "ownerKey": "8f037c89d95caec177ebe9c413ac3bc1e1e14fc0145c7a74710c25ca6b086c53",
-    "submissionKey": "4dd41f43cc4f3c3fdd4c94e130caf08fbb3f89c04fab0d0274993df3e37d0cac",
-    "enqueuedAt": "2026-12-24T17:27:00.372Z",
-    "recoveredJobIds": [
-      "348f5331-7dfd-4ff5-be76-977197e56c66"
-    ],
+    "sandboxId": "boat-b6fed3a2-b730-4934-8620-932fa2bac66e",
+    "jobId": "b6fed3a2-b730-4934-8620-932fa2bac66e",
+    "proofDigest": "f8dae1eee57c2a905c67d6f09ebecf8044cf907cb14f2954f5b83e7cbc350e05",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "80a73435add33b56908dd67e8ccd5035be4d2b66dc14576cc6e8fbd813810bf4",
+    "enqueuedAt": "2026-12-24T18:03:57.161Z",
     "boat": {
-      "memoryReplayOf": "348f5331-7dfd-4ff5-be76-977197e56c66",
-      "setupLease": 1798159534447,
-      "retryAt": 1798159624447,
-      "assignedAt": 1798159517237,
-      "stagedAt": 1798159539977,
-      "retiredWorkerId": "bx_r72pw9ya",
-      "allocationPinned": true,
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "critical-line",
       "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-      "issuedAt": 1798148397133,
-      "startedAt": 1798159510670,
-      "workerId": "bx_wtn5ct9r",
-      "uploaded": true
+      "issuedAt": 1798135437160
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-b6fed3a2-b730-4934-8620-932fa2bac66e",
-      "jobId": "b6fed3a2-b730-4934-8620-932fa2bac66e",
-      "proofDigest": "f8dae1eee57c2a905c67d6f09ebecf8044cf907cb14f2954f5b83e7cbc350e05",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "80a73435add33b56908dd67e8ccd5035be4d2b66dc14576cc6e8fbd813810bf4",
-      "enqueuedAt": "2026-12-24T18:03:57.161Z",
-      "boat": {
-        "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-k24-shared-midpoint-t069-fast",
-        "issuedAt": 1798135437160
-      }
-    },
     {
       "sandboxId": "boat-eb4b475b-2af7-46f7-b94b-e28cfff26a04",
       "jobId": "eb4b475b-2af7-46f7-b94b-e28cfff26a04",
@@ -86,6 +59,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "8ac6216a-162f-4a20-bdb3-486217687d33",
+      "proofDigest": "d4bcd7c550675fcf1dd16be64600a9206651018aeeea6b86999b4af391a4d0c1",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/09722cba48c4d921f98c13afb161e4bfaaed4405/submissions/novarax-z4265-critical-line",
+      "completedAt": "2026-12-25T03:24:18.053Z",
+      "recoveredJobIds": [
+        "348f5331-7dfd-4ff5-be76-977197e56c66"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "348f5331-7dfd-4ff5-be76-977197e56c66"
+    },
     {
       "jobId": "47667e90-a23e-4602-bda1-e9f71251fb76",
       "proofDigest": "a59afd72626e71b442c40fa8ceb0fe5715f9fb44325d183dbee99c835fce1c47",
@@ -3285,16 +3272,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/cfc7ce6113199b7d5f262812d81089778e84335c/submissions/critical-strip-exclusion-attempt-1",
       "completedAt": "2026-10-18T03:40:45.674Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "005e55f1-3a27-447c-8440-a512f03f66ed",
-      "proofDigest": "b465c377d035b1300565061da159039a8754ec64a9a2b0682098f03cfae85496",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/5b387fd1388b5ef8dde64ed1a18d65ba49870461/submissions/ajp88-s1r-window-nine-point",
-      "completedAt": "2026-10-17T18:15:19.428Z",
       "logArchived": true
     }
   ],
