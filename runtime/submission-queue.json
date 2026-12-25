@@ -32,13 +32,15 @@
       "enqueuedAt": "2026-12-25T18:55:15.617Z",
       "boat": {
         "setupLease": 1798224919127,
-        "retryAt": 1798225009127,
+        "retryAt": 1798225019290,
+        "assignedAt": 1798224929290,
         "allocationPinned": true,
         "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
         "track": "second-moment",
         "previousRecordId": "novarax-second-moment-four-detectors-z4135",
         "issuedAt": 1798224915617,
-        "startedAt": 1798224919127
+        "startedAt": 1798224919127,
+        "workerId": "bx_q92t6yur"
       }
     }
   ],
