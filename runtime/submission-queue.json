@@ -33,16 +33,16 @@
       "boat": {
         "setupLease": 1798198357170,
         "retryAt": 1798198447170,
-        "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
         "assignedAt": 1798198336464,
-        "lastProviderStatus": 400,
+        "stagedAt": 1798198361831,
         "allocationPinned": true,
         "baseCommitSha": "d8d03b82df1529c083a042098a5bd9ed3799ed9a",
         "track": "critical-line",
         "previousRecordId": "novarax-z4265-critical-line",
         "issuedAt": 1798172427906,
         "startedAt": 1798198328293,
-        "workerId": "bx_b2bkquhw"
+        "workerId": "bx_b2bkquhw",
+        "uploaded": true
       }
     }
   ],
