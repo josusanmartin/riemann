@@ -8,8 +8,8 @@
     "submissionKey": "59727c9bd882c5fdadead5fa3fa9d2aa8e042cdee6425434939ff9bed9439814",
     "enqueuedAt": "2026-12-24T19:00:01.289Z",
     "boat": {
-      "setupLease": 1798172417788,
-      "retryAt": 1798172442334,
+      "setupLease": 1798172445254,
+      "retryAt": 1798172535254,
       "setupIssue": "Create worker: Boat API returned HTTP 503 (service_unavailable)",
       "lastProviderStatus": 503,
       "allocationPinned": true,
