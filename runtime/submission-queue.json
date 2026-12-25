@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "85050ed0-ba87-44da-82ee-292d8f1fd466",
       "setupLease": 1798176735421,
-      "retryAt": 1798176825421,
+      "retryAt": 1798176831691,
+      "assignedAt": 1798176741691,
       "retiredWorkerId": "bx_4yyjzkcu",
       "allocationPinned": true,
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-four-powers",
       "issuedAt": 1798176732128,
-      "startedAt": 1798176735421
+      "startedAt": 1798176735421,
+      "workerId": "bx_39tzexu7"
     }
   },
   "pending": [
