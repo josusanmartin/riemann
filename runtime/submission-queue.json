@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-85050ed0-ba87-44da-82ee-292d8f1fd466",
-    "jobId": "85050ed0-ba87-44da-82ee-292d8f1fd466",
+    "sandboxId": "boat-0f439bc4-5cd4-4221-9b6c-52766f85f69d",
+    "jobId": "0f439bc4-5cd4-4221-9b6c-52766f85f69d",
     "proofDigest": "6d4333c0f2d2c31cf438f72ae99199de6084f1913cf0a718e1b43d0328d62039",
     "ownerKey": "ee5864a9f0185986f6e6b5a4a6e037d35191147e6bc272753c506bb1971173a0",
     "submissionKey": "59727c9bd882c5fdadead5fa3fa9d2aa8e042cdee6425434939ff9bed9439814",
     "enqueuedAt": "2026-12-24T19:00:01.289Z",
+    "recoveredJobIds": [
+      "85050ed0-ba87-44da-82ee-292d8f1fd466"
+    ],
     "boat": {
-      "setupLease": 1798172469232,
-      "retryAt": 1798172559232,
-      "assignedAt": 1798172448373,
-      "stagedAt": 1798172474808,
-      "allocationPinned": true,
+      "memoryReplayOf": "85050ed0-ba87-44da-82ee-292d8f1fd466",
+      "retiredWorkerId": "bx_4yyjzkcu",
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-four-powers",
-      "issuedAt": 1798138801289,
-      "startedAt": 1798172417788,
-      "workerId": "bx_4yyjzkcu",
-      "uploaded": true
+      "issuedAt": 1798176732128
     }
   },
   "pending": [
