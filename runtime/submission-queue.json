@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1798172469232,
       "retryAt": 1798172559232,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798172448373,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798172474808,
       "allocationPinned": true,
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-four-powers",
       "issuedAt": 1798138801289,
       "startedAt": 1798172417788,
-      "workerId": "bx_4yyjzkcu"
+      "workerId": "bx_4yyjzkcu",
+      "uploaded": true
     }
   },
   "pending": [
