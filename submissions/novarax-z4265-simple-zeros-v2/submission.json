@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "novarax-z4265-simple-zeros-v2",
+  "track": "simple-zeros",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz (NovaraX)"
+  },
+  "score": {
+    "numerator": "3575617937276434415107415849767897248071",
+    "denominator": "5000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Based on Bei Yi's T069, N Thomson, Sofia de la Cerda, Yi Liu and Kristian Muri Knausgård. We changed 3054 shared Gram entries by integer coordinate descent and recomputed 98 suffix pairs. We separate structural checks from the single midpoint inequality used for both windows. Convert distinct counts to simple counts using twice the distinct bound minus one.",
+  "method": "Optimize the dyadic Gram factor shared by classes 1 and 2, using exact midpoint payments over 31221 events. Transfer to simple counts via twice the distinct count minus the total.",
+  "model": null,
+  "harness": null,
+  "license": "Apache-2.0"
+}
