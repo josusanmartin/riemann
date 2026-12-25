@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "novarax-z4265-simple-or-double-v2",
+  "track": "simple-or-double",
+  "author": {
+    "github": "onlypositivetravelvibes-dotcom",
+    "displayName": "Rafał Wiktorowicz (NovaraX)"
+  },
+  "score": {
+    "numerator": "5872578967643",
+    "denominator": "6012138051253"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Based on ahrazzle's four-powers proof and ajp88's second-order argument. Replace x^3 with a one-mark detector, prove its two moments by integration and use the exact principal Gram matrix. The same optimized rational bound applies to both windows.",
+  "method": "Optimize a quadratic with x, x^2, the marked detector (1,2), and x^4. Check ten upper triangular entries of the four-by-four Gram matrix.",
+  "model": null,
+  "harness": null,
+  "license": "Apache-2.0"
+}
