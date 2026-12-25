@@ -13,9 +13,10 @@
     "boat": {
       "memoryReplayOf": "85050ed0-ba87-44da-82ee-292d8f1fd466",
       "setupLease": 1798176807303,
-      "retryAt": 1798176897303,
-      "setupIssue": "Transfer proof files: Boat request timed out",
+      "retryAt": 1798176824309,
+      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798176741691,
+      "lastProviderStatus": 400,
       "retiredWorkerId": "bx_4yyjzkcu",
       "allocationPinned": true,
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
