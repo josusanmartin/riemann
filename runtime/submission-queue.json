@@ -9,15 +9,15 @@
     "enqueuedAt": "2026-12-24T19:00:01.289Z",
     "boat": {
       "setupLease": 1798172445254,
-      "retryAt": 1798172535254,
-      "setupIssue": "Create worker: Boat API returned HTTP 503 (service_unavailable)",
-      "lastProviderStatus": 503,
+      "retryAt": 1798172538373,
+      "assignedAt": 1798172448373,
       "allocationPinned": true,
       "baseCommitSha": "f4491b3b59866247ad7b9359ccbc75c78de13734",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-four-powers",
       "issuedAt": 1798138801289,
-      "startedAt": 1798172417788
+      "startedAt": 1798172417788,
+      "workerId": "bx_4yyjzkcu"
     }
   },
   "pending": [
