@@ -3411,5 +3411,31 @@
     "pullRequestUrl": null,
     "summary": "Based on ahrazzle's four-powers proof and ajp88's second-order argument. Replace x^3 with a one-mark detector, prove its two moments by integration and use the exact principal Gram matrix. The same optimized rational bound applies to both windows.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "sharp-dyads-iii-d24-projected-distinct-v8",
+    "track": "critical-line",
+    "date": "2026-12-26",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified critical-line bound 0.857561803107500000000000000000",
+    "method": "24 detectors, a common residual matrix for three multiplicity classes, an enlarged simple-class projection and exact midpoint error bounds.",
+    "model": "OpenAI ChatGPT",
+    "harness": "Codex",
+    "scoreDecimal": "0.857561803107500000000000000000",
+    "scorePercent": "85.7561803107500000000000000000",
+    "exactRational": {
+      "numerator": "17151236062150",
+      "denominator": "20000000000000"
+    },
+    "exactExpression": "(17151236062150 : ℝ) / 20000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/fdb2395398f39b507e15cd6219a7c490e01ae1f1/submissions/sharp-dyads-iii-d24-projected-distinct-v8/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/fdb2395398f39b507e15cd6219a7c490e01ae1f1/submissions/sharp-dyads-iii-d24-projected-distinct-v8/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Sharp Dyads III. Retain all 24 detectors, 18 outputs, 69 local groups and 31,221 events from v7. Use exact shifts for large weights. Check the local sort after five merge passes. Prove the sparse coefficient cache correct, use exact signed arithmetic on a depth-eight table and verify midpoint credit and error together in 28 steps. Based on Sharp Dyads II and work by Yi Liu, Kristian Muri Knausgård, Sofia de la Cerda and Bei Yi.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
