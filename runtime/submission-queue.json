@@ -10,6 +10,7 @@
     "boat": {
       "setupLease": 1798307039712,
       "retryAt": 1798307129712,
+      "allocationPinned": true,
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
       "track": "second-moment",
       "previousRecordId": "novarax-second-moment-four-detectors-z4135",
