@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1798327710032,
       "retryAt": 1798327800032,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798327697183,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798327715298,
       "allocationPinned": true,
       "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-full-basis",
       "issuedAt": 1798290876456,
       "startedAt": 1798327690252,
-      "workerId": "bx_n48vp445"
+      "workerId": "bx_n48vp445",
+      "uploaded": true
     }
   },
   "pending": [
