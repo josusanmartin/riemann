@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-f6fe9d73-e441-47f4-94da-d74970644023",
-    "jobId": "f6fe9d73-e441-47f4-94da-d74970644023",
-    "proofDigest": "a222174e6857593c9dc642dad382adf2c41fdcb91004348b57e7d87035733421",
+    "sandboxId": "boat-e92c9b33-9f91-4f68-82ce-c90b378a27d1",
+    "jobId": "e92c9b33-9f91-4f68-82ce-c90b378a27d1",
+    "proofDigest": "e6fe13cabaffaf6a91e09510dfef162f1dd4fd1f74dff0be91b45bfc55e39799",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "3d410cec99a80a68a3ce36b1b71eb5f6dc9b7adae149156f0920a43f96c53101",
-    "enqueuedAt": "2026-12-26T13:10:43.589Z",
+    "submissionKey": "4ae486384e01a2b1dc555d57408ee6b4b51b56647209fa9b3156dfe11c984ada",
+    "enqueuedAt": "2026-12-26T13:12:24.255Z",
     "recoveredJobIds": [
-      "d0697b28-ff9f-40d8-aa2f-4520895e0069"
+      "44cc1d2a-cae5-4b46-ade0-aa895b132afb"
     ],
     "boat": {
-      "memoryReplayOf": "d0697b28-ff9f-40d8-aa2f-4520895e0069",
-      "setupLease": 1798307814066,
-      "retryAt": 1798307904066,
-      "assignedAt": 1798307798949,
-      "stagedAt": 1798307819534,
-      "retiredWorkerId": "bx_sqmtz3au",
-      "allocationPinned": true,
+      "memoryReplayOf": "44cc1d2a-cae5-4b46-ade0-aa895b132afb",
+      "retiredWorkerId": "bx_xnutp8d6",
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
-      "track": "second-moment",
-      "previousRecordId": "novarax-second-moment-four-detectors-z4135",
-      "issuedAt": 1798307789809,
-      "startedAt": 1798307792699,
-      "workerId": "bx_2wtwsy7m",
-      "uploaded": true
+      "track": "simple-zeros",
+      "previousRecordId": "novarax-z4265-simple-zeros-v2",
+      "issuedAt": 1798307678551
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-e92c9b33-9f91-4f68-82ce-c90b378a27d1",
-      "jobId": "e92c9b33-9f91-4f68-82ce-c90b378a27d1",
-      "proofDigest": "e6fe13cabaffaf6a91e09510dfef162f1dd4fd1f74dff0be91b45bfc55e39799",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "4ae486384e01a2b1dc555d57408ee6b4b51b56647209fa9b3156dfe11c984ada",
-      "enqueuedAt": "2026-12-26T13:12:24.255Z",
-      "recoveredJobIds": [
-        "44cc1d2a-cae5-4b46-ade0-aa895b132afb"
-      ],
-      "boat": {
-        "memoryReplayOf": "44cc1d2a-cae5-4b46-ade0-aa895b132afb",
-        "retiredWorkerId": "bx_xnutp8d6",
-        "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
-        "track": "simple-zeros",
-        "previousRecordId": "novarax-z4265-simple-zeros-v2",
-        "issuedAt": 1798307678551
-      }
-    },
     {
       "sandboxId": "boat-1e7ea977-0050-4d33-965f-be96d949432e",
       "jobId": "1e7ea977-0050-4d33-965f-be96d949432e",
@@ -77,6 +50,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "f6fe9d73-e441-47f4-94da-d74970644023",
+      "proofDigest": "a222174e6857593c9dc642dad382adf2c41fdcb91004348b57e7d87035733421",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/c1889f5c8604effa7d03f02e72e85c78c4bf0dc3/submissions/knausgard-rh-wave2-stva217-k30-s33-second-moment",
+      "completedAt": "2026-12-26T20:44:15.508Z",
+      "recoveredJobIds": [
+        "d0697b28-ff9f-40d8-aa2f-4520895e0069"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "d0697b28-ff9f-40d8-aa2f-4520895e0069"
+    },
     {
       "jobId": "d9b70dfd-7de8-47de-932f-4003dfef6bef",
       "proofDigest": "7e5997eef39404af6cdb517fcfd6c191b93a33d5a22d2c631da1e1e59094f542",
@@ -3349,29 +3336,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-10-24T14:00:58.402Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "ac09192f-077e-444a-ab51-732d1286282d",
-      "proofDigest": "256fb7316d3a218a79edcb44d8ffeefaf0af04a7d881d1a001a04b727c3dfa03",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-      "feedback": {
-        "code": "lean-elaboration-failed",
-        "stage": "lean-compilation",
-        "title": "Lean could not elaborate the proof",
-        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
-        "retryable": false,
-        "location": {
-          "file": "Solution.lean",
-          "line": 2380,
-          "column": 30
-        }
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-10-24T12:11:25.391Z",
       "logArchived": true
     }
   ],
