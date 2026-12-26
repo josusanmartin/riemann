@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1798307068501,
       "retryAt": 1798307158501,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798307052021,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798307075590,
       "allocationPinned": true,
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
       "track": "second-moment",
       "previousRecordId": "novarax-second-moment-four-detectors-z4135",
       "issuedAt": 1798290643588,
       "startedAt": 1798307039712,
-      "workerId": "bx_sqmtz3au"
+      "workerId": "bx_sqmtz3au",
+      "uploaded": true
     }
   },
   "pending": [
