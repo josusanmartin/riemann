@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "d8002eba-b5ac-4f4c-ba0a-51880d0c111a",
+      "setupLease": 1798264489343,
+      "retryAt": 1798264579343,
       "retiredWorkerId": "bx_www6w4rg",
+      "allocationPinned": true,
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
       "track": "simple-or-double",
       "previousRecordId": "novarax-z4265-simple-or-double-v2",
       "issuedAt": 1798253260731,
-      "startedAt": 1798264489343,
-      "setupLease": 1798264489343,
-      "retryAt": 1798264579343
+      "startedAt": 1798264489343
     }
   },
   "pending": [
