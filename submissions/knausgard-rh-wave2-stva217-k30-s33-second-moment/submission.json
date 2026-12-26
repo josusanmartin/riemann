@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-wave2-stva217-k30-s33-second-moment",
+  "track": "second-moment",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "denominator": "1284801266116185444117762259164393320059492943844077001546773811310738811176492409402388094012672705840959546457773896229763347987741053756539965219674526959202096505344609221747484742993380162144054"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. The lower bound for the reciprocal multiplicity second moment N / second is 77.833049077146% (multiplicity second moment E[m] <= 1.2848012661) on (T, 2T] and (0, T] under RH. Built strictly on Kristian Muri Knausgård's knausgard-rh-marked9m-compact-distinct / Wave-2 STVA217 K=30 framework (217 coordinates, 10 shared PSD blocks, K=30 Feng detectors: 6 standard + 9 one-mark + 15 two-mark, 2^-33 QR grid, pure-integer SpecZ) using exact multiplicity-slope W3 localiser certification (c^T H_W3 c >= 1/2). https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=20 hat grid, 217 coords (+36 {S,T,V,A}x{h0..h8}), 10 shared PSD blocks, K=30 Feng detectors, W3 slope c^T H_W3 c >= 1/2, 2^-33 QR grid, pure-Z SpecZ.",
+  "model": "Google Gemini 4 Neon",
+  "harness": "Antigravity",
+  "license": "Apache-2.0"
+}
