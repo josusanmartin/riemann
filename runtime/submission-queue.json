@@ -1,47 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-b917a983-0ca7-4135-ad8e-3278d4289602",
-    "jobId": "b917a983-0ca7-4135-ad8e-3278d4289602",
-    "proofDigest": "7ca9196d996d851b7a3f27065678183ad9969001520e11b793ac1a9d71c063b0",
-    "ownerKey": "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912",
-    "submissionKey": "0fbba823dedfc9cb3100536a286fbd0df3e7305f65fe496d867b950cdb52d5c8",
-    "enqueuedAt": "2026-12-26T10:34:51.679Z",
+    "sandboxId": "boat-d9b70dfd-7de8-47de-932f-4003dfef6bef",
+    "jobId": "d9b70dfd-7de8-47de-932f-4003dfef6bef",
+    "proofDigest": "7e5997eef39404af6cdb517fcfd6c191b93a33d5a22d2c631da1e1e59094f542",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "0918ef47efa2f1e55d71e8609e86fd95409759ead0559a54e9994ed2bb0f97a6",
+    "enqueuedAt": "2026-12-26T13:00:24.971Z",
+    "recoveredJobIds": [
+      "d079bf69-ce4f-4dc7-9a6d-af4126e25fc3"
+    ],
     "boat": {
-      "setupLease": 1798289233075,
-      "retryAt": 1798289323075,
-      "assignedAt": 1798289216309,
-      "stagedAt": 1798289239798,
-      "allocationPinned": true,
-      "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
-      "track": "simple-or-double",
-      "previousRecordId": "novarax-z4265-simple-or-double-v2",
-      "issuedAt": 1798281291679,
-      "startedAt": 1798289210248,
-      "workerId": "bx_fjtykwfb",
-      "uploaded": true
+      "memoryReplayOf": "d079bf69-ce4f-4dc7-9a6d-af4126e25fc3",
+      "retiredWorkerId": "bx_2r9vnn2a",
+      "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
+      "track": "critical-line",
+      "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
+      "issuedAt": 1798290694086
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-d9b70dfd-7de8-47de-932f-4003dfef6bef",
-      "jobId": "d9b70dfd-7de8-47de-932f-4003dfef6bef",
-      "proofDigest": "7e5997eef39404af6cdb517fcfd6c191b93a33d5a22d2c631da1e1e59094f542",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "0918ef47efa2f1e55d71e8609e86fd95409759ead0559a54e9994ed2bb0f97a6",
-      "enqueuedAt": "2026-12-26T13:00:24.971Z",
-      "recoveredJobIds": [
-        "d079bf69-ce4f-4dc7-9a6d-af4126e25fc3"
-      ],
-      "boat": {
-        "memoryReplayOf": "d079bf69-ce4f-4dc7-9a6d-af4126e25fc3",
-        "retiredWorkerId": "bx_2r9vnn2a",
-        "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
-        "issuedAt": 1798290694086
-      }
-    },
     {
       "sandboxId": "boat-d0697b28-ff9f-40d8-aa2f-4520895e0069",
       "jobId": "d0697b28-ff9f-40d8-aa2f-4520895e0069",
@@ -100,6 +78,16 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "b917a983-0ca7-4135-ad8e-3278d4289602",
+      "proofDigest": "7ca9196d996d851b7a3f27065678183ad9969001520e11b793ac1a9d71c063b0",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/29f41549b98586d97b1bcc595dc92f07b1bd8551/submissions/ahrazzle-simple-or-double-full-basis",
+      "completedAt": "2026-12-26T14:42:01.798Z",
+      "logArchived": true
+    },
     {
       "jobId": "24b250ea-869e-45bf-996b-ca40dafab15c",
       "proofDigest": "2516221a6a3e01e8bda820a92964fd9c2d85d5a80af7bc0158ff02a1898572eb",
@@ -3373,16 +3361,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/bde9aed224cbb50749d74c75574290f92a73afa2/submissions/ajp88-ra-window-nine-point",
       "completedAt": "2026-10-24T03:03:31.871Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "56692613-d860-48db-a1d5-7cd9dc12c343",
-      "proofDigest": "743682d1751a2373ead40a8771ba8ab06a4e6a5318ba51ebd79b35297ef49199",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/121ce483f1b51693f8a3ff61c6915473928763f9/submissions/attempt-032",
-      "completedAt": "2026-10-23T02:22:37.274Z",
       "logArchived": true
     }
   ],
