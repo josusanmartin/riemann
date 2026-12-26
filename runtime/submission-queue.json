@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-fc0cc2a4-ab15-414c-8ff3-471494317150",
-    "jobId": "fc0cc2a4-ab15-414c-8ff3-471494317150",
+    "sandboxId": "boat-24b250ea-869e-45bf-996b-ca40dafab15c",
+    "jobId": "24b250ea-869e-45bf-996b-ca40dafab15c",
     "proofDigest": "2516221a6a3e01e8bda820a92964fd9c2d85d5a80af7bc0158ff02a1898572eb",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
     "submissionKey": "5d70fcdf3cf8b8049d2512e5f4f61ed1afd8f27ee0132472b713a07bb4739122",
     "enqueuedAt": "2026-12-25T20:40:15.033Z",
+    "recoveredJobIds": [
+      "fc0cc2a4-ab15-414c-8ff3-471494317150"
+    ],
     "boat": {
-      "setupLease": 1798275394539,
-      "retryAt": 1798275484539,
-      "assignedAt": 1798275380367,
-      "stagedAt": 1798275402058,
-      "allocationPinned": true,
+      "memoryReplayOf": "fc0cc2a4-ab15-414c-8ff3-471494317150",
+      "retiredWorkerId": "bx_27hvcz5r",
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
       "track": "critical-line",
       "previousRecordId": "novarax-z4265-critical-line",
-      "issuedAt": 1798231215033,
-      "startedAt": 1798275374252,
-      "workerId": "bx_27hvcz5r",
-      "uploaded": true
+      "issuedAt": 1798280974353
     }
   },
   "pending": [],
