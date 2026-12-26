@@ -55,6 +55,20 @@
         "previousRecordId": "novarax-z4265-simple-zeros-v2",
         "issuedAt": 1798291791663
       }
+    },
+    {
+      "sandboxId": "boat-d4cc7e1b-466c-4372-a920-6b992607190b",
+      "jobId": "d4cc7e1b-466c-4372-a920-6b992607190b",
+      "proofDigest": "f7e8981f60887da8113fa07fbbb188c764d87eef14f629b766fddea7409986a3",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "02a9dbdfe9f063ba7a7ddd2328cc3d592664a609dc8934c8306b3e9eca9897d0",
+      "enqueuedAt": "2026-12-26T21:16:51.759Z",
+      "boat": {
+        "baseCommitSha": "2ec97b3cec30584d7ec7e0a42605d3cdd718bec5",
+        "track": "critical-line",
+        "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
+        "issuedAt": 1798319811759
+      }
     }
   ],
   "completed": [
@@ -3351,7 +3365,7 @@
     "day": "2026-12-26",
     "attempts": {
       "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912": 1,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 4,
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 5,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1
     }
   }
