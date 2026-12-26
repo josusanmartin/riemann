@@ -44,6 +44,20 @@
         "workerId": "bx_2r9vnn2a",
         "uploaded": true
       }
+    },
+    {
+      "sandboxId": "boat-d0697b28-ff9f-40d8-aa2f-4520895e0069",
+      "jobId": "d0697b28-ff9f-40d8-aa2f-4520895e0069",
+      "proofDigest": "a222174e6857593c9dc642dad382adf2c41fdcb91004348b57e7d87035733421",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "3d410cec99a80a68a3ce36b1b71eb5f6dc9b7adae149156f0920a43f96c53101",
+      "enqueuedAt": "2026-12-26T13:10:43.589Z",
+      "boat": {
+        "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
+        "track": "second-moment",
+        "previousRecordId": "novarax-second-moment-four-detectors-z4135",
+        "issuedAt": 1798290643588
+      }
     }
   ],
   "completed": [
@@ -3337,7 +3351,7 @@
     "day": "2026-12-26",
     "attempts": {
       "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912": 1,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 2
     }
   }
 }
