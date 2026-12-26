@@ -16,7 +16,10 @@
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
-      "issuedAt": 1798290694086
+      "issuedAt": 1798290694086,
+      "startedAt": 1798296133184,
+      "setupLease": 1798296133184,
+      "retryAt": 1798296223184
     }
   },
   "pending": [
