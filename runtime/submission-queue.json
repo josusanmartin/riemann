@@ -14,9 +14,8 @@
       "memoryReplayOf": "1e7ea977-0050-4d33-965f-be96d949432e",
       "setupLease": 1798328327454,
       "retryAt": 1798328417454,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798328311053,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798328332511,
       "retiredWorkerId": "bx_n48vp445",
       "allocationPinned": true,
       "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
@@ -24,7 +23,8 @@
       "previousRecordId": "ahrazzle-simple-or-double-full-basis",
       "issuedAt": 1798328302109,
       "startedAt": 1798328304931,
-      "workerId": "bx_k366559n"
+      "workerId": "bx_k366559n",
+      "uploaded": true
     }
   },
   "pending": [
