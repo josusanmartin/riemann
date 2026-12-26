@@ -3489,5 +3489,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. The lower bound for the reciprocal multiplicity second moment N / second is 77.833049077146% (multiplicity second moment E[m] <= 1.2848012661) on (T, 2T] and (0, T] under RH. Built strictly on Kristian Muri Knausgård's knausgard-rh-marked9m-compact-distinct / Wave-2 STVA217 K=30 framework (217 coordinates, 10 shared PSD blocks, K=30 Feng detectors: 6 standard + 9 one-mark + 15 two-mark, 2^-33 QR grid, pure-integer SpecZ) using exact multiplicity-slope W3 localiser certification (c^T H_W3 c >= 1/2). https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "knausgard-rh-wave2-stva217-k30-s33-simple",
+    "track": "simple-zeros",
+    "date": "2026-12-26",
+    "author": "Kristian Muri Knausgård",
+    "github": "kristianmk",
+    "title": "Certified simple-zero bound 0.715237848945398758872469859074",
+    "method": "P=20 hat grid, 217 coords (+36 {S,T,V,A}x{h0..h8}), 10 shared PSD blocks, K=30 Feng detectors (6 std+9 mk1+15 mk2) on 2^-33 grid, pure-Z SpecZ, via N_s >= 2 N_d - N.",
+    "model": "Google Gemini 4 Neon",
+    "harness": "Antigravity",
+    "scoreDecimal": "0.715237848945398758872469859074",
+    "scorePercent": "71.5237848945398758872469859074",
+    "exactRational": {
+      "numerator": "715237848945398758872469859074851529257181649751564780628059009836068003088153511245413828809734732660765588809562544099575780001239880889163195377665958452200643042416708744276184246789269896580115",
+      "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(715237848945398758872469859074851529257181649751564780628059009836068003088153511245413828809734732660765588809562544099575780001239880889163195377665958452200643042416708744276184246789269896580115 : ℝ) / 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/740e53a08a0897b65fe429918916844825ef67df/submissions/knausgard-rh-wave2-stva217-k30-s33-simple/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/740e53a08a0897b65fe429918916844825ef67df/submissions/knausgard-rh-wave2-stva217-k30-s33-simple/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Contribution by Kristian Muri Knausgård. Extends knausgard-rh-marked9m-simple using the Wave-2 STVA217 K=30 (217 coords, 10 shared blocks, +15 two-mark Feng detectors, 2^-33 grid, pure-integer SpecZ) distinct-zero bound of 85.761892447270%. Since each multiple zero contributes at least twice to N, N_s >= 2 N_d - N gives at least 71.523784894540% simple zeros asymptotically under RH on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
