@@ -9,14 +9,15 @@
     "enqueuedAt": "2026-12-26T13:14:36.456Z",
     "boat": {
       "setupLease": 1798327690252,
-      "retryAt": 1798327780252,
-      "setupIssue": "Waiting for the new record to reach the deployed verifier",
+      "retryAt": 1798327787183,
+      "assignedAt": 1798327697183,
       "allocationPinned": true,
       "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-full-basis",
       "issuedAt": 1798290876456,
-      "startedAt": 1798327690252
+      "startedAt": 1798327690252,
+      "workerId": "bx_n48vp445"
     }
   },
   "pending": [
