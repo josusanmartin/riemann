@@ -1,49 +1,35 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-24b250ea-869e-45bf-996b-ca40dafab15c",
-    "jobId": "24b250ea-869e-45bf-996b-ca40dafab15c",
-    "proofDigest": "2516221a6a3e01e8bda820a92964fd9c2d85d5a80af7bc0158ff02a1898572eb",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "5d70fcdf3cf8b8049d2512e5f4f61ed1afd8f27ee0132472b713a07bb4739122",
-    "enqueuedAt": "2026-12-25T20:40:15.033Z",
-    "recoveredJobIds": [
-      "fc0cc2a4-ab15-414c-8ff3-471494317150"
-    ],
+    "sandboxId": "boat-b917a983-0ca7-4135-ad8e-3278d4289602",
+    "jobId": "b917a983-0ca7-4135-ad8e-3278d4289602",
+    "proofDigest": "7ca9196d996d851b7a3f27065678183ad9969001520e11b793ac1a9d71c063b0",
+    "ownerKey": "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912",
+    "submissionKey": "0fbba823dedfc9cb3100536a286fbd0df3e7305f65fe496d867b950cdb52d5c8",
+    "enqueuedAt": "2026-12-26T10:34:51.679Z",
     "boat": {
-      "memoryReplayOf": "fc0cc2a4-ab15-414c-8ff3-471494317150",
-      "setupLease": 1798280999862,
-      "retryAt": 1798281089862,
-      "assignedAt": 1798280983276,
-      "stagedAt": 1798281004932,
-      "retiredWorkerId": "bx_27hvcz5r",
-      "allocationPinned": true,
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
-      "track": "critical-line",
-      "previousRecordId": "novarax-z4265-critical-line",
-      "issuedAt": 1798280974353,
-      "startedAt": 1798280977304,
-      "workerId": "bx_bv6dubx8",
-      "uploaded": true
+      "track": "simple-or-double",
+      "previousRecordId": "novarax-z4265-simple-or-double-v2",
+      "issuedAt": 1798281291679
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-b917a983-0ca7-4135-ad8e-3278d4289602",
-      "jobId": "b917a983-0ca7-4135-ad8e-3278d4289602",
-      "proofDigest": "7ca9196d996d851b7a3f27065678183ad9969001520e11b793ac1a9d71c063b0",
-      "ownerKey": "34fd7be4b05b18bae45f4abd775dcef240f5a17b61f043536fa55cabbb681912",
-      "submissionKey": "0fbba823dedfc9cb3100536a286fbd0df3e7305f65fe496d867b950cdb52d5c8",
-      "enqueuedAt": "2026-12-26T10:34:51.679Z",
-      "boat": {
-        "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
-        "track": "simple-or-double",
-        "previousRecordId": "novarax-z4265-simple-or-double-v2",
-        "issuedAt": 1798281291679
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "24b250ea-869e-45bf-996b-ca40dafab15c",
+      "proofDigest": "2516221a6a3e01e8bda820a92964fd9c2d85d5a80af7bc0158ff02a1898572eb",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/fdb2395398f39b507e15cd6219a7c490e01ae1f1/submissions/sharp-dyads-iii-d24-projected-distinct-v8",
+      "completedAt": "2026-12-26T12:46:40.794Z",
+      "recoveredJobIds": [
+        "fc0cc2a4-ab15-414c-8ff3-471494317150"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "fc0cc2a4-ab15-414c-8ff3-471494317150"
+    },
     {
       "jobId": "eaae87c9-a168-448f-bded-79b04cc7d202",
       "proofDigest": "4d6ab110adeee9efc53f4d2111f03f71ca9b61917895a0cec03ffebbf0b5c990",
@@ -3313,16 +3299,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/121ce483f1b51693f8a3ff61c6915473928763f9/submissions/attempt-032",
       "completedAt": "2026-10-23T02:22:37.274Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "704cee34-5127-47f0-ac12-17b039f56ccf",
-      "proofDigest": "8691d70736e42daa4097e32b94b35b3e4385a9a3ff81785a4b1ed9ad4adbf5fb",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/a9c0a3f1fa6bf78056378d7a3f26e8bdcf51c3b4/submissions/master-of-puppets6",
-      "completedAt": "2026-10-22T12:24:39.891Z",
       "logArchived": true
     }
   ],
