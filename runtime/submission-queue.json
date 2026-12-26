@@ -8,13 +8,13 @@
     "submissionKey": "4ae486384e01a2b1dc555d57408ee6b4b51b56647209fa9b3156dfe11c984ada",
     "enqueuedAt": "2026-12-25T18:57:59.057Z",
     "boat": {
+      "setupLease": 1798250436709,
+      "retryAt": 1798250526709,
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
       "track": "simple-zeros",
       "previousRecordId": "novarax-z4265-simple-zeros-v2",
       "issuedAt": 1798225079057,
-      "startedAt": 1798250436709,
-      "setupLease": 1798250436709,
-      "retryAt": 1798250526709
+      "startedAt": 1798250436709
     }
   },
   "pending": [
@@ -28,6 +28,7 @@
       "boat": {
         "setupLease": 1798250436709,
         "retryAt": 1798250526709,
+        "allocationPinned": true,
         "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
         "track": "simple-or-double",
         "previousRecordId": "novarax-z4265-simple-or-double-v2",
