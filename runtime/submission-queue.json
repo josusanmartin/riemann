@@ -28,13 +28,15 @@
       "enqueuedAt": "2026-12-26T13:12:24.255Z",
       "boat": {
         "setupLease": 1798307039712,
-        "retryAt": 1798307129712,
+        "retryAt": 1798307139047,
+        "assignedAt": 1798307049047,
         "allocationPinned": true,
         "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
         "track": "simple-zeros",
         "previousRecordId": "novarax-z4265-simple-zeros-v2",
         "issuedAt": 1798290744255,
-        "startedAt": 1798307039712
+        "startedAt": 1798307039712,
+        "workerId": "bx_xnutp8d6"
       }
     },
     {
