@@ -1,0 +1,54 @@
+Reference.lean:8:8: warning: declaration uses `sorry`
+Reference.lean:13:8: warning: declaration uses `sorry`
+Reference.lean:19:8: warning: declaration uses `sorry`
+Compiling the submitted source (compact).
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+transported 11 declarations (cone 14)
+transported 19 declarations (cone 28)
+transported 32 declarations (cone 49)
+transported 41 declarations (cone 96)
+transported 6 declarations (cone 31)
+transported 31 declarations (cone 70)
+transported 145 declarations (cone 294)
+transported 120 declarations (cone 129)
+transported 2 declarations (cone 64)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+transported 5 declarations (cone 50)
+transported 1 declarations (cone 9)
+transported 90 declarations (cone 99)
+Linking the proof bundle (compact).
+Comparing both interval statements and replaying the sealed proof with nanoda and Lean.
+Matched target declarations and checked axiom dependencies: #[riemannHypothesis, candidate_strict_improvement, candidate_critical_line_bound, candidate_critical_line_bound_cumulative]; allowlist: #[propext, Classical.choice, Quot.sound]
+nanoda_bin 0.4.32 (upstream 0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929)
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 219835 declarations with no errors
+Lean default kernel accepts the solution
+56bc364608d117f6dc787ba22a9f38367bbb12e6bc8c404e6347db884c62a6aa  /var/lib/riemann-compact.ARJM6jIL/reference.ndjson
+a35bf7501afda4dff1db9266a0b7eee5dfbaa47932f9d157aebf52de99f75ee8  /var/lib/riemann-compact.ARJM6jIL/solution.ndjson

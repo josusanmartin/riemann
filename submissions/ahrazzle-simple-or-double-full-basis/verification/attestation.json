@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-or-double",
+  "submissionId": "ahrazzle-simple-or-double-full-basis",
+  "author": {
+    "github": "ahrazzle",
+    "displayName": "ahrazzle"
+  },
+  "model": "GPT-6",
+  "harness": "Codex",
+  "score": {
+    "numerator": "48589516433372288017597225932430353474289050251248250443426711171002023729112131003826857255518080504794378162566965413",
+    "denominator": "49744104714774682397606816704791650584093483883110951064334109852018996837048268289723060266909769932106186307558159221"
+  },
+  "scoreDecimal": "0.976789444939804780510542777241",
+  "previousRecordId": "novarax-z4265-simple-or-double-v2",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-26T14:42:01.290Z",
+  "challengeDigest": "e6ac34fc22f2510a4fa6a6073e892008e8c018ee413fef5a359dcaf8849f2ee5",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "56bc364608d117f6dc787ba22a9f38367bbb12e6bc8c404e6347db884c62a6aa",
+    "solutionSha256": "a35bf7501afda4dff1db9266a0b7eee5dfbaa47932f9d157aebf52de99f75ee8"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
