@@ -13,8 +13,10 @@
     "boat": {
       "memoryReplayOf": "fc0cc2a4-ab15-414c-8ff3-471494317150",
       "setupLease": 1798280977304,
-      "retryAt": 1798281073276,
+      "retryAt": 1798280997312,
+      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798280983276,
+      "lastProviderStatus": 400,
       "retiredWorkerId": "bx_27hvcz5r",
       "allocationPinned": true,
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
