@@ -14,9 +14,8 @@
       "memoryReplayOf": "d0697b28-ff9f-40d8-aa2f-4520895e0069",
       "setupLease": 1798307814066,
       "retryAt": 1798307904066,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798307798949,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798307819534,
       "retiredWorkerId": "bx_sqmtz3au",
       "allocationPinned": true,
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
@@ -24,7 +23,8 @@
       "previousRecordId": "novarax-second-moment-four-detectors-z4135",
       "issuedAt": 1798307789809,
       "startedAt": 1798307792699,
-      "workerId": "bx_2wtwsy7m"
+      "workerId": "bx_2wtwsy7m",
+      "uploaded": true
     }
   },
   "pending": [
