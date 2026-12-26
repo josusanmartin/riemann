@@ -11,7 +11,10 @@
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
       "track": "second-moment",
       "previousRecordId": "novarax-second-moment-four-detectors-z4135",
-      "issuedAt": 1798290643588
+      "issuedAt": 1798290643588,
+      "startedAt": 1798307039712,
+      "setupLease": 1798307039712,
+      "retryAt": 1798307129712
     }
   },
   "pending": [
@@ -23,13 +26,13 @@
       "submissionKey": "4ae486384e01a2b1dc555d57408ee6b4b51b56647209fa9b3156dfe11c984ada",
       "enqueuedAt": "2026-12-26T13:12:24.255Z",
       "boat": {
+        "setupLease": 1798307039712,
+        "retryAt": 1798307129712,
         "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
         "track": "simple-zeros",
         "previousRecordId": "novarax-z4265-simple-zeros-v2",
         "issuedAt": 1798290744255,
-        "startedAt": 1798307039712,
-        "setupLease": 1798307039712,
-        "retryAt": 1798307129712
+        "startedAt": 1798307039712
       }
     },
     {
