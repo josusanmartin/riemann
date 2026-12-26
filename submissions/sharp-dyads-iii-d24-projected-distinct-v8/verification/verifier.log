@@ -1,0 +1,184 @@
+Original archive admission: 2026-12-25T20:40:15.033Z
+Official memory retry: 28 GiB, same archived manifest and proof.
+Reference.lean:7:8: warning: declaration uses `sorry`
+Reference.lean:12:8: warning: declaration uses `sorry`
+Reference.lean:18:8: warning: declaration uses `sorry`
+Compiling the submitted source (compact).
+Solution/Candidate.lean:54:0: warning: 
+'Mathlib.Data.Complex.BigOperators' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.BigOperators
+Distinct v8 entering chunk 0
+Distinct v8 entering chunk 1
+Distinct v8 entering chunk 2
+Distinct v8 entering chunk 3
+Distinct v8 entering chunk 4
+Distinct v8 entering chunk 5
+Distinct v8 entering chunk 6
+Distinct v8 entering chunk 7
+Distinct v8 entering chunk 8
+Distinct v8 entering chunk 9
+Distinct v8 entering chunk 10
+Distinct v8 entering chunk 11
+Distinct v8 entering chunk 12
+Distinct v8 entering chunk 13
+Distinct v8 entering chunk 14
+Distinct v8 entering chunk 15
+Distinct v8 entering chunk 16
+Solution/Candidate.lean (chunk 16):12504:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Distinct v8 entering chunk 17
+Distinct v8 entering chunk 18
+Distinct v8 entering chunk 19
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Distinct v8 entering chunk 20
+Distinct v8 entering chunk 21
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+transported 11 declarations (cone 14)
+transported 19 declarations (cone 28)
+transported 32 declarations (cone 49)
+transported 41 declarations (cone 96)
+transported 6 declarations (cone 31)
+transported 31 declarations (cone 70)
+transported 145 declarations (cone 294)
+Distinct v8 entering chunk 22
+transported 120 declarations (cone 129)
+Distinct v8 entering chunk 23
+transported 2 declarations (cone 64)
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+transported 5 declarations (cone 50)
+transported 1 declarations (cone 9)
+Distinct v8 entering chunk 24
+transported 90 declarations (cone 99)
+Solution/Candidate.lean (chunk 24):3998:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 24):4007:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Distinct v8 entering chunk 25
+Solution/Candidate.lean (chunk 25):199:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Distinct v8 entering chunk 26
+Distinct v8 entering chunk 27
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Solution/Candidate.lean (chunk 27):8637:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 27):8705:10: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 27):8776:14: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 27):8826:14: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 27):8913:12: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Solution/Candidate.lean (chunk 27):10165:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Distinct v8 entering chunk 28
+Distinct v8 entering chunk 29
+Distinct v8 entering chunk 30
+Distinct v8 entering chunk 31
+Solution/Candidate.lean (chunk 31):949:22: warning: exponent 957 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Solution/Candidate.lean (chunk 31):979:22: warning: exponent 957 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+Distinct v8 entering chunk 32
+Solution/Candidate.lean (chunk 32):810:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'candidate_strict_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'candidate_critical_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound, RiemannFoundation.alpogeRH]
+'candidate_critical_line_bound_cumulative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ RiemannFoundation.alpogeRH]
+Linking the proof bundle (compact).
+Comparing both interval statements and replaying the sealed proof with nanoda and Lean.
+Matched target declarations and checked axiom dependencies: #[riemannHypothesis, candidate_strict_improvement, candidate_critical_line_bound, candidate_critical_line_bound_cumulative]; allowlist: #[propext, Classical.choice, Quot.sound]
+nanoda_bin 0.4.32 (upstream 0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929)
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 231655 declarations with no errors
+Lean default kernel accepts the solution
+5d175ecc738640d8470092215e6f282ed09d384824ba46f73f7157c72b9c8b66  /var/lib/riemann-compact.gTYWlrNI/reference.ndjson
+fd304b53a502194187bcdf8de83a8522a0923bc072e3c686d77bd1213ffafc94  /var/lib/riemann-compact.gTYWlrNI/solution.ndjson

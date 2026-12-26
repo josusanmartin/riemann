@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-iii-d24-projected-distinct-v8",
+  "track": "critical-line",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "17151236062150",
+    "denominator": "20000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Sharp Dyads III. Retain all 24 detectors, 18 outputs, 69 local groups and 31,221 events from v7. Use exact shifts for large weights. Check the local sort after five merge passes. Prove the sparse coefficient cache correct, use exact signed arithmetic on a depth-eight table and verify midpoint credit and error together in 28 steps. Based on Sharp Dyads II and work by Yi Liu, Kristian Muri Knausgård, Sofia de la Cerda and Bei Yi.",
+  "method": "24 detectors, a common residual matrix for three multiplicity classes, an enlarged simple-class projection and exact midpoint error bounds.",
+  "model": "OpenAI ChatGPT",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
