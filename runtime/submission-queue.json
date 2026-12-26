@@ -26,7 +26,10 @@
         "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
         "track": "simple-zeros",
         "previousRecordId": "novarax-z4265-simple-zeros-v2",
-        "issuedAt": 1798291791663
+        "issuedAt": 1798291791663,
+        "startedAt": 1798327551469,
+        "setupLease": 1798327551469,
+        "retryAt": 1798327641469
       }
     },
     {
