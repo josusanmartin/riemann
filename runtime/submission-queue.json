@@ -9,12 +9,12 @@
     "enqueuedAt": "2026-12-26T13:14:36.456Z",
     "boat": {
       "setupLease": 1798327551468,
-      "retryAt": 1798327641468,
+      "retryAt": 1798327575814,
+      "setupIssue": "Waiting for the new record to reach the deployed verifier",
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
       "track": "simple-or-double",
       "previousRecordId": "novarax-z4265-simple-or-double-v2",
-      "issuedAt": 1798290876456,
-      "startedAt": 1798327551468
+      "issuedAt": 1798290876456
     }
   },
   "pending": [
