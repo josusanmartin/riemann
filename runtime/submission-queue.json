@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "d1c1da70-d27a-4f55-b273-68071571391c",
       "setupLease": 1798253584221,
-      "retryAt": 1798253674221,
+      "retryAt": 1798253680139,
+      "assignedAt": 1798253590139,
       "retiredWorkerId": "bx_kfbfu6hg",
       "allocationPinned": true,
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
       "track": "simple-zeros",
       "previousRecordId": "novarax-z4265-simple-zeros-v2",
       "issuedAt": 1798253581354,
-      "startedAt": 1798253584221
+      "startedAt": 1798253584221,
+      "workerId": "bx_jjtp7q7t"
     }
   },
   "pending": [
