@@ -16,7 +16,10 @@
       "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-full-basis",
-      "issuedAt": 1798328302109
+      "issuedAt": 1798328302109,
+      "startedAt": 1798328304931,
+      "setupLease": 1798328304931,
+      "retryAt": 1798328394931
     }
   },
   "pending": [
