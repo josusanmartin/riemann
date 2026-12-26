@@ -8,33 +8,16 @@
     "submissionKey": "341534e3381ed2ea4267cdc7358292fe7db0396d664369a9a677c99dbc6993f2",
     "enqueuedAt": "2026-12-26T13:14:36.456Z",
     "boat": {
+      "setupLease": 1798327551468,
+      "retryAt": 1798327641468,
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
       "track": "simple-or-double",
       "previousRecordId": "novarax-z4265-simple-or-double-v2",
       "issuedAt": 1798290876456,
-      "startedAt": 1798327551468,
-      "setupLease": 1798327551468,
-      "retryAt": 1798327641468
+      "startedAt": 1798327551468
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-e65675eb-7303-44d8-b625-40bf3645e848",
-      "jobId": "e65675eb-7303-44d8-b625-40bf3645e848",
-      "proofDigest": "7ed1bf3bc7fdb976991284059637b2f67d073ea09e4a9a3ac1eac4a479d30abc",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "67e2ac517113e15ead609253af827bdc56b87f86fc4d56abbf7409cdc3526c17",
-      "enqueuedAt": "2026-12-26T13:29:51.663Z",
-      "boat": {
-        "setupLease": 1798327551469,
-        "retryAt": 1798327641469,
-        "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
-        "track": "simple-zeros",
-        "previousRecordId": "novarax-z4265-simple-zeros-v2",
-        "issuedAt": 1798291791663,
-        "startedAt": 1798327551469
-      }
-    },
     {
       "sandboxId": "boat-d4cc7e1b-466c-4372-a920-6b992607190b",
       "jobId": "d4cc7e1b-466c-4372-a920-6b992607190b",
@@ -51,6 +34,23 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "e65675eb-7303-44d8-b625-40bf3645e848",
+      "proofDigest": "7ed1bf3bc7fdb976991284059637b2f67d073ea09e4a9a3ac1eac4a479d30abc",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-26T23:25:55.889Z"
+    },
     {
       "jobId": "e92c9b33-9f91-4f68-82ce-c90b378a27d1",
       "proofDigest": "e6fe13cabaffaf6a91e09510dfef162f1dd4fd1f74dff0be91b45bfc55e39799",
@@ -3315,24 +3315,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e2ebc19755a932525960d83d3f872ea56b62c346/submissions/rishikhan-ten-point-certificate",
       "completedAt": "2026-10-25T02:27:54.809Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "7f4e874f-8e2e-4004-b688-a2404651e166",
-      "proofDigest": "992dcca2fe6390a544223f6db101678fc1aa3e120a92d2f6d06ec912aba15c92",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-10-24T23:43:00.108Z",
       "logArchived": true
     }
   ],
