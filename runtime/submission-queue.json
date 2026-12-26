@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-d9b70dfd-7de8-47de-932f-4003dfef6bef",
-    "jobId": "d9b70dfd-7de8-47de-932f-4003dfef6bef",
-    "proofDigest": "7e5997eef39404af6cdb517fcfd6c191b93a33d5a22d2c631da1e1e59094f542",
+    "sandboxId": "boat-d0697b28-ff9f-40d8-aa2f-4520895e0069",
+    "jobId": "d0697b28-ff9f-40d8-aa2f-4520895e0069",
+    "proofDigest": "a222174e6857593c9dc642dad382adf2c41fdcb91004348b57e7d87035733421",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "0918ef47efa2f1e55d71e8609e86fd95409759ead0559a54e9994ed2bb0f97a6",
-    "enqueuedAt": "2026-12-26T13:00:24.971Z",
-    "recoveredJobIds": [
-      "d079bf69-ce4f-4dc7-9a6d-af4126e25fc3"
-    ],
+    "submissionKey": "3d410cec99a80a68a3ce36b1b71eb5f6dc9b7adae149156f0920a43f96c53101",
+    "enqueuedAt": "2026-12-26T13:10:43.589Z",
     "boat": {
-      "memoryReplayOf": "d079bf69-ce4f-4dc7-9a6d-af4126e25fc3",
-      "setupLease": 1798296156226,
-      "retryAt": 1798296246226,
-      "assignedAt": 1798296139506,
-      "stagedAt": 1798296161668,
-      "retiredWorkerId": "bx_2r9vnn2a",
-      "allocationPinned": true,
       "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
-      "track": "critical-line",
-      "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
-      "issuedAt": 1798290694086,
-      "startedAt": 1798296133184,
-      "workerId": "bx_5v8xuda4",
-      "uploaded": true
+      "track": "second-moment",
+      "previousRecordId": "novarax-second-moment-four-detectors-z4135",
+      "issuedAt": 1798290643588
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-d0697b28-ff9f-40d8-aa2f-4520895e0069",
-      "jobId": "d0697b28-ff9f-40d8-aa2f-4520895e0069",
-      "proofDigest": "a222174e6857593c9dc642dad382adf2c41fdcb91004348b57e7d87035733421",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "3d410cec99a80a68a3ce36b1b71eb5f6dc9b7adae149156f0920a43f96c53101",
-      "enqueuedAt": "2026-12-26T13:10:43.589Z",
-      "boat": {
-        "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
-        "track": "second-moment",
-        "previousRecordId": "novarax-second-moment-four-detectors-z4135",
-        "issuedAt": 1798290643588
-      }
-    },
     {
       "sandboxId": "boat-44cc1d2a-cae5-4b46-ade0-aa895b132afb",
       "jobId": "44cc1d2a-cae5-4b46-ade0-aa895b132afb",
@@ -86,6 +59,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "d9b70dfd-7de8-47de-932f-4003dfef6bef",
+      "proofDigest": "7e5997eef39404af6cdb517fcfd6c191b93a33d5a22d2c631da1e1e59094f542",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-26T17:43:54.399Z",
+      "recoveredJobIds": [
+        "d079bf69-ce4f-4dc7-9a6d-af4126e25fc3"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "d079bf69-ce4f-4dc7-9a6d-af4126e25fc3"
+    },
     {
       "jobId": "b917a983-0ca7-4135-ad8e-3278d4289602",
       "proofDigest": "7ca9196d996d851b7a3f27065678183ad9969001520e11b793ac1a9d71c063b0",
@@ -3359,16 +3354,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-10-24T12:11:25.391Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "eeda4118-51cc-4025-8310-04cf27b8dfcb",
-      "proofDigest": "bef0677bc5e83cb08ff993bc17c9cf78b6677a6eb6b2c0c2d55d23da897a5228",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/bde9aed224cbb50749d74c75574290f92a73afa2/submissions/ajp88-ra-window-nine-point",
-      "completedAt": "2026-10-24T03:03:31.871Z",
       "logArchived": true
     }
   ],
