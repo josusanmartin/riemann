@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-25T20:40:15.033Z",
     "boat": {
       "setupLease": 1798275374252,
-      "retryAt": 1798275464252,
+      "retryAt": 1798275470367,
+      "assignedAt": 1798275380367,
       "allocationPinned": true,
       "baseCommitSha": "1be54f35b0e0b59b0cd6c9596baf3b7561864113",
       "track": "critical-line",
       "previousRecordId": "novarax-z4265-critical-line",
       "issuedAt": 1798231215033,
-      "startedAt": 1798275374252
+      "startedAt": 1798275374252,
+      "workerId": "bx_27hvcz5r"
     }
   },
   "pending": [],
