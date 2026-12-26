@@ -6,8 +6,8 @@
     "github": "typhdotcom",
     "displayName": "typh"
   },
-  "model": "Gemini Neon",
-  "harness": null,
+  "model": "Claude Opus 5.5",
+  "harness": "Claude Code",
   "score": {
     "numerator": "7149535436",
     "denominator": "10000000000"

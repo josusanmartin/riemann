@@ -2821,9 +2821,9 @@
     "author": "typh",
     "github": "typhdotcom",
     "title": "Certified critical-line bound 0.857476771800000000000000000000",
-    "method": "13-detector prime-weighted Feng mollifier (m=0,2,3,4) at theta=1/2 coupled with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP under RH on 2^-31 grids, verified via decide +kernel.",
-    "model": "Gemini Neon",
-    "harness": null,
+    "method": "Warm-started dual re-solve of the ivstva16 + FENG13 SDP under RH, packed on a uniform 2^-31 grid with wider factors, verified via decide +kernel.",
+    "model": "Claude Opus 5.5",
+    "harness": "Claude Code",
     "scoreDecimal": "0.857476771800000000000000000000",
     "scorePercent": "85.7476771800000000000000000000",
     "exactRational": {
@@ -2837,7 +2837,7 @@
     "sourceUrl": "https://github.com/josusanmartin/riemann/blob/6a19513b84ea62bcb7fe049661ee7bd21c6e6d24/submissions/typh-rh-ivstva16-feng13-distinct-8574767/submission.json",
     "proofUrl": "https://github.com/josusanmartin/riemann/blob/6a19513b84ea62bcb7fe049661ee7bd21c6e6d24/submissions/typh-rh-ivstva16-feng13-distinct-8574767/proof/Solution.lean",
     "pullRequestUrl": null,
-    "summary": "Assuming RH, at least 85.74767718% of zeta zeros on (T, 2T] and (0, T] are distinct. Combines a newly formalized 13-detector prime-weighted Feng mollifier MtapFeng at theta=1/2 (7 standard polynomials X..X^7 plus 6 prime-weighted detectors with m=2,3,4 and k-fold Lambda convolutions) with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP (all 8 prime letters YXPKSTVA and 15 1/16 hat atoms, shared blocks m3=m2, loc3=loc2, iv3=iv2) on 2^-31 grids.",
+    "summary": "Assuming RH, at least 85.74767718% of zeta zeros on (T, 2T] and (0, T] are distinct. Same relaxation as typh-rh-ivstva16-feng13-distinct-8574590 (13-detector Feng mollifier at theta=1/2 + 135-coordinate ivstva16 SDP), re-solved from warm-started duals (clean at tau=0.85748, EI 4e-10) and packed on a uniform 2^-31 grid with wider factors (Y1M 135, m2 87, W3 16, iv1 277, iv2 238, Z2 37, Z3 45, loc2 176). Asynchronous elaboration roughly halves Lean compile time (3,910 to 2,062 s).",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   },
   {
@@ -2847,9 +2847,9 @@
     "author": "typh",
     "github": "typhdotcom",
     "title": "Certified simple-zero bound 0.714953543600000000000000000000",
-    "method": "13-detector prime-weighted Feng mollifier (m=0,2,3,4) at theta=1/2 coupled with the 135-coordinate Xu Prop. 6.3(iv) ivstva16 SDP under RH on 2^-31 grids, followed by 2 N_d <= N + N_s.",
-    "model": "Gemini Neon",
-    "harness": null,
+    "method": "Warm-started dual re-solve of the ivstva16 + FENG13 SDP under RH, packed on a uniform 2^-31 grid with wider factors, followed by 2 N_d <= N + N_s.",
+    "model": "Claude Opus 5.5",
+    "harness": "Claude Code",
     "scoreDecimal": "0.714953543600000000000000000000",
     "scorePercent": "71.4953543600000000000000000000",
     "exactRational": {
