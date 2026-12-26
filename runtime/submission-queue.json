@@ -11,9 +11,10 @@
       "setupLease": 1798327690252,
       "retryAt": 1798327780252,
       "setupIssue": "Waiting for the new record to reach the deployed verifier",
-      "baseCommitSha": "161f78ba9346c2033073a496a8a46572843cfb17",
+      "allocationPinned": true,
+      "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
       "track": "simple-or-double",
-      "previousRecordId": "novarax-z4265-simple-or-double-v2",
+      "previousRecordId": "ahrazzle-simple-or-double-full-basis",
       "issuedAt": 1798290876456,
       "startedAt": 1798327690252
     }
