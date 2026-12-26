@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-wave2-stva217-k30-s33-simple",
+  "track": "simple-zeros",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "715237848945398758872469859074851529257181649751564780628059009836068003088153511245413828809734732660765588809562544099575780001239880889163195377665958452200643042416708744276184246789269896580115",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. Extends knausgard-rh-marked9m-simple using the Wave-2 STVA217 K=30 (217 coords, 10 shared blocks, +15 two-mark Feng detectors, 2^-33 grid, pure-integer SpecZ) distinct-zero bound of 85.761892447270%. Since each multiple zero contributes at least twice to N, N_s >= 2 N_d - N gives at least 71.523784894540% simple zeros asymptotically under RH on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=20 hat grid, 217 coords (+36 {S,T,V,A}x{h0..h8}), 10 shared PSD blocks, K=30 Feng detectors (6 std+9 mk1+15 mk2) on 2^-33 grid, pure-Z SpecZ, via N_s >= 2 N_d - N.",
+  "model": "Google Gemini 4 Neon",
+  "harness": "Antigravity",
+  "license": "Apache-2.0"
+}
