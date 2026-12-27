@@ -8,13 +8,14 @@
     "submissionKey": "61db565cf9bcbb196e255e7101c53c563a20722c676a6eb560ebf64265a09857",
     "enqueuedAt": "2026-12-27T20:48:27.240Z",
     "boat": {
+      "setupLease": 1798404514577,
+      "retryAt": 1798404604577,
+      "allocationPinned": true,
       "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
       "track": "critical-line",
       "previousRecordId": "distinct-k30-dual-gram-midpoint-v2",
       "issuedAt": 1798404507239,
-      "startedAt": 1798404514577,
-      "setupLease": 1798404514577,
-      "retryAt": 1798404604577
+      "startedAt": 1798404514577
     }
   },
   "pending": [],
