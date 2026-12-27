@@ -74,6 +74,20 @@
         "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple",
         "issuedAt": 1798335630967
       }
+    },
+    {
+      "sandboxId": "boat-f94e037b-43d5-4ca0-bc1e-bb81d7e4d816",
+      "jobId": "f94e037b-43d5-4ca0-bc1e-bb81d7e4d816",
+      "proofDigest": "4205c0421c2bc2c517c5567429d3c73b2f1fff6db9dcddbe3fd90796ed93a066",
+      "ownerKey": "fb66a54f0dbebf3bebe6e338aa7362f29188b6ab02ea1f714abc7c71054d6a23",
+      "submissionKey": "04770d6345bb428f4e596171853201a69672d4a5fe9770ef28a8b03314bf0308",
+      "enqueuedAt": "2026-12-27T02:02:45.895Z",
+      "boat": {
+        "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
+        "track": "simple-or-double",
+        "previousRecordId": "ahrazzle-simple-or-double-full-basis",
+        "issuedAt": 1798336965895
+      }
     }
   ],
   "completed": [
@@ -3364,7 +3378,8 @@
   "daily": {
     "day": "2026-12-27",
     "attempts": {
-      "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 2
+      "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 2,
+      "fb66a54f0dbebf3bebe6e338aa7362f29188b6ab02ea1f714abc7c71054d6a23": 1
     }
   }
 }
