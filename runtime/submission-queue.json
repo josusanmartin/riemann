@@ -16,7 +16,10 @@
       "baseCommitSha": "a65235a5c74e7ff30bfa24be6770a8c2a60e31d9",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
-      "issuedAt": 1798352779173
+      "issuedAt": 1798352779173,
+      "startedAt": 1798352782213,
+      "setupLease": 1798352782213,
+      "retryAt": 1798352872213
     }
   },
   "pending": [
