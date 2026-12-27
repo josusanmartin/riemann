@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1798404545610,
       "retryAt": 1798404635610,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798404521534,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798404554259,
       "allocationPinned": true,
       "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
       "track": "critical-line",
       "previousRecordId": "distinct-k30-dual-gram-midpoint-v2",
       "issuedAt": 1798404507239,
       "startedAt": 1798404514577,
-      "workerId": "bx_mqhfbykh"
+      "workerId": "bx_mqhfbykh",
+      "uploaded": true
     }
   },
   "pending": [
