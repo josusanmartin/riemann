@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "d4cc7e1b-466c-4372-a920-6b992607190b",
       "setupLease": 1798337151211,
-      "retryAt": 1798337241211,
+      "retryAt": 1798337247615,
+      "assignedAt": 1798337157615,
       "retiredWorkerId": "bx_gg75n9jm",
       "allocationPinned": true,
       "baseCommitSha": "2ec97b3cec30584d7ec7e0a42605d3cdd718bec5",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
       "issuedAt": 1798327819807,
-      "startedAt": 1798337151211
+      "startedAt": 1798337151211,
+      "workerId": "bx_jwzkdtv5"
     }
   },
   "pending": [
