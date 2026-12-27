@@ -31,6 +31,7 @@
       "boat": {
         "setupLease": 1798404523954,
         "retryAt": 1798404613954,
+        "allocationPinned": true,
         "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
         "track": "simple-zeros",
         "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
