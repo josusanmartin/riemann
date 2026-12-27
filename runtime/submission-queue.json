@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-0afd13fe-9710-4241-b61c-0b33ef18bd8c",
-    "jobId": "0afd13fe-9710-4241-b61c-0b33ef18bd8c",
-    "proofDigest": "f7e8981f60887da8113fa07fbbb188c764d87eef14f629b766fddea7409986a3",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "02a9dbdfe9f063ba7a7ddd2328cc3d592664a609dc8934c8306b3e9eca9897d0",
-    "enqueuedAt": "2026-12-26T21:16:51.759Z",
-    "recoveredJobIds": [
-      "d4cc7e1b-466c-4372-a920-6b992607190b"
-    ],
+    "sandboxId": "boat-3f83f6b8-511f-4d9a-94a5-e4143a20e54d",
+    "jobId": "3f83f6b8-511f-4d9a-94a5-e4143a20e54d",
+    "proofDigest": "79c134deea330816901c9f158b9222a513f50f30b6e8bae71b4830f80f182238",
+    "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
+    "submissionKey": "a0b88d31b74b7f53e0dbe241a91df1fa91c0c6b434645422bedc91db62d4eccb",
+    "enqueuedAt": "2026-12-27T01:40:23.999Z",
     "boat": {
-      "memoryReplayOf": "d4cc7e1b-466c-4372-a920-6b992607190b",
-      "setupLease": 1798337173639,
-      "retryAt": 1798337263639,
-      "assignedAt": 1798337157615,
-      "stagedAt": 1798337178793,
-      "retiredWorkerId": "bx_gg75n9jm",
-      "allocationPinned": true,
-      "baseCommitSha": "2ec97b3cec30584d7ec7e0a42605d3cdd718bec5",
+      "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
-      "issuedAt": 1798327819807,
-      "startedAt": 1798337151211,
-      "workerId": "bx_jwzkdtv5",
-      "uploaded": true
+      "issuedAt": 1798335623998
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-3f83f6b8-511f-4d9a-94a5-e4143a20e54d",
-      "jobId": "3f83f6b8-511f-4d9a-94a5-e4143a20e54d",
-      "proofDigest": "79c134deea330816901c9f158b9222a513f50f30b6e8bae71b4830f80f182238",
-      "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
-      "submissionKey": "a0b88d31b74b7f53e0dbe241a91df1fa91c0c6b434645422bedc91db62d4eccb",
-      "enqueuedAt": "2026-12-27T01:40:23.999Z",
-      "boat": {
-        "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
-        "issuedAt": 1798335623998
-      }
-    },
     {
       "sandboxId": "boat-a12f6a7a-c2b7-4b5b-b017-924ee6da563e",
       "jobId": "a12f6a7a-c2b7-4b5b-b017-924ee6da563e",
@@ -72,6 +45,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "0afd13fe-9710-4241-b61c-0b33ef18bd8c",
+      "proofDigest": "f7e8981f60887da8113fa07fbbb188c764d87eef14f629b766fddea7409986a3",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/3d5d20bb8e7776bc27f0a0139cb873a09981b58e/submissions/knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
+      "completedAt": "2026-12-27T05:05:14.451Z",
+      "recoveredJobIds": [
+        "d4cc7e1b-466c-4372-a920-6b992607190b"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "d4cc7e1b-466c-4372-a920-6b992607190b"
+    },
     {
       "jobId": "3d971038-2fb3-48e8-82f8-b650836f109a",
       "proofDigest": "2ad080dd107bd34c57a500913286efa61ae07133f5c845f45a65a1c82fa7282d",
@@ -3347,16 +3334,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6ae513fe57fe02d115596aabbe2851b44f68c056/submissions/beiyi-ten-raise-c",
       "completedAt": "2026-10-28T08:36:38.194Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "edd533fc-6b2d-4ccf-9f22-4ce67d31abb0",
-      "proofDigest": "36f4eaae48f234563d7c6f979bdb5461531c369c1efafe6101bb7ce54bb27939",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/43ae997cbd0e4c5270b075afaf23d953872875a4/submissions/beiyi-ten-hw-floor42",
-      "completedAt": "2026-10-27T17:43:24.977Z",
       "logArchived": true
     }
   ],
