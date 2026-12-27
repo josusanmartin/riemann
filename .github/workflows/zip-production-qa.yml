@@ -1,0 +1,55 @@
+name: Production ZIP replay (noncompetitive)
+on:
+  push:
+    branches: [qa/zip-699f141]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'josusanmartin/riemann' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 218
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: 22
+      - name: Confirm live revision and install pinned tools
+        run: |
+          set -eu
+          base=699f141de1c27e483573eed3658d567b8bdbc9b8
+          test "$(git rev-parse HEAD^)" = "$base"
+          git diff --exit-code "$base" HEAD -- . ':!.github/workflows/zip-production-qa.yml' ':!.github/scripts/zip-production-qa.ts'
+          npm ci --ignore-scripts --no-audit --no-fund
+      - name: Allocate and stage a single 786-file ZIP
+        timeout-minutes: 6
+        env:
+          RIEMANN_BOAT_API_KEY: ${{ secrets.RIEMANN_BOAT_API_KEY }}
+        run: node_modules/.bin/tsx .github/scripts/zip-production-qa.ts launch
+      - name: Check both windows, replay both kernels and validate the receipt
+        timeout-minutes: 201
+        env:
+          RIEMANN_BOAT_API_KEY: ${{ secrets.RIEMANN_BOAT_API_KEY }}
+        run: node_modules/.bin/tsx .github/scripts/zip-production-qa.ts wait
+      - name: Stop and verify worker shutdown
+        if: always() && hashFiles('qa-worker.json') != ''
+        timeout-minutes: 5
+        env:
+          RIEMANN_BOAT_API_KEY: ${{ secrets.RIEMANN_BOAT_API_KEY }}
+        run: node_modules/.bin/tsx .github/scripts/zip-production-qa.ts stop
+      - name: Preserve verification and shutdown evidence
+        if: always() && hashFiles('qa-fixture.json') != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: project-production-replay
+          path: |
+            qa-fixture.json
+            qa-manifest.json
+            qa-source.zip
+            qa-receipt.json
+            qa-stages.tsv
+            qa-usage.json
+            qa-stop.json
