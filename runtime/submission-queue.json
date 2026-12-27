@@ -11,9 +11,10 @@
       "setupLease": 1798348094547,
       "retryAt": 1798348184547,
       "setupIssue": "Waiting for the new record to reach the deployed verifier",
-      "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
+      "allocationPinned": true,
+      "baseCommitSha": "a65235a5c74e7ff30bfa24be6770a8c2a60e31d9",
       "track": "critical-line",
-      "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
+      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
       "issuedAt": 1798335623998,
       "startedAt": 1798348094547
     }
