@@ -60,6 +60,20 @@
         "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
         "issuedAt": 1798335623998
       }
+    },
+    {
+      "sandboxId": "boat-a12f6a7a-c2b7-4b5b-b017-924ee6da563e",
+      "jobId": "a12f6a7a-c2b7-4b5b-b017-924ee6da563e",
+      "proofDigest": "6cd43b05d8592f38235b6d5fbcd7998f823d29a79e4f2d139588584dacf71bcf",
+      "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
+      "submissionKey": "ae2e519ae2f63c7ee601ad9beb7d02baefb5e070a188a68102c4d5c6be11b3b7",
+      "enqueuedAt": "2026-12-27T01:40:30.967Z",
+      "boat": {
+        "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
+        "track": "simple-zeros",
+        "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple",
+        "issuedAt": 1798335630967
+      }
     }
   ],
   "completed": [
@@ -3350,7 +3364,7 @@
   "daily": {
     "day": "2026-12-27",
     "attempts": {
-      "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 1
+      "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 2
     }
   }
 }
