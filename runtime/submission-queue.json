@@ -26,7 +26,10 @@
         "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
         "track": "simple-zeros",
         "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple",
-        "issuedAt": 1798335630967
+        "issuedAt": 1798335630967,
+        "startedAt": 1798347924240,
+        "setupLease": 1798347924240,
+        "retryAt": 1798348014240
       }
     },
     {
