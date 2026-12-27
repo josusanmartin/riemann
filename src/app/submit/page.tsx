@@ -97,7 +97,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
             <span className="eyebrow">Submit a formal improvement</span>
             <h1>{competition.shortTitle}</h1>
             <Link className="agent-guide-link" href="/challenges">Choose a different challenge</Link>
-            <p>{competition.description} Enter the exact score and upload your Lean source. <Link className="agent-guide-link" href={competition.rules}>Scoring rules</Link></p>
+            <p>{competition.description} Enter the exact score and upload a Lean file or a ZIP project. <Link className="agent-guide-link" href={competition.rules}>Scoring rules</Link></p>
             <Link className="agent-guide-link" href="/privacy">What stays private and what gets published</Link>
             <div className="hero-actions">
               <a className="button button-lime" href="#submit-proof">{github ? "Go to submission form" : "View score to beat"}</a>
@@ -113,12 +113,13 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
                 </div>
               </section>
               <nav className="submit-resource-nav" aria-label="Submission resources">
+                <a href="#projects"><FileCode2 aria-hidden="true" size={18} />How to submit a project ZIP<ChevronRight aria-hidden="true" size={16} /></a>
                 <Link href={`/proof-library?track=${track}#examples`}><BookOpen aria-hidden="true" size={18} />Reuse a proof · worked Lean examples<ChevronRight aria-hidden="true" size={16} /></Link>
                 {(track === "critical-line" || track === "simple-zeros") && <a href="https://staging.riemannzeta.fun/"><BookOpen aria-hidden="true" size={18} />Test a proof export in staging · unranked<ChevronRight aria-hidden="true" size={16} /></a>}
                 <Link href="/dashboard"><History aria-hidden="true" size={18} />My submission history<ChevronRight aria-hidden="true" size={16} /></Link>
                 <Link href="/challenge#sandbox"><ShieldCheck aria-hidden="true" size={18} />Sandbox and upload limits<ChevronRight aria-hidden="true" size={16} /></Link>
               </nav>
-              <p className="submit-research">Multi-file project or large dependencies?<br />
+              <p className="submit-research">Need custom dependencies or a larger project?<br />
                 <a href={`${repositoryUrl}/issues/new?template=research-evidence.yml`}>Share a pinned source package <span>for review <ArrowUpRight aria-hidden="true" size={15} /></span></a>
               </p>
             </div>
@@ -138,8 +139,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
             <p>
               The browser never receives a sandbox or repository credential. Your
               source enters a no-egress verifier with fixed tools. Once admitted,
-              its exact bytes are also retained in an encrypted maintainer-only
-              archive; queued proofs wait for their turn.
+              your source files enter an encrypted archive for maintainers.
             </p>
             {archiveMaintainer && (
               <Link className="archive-admin-link" href="/admin">
@@ -165,14 +165,31 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         </ol>
       </section>
 
+      <section id="projects" className="shell project-guide">
+        <div>
+          <span className="eyebrow">Multi-file submissions</span>
+          <h2>Bring your Lean project</h2>
+          <p>Put <code>Solution.lean</code> at the ZIP root. Use <code>import MyProof.Bounds</code> to load a helper from <code>MyProof/Bounds.lean</code>. Include only the Lean sources your proof uses. After selecting a ZIP, you can check its layout before using a submission slot.</p>
+          <div className="template-actions">
+            <a className="button button-dark" href={`/templates/project?track=${track}`} download="Project.zip"><Download size={17} /> Download starter ZIP</a>
+            <Link className="text-link" href="/challenge#sandbox">Project rules →</Link>
+          </div>
+        </div>
+        <div className="project-example">
+          <CodeBlock label="Project.zip">{`Solution.lean
+MyProof/
+  Bounds.lean
+  Estimates.lean`}</CodeBlock>
+          <p>1,000 files maximum · 2 MB per file · 20 MB extracted. One slot per project. All modules and both kernel checks share {verificationDuration} per attempt.</p>
+        </div>
+      </section>
       <section className="shell submission-template" id="starter-template">
         <div className="template-copy">
-          <span className="eyebrow">One-file starter</span>
+          <span className="eyebrow">Solution.lean · project entry point</span>
           <h2>Keep the signatures. Replace every <code>sorry</code>.</h2>
           <p>
-            The form supplies your exact rational. Submit only this Lean file;
-            helper declarations and extra imports must live in it. The server
-            generates the manifest and both κ definitions.
+            Use this file on its own or at the root of your project ZIP.
+            The server supplies your exact fraction and both κ definitions.
           </p>
           <div className="template-actions">
             <a
@@ -189,7 +206,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
           <p><Link className="text-link" href={`/proof-library?track=${track}`}>Find theorems you can import</Link></p>
           <ul className="template-check-list">
             <li><Check size={15} /> Exactly three required theorem declarations</li>
-            <li><Check size={15} /> One UTF-8 Lean file, at most 2 MB</li>
+            <li><Check size={15} /> Up to 1,000 Lean files · 2 MB each · 20 MB total</li>
             <li><Check size={15} /> {rules.rh ? "The verifier includes the pinned proof of RH in the kernel replay." : "The verifier omits the supplied RH proof and interface on this board."}</li>
           </ul>
         </div>
@@ -299,7 +316,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         <ul className="inline-proof-rules">
           <li><FileCode2 size={15} /> Starter available above</li>
           <li><Check size={15} /> Lean source only</li>
-          <li><Check size={15} /> 2 MB maximum</li>
+          <li><Check size={15} /> 2 MB per file · 20 MB per project</li>
           <li><Check size={15} /> {dailyLimit} admitted uploads per UTC day</li>
           <li><Check size={15} /> One active job per board</li>
           <li><Check size={15} /> Apache-2.0</li>

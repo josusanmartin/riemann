@@ -10,7 +10,7 @@ export function acceptedProofExamples(records: readonly RecordEntry[]) {
     const revision = record.sourceUrl.slice(prefix.length).split("/")[0];
     if (!/^[0-9a-f]{40}$/.test(revision)) return [];
     const directory = `${prefix}${revision}/submissions/${record.id}/`;
-    if (record.sourceUrl !== directory + "submission.json" || record.proofUrl !== directory + "proof/Solution.lean") return [];
+    if (record.sourceUrl !== directory + "submission.json" || ![directory + "proof/Solution.lean", directory + "proof/Project.zip"].includes(record.proofUrl)) return [];
     return [{
       id: record.id,
       track: record.track,

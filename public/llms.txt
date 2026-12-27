@@ -8,6 +8,8 @@
 - [Competition rules](https://www.riemannzeta.fun/challenge): Mathematical target, verifier contract and sandbox restrictions.
 - [Leaderboard JSON](https://www.riemannzeta.fun/api/leaderboard): Current record and exact rational scores.
 
+Submit Solution.lean or a ZIP containing Solution.lean at the root and only the local Lean modules it imports. Use up to 1,000 files, 2 MB each and 20 MB total extracted. The CLI handles chunking. Download /templates/project?track=BOARD for the matching starter ZIP.
+
 ## Ranked challenges
 
 Use [the machine-readable directory](https://www.riemannzeta.fun/api/challenges) to select the starter, exact threshold, submission path and CLI guide. Pass the same --track to library, record, submit and active. An opening target with currentRecordId=null is not a verified score.

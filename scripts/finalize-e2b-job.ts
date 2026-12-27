@@ -54,7 +54,7 @@ const manifest = await readFile(
 const submission = submissionSchema.parse(JSON.parse(manifest));
 const solution = await readFile(
   resolve(submissionDirectory, submission.proof.solution),
-  "utf8",
+  submission.proof.solution === "proof/Project.zip" ? "base64" : "utf8",
 );
 const actualDigest = computeDirectProofDigest(manifest, solution);
 if (actualDigest !== expectedDigest) {

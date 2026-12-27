@@ -43,6 +43,24 @@ pins, receipt = (json.loads(pathlib.Path(p).read_text()) for p in sys.argv[1:])
 if receipt["nanoda"] != {"version": pins["version"], "sha256": pins["linuxX64Sha256"]}:
     raise ValueError("Positive control used a different independent checker")
 PY
+# Exercise archive extraction, transitive imports, linking and both kernels.
+python3 - <<'PYTHON'
+from zipfile import ZipFile
+from pathlib import Path
+src = Path("original.lean").read_text().replace(":= riemannHypothesis", ":= helperBound")
+with ZipFile("control.zip", "w") as archive:
+    archive.writestr("Solution.lean", "import MyProof.Bounds\n" + src)
+    archive.writestr("MyProof/Bounds.lean", "import MyProof.Base\ntheorem helperBound : True := firstBound\n")
+    archive.writestr("MyProof/Base.lean", "import ChallengeDeps.CandidateSpec\ntheorem firstBound : True := riemannHypothesis\n")
+PYTHON
+python3 -I "$here/project.py" unpack control.zip prepared/comparator/Project
+cp prepared/comparator/Project/Solution.lean prepared/comparator/Solution/Candidate.lean
+bash "$here/run-job.sh" "$PWD/prepared" "$PWD/runtime" "$prefix" 12G "$PWD/project.json"
+test -s project.json
+sed -i 's/:= riemannHypothesis/:= by sorry/' prepared/comparator/Project/MyProof/Base.lean
+if bash "$here/run-job.sh" "$PWD/prepared" "$PWD/runtime" "$prefix" 12G "$PWD/project-sorry.json"; then exit 33; fi
+test ! -e project-sorry.json
+mv prepared/comparator/Project project-control
 # The no-RH mode checks exactly three roots. The supplied Main must be unavailable.
 touch prepared/comparator/no-rh
 echo 'import ChallengeDeps' > prepared/comparator/ChallengeDeps/CandidateSpec.lean

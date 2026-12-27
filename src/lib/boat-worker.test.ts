@@ -124,9 +124,9 @@ it.each(["job", "kind", "revision", "checkout", "legacy-checkout"])("refuses to 
   expect(mockedFetch.mock.calls.some(([, init]) => init.method === "PUT")).toBe(false);
 });
 
-it("recovers an inline source rejection using raw UTF-8 bytes and seals the upload last", async () => {
+it.each([false, true])("uses signed file transfer and seals the upload last (large project %s)", async project => {
   const signed = "https://fixture.on.boat.dev/file-transfer/test";
-  const source = "é".repeat(1_000_000);
+  const source = project ? "A".repeat(3_000_000) : "é".repeat(1_000_000);
   mockedFetch.mockImplementation(async (url, init) => {
     const address = String(url);
     if (address === signed) {
@@ -140,6 +140,7 @@ it("recovers an inline source rejection using raw UTF-8 bytes and seals the uplo
       Response.json({ ok: true, sandbox: { environment: "riemann-production", holdsCreatorLogins: false,
         snapshots: false, labels: { service: "riemann", kind: "competitive", job, revision: sha } } });
     const { path } = JSON.parse(init.body);
+    if (project) expect(path.endsWith("/solution")).toBe(false);
     return path.endsWith("/solution") ? Response.json({ code: "invalid_request" }, { status: 400 }) : Response.json({ ok: true });
   });
   await stageBoatFiles(box, "manifest", source, digest, { jobId: job, kind: "competitive", sha });

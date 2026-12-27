@@ -157,3 +157,55 @@ describe("official submission admission", () => {
     expect(mocks.stage).not.toHaveBeenCalled();
   });
 });
+
+it("stages private parts, checks layout without admission, then queues one complete project", async () => {
+  const { POST: parts } = await import("./parts/route");
+  const { zipSync, strToU8 } = await import("fflate");
+  const { partBytes } = await import("@/lib/project-parts");
+  const files = { "Solution.lean": strToU8("import Demo.A\n--" + "x".repeat(1_500_000)),
+    "Demo/A.lean": strToU8("--" + "y".repeat(1_500_000)) };
+  const zip = Buffer.from(zipSync(files, { level: 0 }));
+  const digest = createHash("sha256").update(zip).digest("hex");
+  const blobs = new Map<string,string>();
+  vi.stubGlobal("fetch", async (url: string, init: RequestInit) => {
+    if (init.method === "POST") {
+      const sha = String(blobs.size).padStart(40, "a");
+      blobs.set(sha, JSON.parse(String(init.body)).content);
+      return Response.json({ sha });
+    }
+    return Response.json({ encoding: "base64", content: blobs.get(url.slice(-40)) });
+  });
+  try {
+    const projectParts = [];
+    for (let offset = 0; offset < zip.length; offset += partBytes) {
+      const result = await parts(request({ digest, index: projectParts.length, size: zip.length,
+        data: zip.subarray(offset, offset + partBytes).toString("base64") }));
+      expect(result.status).toBe(201);
+      projectParts.push((await result.json()).part);
+    }
+    expect(projectParts).toHaveLength(2);
+    expect(await (await parts(request({ projectParts }))).json()).toMatchObject({ status: "layout-checked", fileCount: 2 });
+    expect(mocks.enqueue).not.toHaveBeenCalled();
+    const metadata = { ...input, solution: undefined };
+    expect((await POST(request({ ...metadata, projectParts: projectParts.slice(1) }))).status).toBe(400);
+    expect(mocks.enqueue).not.toHaveBeenCalled();
+    expect((await POST(request({ ...metadata, projectParts }))).status).toBe(202);
+    expect(mocks.enqueue).toHaveBeenCalledTimes(1);
+    expect(JSON.parse(mocks.enqueue.mock.calls[0][2].manifest).proof.solution).toBe("proof/Project.zip");
+    expect(mocks.start).toHaveBeenCalledOnce();
+  } finally { vi.unstubAllGlobals(); }
+}, 15000);
+
+it("keeps project uploads behind sign-in, pause and daily admission limits", async () => {
+  const { POST: parts } = await import("./parts/route");
+  mocks.session.mockResolvedValueOnce(null);
+  expect((await parts(request({}))).status).toBe(401);
+  mocks.usage.mockResolvedValueOnce({ used: 5, limit: 5 });
+  expect((await parts(request({}))).status).toBe(429);
+  vi.stubEnv("PROJECT_UPLOADS_PAUSED", "1");
+  expect((await parts(request({}))).status).toBe(503);
+  expect((await POST(request({ projectParts: [] }))).status).toBe(503);
+  expect(mocks.stage).not.toHaveBeenCalled();
+  expect(mocks.enqueue).not.toHaveBeenCalled();
+  expect((await POST(request(input))).status).toBe(202);
+});
