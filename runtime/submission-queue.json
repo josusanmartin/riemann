@@ -9,14 +9,15 @@
     "enqueuedAt": "2026-12-27T01:40:23.999Z",
     "boat": {
       "setupLease": 1798348094547,
-      "retryAt": 1798348184547,
-      "setupIssue": "Waiting for the new record to reach the deployed verifier",
+      "retryAt": 1798348191637,
+      "assignedAt": 1798348101637,
       "allocationPinned": true,
       "baseCommitSha": "a65235a5c74e7ff30bfa24be6770a8c2a60e31d9",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
       "issuedAt": 1798335623998,
-      "startedAt": 1798348094547
+      "startedAt": 1798348094547,
+      "workerId": "bx_khd39f34"
     }
   },
   "pending": [
