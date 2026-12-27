@@ -12,6 +12,14 @@ import {
 
 export const MAX_DIRECT_SOLUTION_BYTES = 2_000_000;
 
+// A project travels as base64 through the existing string-only archive and
+// queue. The digest covers the normalized ZIP bytes, including every module.
+export const PROJECT_PATH = "proof/Project.zip";
+export const MAX_PROJECT_ENCODED = 28_000_000;
+export function isProjectManifest(manifest: string): boolean {
+  return manifest.includes(PROJECT_PATH) && JSON.parse(manifest).proof?.solution === PROJECT_PATH;
+}
+
 export type PreparedDirectSubmission = {
   submission: Submission;
   manifest: string;
@@ -23,11 +31,12 @@ export function computeDirectProofDigest(
   manifest: string,
   solution: string,
 ): string {
+  const project = isProjectManifest(manifest);
   return createHash("sha256")
     .update("submission.json\0")
     .update(manifest)
-    .update("proof/Solution.lean\0")
-    .update(solution)
+    .update(project ? PROJECT_PATH + "\0" : "proof/Solution.lean\0")
+    .update(project ? Buffer.from(solution, "base64") : solution)
     .digest("hex");
 }
 
@@ -36,6 +45,7 @@ export function prepareDirectSubmission(
   authenticatedGithub: string,
   currentRecord: Pick<RecordEntry, "exactRational" | "exactExpression">,
   track: CompetitionTrack = "critical-line",
+  project?: { solution: string },
 ): PreparedDirectSubmission {
   const input: DirectSubmissionInput = directSubmissionInputSchema.parse(rawInput);
   const github = githubLoginSchema.parse(authenticatedGithub);
@@ -65,7 +75,7 @@ export function prepareDirectSubmission(
     author: { github, displayName: input.displayName },
     score: input.score,
     proof: {
-      solution: "proof/Solution.lean",
+      solution: project ? PROJECT_PATH : "proof/Solution.lean",
       theorem: "candidate_critical_line_bound",
       cumulativeTheorem: "candidate_critical_line_bound_cumulative",
       improvementTheorem: "candidate_strict_improvement",
@@ -77,7 +87,8 @@ export function prepareDirectSubmission(
     license: "Apache-2.0",
   });
   const manifest = `${JSON.stringify(submission, null, 2)}\n`;
-  const proofDigest = computeDirectProofDigest(manifest, input.solution);
+  const solution = project?.solution ?? input.solution;
+  const proofDigest = computeDirectProofDigest(manifest, solution);
 
-  return { submission, manifest, solution: input.solution, proofDigest };
+  return { submission, manifest, solution, proofDigest };
 }

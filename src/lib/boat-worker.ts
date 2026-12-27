@@ -199,6 +199,10 @@ export async function stageBoatFiles(
   ]) {
     const destination = `riemann-incoming/${file}`;
     try {
+      // Large project payloads use Boat's signed file endpoint directly.
+      if (file === "solution" && content.length > 2_000_000) {
+        throw new BoatError(413, "project_raw_upload");
+      }
       await api(path, "PUT", { path: destination, content, encoding: "utf8" },
         undefined, 15_000, `Write ${file}`);
     } catch (error) {

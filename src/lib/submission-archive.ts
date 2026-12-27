@@ -9,12 +9,22 @@ import { z } from "zod";
 import { submissionSchema, verificationAttestationSchema, type VerificationAttestation, type Submission } from "@/lib/challenge";
 import {
   computeDirectProofDigest,
-  MAX_DIRECT_SOLUTION_BYTES,
+  MAX_DIRECT_SOLUTION_BYTES, MAX_PROJECT_ENCODED, PROJECT_PATH,
 } from "@/lib/direct-submission";
 
 export const SUBMISSION_ARCHIVE_DIRECTORY = "runtime/submission-archive";
 const ARCHIVE_CONTEXT = "riemann-fail-submission-archive-v1";
-const MAX_ARCHIVE_PAYLOAD_BYTES = MAX_DIRECT_SOLUTION_BYTES * 6 + 250_000;
+const MAX_ARCHIVE_PAYLOAD_BYTES = MAX_PROJECT_ENCODED + 250_000;
+
+function validateSource(path: string, value: string) {
+  if (path === PROJECT_PATH) {
+    if (value.length > MAX_PROJECT_ENCODED || Buffer.from(value, "base64").toString("base64") !== value) {
+      throw new Error("Invalid archived project");
+    }
+  } else if (path !== "proof/Solution.lean" || Buffer.byteLength(value, "utf8") > MAX_DIRECT_SOLUTION_BYTES) {
+    throw new Error("Expected proof/Solution.lean of at most 2 MB");
+  }
+}
 
 const sha256Schema = z.string().regex(/^[0-9a-f]{64}$/);
 const base64Schema = z.string().regex(/^[A-Za-z0-9+/]*={0,2}$/);
@@ -36,7 +46,7 @@ export const submissionArchiveEnvelopeSchema = z
     createdAt: z.string().datetime({ offset: true }),
     nonce: fixedBase64(12),
     authenticationTag: fixedBase64(16),
-    ciphertext: base64Schema.max(20_000_000),
+    ciphertext: base64Schema.max(38_000_000),
   })
   .strict();
 
@@ -51,7 +61,7 @@ export const submissionArchivePayloadSchema = z
     proofDigest: sha256Schema,
     submittedAt: z.string().datetime({ offset: true }),
     manifest: z.string().min(1).max(200_000),
-    solution: z.string().min(1).max(MAX_DIRECT_SOLUTION_BYTES),
+    solution: z.string().min(1).max(MAX_PROJECT_ENCODED),
   })
   .strict();
 
@@ -146,15 +156,10 @@ export function sealSubmissionArchive(
 ): SubmissionArchiveEnvelope {
   const payload = submissionArchivePayloadSchema.parse(input);
   const submission = submissionSchema.parse(JSON.parse(payload.manifest));
-  if (submission.proof.solution !== "proof/Solution.lean") {
-    throw new Error("The archived manifest has an unexpected proof path");
-  }
+  validateSource(submission.proof.solution, payload.solution);
   const actualDigest = computeDirectProofDigest(payload.manifest, payload.solution);
   if (actualDigest !== payload.proofDigest) {
     throw new Error("The archived source does not match its proof digest");
-  }
-  if (Buffer.byteLength(payload.solution, "utf8") > MAX_DIRECT_SOLUTION_BYTES) {
-    throw new Error("The archived Lean source exceeds the 2 MB limit");
   }
   if (nonce.length !== 12) {
     throw new Error("Submission archive nonces must be exactly 12 bytes");
@@ -219,21 +224,20 @@ export function openSubmissionArchive(
   if (actualDigest !== payload.proofDigest) {
     throw new Error("The decrypted source does not match its proof digest");
   }
-  if (Buffer.byteLength(payload.solution, "utf8") > MAX_DIRECT_SOLUTION_BYTES) {
-    throw new Error("The decrypted Lean source exceeds the 2 MB limit");
-  }
+  validateSource(submissionSchema.parse(JSON.parse(payload.manifest)).proof.solution, payload.solution);
   return payload;
 }
 
 export function summarizeSubmissionArchive(
   payload: SubmissionArchivePayload,
 ): SubmissionArchiveSummary {
+  const submission = submissionSchema.parse(JSON.parse(payload.manifest));
   return {
     jobId: payload.jobId,
     proofDigest: payload.proofDigest,
     submittedAt: payload.submittedAt,
-    sourceBytes: Buffer.byteLength(payload.solution, "utf8"),
-    submission: submissionSchema.parse(JSON.parse(payload.manifest)),
+    sourceBytes: Buffer.byteLength(payload.solution, submission.proof.solution === PROJECT_PATH ? "base64" : "utf8"),
+    submission,
   };
 }
 

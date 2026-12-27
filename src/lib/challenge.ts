@@ -173,7 +173,7 @@ export const submissionSchema = z
         solution: z
           .string()
           .max(240)
-          .regex(/^proof\/(?:[A-Za-z][A-Za-z0-9_]*\/)*[A-Za-z][A-Za-z0-9_]*\.lean$/),
+          .regex(/^proof\/(?:Project\.zip|(?:[A-Za-z][A-Za-z0-9_]*\/)*[A-Za-z][A-Za-z0-9_]*\.lean)$/),
         theorem: z.literal("candidate_critical_line_bound"),
         cumulativeTheorem: z.literal("candidate_critical_line_bound_cumulative"),
         improvementTheorem: z.literal("candidate_strict_improvement"),

@@ -51,14 +51,20 @@ export async function GET(
     const archived = await readSubmissionArchive((await params).jobId);
     if (!archived) return json(404, { error: "archive_not_found" });
     const download = new URL(request.url).searchParams.get("download") === "1";
-    const filename = `${archived.summary.submission.id}-Solution.lean`;
-    return new Response(archived.payload.solution, {
+    const project = archived.summary.submission.proof?.solution === "proof/Project.zip";
+    const filename = `${archived.summary.submission.id}-${project ? "Project.zip" : "Solution.lean"}`;
+    const archive = project ? Buffer.from(archived.payload.solution, "base64") : null;
+    const body = archive ? new ReadableStream({ start(c) {
+      for (let i = 0; i < archive.length; i += 65536) c.enqueue(archive.subarray(i, i + 65536));
+      c.close();
+    } }) : archived.payload.solution;
+    return new Response(body, {
       status: 200,
       headers: {
         "Cache-Control": "private, no-store, max-age=0",
-        "Content-Disposition": `${download ? "attachment" : "inline"}; filename="${filename}"`,
+        "Content-Disposition": `${download || project ? "attachment" : "inline"}; filename="${filename}"`,
         "Content-Security-Policy": "default-src 'none'; sandbox",
-        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Type": project ? "application/zip" : "text/plain; charset=utf-8",
         "X-Content-Type-Options": "nosniff",
         "X-Riemann-Proof-Digest": archived.payload.proofDigest,
         "X-Robots-Tag": "noindex, nofollow, noarchive",

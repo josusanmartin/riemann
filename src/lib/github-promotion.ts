@@ -14,7 +14,7 @@ import {
   type VerificationAttestation,
 } from "@/lib/challenge";
 import { assertValidAttestation } from "@/lib/attestation";
-import { computeDirectProofDigest } from "@/lib/direct-submission";
+import { computeDirectProofDigest, PROJECT_PATH } from "@/lib/direct-submission";
 import type { E2BVerificationResult } from "@/lib/e2b-verifier";
 import { publicationDigests, PublicationMaterialUnavailable } from "./publication-material";
 
@@ -148,6 +148,12 @@ class GitHubClient {
     return (await this.request(path, init)).json();
   }
 
+  async project(path: string, ref: string): Promise<string> {
+    const response = await this.request(repositoryApiPath(`contents/${path}?ref=${encodeURIComponent(ref)}`),
+      { headers: { Accept: "application/vnd.github.raw+json" } });
+    return Buffer.from(await response.arrayBuffer()).toString("base64");
+  }
+
   async text(path: string, init: RequestInit = {}): Promise<string> {
     return (await this.request(path, init)).text();
   }
@@ -180,11 +186,11 @@ async function readRecords(
   );
 }
 
-async function createBlob(client: GitHubClient, content: string): Promise<string> {
+async function createBlob(client: GitHubClient, content: string, encoding = "utf-8"): Promise<string> {
   return objectShaSchema.parse(
     await client.json(repositoryApiPath("git/blobs"), {
       method: "POST",
-      body: JSON.stringify({ content, encoding: "utf-8" }),
+      body: JSON.stringify({ content, encoding }),
     }),
   ).sha;
 }
@@ -235,12 +241,12 @@ async function createCommit(
   ).sha;
 }
 
-function evidencePaths(submissionId: string) {
+function evidencePaths(submissionId: string, project = false) {
   const root = `submissions/${submissionId}`;
   return {
     root,
     manifest: `${root}/submission.json`,
-    solution: `${root}/proof/Solution.lean`,
+    solution: `${root}/${project ? PROJECT_PATH : "proof/Solution.lean"}`,
     attestation: `${root}/verification/attestation.json`,
     log: `${root}/verification/verifier.log`,
   };
@@ -295,7 +301,7 @@ function recordForSubmission(
   attestation: VerificationAttestation,
   evidenceCommit: string,
 ): RecordEntry {
-  const paths = evidencePaths(submission.id);
+  const paths = evidencePaths(submission.id, submission.proof.solution === PROJECT_PATH);
   return buildRecordEntry(submission, attestation, {
     sourceUrl: webBlobUrl(evidenceCommit, paths.manifest),
     proofUrl: webBlobUrl(evidenceCommit, paths.solution),
@@ -355,13 +361,13 @@ async function existingPromotion(
   }
 
   const evidenceCommit = parseEvidenceCommit(record, submission.id);
-  const paths = evidencePaths(submission.id);
+  const paths = evidencePaths(submission.id, submission.proof.solution === PROJECT_PATH);
   if (record.proofUrl !== webBlobUrl(evidenceCommit, paths.solution)) {
     throw new Error("An existing record has an unexpected proof URL");
   }
   const [manifest, solution] = await Promise.all([
     readRepositoryFile(client, paths.manifest, evidenceCommit),
-    readRepositoryFile(client, paths.solution, evidenceCommit),
+    submission.proof.solution === PROJECT_PATH ? client.project(paths.solution, evidenceCommit) : readRepositoryFile(client, paths.solution, evidenceCommit),
   ]);
   if (computeDirectProofDigest(manifest, solution) !== proofDigest) {
     throw new UnpublishableResultError(
@@ -521,7 +527,7 @@ export async function promoteVerifiedSubmission(
   const { submission, attestation } = validated;
   assertCurrentRecord(records, submission, input.previousRecordId);
 
-  const paths = evidencePaths(submission.id);
+  const paths = evidencePaths(submission.id, submission.proof.solution === PROJECT_PATH);
   const contract = contractSchema.parse(contractJson);
   const protectedPaths = [...contract.trustedPaths, paths.root];
   const attestationJson = `${JSON.stringify(attestation, null, 2)}\n`;
@@ -557,7 +563,7 @@ export async function promoteVerifiedSubmission(
 
     evidenceBlobs ??= await Promise.all([
       createBlob(client, input.manifest),
-      createBlob(client, input.solution),
+      createBlob(client, input.solution, submission.proof.solution === PROJECT_PATH ? "base64" : "utf-8"),
       createBlob(client, attestationJson),
       createBlob(client, log),
     ]);

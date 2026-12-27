@@ -6,6 +6,8 @@ import { boatSelected, boatConfigured } from "@/lib/boat-worker";
 import { boatProgress } from "@/lib/boat-progress";
 import { reserveBoatJob } from "@/lib/boat-queue";
 import { ZodError } from "zod";
+import { loadProject } from "@/lib/project-parts";
+import { normalizeProject, ProjectError } from "@/lib/project-zip";
 import { getSubmissionSession } from "@/lib/submission-session";
 import { prepareDirectSubmission } from "@/lib/direct-submission";
 import { isGitHubPromotionConfigured } from "@/lib/github-promotion";
@@ -88,8 +90,21 @@ export async function POST(request: Request): Promise<Response> {
   try {
     let prepared;
     try {
-      prepared = prepareDirectSubmission(await readBoundedJson(request), github, currentRecord, track);
+      const raw = await readBoundedJson(request);
+      if (raw && typeof raw === "object" && "projectParts" in raw) {
+        if (process.env.PROJECT_UPLOADS_PAUSED === "1") return noStore(503, { error: "projects_paused", message: "Project uploads paused. No slot used." });
+        if ("solution" in raw) throw new ProjectError("Choose one file or one project.");
+        const { projectParts, ...fields } = raw;
+        // Reject stale claims and invalid metadata before downloading anything.
+        const metadata = { ...fields, solution: "Project.zip" };
+        prepareDirectSubmission(metadata, github, currentRecord, track);
+        const project = await normalizeProject(await loadProject(githubId, projectParts));
+        prepared = prepareDirectSubmission(metadata, github, currentRecord, track, project);
+      } else {
+        prepared = prepareDirectSubmission(raw, github, currentRecord, track);
+      }
     } catch (error) {
+      if (error instanceof ProjectError) return noStore(400, { error: "invalid_project", message: error.message + " No slot used." });
       if (error instanceof SyntaxError) return noStore(400, {
         error: "invalid_submission_json", message: "Send valid UTF-8 JSON with Content-Type: application/json. No slot was used.",
       });

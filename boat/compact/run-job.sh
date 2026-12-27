@@ -33,6 +33,10 @@ chmod 755 "$work"
 install -d -m 755 "$work"/{spec/ChallengeDeps,ref,input/Solution}
 install -d -m 700 -o proofcheck "$work/candidate"
 install -m 444 "$prepared/comparator/Solution/Candidate.lean" "$work/input/Solution/Candidate.lean"
+if [[ -d "$prepared/comparator/Project" ]]; then
+  cp -R "$prepared/comparator/Project/." "$work/input/"
+  rm "$work/input/Solution.lean"
+fi
 # Each module namespace must be rooted in one search directory for the Lean loader.
 ln -s "$runtime/deps/zeta/ChallengeDeps.olean" "$work/spec/ChallengeDeps.olean"
 { echo 'import LegacyFinsetSyntax'; cat "$prepared/comparator/ChallengeDeps/CandidateSpec.lean"; } > "$work/spec/ChallengeDeps/CandidateSpec.lean"
@@ -102,13 +106,22 @@ else:
 rm "$work/spec/write-probe"
 # This directory is the only persistent write destination of the submitted Lean program.
 echo "Compiling the submitted source ($foundation)."
+compile=(lean -j2 --tstack=400000 -o "$work/candidate/Uploaded.olean" Solution/Candidate.lean)
+if [[ -d "$prepared/comparator/Project" ]]; then
+  compile=(/usr/bin/python3 -I "$here/project.py" compile "$work/candidate")
+fi
 isolated proofcheck "$work/input" -p "BindPaths=$work/candidate" -p "ReadWritePaths=$work/candidate" -- \
-  env LEAN_PATH="$clean" lean -j2 --tstack=400000 -o "$work/candidate/Uploaded.olean" Solution/Candidate.lean
+  env LEAN_PATH="$clean" "${compile[@]}"
 # lean encodes the input module name in its olean. Keep its name and expose only that regular file.
 install -d -m 755 "$work/link/Solution"
 [[ -f "$work/candidate/Uploaded.olean" && ! -L "$work/candidate/Uploaded.olean" ]]
 install -m 444 "$work/candidate/Uploaded.olean" "$work/link/Solution/Candidate.olean"
 linked="$work/link:$work/spec:$base"
+if [[ -d "$prepared/comparator/Project" ]]; then
+  # The compiled module directory is visible only after trusted imports and
+  # only to the same unprivileged proof process, read-only during linking.
+  linked="$linked:$work/candidate/modules"
+fi
 if [[ "$foundation" == compact ]]; then
   linked="$runtime/foundation:$linked"
   echo 'import Main' > "$work/link/Bundle.lean"

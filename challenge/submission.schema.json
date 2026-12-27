@@ -32,7 +32,7 @@
       "additionalProperties": false,
       "required": ["solution", "theorem", "cumulativeTheorem", "improvementTheorem"],
       "properties": {
-        "solution": { "type": "string", "maxLength": 240, "pattern": "^proof/(?:[A-Za-z][A-Za-z0-9_]*/)*[A-Za-z][A-Za-z0-9_]*\\.lean$" },
+        "solution": { "type": "string", "maxLength": 240, "pattern": "^proof/(?:Project\\.zip|(?:[A-Za-z][A-Za-z0-9_]*/)*[A-Za-z][A-Za-z0-9_]*\\.lean)$" },
         "theorem": { "const": "candidate_critical_line_bound" },
         "cumulativeTheorem": { "const": "candidate_critical_line_bound_cumulative" },
         "improvementTheorem": { "const": "candidate_strict_improvement" }

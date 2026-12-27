@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import { appendFile, cp, mkdir, readFile, readdir, stat, writeFile } from "node:fs/promises";
 import { basename, join, relative, resolve, sep } from "node:path";
 import contractJson from "../challenge/contract.json";
@@ -59,8 +60,8 @@ async function assertRegularLeanTree(
     }
     totals.files += 1;
     totals.bytes += fileSize;
-    if (totals.files > 256 || totals.bytes > 20_000_000) {
-      throw new Error("A proof tree may contain at most 256 files and 20 MB of Lean source");
+    if (totals.files > 1000 || totals.bytes > 20_000_000) {
+      throw new Error("A proof tree may contain at most 1,000 files and 20 MB of Lean source");
     }
   }
 }
@@ -77,9 +78,14 @@ const proofDirectory = join(submissionDirectory, "proof");
 const solutionPath = resolve(submissionDirectory, submission.proof.solution);
 assertWithin(submissionDirectory, solutionPath, "proof.solution");
 assertWithin(proofDirectory, solutionPath, "proof.solution");
-await assertRegularLeanTree(proofDirectory);
+const project = submission.proof.solution === "proof/Project.zip";
+const projectRoot = join(workspace, "comparator", "Project");
+if (project) {
+  execFileSync("python3", [join(repositoryRoot, "boat/compact/project.py"), "unpack", solutionPath, projectRoot]);
+}
+await assertRegularLeanTree(project ? projectRoot : proofDirectory);
 
-const solution = await readFile(solutionPath, "utf8");
+const solution = await readFile(project ? join(projectRoot, "Solution.lean") : solutionPath, "utf8");
 
 await writeFile(join(workspace, "comparator", "Main.lean"), await readTemplate("Main.lean"));
 

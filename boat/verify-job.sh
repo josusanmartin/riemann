@@ -50,8 +50,15 @@ mkdir -p "$root/input/proof"
 enter_stage check-upload
 staged=false
 for _ in $(seq 1 90); do
-  if [[ -f "$inbox/ready" ]] && cp "$inbox/manifest" "$root/input/submission.json" && cp "$inbox/solution" "$root/input/proof/Solution.lean"; then
-    actual="$({ printf 'submission.json\0'; cat "$root/input/submission.json"; printf 'proof/Solution.lean\0'; cat "$root/input/proof/Solution.lean"; } | sha256sum | cut -d' ' -f1)"
+  if [[ -f "$inbox/ready" ]] && cp "$inbox/manifest" "$root/input/submission.json"; then
+    source_path=proof/Solution.lean
+    if [[ $(node -p "require('$root/input/submission.json').proof.solution") == proof/Project.zip ]]; then
+      source_path=proof/Project.zip
+      base64 --decode "$inbox/solution" > "$root/input/$source_path"
+    else
+      cp "$inbox/solution" "$root/input/$source_path"
+    fi
+    actual="$({ printf 'submission.json\0'; cat "$root/input/submission.json"; printf '%s\0' "$source_path"; cat "$root/input/$source_path"; } | sha256sum | cut -d' ' -f1)"
     if [[ "$actual" == "$digest" ]]; then staged=true; break; fi
   fi
   sleep 2
