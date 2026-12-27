@@ -1,24 +1,25 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-3ff46e42-43ac-4dfa-9913-f82d42a3854f",
-    "jobId": "3ff46e42-43ac-4dfa-9913-f82d42a3854f",
-    "proofDigest": "e4720277fe9f244820c083fb0f7aa3f5bbb73d01142aeb63f85c2ba56110ec67",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "118df44cf0e6427c499651532aac451e40c4dec5fdedea0d329c73924d33bf8f",
-    "enqueuedAt": "2026-12-27T08:52:53.283Z",
-    "boat": {
-      "baseCommitSha": "a65235a5c74e7ff30bfa24be6770a8c2a60e31d9",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
-      "issuedAt": 1798361573283,
-      "startedAt": 1798372810562,
-      "setupLease": 1798372810562,
-      "retryAt": 1798372900562
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "3ff46e42-43ac-4dfa-9913-f82d42a3854f",
+      "proofDigest": "e4720277fe9f244820c083fb0f7aa3f5bbb73d01142aeb63f85c2ba56110ec67",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-27T12:00:14.927Z"
+    },
     {
       "jobId": "f4642b0a-caa1-4629-b81f-e3a76179fc40",
       "proofDigest": "d09953bc20e9437ee598ad4dafd2ab9e473122b0239dcf26b5793e8d4b8298c3",
@@ -3304,24 +3305,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/ada8f0af0433366e8b5dd05b76f211d95085bdde/submissions/knausgard-ten-hw50-order36",
       "completedAt": "2026-11-08T13:11:13.718Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "fdbc3259-e454-40f6-972b-03da4a800c41",
-      "proofDigest": "5309f69df86088173a6bbb5d91624e61e570e59ec11830788acecf1afd61c260",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-08T01:21:02.897Z",
       "logArchived": true
     }
   ],
