@@ -3593,5 +3593,31 @@
     "pullRequestUrl": null,
     "summary": "The asymptotic proportion of distinct zeros on the critical line is at least 85.762386128711% on both (T, 2T] and (0, T]. The denominator counts zeros with multiplicity. This combines Kristian Muri Knausgård’s 217-coordinate simple-zero certificate with the common residual estimate in N Thomson’s Sharp Dyads III, building on Yi Liu. We refit the factors and adjust the Gram matrices for simple and multiple zeros jointly. Lean checks the integer witnesses and the final rational bound with the ranked RH foundation. Use the distinct-zero conclusion directly.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "simple-k30-dual-gram-midpoint-v2",
+    "track": "simple-zeros",
+    "date": "2026-12-27",
+    "author": "Sofia de la Cerda",
+    "github": "SofiaSL",
+    "title": "Certified simple-zero bound 0.715247722574234615286692090801",
+    "method": "Optimize the dyadic Gram factors for 30 detectors. Center the residuals of three multiplicity classes at their midpoint and bound the common error once.",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.715247722574234615286692090801",
+    "scorePercent": "71.5247722574234615286692090801",
+    "exactRational": {
+      "numerator": "58904460458184655282174575738167321602226383883300588317126200595356727560802312117735312179729835958588107750655357927513721048442482686511405437564338716172165059571739422746485264109177906601246891",
+      "denominator": "82355327530694848491634200120788273747083317175480411615212378941552622217141016078893488320455767709202677566428322390988432938707361675305777154330844713422568183591247599810552421312731061356037547"
+    },
+    "exactExpression": "(58904460458184655282174575738167321602226383883300588317126200595356727560802312117735312179729835958588107750655357927513721048442482686511405437564338716172165059571739422746485264109177906601246891 : ℝ) / 82355327530694848491634200120788273747083317175480411615212378941552622217141016078893488320455767709202677566428322390988432938707361675305777154330844713422568183591247599810552421312731061356037547",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/300bbc8f4feca0a523649e65632b5a9af3031507/submissions/simple-k30-dual-gram-midpoint-v2/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/300bbc8f4feca0a523649e65632b5a9af3031507/submissions/simple-k30-dual-gram-midpoint-v2/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "The asymptotic proportion of simple zeros is at least 71.524772257423% on both (T, 2T] and (0, T]. The denominator counts zeros with multiplicity. This combines Kristian Muri Knausgård’s 217-coordinate simple-zero certificate with the common residual estimate in N Thomson’s Sharp Dyads III, building on Yi Liu. We refit the factors and adjust the Gram matrices for simple and multiple zeros jointly. Lean checks the integer witnesses and the final rational bound with the ranked RH foundation. For each interval, twice the distinct line count is at most the sum of the total multiplicity and the simple count. Apply the distinct bound with half the error tolerance.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
