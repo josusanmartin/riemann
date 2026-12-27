@@ -11,7 +11,10 @@
       "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
       "track": "simple-or-double",
       "previousRecordId": "ahrazzle-simple-or-double-full-basis",
-      "issuedAt": 1798336965895
+      "issuedAt": 1798336965895,
+      "startedAt": 1798372797426,
+      "setupLease": 1798372797426,
+      "retryAt": 1798372887426
     }
   },
   "pending": [
@@ -23,13 +26,13 @@
       "submissionKey": "2c401421edcfc55a9779b49b6662f3bbd9d8fd63510a1a0f5078f3536d68aa5e",
       "enqueuedAt": "2026-12-27T08:52:42.897Z",
       "boat": {
+        "setupLease": 1798372797426,
+        "retryAt": 1798372887426,
         "baseCommitSha": "a65235a5c74e7ff30bfa24be6770a8c2a60e31d9",
         "track": "simple-zeros",
         "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple",
         "issuedAt": 1798361562896,
-        "startedAt": 1798372797426,
-        "setupLease": 1798372797426,
-        "retryAt": 1798372887426
+        "startedAt": 1798372797426
       }
     },
     {
