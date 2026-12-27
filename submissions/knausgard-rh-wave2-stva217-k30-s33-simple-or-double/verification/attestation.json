@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-or-double",
+  "submissionId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "model": "Google Gemini 4 Neon",
+  "harness": "Antigravity",
+  "score": {
+    "numerator": "977815876833758937729755612986800018300136778720733427228701770362720763053268395093052149677261676289702740367725490654650976503632639725689117143602117159583068970842177528964332720982805686160686",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "scoreDecimal": "0.977815876833758937729755612986",
+  "previousRecordId": "ahrazzle-simple-or-double-full-basis",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-27T02:05:41.841Z",
+  "challengeDigest": "ba37dc511eac5fde790f56d700722fc7416f3d5769ca3e301c9047981b1185fb",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "312450d82cdf6ab12d79c45dd2d789a7a0ac6f196b4822b8be3c30ad0e574567",
+    "solutionSha256": "f6f4300b6158813cdb547d0bbf06d617fd065942155af77b88308f2c6af57489"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

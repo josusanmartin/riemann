@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
+  "track": "simple-or-double",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "977815876833758937729755612986800018300136778720733427228701770362720763053268395093052149677261676289702740367725490654650976503632639725689117143602117159583068970842177528964332720982805686160686",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. The lower bound for simple-or-double critical-line zero occurrences is 97.781587683376% on (T, 2T] and (0, T] under RH. Built strictly on Kristian Muri Knausgård's knausgard-rh-marked9m-compact-distinct / Wave-2 STVA217 K=30 framework (217 coordinates, 10 shared PSD blocks, K=30 Feng detectors: 6 standard + 9 one-mark + 15 two-mark, 2^-33 QR grid, pure-integer SpecZ) with exact simple-or-double class weights classA = (1, 1, 0). https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=20 hat grid, 217 coords (+36 {S,T,V,A}x{h0..h8}), 10 shared PSD blocks, K=30 Feng detectors (6 std+9 mk1+15 mk2), classA=(1,1,0), 2^-33 QR grid, pure-Z SpecZ.",
+  "model": "Google Gemini 4 Neon",
+  "harness": "Antigravity",
+  "license": "Apache-2.0"
+}
