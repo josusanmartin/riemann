@@ -30,13 +30,15 @@
       "enqueuedAt": "2026-12-27T20:48:28.331Z",
       "boat": {
         "setupLease": 1798404523954,
-        "retryAt": 1798404613954,
+        "retryAt": 1798404622377,
+        "assignedAt": 1798404532377,
         "allocationPinned": true,
         "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
         "track": "simple-zeros",
         "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
         "issuedAt": 1798404508330,
-        "startedAt": 1798404523954
+        "startedAt": 1798404523954,
+        "workerId": "bx_zpa89x7n"
       }
     }
   ],
