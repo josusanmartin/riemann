@@ -106,12 +106,15 @@ else:
 rm "$work/spec/write-probe"
 # This directory is the only persistent write destination of the submitted Lean program.
 echo "Compiling the submitted source ($foundation)."
+compile_start=$SECONDS
 compile=(lean -j2 --tstack=400000 -o "$work/candidate/Uploaded.olean" Solution/Candidate.lean)
 if [[ -d "$prepared/comparator/Project" ]]; then
   compile=(/usr/bin/python3 -I "$here/project.py" compile "$work/candidate")
 fi
 isolated proofcheck "$work/input" -p "BindPaths=$work/candidate" -p "ReadWritePaths=$work/candidate" -- \
   env LEAN_PATH="$clean" "${compile[@]}"
+echo "Source compilation completed in $((SECONDS - compile_start)) seconds."
+link_start=$SECONDS
 # lean encodes the input module name in its olean. Keep its name and expose only that regular file.
 install -d -m 755 "$work/link/Solution"
 [[ -f "$work/candidate/Uploaded.olean" && ! -L "$work/candidate/Uploaded.olean" ]]

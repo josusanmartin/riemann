@@ -146,3 +146,38 @@ it("rejects the retired board before creating a job", () => {
   expect(result.status).toBe(1);
   expect(result.stderr).toContain("Choose a supported --track");
 });
+
+it("splits a large ZIP into private requests and never prints part receipts", async () => {
+  const { zipSync, strToU8 } = await import("fflate");
+  const file = join(dir, "Project.zip");
+  writeFileSync(file, zipSync({ "Solution.lean": strToU8("import Demo.A\n--" + "x".repeat(1_600_000)),
+    "Demo/A.lean": strToU8("--" + "y".repeat(1_600_000)) }, { level: 0 }));
+  const preload = join(dir, "multipart.mjs");
+  writeFileSync(preload, `
+    import assert from "node:assert/strict";
+    let i = 0;
+    globalThis.fetch = async (url, init) => {
+      assert.equal(init.headers.Authorization, "Bearer fixture");
+      assert(Buffer.byteLength(init.body) < 4000000);
+      const body = JSON.parse(init.body);
+      if (i < 2) {
+        assert(url.endsWith("/api/submissions/parts"));
+        assert.equal(body.index, i);
+        return Response.json({ part: "private-receipt" + i++ });
+      }
+      assert.deepEqual(body.projectParts, ["private-receipt0","private-receipt1"]);
+      if (url.endsWith("/api/submissions/parts")) return Response.json({status:"layout-checked"});
+      assert(url.endsWith("/api/submissions?track=simple-or-double"));
+      assert.equal(body.solution, undefined);
+      return Response.json(${JSON.stringify(fixture)});
+    };
+  `);
+  for (const args of [["check-project",file],["submit",file,"--metadata",metadata,"--track","simple-or-double","--accept-license","--receipt",receipt]]) {
+    const result = spawnSync(process.execPath, ["--import", preload, cli, ...args], {
+      encoding: "utf8", env: { ...process.env, RIEMANN_GITHUB_TOKEN: "fixture" },
+    });
+    expect(result.status, result.stderr).toBe(0);
+    expect(result.stdout + result.stderr).not.toContain("private-receipt");
+    expect(JSON.parse(result.stdout).status).toBe(args[0] === "submit" ? "queued" : "layout-checked");
+  }
+});

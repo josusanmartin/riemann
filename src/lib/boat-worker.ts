@@ -198,16 +198,17 @@ export async function stageBoatFiles(
     ["ready", proofDigest],
   ]) {
     const destination = `riemann-incoming/${file}`;
-    try {
-      // Large project payloads use Boat's signed file endpoint directly.
-      if (file === "solution" && content.length > 2_000_000) {
-        throw new BoatError(413, "project_raw_upload");
+    if (file !== "solution" || content.length <= 2_000_000) {
+      try {
+        await api(path, "PUT", { path: destination, content, encoding: "utf8" },
+          undefined, 15_000, `Write ${file}`);
+        continue;
+      } catch (error) {
+        if (file !== "solution" || !(error instanceof BoatError) || ![400, 413].includes(error.status)) throw error;
       }
-      await api(path, "PUT", { path: destination, content, encoding: "utf8" },
-        undefined, 15_000, `Write ${file}`);
-    } catch (error) {
-      if (file !== "solution" || !(error instanceof BoatError) || ![400, 413].includes(error.status)) throw error;
-      // Boat also supports a raw file PUT. It replaces the destination atomically.
+    }
+    {
+      // Large projects and rejected inline writes use an atomic raw PUT.
       // Never copy the worker key to the signed endpoint or follow redirects.
       const ticket = await api(path + "/upload-url", "POST", { path: destination, ttlSeconds: 120 },
         undefined, 15_000, "Request source upload URL");

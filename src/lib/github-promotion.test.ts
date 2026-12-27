@@ -1,5 +1,6 @@
 import { improvingFixtureScore } from "../../scripts/fixture-score";
 import nanodaRelease from "../../boat/compact/nanoda-release.json";
+import { strToU8, zipSync } from "fflate";
 import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
 import {
@@ -103,7 +104,7 @@ function fakeGitHub(
   return { fetchImplementation, requests, blobs, getHead: () => head };
 }
 
-async function fixture(recordsSnapshot = canonicalRecordsSnapshot, track: CompetitionTrack = "critical-line") {
+async function fixture(recordsSnapshot = canonicalRecordsSnapshot, track: CompetitionTrack = "critical-line", project = false) {
   const current = competitionIncumbent(records, track);
   const candidateScore = improvingFixtureScore(current.exactRational);
   const prepared = prepareDirectSubmission(
@@ -119,7 +120,7 @@ async function fixture(recordsSnapshot = canonicalRecordsSnapshot, track: Compet
       acceptLicense: true,
     },
     "direct-solver",
-    current, track,
+    current, track, project ? { solution: Buffer.from(zipSync({ "Solution.lean": strToU8("import Sample.A"), "Sample/A.lean": strToU8("import Init") })).toString("base64") } : undefined,
   );
   const verifiedAt = new Date().toISOString();
   const attestation: VerificationAttestation = {
@@ -402,4 +403,20 @@ describe("automatic GitHub record promotion", () => {
     ).rejects.toThrow("Attested model or harness differs");
     expect(github.requests.some((request) => request.method === "POST")).toBe(false);
   });
+});
+
+it("publishes the binary project ZIP under an immutable evidence path", async () => {
+  const baseCommitSha = "a".repeat(40);
+  const github = fakeGitHub(baseCommitSha);
+  const { prepared, result } = await fixture(canonicalRecordsSnapshot, "simple-zeros", true);
+  const promotion = await promoteVerifiedSubmission({
+    baseCommitSha, previousRecordId: result.attestation.previousRecordId,
+    proofDigest: prepared.proofDigest, issuedAt: Date.now() - 1000, result,
+    manifest: prepared.manifest, solution: prepared.solution,
+  }, { token: "test-token", fetchImplementation: github.fetchImplementation });
+  expect(github.requests).toContainEqual(expect.objectContaining({
+    body: { content: prepared.solution, encoding: "base64" },
+  }));
+  const proof = promotion.evidenceCommitSha + "/submissions/direct-record-test/proof/Project.zip";
+  expect([...github.blobs.values()].some(value => value.includes(proof))).toBe(true);
 });

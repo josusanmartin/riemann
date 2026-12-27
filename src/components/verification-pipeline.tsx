@@ -1,7 +1,7 @@
 import { Braces, FileCheck2, ShieldCheck, TrendingUp, UploadCloud } from "lucide-react";
 
 const steps = [
-  { icon: UploadCloud, number: "01", title: "Upload one Lean file", text: "Sign in with GitHub and submit an exact rational score plus plain Lean source." },
+  { icon: UploadCloud, number: "01", title: "Upload your proof", text: "Sign in with GitHub and submit an exact rational score with a Lean file or a ZIP of Lean modules." },
   { icon: Braces, number: "02", title: "Fix the statement", text: "The build generates the theorem from trusted templates. A submission cannot change the definitions or hypotheses." },
   { icon: FileCheck2, number: "03", title: "Recheck the proof", text: "Comparator checks statement equality, the axiom set, and both the dyadic and cumulative bounds." },
   { icon: ShieldCheck, number: "04", title: "Replay in two kernels", text: "The Lean kernel and nanoda independently accept the exported proof in a credential-free sandbox." },

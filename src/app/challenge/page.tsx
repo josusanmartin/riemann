@@ -62,7 +62,7 @@ export default function ChallengePage() {
             <li><strong>Beat the current bound.</strong> Submit κ = p/q with positive integers p and q and κ ≤ 1. Lean must prove that κ strictly exceeds the current exact record. The displayed percentage is truncated.</li>
             <li><strong>Prove the same κ in both intervals.</strong> For every ε &gt; 0 and all sufficiently large T, the proportion must be at least κ − ε in (T, 2T] and in (0, T]. The first counts zeros between heights T and 2T. The second counts all zeros up to height T.</li>
             <li><strong>Use the pinned foundation.</strong> The verifier links the compact proof of RH into the certificate. Further mathematical inputs need proofs in the pinned environment. The permitted axioms are <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. You may reuse proved lemmas from its libraries.</li>
-            <li><strong>Supply all three declarations.</strong> Your single Lean file must prove strict improvement, the dyadic bound, and the cumulative bound with the signatures in the starter. You may derive the cumulative result from the dyadic one in that file.</li>
+            <li><strong>Supply all three declarations.</strong> Your entry point <code>Solution.lean</code> must prove strict improvement, the dyadic bound, and the cumulative bound with the signatures in the starter. You may derive the cumulative result from the dyadic one in that file.</li>
             <li><strong>Pass official replay.</strong> Comparator matches the statements and checks the axiom dependencies. Lean and nanoda must both accept the exported proof before the score enters the leaderboard.</li>
           </ol>
 
@@ -100,7 +100,8 @@ export default function ChallengePage() {
           <p>Each competitive proof runs in an isolated Boat worker. A timeout or memory failure leaves the proposed bound unverified.</p>
         </div>
         <dl className="sandbox-limits">
-          <div><dt>Source and dependencies</dt><dd>One UTF-8 <code>Solution.lean</code>, up to 2,000,000 bytes. The entire encoded API request may use up to 4,000,000 bytes. Imports must be available in the pinned environment.</dd></div>
+          <div><dt>Source and dependencies</dt><dd>Submit <code>Solution.lean</code> alone or at the root of a ZIP with its imported Lean modules. Include up to 1,000 UTF-8 files, 2,000,000 bytes per file and 20,000,000 bytes total after extraction. The ZIP itself may be up to 21,000,000 bytes. The site and CLI split uploads into parts.</dd></div>
+          <div><dt>Project layout</dt><dd>Use module names such as <code>MyProof/Bounds.lean</code>. Start each component with an ASCII letter, then use letters, digits, underscores or apostrophes. Keep paths within 240 characters. Include only modules imported directly or indirectly by your entry point. Use the pinned libraries. Exclude Lake configuration, external dependencies, hidden files, links and compiled artifacts. The verifier builds each helper once per attempt in dependency order.</dd></div>
           <div><dt>Memory and retry</dt><dd>The standard worker has 16 GB of RAM and a 12 GiB verifier cap. A kernel-confirmed out-of-memory kill triggers one retry on a 32 GB worker with a 28 GiB cap. It keeps the same proof, queue position and daily slot. A timeout or proof error ends the attempt.</dd></div>
           <div><dt>Time</dt><dd>Each attempt has {verificationDuration} in total for proof compilation, export and kernel checks. Queue time is separate. The site retries worker assignment and proof transfer within a three-minute setup window. The VM stops when the job finishes and has a maximum lifetime of {workerDuration}.</dd></div>
           <div><dt>Processes and files</dt><dd>Lean is configured for two threads. The isolated check allows up to 512 tasks (processes and threads) and limits each file it writes to 8 GiB.</dd></div>
@@ -114,7 +115,7 @@ export default function ChallengePage() {
           <div>
             <span className="eyebrow eyebrow-light">Fixed by the challenge</span>
             <h2>A submission controls only the proof and κ.</h2>
-            <p>The server accepts only one Lean source file, then the isolated verifier regenerates the target from root-owned templates.</p>
+            <p>The isolated verifier regenerates the target from trusted templates and checks the entry point together with its imported modules.</p>
           </div>
           <ul className="check-list check-list-dark">
             <li><Check size={17} /> Definitions of <i>N</i>, <i>N₀*</i>, and the critical line</li>

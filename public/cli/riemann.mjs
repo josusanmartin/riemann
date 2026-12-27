@@ -42,6 +42,9 @@ const help = `Riemann proof submissions · Node.js 22+
   node riemann.mjs record [--track critical-line|simple-zeros|simple-or-double|second-moment]
   Add --track simple-zeros to submit to the simple-zero leaderboard.
   node riemann.mjs submit Solution.lean --metadata candidate.json --dry-run
+  node riemann.mjs check-project Project.zip  (uploads for layout validation only)
+  node riemann.mjs submit Project.zip --metadata candidate.json --accept-license [--track BOARD]
+  ZIPs need Solution.lean at the root and only imported Lean sources (1,000 files, 20 MB total, 2 MB each).
   node riemann.mjs submit Solution.lean --metadata candidate.json --accept-license [--receipt FILE]
   node riemann.mjs status RECEIPT [--wait] [--log]
   node riemann.mjs active [--track BOARD] [--receipt FILE]
@@ -110,7 +113,7 @@ async function api(path, { authenticated = true, body, jobToken, credential } = 
   return data;
 }
 
-async function utf8(path, limit) {
+async function fileBytes(path, limit) {
   const file = await open(path, constants.O_RDONLY | constants.O_NONBLOCK);
   try {
     const stat = await file.stat();
@@ -123,10 +126,30 @@ async function utf8(path, limit) {
       size += bytesRead;
     }
     if (size > limit) fail(`File exceeds ${limit} bytes: ${path}`);
-    return new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(bytes.subarray(0, size));
+    return bytes.subarray(0, size);
   } finally {
     await file.close();
   }
+}
+
+async function utf8(path, limit) {
+  return new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(await fileBytes(path, limit));
+}
+
+async function stageZip(bytes, credential) {
+  const digest = createHash("sha256").update(bytes).digest("hex");
+  const parts = [];
+  const step = 2_700_000;
+  for (let offset = 0; offset < bytes.length; offset += step) {
+    const data = bytes.subarray(offset, offset + step).toString("base64");
+    const result = await api("/api/submissions/parts", {
+      credential, body: JSON.stringify({ digest, index: parts.length, size: bytes.length, data }),
+    });
+    if (!result.part) fail("Project part unavailable. No submission was created.");
+    parts.push(result.part);
+    trace("project-part", { completed: parts.length, total: Math.ceil(bytes.length / step) });
+  }
+  return parts;
 }
 
 async function buildSubmission(solutionFile, metadataFile) {
@@ -143,6 +166,11 @@ async function buildSubmission(solutionFile, metadataFile) {
   const { numerator, denominator } = m.score ?? {};
   if (!m.score || Object.keys(m.score).length !== 2 || [numerator, denominator].some(v => typeof v !== "string" || !/^[1-9]\d{0,199}$/.test(v))) fail("score requires positive numerator and denominator strings of at most 200 digits.");
   if (BigInt(numerator) > BigInt(denominator)) fail("The bound cannot exceed one.");
+  if (solutionFile.toLowerCase().endsWith(".zip")) {
+    const zip = await fileBytes(solutionFile, 21_000_000);
+    if (zip.length < 22 || zip.readUInt32LE(0) !== 0x04034b50) fail("Choose a standard ZIP containing Solution.lean.");
+    return { id: m.id, metadata: m, score: m.score, zip };
+  }
   const solution = await utf8(solutionFile, 2_000_000);
   if (!solution.trim()) fail("The Lean file is empty.");
   const body = JSON.stringify({ ...m, solution, acceptLicense: true });
@@ -181,15 +209,27 @@ async function submit(solution, opts) {
   const prepared = await buildSubmission(solution, opts.metadata);
   const query = trackQuery(opts.track);
   if (opts["dry-run"]) {
+    if (prepared.zip) return { status: "zip-header-checked", track: opts.track ?? "critical-line",
+      submissionId: prepared.id, score: prepared.score, zipBytes: prepared.zip.length,
+      message: "Only the metadata, ZIP header and upload size were checked. The server validates extracted source before queue admission." };
     return { status: "validated-locally", track: opts.track ?? "critical-line", submissionId: prepared.id, score: prepared.score, sourceBytes: prepared.sourceBytes };
   }
   if (!opts["accept-license"]) fail("Publishing accepted source requires --accept-license (Apache-2.0).");
   const credential = await currentCredential();
   const receipt = await newReceipt(opts.receipt);
+  let admitting = false;
   try {
-    const result = await api("/api/submissions" + query, { body: prepared.body, credential });
+    const body = prepared.zip
+      ? JSON.stringify({ ...prepared.metadata, projectParts: await stageZip(prepared.zip, credential), acceptLicense: true })
+      : prepared.body;
+    admitting = true;
+    const result = await api("/api/submissions" + query, { body, credential });
     return await saveReceipt(receipt, result);
   } catch (error) {
+    if (!admitting) {
+      console.error("Project transfer stopped before admission. No slot used.");
+      throw error;
+    }
     const beforeAdmission = ["submissions_paused", "verifier_unavailable", "automation_unavailable",
       "deployment_identity_unavailable", "job_signing_unavailable", "verifier_template_stale", "verification_queue_full"];
     if (!(error instanceof ApiError) || (error.status >= 500 && !beforeAdmission.includes(error.code))) {
@@ -406,9 +446,16 @@ async function main() {
     : cmd === "active" ? { track: { type: "string" }, receipt: { type: "string" } } : {};
   const { values, positionals } = parseArgs({ args, options: { ...options, verbose: { type: "boolean" } }, allowPositionals: true });
   verbose = Boolean(values.verbose);
-  if (positionals.length !== (["submit", "status"].includes(cmd) ? 1 : 0)) fail("Unexpected arguments. Run with --help.");
+  if (positionals.length !== (["submit", "status", "check-project"].includes(cmd) ? 1 : 0)) fail("Unexpected arguments. Run with --help.");
   let result;
   if (cmd === "login") result = await login(values);
+  else if (cmd === "check-project") {
+    const bytes = await fileBytes(positionals[0], 21_000_000);
+    if (bytes.length < 22 || bytes.readUInt32LE(0) !== 0x04034b50) fail("Choose a standard ZIP containing Solution.lean.");
+    const credential = await currentCredential();
+    const parts = await stageZip(bytes, credential);
+    result = await api("/api/submissions/parts", { body: JSON.stringify({ projectParts: parts }), credential });
+  }
   else if (cmd === "library") {
     trackQuery(values.track);
     const query = new URLSearchParams();

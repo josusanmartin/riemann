@@ -67,6 +67,30 @@ type RecoveryPayload = Omit<StatusPayload, "status"> & {
 };
 
 const MAX_FILE_BYTES = 2_000_000;
+
+async function stageProject(file: File, progress: (message: string) => void) {
+  const bytes = await file.arrayBuffer();
+  const sha = await crypto.subtle.digest("SHA-256", bytes);
+  const digest = Array.from(new Uint8Array(sha), b => b.toString(16).padStart(2, "0")).join("");
+  const step = 2_700_000;
+  const projectParts: unknown[] = [];
+  for (let offset = 0; offset < bytes.byteLength; offset += step) {
+    progress(`Uploading project · part ${projectParts.length + 1} of ${Math.ceil(file.size / step)}`);
+    const data = await new Promise<string>((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(String(reader.result).split(",")[1]);
+      reader.onerror = () => reject(new Error("Cannot read the selected project. No slot used."));
+      reader.readAsDataURL(new Blob([bytes.slice(offset, offset + step)]));
+    });
+    const res = await fetch("/api/submissions/parts", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ size: file.size, index: projectParts.length, digest, data }) });
+    const result = await res.json().catch(() => null);
+    if (!res.ok || !result?.part) throw new Error(result?.message ?? `Upload failed (HTTP ${res.status}). No slot used.`);
+    projectParts.push(result.part);
+  }
+  progress("Checking project layout and source sizes…");
+  return { projectParts };
+}
 const ACTIVE_JOB_STORAGE_PREFIX = "riemann.fail:active-verification:v1";
 
 const feedbackStageLabels: Record<string, string> = {
@@ -140,6 +164,9 @@ export function DirectSubmissionForm({
   flowTestAvailable: boolean;
 }) {
   const [solution, setSolution] = useState("");
+  const [project, setProject] = useState<File | null>(null);
+  const [checking, setChecking] = useState(false);
+  const [layout, setLayout] = useState("");
   const [phase, setPhase] = useState<JobPhase>("idle");
   const [message, setMessage] = useState("");
   const [log, setLog] = useState("");
@@ -150,7 +177,7 @@ export function DirectSubmissionForm({
   const pollGeneration = useRef(0);
   const storageKey = `${ACTIVE_JOB_STORAGE_PREFIX}:${github.toLowerCase()}:${track}`;
   const excerpt = phase === "rejected" ? privateDiagnostic(log) : undefined;
-  const busy = ["starting", "queued", "allocation", "staging", "running"].includes(phase);
+  const busy = checking || ["starting", "queued", "allocation", "staging", "running"].includes(phase);
 
   function replaceEditorSource(nextSource: string, nextMessage: string): void {
     setSolution(nextSource);
@@ -316,7 +343,7 @@ export function DirectSubmissionForm({
     setEvidenceUrl("");
     const normalizedSolution = solution.replace(/\r\n?/g, "\n").trim();
     const normalizedFlowTest = flowTestSource.replace(/\r\n?/g, "\n").trim();
-    if (normalizedSolution === normalizedFlowTest) {
+    if (!project && normalizedSolution === normalizedFlowTest) {
       setPhase("error");
       setMessage(
         flowTestAvailable
@@ -336,14 +363,14 @@ export function DirectSubmissionForm({
       return;
     }
     const starterPlaceholders = solution.match(/^\s{2}sorry\s*$/gm)?.length ?? 0;
-    if (starterPlaceholders > 0) {
+    if (!project && starterPlaceholders > 0) {
       setPhase("error");
       setMessage(
         `Replace the ${starterPlaceholders} starter sorry placeholder${starterPlaceholders === 1 ? "" : "s"} before verifying. Nothing was submitted, so no daily slot was used.`,
       );
       return;
     }
-    if (new Blob([solution]).size > MAX_FILE_BYTES) {
+    if (!project && new Blob([solution]).size > MAX_FILE_BYTES) {
       setPhase("error");
       setMessage("Solution.lean exceeds the 2 MB source limit.");
       return;
@@ -370,7 +397,7 @@ export function DirectSubmissionForm({
           method: form.get("method"),
           model: model || null,
           harness: harness || null,
-          solution,
+          ...(project ? await stageProject(project, setMessage) : { solution }),
           acceptLicense: form.get("acceptLicense") === "on",
         }),
       });
@@ -401,15 +428,44 @@ export function DirectSubmissionForm({
     }
   }
 
+  async function checkLayout() {
+    if (!project || busy) return;
+    setChecking(true);
+    try {
+      const parts = await stageProject(project, setLayout);
+      const response = await fetch("/api/submissions/parts", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(parts),
+      });
+      const result = await response.json();
+      if (!response.ok || result.status !== "layout-checked") throw new Error(result.message || "Could not check the ZIP.");
+      setLayout(`ZIP checked · ${result.fileCount} files · ${result.sourceBytes.toLocaleString()} source bytes. No compilation or slot used.${result.starterPlaceholder ? " Replace the starter sorry placeholders before submitting." : ""}`);
+    } catch (error) {
+      setLayout(error instanceof Error ? error.message : "Could not check the ZIP. No slot used.");
+    } finally { setChecking(false); }
+  }
+
   async function loadFile(event: React.ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0];
     if (!file) return;
+    event.target.value = "";
+    setLayout("");
+    if (file.name.toLowerCase().endsWith(".zip")) {
+      if (file.size < 22 || file.size > 21_000_000) {
+        setPhase("error");
+        setMessage("Choose a ZIP of at most 21 MB containing up to 20 MB of Lean source.");
+        return;
+      }
+      setProject(file);
+      replaceEditorSource(solution, "Project selected. The server checks its contents before queue admission.");
+      return;
+    }
     if (!file.name.endsWith(".lean") || file.size > MAX_FILE_BYTES) {
       setPhase("error");
       setMessage("Choose one .lean source file no larger than 2 MB.");
       event.target.value = "";
       return;
     }
+    setProject(null);
     replaceEditorSource(
       await file.text(),
       `${file.name} loaded into the source editor.`,
@@ -417,6 +473,7 @@ export function DirectSubmissionForm({
   }
 
   function loadStarterTemplate(): void {
+    setProject(null);
     replaceEditorSource(
       starterSource,
       "Starter loaded. Replace all three sorry placeholders before submitting.",
@@ -467,7 +524,7 @@ export function DirectSubmissionForm({
 
       <div className="lean-source-field">
         <div className="lean-source-heading">
-          <div><FileCode2 size={20} /><span>proof/Solution.lean</span></div>
+          <div><FileCode2 size={20} /><span>{project ? "Lean project" : "Solution.lean"}</span></div>
           <div className="lean-source-actions">
             <button
               className="starter-picker"
@@ -478,11 +535,22 @@ export function DirectSubmissionForm({
               <FilePlus2 size={15} /> Use starter
             </button>
             <label className="file-picker">
-              <Upload size={15} /> Upload .lean
-              <input type="file" accept=".lean,text/plain" onChange={loadFile} disabled={busy} />
+              <Upload size={15} /> Choose .lean or .zip
+              <input type="file" accept=".lean,.zip,application/zip,text/plain" onChange={loadFile} disabled={busy} />
             </label>
           </div>
         </div>
+        {project ? <div className="selected-project">
+          <strong>{project.name}</strong>
+          <span>{project.size.toLocaleString()} bytes · ZIP archive</span>
+          <p>Only this ZIP will be submitted. Its root must contain Solution.lean and all the local modules it imports.</p>
+          <button type="button" className="starter-picker" disabled={busy} onClick={checkLayout}>Upload and check ZIP without submitting</button>
+          <span role="status">{layout}</span>
+          <button type="button" className="starter-picker" disabled={busy} onClick={() => {
+            setProject(null);
+            replaceEditorSource(solution, "Restored the single-file editor.");
+          }}>Remove ZIP and return to editor</button>
+        </div> : <>
         <textarea
           aria-label="Lean source"
           className="lean-editor"
@@ -503,13 +571,13 @@ export function DirectSubmissionForm({
         <div className="source-meter">
           <span>{new Blob([solution]).size.toLocaleString()} / {MAX_FILE_BYTES.toLocaleString()} bytes</span>
           <span>Plain Lean source only</span>
-        </div>
+        </div></>}
       </div>
 
       <p>Every admitted upload enters the encrypted maintainer archive, including failed attempts. The archive currently has no automatic expiry. <a className="text-link" href="/privacy">Privacy and data use</a></p>
       <label className="license-consent">
         <input name="acceptLicense" type="checkbox" required disabled={busy} />
-        <span>If accepted, I authorize publication of this Lean source under Apache-2.0 with my GitHub login, submitted attribution and verification evidence.</span>
+        <span>If accepted, I authorize publication of all submitted Lean source files under Apache-2.0 with my GitHub login, submitted attribution and verification evidence.</span>
       </label>
 
       <div className={`verification-job-card ${phase}`} aria-live="polite">
@@ -523,7 +591,7 @@ export function DirectSubmissionForm({
           {digest && <code>sha256:{digest}</code>}
           {evidenceUrl && <a href={evidenceUrl} target="_blank" rel="noreferrer">Open immutable evidence</a>}
         </div>
-        <button className="button button-dark" type="submit" disabled={busy || !solution}>
+        <button className="button button-dark" type="submit" disabled={busy || (!project && !solution)}>
           {phase === "starting" ? "Sending…" : phase === "queued" ? "Queued…" : busy ? "Checking…" : "Submit competitive proof"}
         </button>
       </div>

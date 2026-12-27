@@ -99,8 +99,7 @@ export default async function SubmissionsIndexPage({ searchParams }: { searchPar
         <div className="submissions-open">
           <UploadCloud size={20} />
           <p>
-            <strong>Working on a candidate?</strong> Submit one Lean file directly;
-            no repository fork or pull request is required.
+            <strong>Working on a candidate?</strong> Upload a Lean file or project ZIP directly from the submission form.
           </p>
           <Link className="button button-dark" href={track ? `/submit?track=${track}` : "/challenges"}>
             {track ? "Submit a proof" : "Choose a challenge"} <ArrowRight size={15} />

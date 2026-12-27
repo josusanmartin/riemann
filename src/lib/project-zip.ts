@@ -17,6 +17,7 @@ export async function normalizeProject(input: Buffer) {
   const sources = new Map<string, Uint8Array>();
   const names = new Set<string>();
   let total = 0;
+  let starterPlaceholder = false;
   try {
     if (zip.entryCount > 3000) throw new ProjectError("Too many ZIP entries.");
     for await (const entry of zip.eachEntry()) {
@@ -55,6 +56,7 @@ export async function normalizeProject(input: Buffer) {
       if (n !== entry.uncompressedSize || crc32(bytes) !== entry.crc32) throw new ProjectError("Invalid ZIP checksum or length.");
       const text = new TextDecoder("utf-8", { fatal: true }).decode(bytes);
       if (text.includes("\0") || (path === "Solution.lean" && !text.trim())) throw new ProjectError("Use UTF-8 Lean text and a nonempty Solution.lean.");
+      if (path === "Solution.lean" && /^  sorry\s*$/m.test(text)) starterPlaceholder = true;
       sources.set(path, bytes);
     }
   } catch (error) {
@@ -65,5 +67,5 @@ export async function normalizeProject(input: Buffer) {
   const sorted = Object.fromEntries([...sources.entries()].sort(([a],[b]) => a < b ? -1 : 1));
   const canonical = Buffer.from(zipSync(sorted, { level: 0, mtime: new Date(2000, 0, 1) }));
   if (canonical.length > maxZipBytes) throw new ProjectError("The normalized ZIP exceeds 21 MB.");
-  return { solution: canonical.toString("base64"), sourceBytes: total, fileCount: sources.size };
+  return { solution: canonical.toString("base64"), sourceBytes: total, fileCount: sources.size, starterPlaceholder };
 }

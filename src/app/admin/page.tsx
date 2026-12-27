@@ -74,7 +74,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
             <dt>Proof SHA-256</dt><dd><code>{selected.digest}</code></dd>
             <dt>Source size</dt><dd>{submission.sourceBytes.toLocaleString("en-US")} bytes</dd>
           </dl>
-          <div className={styles.actions}><a href={`/api/admin/submission-archive/${selected.sourceId}?download=1`}>Download Lean source</a>
+          <div className={styles.actions}><a href={`/api/admin/submission-archive/${selected.sourceId}?download=1`}>Download source</a>
             {"hasLog" in selected && selected.hasLog && <a href={`/api/admin/submission-archive/${selected.jobId}?log=1`}>Recorded verifier log</a>}
             <Link href={pageLink(page)}>Close details</Link>
           </div>

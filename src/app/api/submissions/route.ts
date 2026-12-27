@@ -99,6 +99,7 @@ export async function POST(request: Request): Promise<Response> {
         const metadata = { ...fields, solution: "Project.zip" };
         prepareDirectSubmission(metadata, github, currentRecord, track);
         const project = await normalizeProject(await loadProject(githubId, projectParts));
+        if (project.starterPlaceholder) throw new ProjectError("Replace the starter sorry placeholders in Solution.lean.");
         prepared = prepareDirectSubmission(metadata, github, currentRecord, track, project);
       } else {
         prepared = prepareDirectSubmission(raw, github, currentRecord, track);
