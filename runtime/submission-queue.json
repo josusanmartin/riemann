@@ -9,13 +9,12 @@
     "enqueuedAt": "2026-12-27T01:40:23.999Z",
     "boat": {
       "setupLease": 1798348063403,
-      "retryAt": 1798348153403,
+      "retryAt": 1798348077400,
       "setupIssue": "Waiting for the new record to reach the deployed verifier",
       "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
-      "issuedAt": 1798335623998,
-      "startedAt": 1798348063403
+      "issuedAt": 1798335623998
     }
   },
   "pending": [
