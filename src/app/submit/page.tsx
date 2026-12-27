@@ -173,6 +173,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
           <div className="template-actions">
             <a className="button button-dark" href={`/templates/project?track=${track}`} download="Project.zip"><Download size={17} /> Download starter ZIP</a>
             <Link className="text-link" href="/challenge#sandbox">Project rules →</Link>
+            <Link className="text-link" href="/changelog#project-uploads">What changed</Link>
           </div>
         </div>
         <div className="project-example">

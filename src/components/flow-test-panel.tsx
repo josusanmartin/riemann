@@ -223,9 +223,9 @@ export function FlowTestPanel({
           the candidate at <code>2/3</code>, then replays Anthropic&apos;s checked
           dyadic and cumulative theorems. It uses the pinned production verifier,
           Comparator, Lean, and nanoda, but never promotes a record and does not
-          consume the daily competitive allowance. A complete two-kernel
-          replay can take up to about 55 minutes; the runner reports its live
-          stage while it works.
+          consume the daily competitive allowance. Allow up to three hours for
+          verification, plus worker setup. The result appears here when both
+          kernels finish.
         </p>
         <div className="flow-test-links">
           <a className="button button-dark" href={downloadPath} download="Solution.lean">

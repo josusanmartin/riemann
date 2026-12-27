@@ -323,6 +323,12 @@ h3 {
   font-weight: 700;
 }
 
+@media (min-width: 781px) and (max-width: 950px) {
+  .header-inner { gap: 12px; }
+  .header-auth .user-handle { display: none; }
+  .header-inner .desktop-nav { gap: 14px; }
+}
+
 .desktop-nav a:hover {
   color: var(--ink);
 }

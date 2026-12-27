@@ -12,6 +12,7 @@ export default function Challenges() {
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>
     <h1>Challenges</h1>
     <p className={styles.lede}>Choose a quantity to improve. Every ranked proof covers both height intervals and is replayed by Lean and nanoda.</p>
+    <Link className="text-link" href="/changelog#project-uploads">New · Submit a multi-file Lean project →</Link>
     <div className={styles.boards}>
       {competitionTrackSchema.options.map(track => {
         const item = competitions[track];
