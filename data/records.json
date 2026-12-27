@@ -3541,5 +3541,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. The lower bound for simple-or-double critical-line zero occurrences is 97.781587683376% on (T, 2T] and (0, T] under RH. Built strictly on Kristian Muri Knausgård's knausgard-rh-marked9m-compact-distinct / Wave-2 STVA217 K=30 framework (217 coordinates, 10 shared PSD blocks, K=30 Feng detectors: 6 standard + 9 one-mark + 15 two-mark, 2^-33 QR grid, pure-integer SpecZ) with exact simple-or-double class weights classA = (1, 1, 0). https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
+    "track": "critical-line",
+    "date": "2026-12-27",
+    "author": "Kristian Muri Knausgård",
+    "github": "kristianmk",
+    "title": "Certified critical-line bound 0.857618924472699379436234929537",
+    "method": "P=20 hat grid, 217 coords (+36 {S,T,V,A}x{h0..h8}), 10 shared PSD blocks (GReY1/GImY1 merged), K=30 Feng detectors (6 std+9 mk1+15 mk2), 2^-33 QR grid, pure-Z SpecZ kernel.",
+    "model": "Google Gemini 4 Neon",
+    "harness": "Antigravity",
+    "scoreDecimal": "0.857618924472699379436234929537",
+    "scorePercent": "85.7618924472699379436234929537",
+    "exactRational": {
+      "numerator": "1715237848945398758872469859074851529257181649751564780628059009836068003088153511245413828809734732660765588809562544099575780001239880889163195377665958452200643042416708744276184246789269896580115",
+      "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(1715237848945398758872469859074851529257181649751564780628059009836068003088153511245413828809734732660765588809562544099575780001239880889163195377665958452200643042416708744276184246789269896580115 : ℝ) / 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/3d5d20bb8e7776bc27f0a0139cb873a09981b58e/submissions/knausgard-rh-wave2-stva217-k30-s33-distinct-v16/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/3d5d20bb8e7776bc27f0a0139cb873a09981b58e/submissions/knausgard-rh-wave2-stva217-k30-s33-distinct-v16/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Contribution by Kristian Muri Knausgård. The lower bound for distinct critical-line zeros is 85.761892447270% on (T, 2T] and (0, T] under RH. Extends knausgard-rh-marked9m-compact-distinct with 36 {S,T,V,A}×{h0..h8} product coordinates (217 coords total, 10 shared PSD blocks with GReY1/GImY1 merged into Ue/Uo) and 15 two-mark Feng detectors (K=30 total: 6 standard tapers, 9 one-mark, 15 two-mark) with exact pure-integer SpecZ Gram/moment certification and piecewise-polynomial hat pairings on the 2^-33 QR factor grid. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
