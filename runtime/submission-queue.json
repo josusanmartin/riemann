@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-cc32e95a-9948-4bac-8bee-16350d938726",
-    "jobId": "cc32e95a-9948-4bac-8bee-16350d938726",
+    "sandboxId": "boat-c67e097f-1e17-4f94-9b37-aee9eb01f68d",
+    "jobId": "c67e097f-1e17-4f94-9b37-aee9eb01f68d",
     "proofDigest": "6c451dfa6b45ef44c571ae3d3f0eb671c423dee9bc0af8161a48edc63a1e1c29",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
     "submissionKey": "61db565cf9bcbb196e255e7101c53c563a20722c676a6eb560ebf64265a09857",
     "enqueuedAt": "2026-12-27T20:48:27.240Z",
+    "recoveredJobIds": [
+      "cc32e95a-9948-4bac-8bee-16350d938726"
+    ],
     "boat": {
-      "setupLease": 1798404545610,
-      "retryAt": 1798404635610,
-      "assignedAt": 1798404521534,
-      "stagedAt": 1798404554259,
-      "allocationPinned": true,
+      "memoryReplayOf": "cc32e95a-9948-4bac-8bee-16350d938726",
+      "retiredWorkerId": "bx_mqhfbykh",
       "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
       "track": "critical-line",
       "previousRecordId": "distinct-k30-dual-gram-midpoint-v2",
-      "issuedAt": 1798404507239,
-      "startedAt": 1798404514577,
-      "workerId": "bx_mqhfbykh",
-      "uploaded": true
+      "issuedAt": 1798408939971
     }
   },
   "pending": [
