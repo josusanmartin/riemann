@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
+  "track": "critical-line",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "1715237848945398758872469859074851529257181649751564780628059009836068003088153511245413828809734732660765588809562544099575780001239880889163195377665958452200643042416708744276184246789269896580115",
+    "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. The lower bound for distinct critical-line zeros is 85.761892447270% on (T, 2T] and (0, T] under RH. Extends knausgard-rh-marked9m-compact-distinct with 36 {S,T,V,A}×{h0..h8} product coordinates (217 coords total, 10 shared PSD blocks with GReY1/GImY1 merged into Ue/Uo) and 15 two-mark Feng detectors (K=30 total: 6 standard tapers, 9 one-mark, 15 two-mark) with exact pure-integer SpecZ Gram/moment certification and piecewise-polynomial hat pairings on the 2^-33 QR factor grid. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=20 hat grid, 217 coords (+36 {S,T,V,A}x{h0..h8}), 10 shared PSD blocks (GReY1/GImY1 merged), K=30 Feng detectors (6 std+9 mk1+15 mk2), 2^-33 QR grid, pure-Z SpecZ kernel.",
+  "model": "Google Gemini 4 Neon",
+  "harness": "Antigravity",
+  "license": "Apache-2.0"
+}
