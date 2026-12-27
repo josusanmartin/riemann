@@ -24,6 +24,7 @@ export function SiteFooter() {
             <Link href="/methodology">Trust & verification</Link>
             <Link href="/submit">Submit a proof</Link>
             <Link href="/submissions">All submissions</Link>
+            <Link href="/changelog">Changelog</Link>
           </div>
           <div>
             <span className="footer-label">Source</span>

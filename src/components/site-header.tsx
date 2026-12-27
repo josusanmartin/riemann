@@ -10,6 +10,7 @@ const primaryLinks = [
   { href: "/challenges", label: "Challenges" },
   { href: "/methodology", label: "Verification" },
   { href: "/submit", label: "Submit" },
+  { href: "/changelog", label: "Changelog" },
 ];
 
 export async function SiteHeader() {
