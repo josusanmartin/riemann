@@ -25,7 +25,8 @@ export default function SimpleZeros() {
     </aside>}
     <div className={styles.actions}>
       <Link className="button button-dark" href="/submit?track=simple-zeros">Submit a ranked proof</Link>
-      <a className="text-link" href="/templates/Simple.lean" download>Download the Lean starter</a>
+      <a className="text-link" href="/templates/Simple.lean" download>Single-file starter</a>
+      <a className="text-link" href="/templates/project?track=simple-zeros" download="Project.zip">Project ZIP</a>
       <Link className="text-link" href="#rules">Scoring rules</Link>
     </div>
     {records.length ? <Leaderboard records={records} /> : <section id="leaderboard"><h2>Leaderboard</h2><p>The first record is open. Submit an exact rational above ⅔ and prove it in both intervals. Accepted entries appear here after Lean and nanoda replay the proof.</p></section>}

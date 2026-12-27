@@ -56,7 +56,7 @@ export default async function SubmissionsIndexPage({ searchParams }: { searchPar
           </label>
           <label>Challenge
             <select key={track ?? "all"} name="track" defaultValue={track ?? ""}>
-              <option value="">Both challenges</option>
+              <option value="">All challenges</option>
               {competitionTrackSchema.options.map(key => <option value={key} key={key}>{competitions[key].shortTitle}</option>)}
             </select>
           </label>

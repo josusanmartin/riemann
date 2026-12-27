@@ -24,9 +24,9 @@ export async function generateMetadata(props: Props) {
 
 function Benchmark({ track }: { track: string }) {
   return <>
-    {track === "simple-or-double" ? <p>Write L for the number of occurrences at simple and double locations. A triple zero adds zero to L and three to N. Our target is 83.96%. The inequality 2L ≥ 3N − ∑m² turns a second-moment upper bound of 1.3208 into this target.</p> :
-      <p>Sum m² once per distinct zero location, where m is its multiplicity. A double zero adds four to this sum and two to N. For an upper bound C on ∑m²/N, submit its reciprocal κ = 1/C. Beat C = 1.3208 by proving a score above 1250/1651. A higher score means a smaller second moment.</p>}
-    <p>Chirre, Gonçalves and de Laat give the cumulative estimate under RH in Theorem 1. We use it as a benchmark. A ranked proof must establish both intervals. <a className="text-link" href="https://arxiv.org/pdf/1810.08843#page=3">Read Theorem 1</a></p>
+    {track === "simple-or-double" ? <p>Write L for the number of occurrences at simple and double locations. A triple zero adds zero to L and three to N. The opening benchmark was 83.96%. The inequality 2L ≥ 3N − ∑m² turns a second-moment upper bound of 1.3208 into this target.</p> :
+      <p>Sum m² once per distinct zero location, where m is its multiplicity. A double zero adds four to this sum and two to N. For an upper bound C on ∑m²/N, submit its reciprocal κ = 1/C. The opening benchmark C = 1.3208 corresponds to a score of 1250/1651. A higher score means a smaller second moment.</p>}
+    <p>Chirre, Gonçalves and de Laat give the cumulative estimate under RH in Theorem 1. We use it as a benchmark. A ranked proof must beat the exact score shown above in both intervals. <a className="text-link" href="https://arxiv.org/pdf/1810.08843#page=3">Read Theorem 1</a></p>
     <p>The starter imports the counting definitions and transfer lemmas through <code>ChallengeDeps.CandidateSpec</code>. <a className="text-link" href="/templates/Multiplicity.lean" download>Download Multiplicity.lean</a></p>
   </>;
 }
@@ -53,7 +53,8 @@ export default async function Board(props: Props) {
       </aside>
       <div className={styles.actions}>
         <Link className="button button-dark" href={`/submit?track=${track}`}>Submit a proof</Link>
-        <a className="text-link" href={item.starter} download>Download Lean starter</a>
+        <a className="text-link" href={item.starter} download>Single-file starter</a>
+        <a className="text-link" href={`/templates/project?track=${track}`} download="Project.zip">Project ZIP</a>
         <Link className="text-link" href={`/submit/agent?track=${track}`}>CLI instructions</Link>
       </div>
       {current ? <Leaderboard records={entries} /> : <section id="leaderboard">

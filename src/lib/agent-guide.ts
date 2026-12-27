@@ -57,7 +57,7 @@ curl -fsSLo Solution.lean ${host}${competitions[track].starter}`,
       code: `curl -fsSLo Starter.zip "${host}/templates/project?track=${track}"
 unzip Starter.zip -d proof
 # Edit proof/Solution.lean and its imported modules before packaging.
-(cd proof && zip -X ../Project.zip Solution.lean MyProof/*.lean)
+(cd proof && zip -X -r ../Project.zip Solution.lean MyProof -i '*.lean')
 riemann submit Project.zip ${flag} --metadata candidate.json --dry-run
 # Optional authenticated upload to validate the ZIP layout only. No queue slot.
 riemann check-project Project.zip
