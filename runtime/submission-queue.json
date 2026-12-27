@@ -16,7 +16,10 @@
       "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
       "track": "critical-line",
       "previousRecordId": "distinct-k30-dual-gram-midpoint-v2",
-      "issuedAt": 1798408939971
+      "issuedAt": 1798408939971,
+      "startedAt": 1798408942840,
+      "setupLease": 1798408942840,
+      "retryAt": 1798409032840
     }
   },
   "pending": [
