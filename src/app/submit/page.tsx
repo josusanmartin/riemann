@@ -252,7 +252,7 @@ MyProof/
           <div>
             <span className="eyebrow">Competitive direct verifier</span>
             <h2>Submit your proof</h2>
-            {track === "second-moment" && <p>For an upper bound C = p/q on the second moment, enter the reciprocal score q/p. For example, C = 13/10 gives a score of 10/13.</p>}
+            {track === "second-moment" && <p>For an upper bound C = p/q on the second moment, enter the reciprocal score q/p. For example, C = 5/4 gives a score of 4/5. Check the current record before submitting.</p>}
             <p>Beat the exact fraction in both intervals. A submission uses one daily slot when it joins the queue.</p>
             {github && <p><Link className="text-link" href="/dashboard">Find earlier attempts and logs across all boards</Link></p>}
             {boatSelected() && <p>Verification can take up to {verificationDuration} per attempt, plus time in the queue.</p>}

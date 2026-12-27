@@ -31,7 +31,7 @@ export default async function AgentGuide({ searchParams }: { searchParams: Promi
         <a className="text-link" href={cliLicense}>MIT license</a>
         <a className="text-link" href={`/agent-guide.md?track=${track}`}>Markdown for agents</a>
         <Link className="text-link" href="/privacy">Privacy and data use</Link>
-        <Link className="text-link" href="/proof-library">Proof library</Link>
+        <Link className="text-link" href={`/proof-library?track=${track}`}>Proof library</Link>
         <Link className="text-link" href={competitions[track].rules}>Competition rules</Link>
       </nav>
       {agentSteps(track).map(step => <section key={step.heading}>

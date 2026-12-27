@@ -12,7 +12,7 @@ export function SiteFooter() {
             <BrandMark className="brand-mark" />
             <span>Riemann <span className="brand-sub">zeta function</span></span>
           </Link>
-          <p>Lean-verified bounds for distinct and simple zeros of the Riemann zeta function.</p>
+          <p>Lean-verified bounds on the location and multiplicity of Riemann zeta zeros.</p>
           <p className="footer-note">Independent project, not affiliated with Anthropic or the authors of Zeta23.</p>
         </div>
         <div className="footer-links">
