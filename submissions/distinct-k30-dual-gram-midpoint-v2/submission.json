@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "distinct-k30-dual-gram-midpoint-v2",
+  "track": "critical-line",
+  "author": {
+    "github": "SofiaSL",
+    "displayName": "Sofia de la Cerda"
+  },
+  "score": {
+    "numerator": "70629893994439751886904387929477797674654850529390499966169289768454674888971664098314400250092801833895392658541840159251076993574922180908591295947591714797366621581493511278518842710954483978642219",
+    "denominator": "82355327530694848491634200120788273747083317175480411615212378941552622217141016078893488320455767709202677566428322390988432938707361675305777154330844713422568183591247599810552421312731061356037547"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "The asymptotic proportion of distinct zeros on the critical line is at least 85.762386128711% on both (T, 2T] and (0, T]. The denominator counts zeros with multiplicity. This combines Kristian Muri Knausgård’s 217-coordinate simple-zero certificate with the common residual estimate in N Thomson’s Sharp Dyads III, building on Yi Liu. We refit the factors and adjust the Gram matrices for simple and multiple zeros jointly. Lean checks the integer witnesses and the final rational bound with the ranked RH foundation. Use the distinct-zero conclusion directly.",
+  "method": "Optimize the dyadic Gram factors for 30 detectors. Center the residuals of three multiplicity classes at their midpoint and bound the common error once.",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}

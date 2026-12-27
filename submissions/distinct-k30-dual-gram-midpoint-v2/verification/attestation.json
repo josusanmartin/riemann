@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "distinct-k30-dual-gram-midpoint-v2",
+  "author": {
+    "github": "SofiaSL",
+    "displayName": "Sofia de la Cerda"
+  },
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "score": {
+    "numerator": "70629893994439751886904387929477797674654850529390499966169289768454674888971664098314400250092801833895392658541840159251076993574922180908591295947591714797366621581493511278518842710954483978642219",
+    "denominator": "82355327530694848491634200120788273747083317175480411615212378941552622217141016078893488320455767709202677566428322390988432938707361675305777154330844713422568183591247599810552421312731061356037547"
+  },
+  "scoreDecimal": "0.857623861287117307643346045400",
+  "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-27T09:15:00.863Z",
+  "challengeDigest": "4d3e66b71ee44000e6d09f631ff654018ae9516c0aa8f9f88a085add8be72b8a",
+  "verifierTemplateDigest": "b37d134d2e1028030af2a3c61b03526471e8d70f4a469c498d13c4a35753276d",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "a6847141beeae7c3e699dcd8f4a38b86531c6982e5c468c87e424972e0ca42cc",
+    "solutionSha256": "21e91c6781d3c2509865274fc81156ed956d24a62e9fd2602c455cd934cccbaa"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
