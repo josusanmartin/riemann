@@ -140,9 +140,12 @@ install -m 444 "$work/bundle/Bundle.olean" "$work/link/Bundle.olean"
 isolated proofcheck "$work/link" -- env LEAN_PATH="$linked" leanexport Bundle -- \
   "${primitives[@]}" "${targets[@]}" > "$work/solution.ndjson"
 chmod 444 "$work"/*.ndjson
+echo "Link and export completed in $((SECONDS - link_start)) seconds."
+replay_start=$SECONDS
 echo 'Comparing both interval statements and replaying the sealed proof with nanoda and Lean.'
 isolated referee "$work" -- /bin/bash "$here/check-export.sh" \
   "$work/reference.ndjson" "$work/solution.ndjson" "$runtime/checker/matchrunner" "$foundation"
+echo "Comparison and kernel replay completed in $((SECONDS - replay_start)) seconds."
 python3 - "$work" "$receipt" "$here/nanoda-release.json" "$foundation" <<'PYTHON'
 import hashlib, json, pathlib, sys
 work = pathlib.Path(sys.argv[1])

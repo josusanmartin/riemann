@@ -195,3 +195,17 @@ it("stages private parts, checks layout without admission, then queues one compl
     expect(mocks.start).toHaveBeenCalledOnce();
   } finally { vi.unstubAllGlobals(); }
 }, 15000);
+
+it("keeps project uploads behind sign-in, pause and daily admission limits", async () => {
+  const { POST: parts } = await import("./parts/route");
+  mocks.session.mockResolvedValueOnce(null);
+  expect((await parts(request({}))).status).toBe(401);
+  mocks.usage.mockResolvedValueOnce({ used: 5, limit: 5 });
+  expect((await parts(request({}))).status).toBe(429);
+  vi.stubEnv("PROJECT_UPLOADS_PAUSED", "1");
+  expect((await parts(request({}))).status).toBe(503);
+  expect((await POST(request({ projectParts: [] }))).status).toBe(503);
+  expect(mocks.stage).not.toHaveBeenCalled();
+  expect(mocks.enqueue).not.toHaveBeenCalled();
+  expect((await POST(request(input))).status).toBe(202);
+});

@@ -22,6 +22,7 @@ it.each(boardIds)("preserves the published %s starter and helper files", async t
   const zipped = Buffer.from(await response.arrayBuffer());
   const project = await normalizeProject(zipped);
   expect(project.fileCount).toBe(3);
+  expect(project.starterPlaceholder).toBe(true);
   const files = unzipSync(Buffer.from(project.solution, "base64"));
   const text = Buffer.from(files["Solution.lean"]).toString();
   expect(text.endsWith(readFileSync("challenge/templates/" + boardRules[track].template, "utf8"))).toBe(true);
