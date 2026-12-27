@@ -1,40 +1,23 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-f94e037b-43d5-4ca0-bc1e-bb81d7e4d816",
-    "jobId": "f94e037b-43d5-4ca0-bc1e-bb81d7e4d816",
-    "proofDigest": "4205c0421c2bc2c517c5567429d3c73b2f1fff6db9dcddbe3fd90796ed93a066",
-    "ownerKey": "fb66a54f0dbebf3bebe6e338aa7362f29188b6ab02ea1f714abc7c71054d6a23",
-    "submissionKey": "04770d6345bb428f4e596171853201a69672d4a5fe9770ef28a8b03314bf0308",
-    "enqueuedAt": "2026-12-27T02:02:45.895Z",
+    "sandboxId": "boat-f4642b0a-caa1-4629-b81f-e3a76179fc40",
+    "jobId": "f4642b0a-caa1-4629-b81f-e3a76179fc40",
+    "proofDigest": "d09953bc20e9437ee598ad4dafd2ab9e473122b0239dcf26b5793e8d4b8298c3",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "2c401421edcfc55a9779b49b6662f3bbd9d8fd63510a1a0f5078f3536d68aa5e",
+    "enqueuedAt": "2026-12-27T08:52:42.897Z",
     "boat": {
-      "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
-      "track": "simple-or-double",
-      "previousRecordId": "ahrazzle-simple-or-double-full-basis",
-      "issuedAt": 1798336965895,
-      "startedAt": 1798372797426,
       "setupLease": 1798372797426,
-      "retryAt": 1798372887426
+      "retryAt": 1798372887426,
+      "baseCommitSha": "a65235a5c74e7ff30bfa24be6770a8c2a60e31d9",
+      "track": "simple-zeros",
+      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple",
+      "issuedAt": 1798361562896,
+      "startedAt": 1798372797426
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-f4642b0a-caa1-4629-b81f-e3a76179fc40",
-      "jobId": "f4642b0a-caa1-4629-b81f-e3a76179fc40",
-      "proofDigest": "d09953bc20e9437ee598ad4dafd2ab9e473122b0239dcf26b5793e8d4b8298c3",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "2c401421edcfc55a9779b49b6662f3bbd9d8fd63510a1a0f5078f3536d68aa5e",
-      "enqueuedAt": "2026-12-27T08:52:42.897Z",
-      "boat": {
-        "setupLease": 1798372797426,
-        "retryAt": 1798372887426,
-        "baseCommitSha": "a65235a5c74e7ff30bfa24be6770a8c2a60e31d9",
-        "track": "simple-zeros",
-        "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple",
-        "issuedAt": 1798361562896,
-        "startedAt": 1798372797426
-      }
-    },
     {
       "sandboxId": "boat-3ff46e42-43ac-4dfa-9913-f82d42a3854f",
       "jobId": "3ff46e42-43ac-4dfa-9913-f82d42a3854f",
@@ -51,6 +34,23 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "f94e037b-43d5-4ca0-bc1e-bb81d7e4d816",
+      "proofDigest": "4205c0421c2bc2c517c5567429d3c73b2f1fff6db9dcddbe3fd90796ed93a066",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-27T12:00:04.855Z"
+    },
     {
       "jobId": "3924a6ca-34a7-4db7-9d2d-1bcbc09eb0ae",
       "proofDigest": "6cd43b05d8592f38235b6d5fbcd7998f823d29a79e4f2d139588584dacf71bcf",
@@ -3330,24 +3330,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/f5315e90a43801b1b0df0a915efee25a926b0d59/submissions/beiyi-ten-strongcover-t014",
       "completedAt": "2026-11-01T14:16:27.318Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "91ab5823-b278-4f3e-8f8b-b4698d0c064d",
-      "proofDigest": "6b6117a33e05dcb9ee11a115b99876f1bd3e132af885658fbcf03b461472c04d",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-10-31T14:50:43.768Z",
       "logArchived": true
     }
   ],
