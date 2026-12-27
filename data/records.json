@@ -3567,5 +3567,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. The lower bound for distinct critical-line zeros is 85.761892447270% on (T, 2T] and (0, T] under RH. Extends knausgard-rh-marked9m-compact-distinct with 36 {S,T,V,A}×{h0..h8} product coordinates (217 coords total, 10 shared PSD blocks with GReY1/GImY1 merged into Ue/Uo) and 15 two-mark Feng detectors (K=30 total: 6 standard tapers, 9 one-mark, 15 two-mark) with exact pure-integer SpecZ Gram/moment certification and piecewise-polynomial hat pairings on the 2^-33 QR factor grid. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "distinct-k30-dual-gram-midpoint-v2",
+    "track": "critical-line",
+    "date": "2026-12-27",
+    "author": "Sofia de la Cerda",
+    "github": "SofiaSL",
+    "title": "Certified critical-line bound 0.857623861287117307643346045400",
+    "method": "Optimize the dyadic Gram factors for 30 detectors. Center the residuals of three multiplicity classes at their midpoint and bound the common error once.",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.857623861287117307643346045400",
+    "scorePercent": "85.7623861287117307643346045400",
+    "exactRational": {
+      "numerator": "70629893994439751886904387929477797674654850529390499966169289768454674888971664098314400250092801833895392658541840159251076993574922180908591295947591714797366621581493511278518842710954483978642219",
+      "denominator": "82355327530694848491634200120788273747083317175480411615212378941552622217141016078893488320455767709202677566428322390988432938707361675305777154330844713422568183591247599810552421312731061356037547"
+    },
+    "exactExpression": "(70629893994439751886904387929477797674654850529390499966169289768454674888971664098314400250092801833895392658541840159251076993574922180908591295947591714797366621581493511278518842710954483978642219 : ℝ) / 82355327530694848491634200120788273747083317175480411615212378941552622217141016078893488320455767709202677566428322390988432938707361675305777154330844713422568183591247599810552421312731061356037547",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/0dca5b66c86afd541ddf8fe59a2cfdde49710a9d/submissions/distinct-k30-dual-gram-midpoint-v2/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/0dca5b66c86afd541ddf8fe59a2cfdde49710a9d/submissions/distinct-k30-dual-gram-midpoint-v2/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "The asymptotic proportion of distinct zeros on the critical line is at least 85.762386128711% on both (T, 2T] and (0, T]. The denominator counts zeros with multiplicity. This combines Kristian Muri Knausgård’s 217-coordinate simple-zero certificate with the common residual estimate in N Thomson’s Sharp Dyads III, building on Yi Liu. We refit the factors and adjust the Gram matrices for simple and multiple zeros jointly. Lean checks the integer witnesses and the final rational bound with the ranked RH foundation. Use the distinct-zero conclusion directly.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
