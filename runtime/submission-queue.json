@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-3d971038-2fb3-48e8-82f8-b650836f109a",
-    "jobId": "3d971038-2fb3-48e8-82f8-b650836f109a",
-    "proofDigest": "2ad080dd107bd34c57a500913286efa61ae07133f5c845f45a65a1c82fa7282d",
+    "sandboxId": "boat-0afd13fe-9710-4241-b61c-0b33ef18bd8c",
+    "jobId": "0afd13fe-9710-4241-b61c-0b33ef18bd8c",
+    "proofDigest": "f7e8981f60887da8113fa07fbbb188c764d87eef14f629b766fddea7409986a3",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "341534e3381ed2ea4267cdc7358292fe7db0396d664369a9a677c99dbc6993f2",
-    "enqueuedAt": "2026-12-26T13:14:36.456Z",
+    "submissionKey": "02a9dbdfe9f063ba7a7ddd2328cc3d592664a609dc8934c8306b3e9eca9897d0",
+    "enqueuedAt": "2026-12-26T21:16:51.759Z",
     "recoveredJobIds": [
-      "1e7ea977-0050-4d33-965f-be96d949432e"
+      "d4cc7e1b-466c-4372-a920-6b992607190b"
     ],
     "boat": {
-      "memoryReplayOf": "1e7ea977-0050-4d33-965f-be96d949432e",
-      "setupLease": 1798328327454,
-      "retryAt": 1798328417454,
-      "assignedAt": 1798328311053,
-      "stagedAt": 1798328332511,
-      "retiredWorkerId": "bx_n48vp445",
-      "allocationPinned": true,
-      "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
-      "track": "simple-or-double",
-      "previousRecordId": "ahrazzle-simple-or-double-full-basis",
-      "issuedAt": 1798328302109,
-      "startedAt": 1798328304931,
-      "workerId": "bx_k366559n",
-      "uploaded": true
+      "memoryReplayOf": "d4cc7e1b-466c-4372-a920-6b992607190b",
+      "retiredWorkerId": "bx_gg75n9jm",
+      "baseCommitSha": "2ec97b3cec30584d7ec7e0a42605d3cdd718bec5",
+      "track": "critical-line",
+      "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
+      "issuedAt": 1798327819807
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-0afd13fe-9710-4241-b61c-0b33ef18bd8c",
-      "jobId": "0afd13fe-9710-4241-b61c-0b33ef18bd8c",
-      "proofDigest": "f7e8981f60887da8113fa07fbbb188c764d87eef14f629b766fddea7409986a3",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "02a9dbdfe9f063ba7a7ddd2328cc3d592664a609dc8934c8306b3e9eca9897d0",
-      "enqueuedAt": "2026-12-26T21:16:51.759Z",
-      "recoveredJobIds": [
-        "d4cc7e1b-466c-4372-a920-6b992607190b"
-      ],
-      "boat": {
-        "memoryReplayOf": "d4cc7e1b-466c-4372-a920-6b992607190b",
-        "retiredWorkerId": "bx_gg75n9jm",
-        "baseCommitSha": "2ec97b3cec30584d7ec7e0a42605d3cdd718bec5",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
-        "issuedAt": 1798327819807
-      }
-    },
     {
       "sandboxId": "boat-3f83f6b8-511f-4d9a-94a5-e4143a20e54d",
       "jobId": "3f83f6b8-511f-4d9a-94a5-e4143a20e54d",
@@ -91,6 +64,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "3d971038-2fb3-48e8-82f8-b650836f109a",
+      "proofDigest": "2ad080dd107bd34c57a500913286efa61ae07133f5c845f45a65a1c82fa7282d",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b1a98d615a8cc9d7a3e9da20b4d31ad3701d141b/submissions/knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
+      "completedAt": "2026-12-27T02:05:42.331Z",
+      "recoveredJobIds": [
+        "1e7ea977-0050-4d33-965f-be96d949432e"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "1e7ea977-0050-4d33-965f-be96d949432e"
+    },
     {
       "jobId": "e65675eb-7303-44d8-b625-40bf3645e848",
       "proofDigest": "7ed1bf3bc7fdb976991284059637b2f67d073ea09e4a9a3ac1eac4a479d30abc",
@@ -3362,16 +3349,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/43ae997cbd0e4c5270b075afaf23d953872875a4/submissions/beiyi-ten-hw-floor42",
       "completedAt": "2026-10-27T17:43:24.977Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "dee752ad-7207-4fbf-819a-ea6c63d8a86d",
-      "proofDigest": "009c31de4db4a94c154c9dd791d0052244e09e1c1be8873dae394bd3a0bae8dc",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e2ebc19755a932525960d83d3f872ea56b62c346/submissions/rishikhan-ten-point-certificate",
-      "completedAt": "2026-10-25T02:27:54.809Z",
       "logArchived": true
     }
   ],
