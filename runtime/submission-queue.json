@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-27T20:48:27.240Z",
     "boat": {
       "setupLease": 1798404514577,
-      "retryAt": 1798404604577,
+      "retryAt": 1798404611534,
+      "assignedAt": 1798404521534,
       "allocationPinned": true,
       "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
       "track": "critical-line",
       "previousRecordId": "distinct-k30-dual-gram-midpoint-v2",
       "issuedAt": 1798404507239,
-      "startedAt": 1798404514577
+      "startedAt": 1798404514577,
+      "workerId": "bx_mqhfbykh"
     }
   },
   "pending": [
@@ -27,13 +29,13 @@
       "submissionKey": "eaa165c11d5495a6e2a669d2b0664126284a649d906c04035b7235cef78ac919",
       "enqueuedAt": "2026-12-27T20:48:28.331Z",
       "boat": {
+        "setupLease": 1798404523954,
+        "retryAt": 1798404613954,
         "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
         "track": "simple-zeros",
         "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
         "issuedAt": 1798404508330,
-        "startedAt": 1798404523954,
-        "setupLease": 1798404523954,
-        "retryAt": 1798404613954
+        "startedAt": 1798404523954
       }
     }
   ],
