@@ -14,9 +14,8 @@
       "memoryReplayOf": "d4cc7e1b-466c-4372-a920-6b992607190b",
       "setupLease": 1798337173639,
       "retryAt": 1798337263639,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798337157615,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798337178793,
       "retiredWorkerId": "bx_gg75n9jm",
       "allocationPinned": true,
       "baseCommitSha": "2ec97b3cec30584d7ec7e0a42605d3cdd718bec5",
@@ -24,7 +23,8 @@
       "previousRecordId": "sharp-dyads-iii-d24-projected-distinct-v8",
       "issuedAt": 1798327819807,
       "startedAt": 1798337151211,
-      "workerId": "bx_jwzkdtv5"
+      "workerId": "bx_jwzkdtv5",
+      "uploaded": true
     }
   },
   "pending": [
