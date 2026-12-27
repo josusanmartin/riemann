@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-cc32e95a-9948-4bac-8bee-16350d938726",
     "jobId": "cc32e95a-9948-4bac-8bee-16350d938726",
@@ -18,7 +18,22 @@
       "startedAt": 1798404514577
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-67749d62-da42-4de2-b04e-3922f281ee81",
+      "jobId": "67749d62-da42-4de2-b04e-3922f281ee81",
+      "proofDigest": "1e9b1ef1f3bbe22e80c2c476a8ca3075fc74adc2dcdfe2b36a6a92b3a71c7f61",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "eaa165c11d5495a6e2a669d2b0664126284a649d906c04035b7235cef78ac919",
+      "enqueuedAt": "2026-12-27T20:48:28.331Z",
+      "boat": {
+        "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
+        "track": "simple-zeros",
+        "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
+        "issuedAt": 1798404508330
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "3ff46e42-43ac-4dfa-9913-f82d42a3854f",
@@ -3330,7 +3345,7 @@
     "attempts": {
       "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 2,
       "fb66a54f0dbebf3bebe6e338aa7362f29188b6ab02ea1f714abc7c71054d6a23": 1,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 3
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 4
     }
   }
 }
