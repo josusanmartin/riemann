@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-322e65e9-2009-489c-84fe-9ea191606485",
-    "jobId": "322e65e9-2009-489c-84fe-9ea191606485",
-    "proofDigest": "79c134deea330816901c9f158b9222a513f50f30b6e8bae71b4830f80f182238",
+    "sandboxId": "boat-3924a6ca-34a7-4db7-9d2d-1bcbc09eb0ae",
+    "jobId": "3924a6ca-34a7-4db7-9d2d-1bcbc09eb0ae",
+    "proofDigest": "6cd43b05d8592f38235b6d5fbcd7998f823d29a79e4f2d139588584dacf71bcf",
     "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
-    "submissionKey": "a0b88d31b74b7f53e0dbe241a91df1fa91c0c6b434645422bedc91db62d4eccb",
-    "enqueuedAt": "2026-12-27T01:40:23.999Z",
+    "submissionKey": "ae2e519ae2f63c7ee601ad9beb7d02baefb5e070a188a68102c4d5c6be11b3b7",
+    "enqueuedAt": "2026-12-27T01:40:30.967Z",
     "recoveredJobIds": [
-      "3f83f6b8-511f-4d9a-94a5-e4143a20e54d"
+      "a12f6a7a-c2b7-4b5b-b017-924ee6da563e"
     ],
     "boat": {
-      "memoryReplayOf": "3f83f6b8-511f-4d9a-94a5-e4143a20e54d",
-      "setupLease": 1798352802335,
-      "retryAt": 1798352892335,
-      "assignedAt": 1798352788375,
-      "stagedAt": 1798352807153,
-      "retiredWorkerId": "bx_khd39f34",
-      "allocationPinned": true,
-      "baseCommitSha": "a65235a5c74e7ff30bfa24be6770a8c2a60e31d9",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-distinct-v16",
-      "issuedAt": 1798352779173,
-      "startedAt": 1798352782213,
-      "workerId": "bx_dfmz7nec",
-      "uploaded": true
+      "memoryReplayOf": "a12f6a7a-c2b7-4b5b-b017-924ee6da563e",
+      "retiredWorkerId": "bx_72u48mnt",
+      "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
+      "track": "simple-zeros",
+      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple",
+      "issuedAt": 1798351663682
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-3924a6ca-34a7-4db7-9d2d-1bcbc09eb0ae",
-      "jobId": "3924a6ca-34a7-4db7-9d2d-1bcbc09eb0ae",
-      "proofDigest": "6cd43b05d8592f38235b6d5fbcd7998f823d29a79e4f2d139588584dacf71bcf",
-      "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
-      "submissionKey": "ae2e519ae2f63c7ee601ad9beb7d02baefb5e070a188a68102c4d5c6be11b3b7",
-      "enqueuedAt": "2026-12-27T01:40:30.967Z",
-      "recoveredJobIds": [
-        "a12f6a7a-c2b7-4b5b-b017-924ee6da563e"
-      ],
-      "boat": {
-        "memoryReplayOf": "a12f6a7a-c2b7-4b5b-b017-924ee6da563e",
-        "retiredWorkerId": "bx_72u48mnt",
-        "baseCommitSha": "0da6ea120303f535b78f6cc167a40ed98ca87a64",
-        "track": "simple-zeros",
-        "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple",
-        "issuedAt": 1798351663682
-      }
-    },
     {
       "sandboxId": "boat-f94e037b-43d5-4ca0-bc1e-bb81d7e4d816",
       "jobId": "f94e037b-43d5-4ca0-bc1e-bb81d7e4d816",
@@ -91,6 +64,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "322e65e9-2009-489c-84fe-9ea191606485",
+      "proofDigest": "79c134deea330816901c9f158b9222a513f50f30b6e8bae71b4830f80f182238",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0dca5b66c86afd541ddf8fe59a2cfdde49710a9d/submissions/distinct-k30-dual-gram-midpoint-v2",
+      "completedAt": "2026-12-27T09:15:01.989Z",
+      "recoveredJobIds": [
+        "3f83f6b8-511f-4d9a-94a5-e4143a20e54d"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "3f83f6b8-511f-4d9a-94a5-e4143a20e54d"
+    },
     {
       "jobId": "0afd13fe-9710-4241-b61c-0b33ef18bd8c",
       "proofDigest": "f7e8981f60887da8113fa07fbbb188c764d87eef14f629b766fddea7409986a3",
@@ -3370,16 +3357,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/1cbd6e0dfce9059bb2c3875192bdc298bf3f90df/submissions/beiyi-ten-releaf10",
       "completedAt": "2026-10-28T17:52:10.872Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "aa3df64d-edba-4963-bfc2-b8b2d9621098",
-      "proofDigest": "6914ff84ae8f86d2a27282ec1f14afa427bfb1cccc67f5d020e16ebd61ae0b1c",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6ae513fe57fe02d115596aabbe2851b44f68c056/submissions/beiyi-ten-raise-c",
-      "completedAt": "2026-10-28T08:36:38.194Z",
       "logArchived": true
     }
   ],
