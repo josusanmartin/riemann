@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "distinct-moment-227-v1",
+  "track": "critical-line",
+  "author": {
+    "github": "SofiaSL",
+    "displayName": "Sofia de la Cerda"
+  },
+  "score": {
+    "numerator": "18605873377424185156045535613614784321595007601644894482336490969729961199202739854701821877400623513828636494675146642060435449655121554996579764990460625672077406089187170840902507417419846480088763",
+    "denominator": "21694671251027604732801543065726889166127801846122616114570352105753953367703888593711007813936435156096674014594872941543481706624404117839296827197081481943752103175574439481462870879877067022399346"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Assuming RH, the asymptotic proportion of distinct zeros on the critical line is at least 85.762412170882% on both (T, 2T] and (0, T]. The denominator counts every zero with multiplicity. This extends Kristian Muri Knausgård’s Gram certificate to all 227 supported words of length at most two. We retain our 30 selected detectors and fit ten additional rows in both primary factors. We use N Thomson’s midpoint argument for the residuals.",
+  "method": "Use 227 moment coordinates and 30 detectors. Fit ten new rows per primary factor. Center residuals at their midpoint.",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
