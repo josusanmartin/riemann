@@ -8,13 +8,14 @@
     "submissionKey": "9c0c3b4fac82f9aeea3e83374b5224b0ce4af35899c1514926e7b73aa118351a",
     "enqueuedAt": "2026-12-28T10:29:47.678Z",
     "boat": {
-      "setupLease": 1798468039209,
-      "retryAt": 1798468056831,
+      "setupLease": 1798468064743,
+      "retryAt": 1798468154743,
       "setupIssue": "Waiting for the new record to reach the deployed verifier",
       "baseCommitSha": "995423b49b3dea304f5521df01cafdd94151cbca",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-iv-k30-gram-refit-simple-v4",
-      "issuedAt": 1798453787678
+      "issuedAt": 1798453787678,
+      "startedAt": 1798468064743
     }
   },
   "pending": [
