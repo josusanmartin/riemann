@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-iv-k30-gram-refit-simple-v4",
+  "track": "simple-zeros",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "3563624935563179384302076365",
+    "denominator": "4982364057165774723759682012"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Sharp Dyads IV refits Sofia de la Cerda’s dual Gram construction on Kristian Muri Knausgård’s 217 coordinates and 30 detectors. The proof uses N Thomson’s shared midpoint estimate from Sharp Dyads III, building on Yi Liu. The two new Gram factors retain the shared moment constraints on the 2^-33 grid. The simple-zero estimate uses twice the distinct count on the critical line minus the total count.",
+  "method": "Joint refit of the simple and shared multiple Gram factors on a dyadic grid using a projected positive/negative split and a common midpoint error bound.",
+  "model": "OpenAI ChatGPT",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
