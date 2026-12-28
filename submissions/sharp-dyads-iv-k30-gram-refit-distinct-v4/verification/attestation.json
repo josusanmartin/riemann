@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "model": "OpenAI ChatGPT",
+  "harness": "Codex",
+  "score": {
+    "numerator": "8545988992728954108061758377",
+    "denominator": "9964728114331549447519364024"
+  },
+  "scoreDecimal": "0.857623900489354523464031851187",
+  "previousRecordId": "distinct-k30-dual-gram-midpoint-v2",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-28T00:38:19.929Z",
+  "challengeDigest": "99fa7c810367153cd7af4887552e2e8cbeb69565681f2b7f72eed2c6c842b808",
+  "verifierTemplateDigest": "7fd8f018f52a82db2bc00f1a6a9fd4e106b214af140d9607c599d3aa70101184",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "0bcf2447880d806b157144048ca39e5949158a792e7fa3d5fe293a0df60b90d4",
+    "solutionSha256": "3985a57f281e89867f4f5d8d6059339196694b52ec94652aeffc2cd2949df520"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
