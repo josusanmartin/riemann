@@ -3671,5 +3671,31 @@
     "pullRequestUrl": null,
     "summary": "Sharp Dyads IV refits Sofia de la Cerda’s dual Gram construction on Kristian Muri Knausgård’s 217 coordinates and 30 detectors. The proof uses N Thomson’s shared midpoint estimate from Sharp Dyads III, building on Yi Liu. The two new Gram factors retain the shared moment constraints on the 2^-33 grid. The simple-zero estimate uses twice the distinct count on the critical line minus the total count.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "distinct-moment-227-v1",
+    "track": "critical-line",
+    "date": "2026-12-28",
+    "author": "Sofia de la Cerda",
+    "github": "SofiaSL",
+    "title": "Certified critical-line bound 0.857624121708822232077509968906",
+    "method": "Use 227 moment coordinates and 30 detectors. Fit ten new rows per primary factor. Center residuals at their midpoint.",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.857624121708822232077509968906",
+    "scorePercent": "85.7624121708822232077509968906",
+    "exactRational": {
+      "numerator": "18605873377424185156045535613614784321595007601644894482336490969729961199202739854701821877400623513828636494675146642060435449655121554996579764990460625672077406089187170840902507417419846480088763",
+      "denominator": "21694671251027604732801543065726889166127801846122616114570352105753953367703888593711007813936435156096674014594872941543481706624404117839296827197081481943752103175574439481462870879877067022399346"
+    },
+    "exactExpression": "(18605873377424185156045535613614784321595007601644894482336490969729961199202739854701821877400623513828636494675146642060435449655121554996579764990460625672077406089187170840902507417419846480088763 : ℝ) / 21694671251027604732801543065726889166127801846122616114570352105753953367703888593711007813936435156096674014594872941543481706624404117839296827197081481943752103175574439481462870879877067022399346",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/853bda9fe8f7868d7af126c6551ed7f3a80e35c9/submissions/distinct-moment-227-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/853bda9fe8f7868d7af126c6551ed7f3a80e35c9/submissions/distinct-moment-227-v1/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, the asymptotic proportion of distinct zeros on the critical line is at least 85.762412170882% on both (T, 2T] and (0, T]. The denominator counts every zero with multiplicity. This extends Kristian Muri Knausgård’s Gram certificate to all 227 supported words of length at most two. We retain our 30 selected detectors and fit ten additional rows in both primary factors. We use N Thomson’s midpoint argument for the residuals.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
