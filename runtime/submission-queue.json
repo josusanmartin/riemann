@@ -14,9 +14,8 @@
       "memoryReplayOf": "1f82d127-fc17-4b07-b1d4-e7818f6a1364",
       "setupLease": 1798429265332,
       "retryAt": 1798429355332,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798429248373,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798429271393,
       "retiredWorkerId": "bx_k3gdm2zy",
       "allocationPinned": true,
       "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
@@ -24,7 +23,8 @@
       "previousRecordId": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
       "issuedAt": 1798429239290,
       "startedAt": 1798429242352,
-      "workerId": "bx_46fcmr4v"
+      "workerId": "bx_46fcmr4v",
+      "uploaded": true
     }
   },
   "pending": [
