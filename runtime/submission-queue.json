@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-0b13b2a1-0f31-4e88-9220-e0df07fbc148",
-    "jobId": "0b13b2a1-0f31-4e88-9220-e0df07fbc148",
-    "proofDigest": "1e9b1ef1f3bbe22e80c2c476a8ca3075fc74adc2dcdfe2b36a6a92b3a71c7f61",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "eaa165c11d5495a6e2a669d2b0664126284a649d906c04035b7235cef78ac919",
-    "enqueuedAt": "2026-12-27T20:48:28.331Z",
-    "recoveredJobIds": [
-      "67749d62-da42-4de2-b04e-3922f281ee81"
-    ],
+    "sandboxId": "boat-1f82d127-fc17-4b07-b1d4-e7818f6a1364",
+    "jobId": "1f82d127-fc17-4b07-b1d4-e7818f6a1364",
+    "proofDigest": "3a9151d09a4dfecc6f6539aa60d86b36034f645380a847ffdee35c11004ffc9d",
+    "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
+    "submissionKey": "63b1eb76570164b2755080ce90fd78a1988c2c44c32a7bf2efddaa4b3ca299d3",
+    "enqueuedAt": "2026-12-28T01:13:46.325Z",
     "boat": {
-      "memoryReplayOf": "67749d62-da42-4de2-b04e-3922f281ee81",
-      "setupLease": 1798418334732,
-      "retryAt": 1798418424732,
-      "assignedAt": 1798418318208,
-      "stagedAt": 1798418340263,
-      "retiredWorkerId": "bx_zpa89x7n",
-      "allocationPinned": true,
-      "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
-      "track": "simple-zeros",
-      "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
-      "issuedAt": 1798408779886,
-      "startedAt": 1798418312103,
-      "workerId": "bx_tsfauvbb",
-      "uploaded": true
+      "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
+      "track": "critical-line",
+      "previousRecordId": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
+      "issuedAt": 1798420426325
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-1f82d127-fc17-4b07-b1d4-e7818f6a1364",
-      "jobId": "1f82d127-fc17-4b07-b1d4-e7818f6a1364",
-      "proofDigest": "3a9151d09a4dfecc6f6539aa60d86b36034f645380a847ffdee35c11004ffc9d",
-      "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
-      "submissionKey": "63b1eb76570164b2755080ce90fd78a1988c2c44c32a7bf2efddaa4b3ca299d3",
-      "enqueuedAt": "2026-12-28T01:13:46.325Z",
-      "boat": {
-        "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
-        "issuedAt": 1798420426325
-      }
-    },
     {
       "sandboxId": "boat-f2032747-0e42-4ff2-a8af-29455cd4c87e",
       "jobId": "f2032747-0e42-4ff2-a8af-29455cd4c87e",
@@ -86,6 +59,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "0b13b2a1-0f31-4e88-9220-e0df07fbc148",
+      "proofDigest": "1e9b1ef1f3bbe22e80c2c476a8ca3075fc74adc2dcdfe2b36a6a92b3a71c7f61",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/8a2e8983185a11f1a4557d8ba1a40fcb2e834a0a/submissions/sharp-dyads-iv-k30-gram-refit-simple-v4",
+      "completedAt": "2026-12-28T02:22:38.538Z",
+      "recoveredJobIds": [
+        "67749d62-da42-4de2-b04e-3922f281ee81"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "67749d62-da42-4de2-b04e-3922f281ee81"
+    },
     {
       "jobId": "c67e097f-1e17-4f94-9b37-aee9eb01f68d",
       "proofDigest": "6c451dfa6b45ef44c571ae3d3f0eb671c423dee9bc0af8161a48edc63a1e1c29",
@@ -3374,24 +3361,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d6240e3a4526be23c2d5803f2ddd8e973d6f3157/submissions/beiyi-ten-d250-t022",
       "completedAt": "2026-11-09T11:18:31.903Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "94f0e4ae-8143-4d97-abfa-b218d765dcb6",
-      "proofDigest": "ccb15aaa7242d2e143ff5e17c10c38d0e4dad4bf385af57a2a90aa7faf9ccf8e",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-08T17:12:38.542Z",
       "logArchived": true
     }
   ],
