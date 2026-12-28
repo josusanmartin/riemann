@@ -9,14 +9,15 @@
     "enqueuedAt": "2026-12-28T10:29:47.678Z",
     "boat": {
       "setupLease": 1798468376938,
-      "retryAt": 1798468466938,
-      "setupIssue": "Waiting for the new record to reach the deployed verifier",
+      "retryAt": 1798468475690,
+      "assignedAt": 1798468385690,
       "allocationPinned": true,
       "baseCommitSha": "6d24a9b367efeb73ed8271e45f8fbf677bac362f",
       "track": "simple-zeros",
       "previousRecordId": "simple-moment-227-v1",
       "issuedAt": 1798453787678,
-      "startedAt": 1798468376938
+      "startedAt": 1798468376938,
+      "workerId": "bx_j76ft4ra"
     }
   },
   "pending": [
