@@ -3749,5 +3749,31 @@
     "pullRequestUrl": null,
     "summary": "Assuming RH, the asymptotic proportion of simple zeros is at least 71.524824341764% on both (T, 2T] and (0, T]. The denominator counts every zero with multiplicity. This extends Kristian Muri Knausgård’s Gram certificate to all 227 supported words of length at most two. We retain our 30 selected detectors and fit ten additional rows in both primary factors. We apply N Thomson’s midpoint argument and bound the simple count below by twice the distinct count minus the total.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "sharp-dyads-v-227-joint-distinct-v1",
+    "track": "critical-line",
+    "date": "2026-12-28",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified critical-line bound 0.857624147742943331384498050316",
+    "method": "Joint weighted Gram factorisation with a coupled conjugate block, dyadic residual correction and exact midpoint bounds",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.857624147742943331384498050316",
+    "scorePercent": "85.7624147742943331384498050316",
+    "exactRational": {
+      "numerator": "4126346795945817187300790414719139425413",
+      "denominator": "4811369650452766683435213522284036039876"
+    },
+    "exactExpression": "(4126346795945817187300790414719139425413 : ℝ) / 4811369650452766683435213522284036039876",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/a17d2f95b820a1520f84bf689305e40134a7376f/submissions/sharp-dyads-v-227-joint-distinct-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/a17d2f95b820a1520f84bf689305e40134a7376f/submissions/sharp-dyads-v-227-joint-distinct-v1/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Sharp Dyads V jointly refits the simple and shared multiple Gram factors in all 227 moment coordinates of Sofia de la Cerda's distinct-moment-227-v1. It retains the 30 detectors, the other nine factor blocks, the STVA proof machinery of K. M. Knausgård and N Thomson's common midpoint estimate. The fit splits the signed Gram difference in the projection metric, then uses remaining columns to correct dyadic rounding. The trace and all midpoint witnesses are recomputed. The result concerns distinct zeros on the critical line under RH, in dyadic and cumulative windows.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
