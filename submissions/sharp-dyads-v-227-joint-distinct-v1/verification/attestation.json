@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "critical-line",
+  "submissionId": "sharp-dyads-v-227-joint-distinct-v1",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "score": {
+    "numerator": "4126346795945817187300790414719139425413",
+    "denominator": "4811369650452766683435213522284036039876"
+  },
+  "scoreDecimal": "0.857624147742943331384498050316",
+  "previousRecordId": "distinct-moment-227-v1",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-28T18:50:21.874Z",
+  "challengeDigest": "4bc18d3c09b3a74eba6ebc1cc04d6e3a018d5bdcf6a3ade0974ed56fb827c099",
+  "verifierTemplateDigest": "7fd8f018f52a82db2bc00f1a6a9fd4e106b214af140d9607c599d3aa70101184",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "c273a118edc8c6aca4533fbe436581bdb32020d020a968bf1d7231bf27412a2b",
+    "solutionSha256": "9eebaf65ed19eb8d0488e4644bd0bf34ef1157220183b97dbb6cda0395725e72"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}

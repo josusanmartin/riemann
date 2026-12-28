@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-v-227-joint-distinct-v1",
+  "track": "critical-line",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "4126346795945817187300790414719139425413",
+    "denominator": "4811369650452766683435213522284036039876"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Sharp Dyads V jointly refits the simple and shared multiple Gram factors in all 227 moment coordinates of Sofia de la Cerda's distinct-moment-227-v1. It retains the 30 detectors, the other nine factor blocks, the STVA proof machinery of K. M. Knausgård and N Thomson's common midpoint estimate. The fit splits the signed Gram difference in the projection metric, then uses remaining columns to correct dyadic rounding. The trace and all midpoint witnesses are recomputed. The result concerns distinct zeros on the critical line under RH, in dyadic and cumulative windows.",
+  "method": "Joint weighted Gram factorisation with a coupled conjugate block, dyadic residual correction and exact midpoint bounds",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
