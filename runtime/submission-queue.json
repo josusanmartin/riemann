@@ -1,54 +1,40 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-c67e097f-1e17-4f94-9b37-aee9eb01f68d",
-    "jobId": "c67e097f-1e17-4f94-9b37-aee9eb01f68d",
-    "proofDigest": "6c451dfa6b45ef44c571ae3d3f0eb671c423dee9bc0af8161a48edc63a1e1c29",
+    "sandboxId": "boat-0b13b2a1-0f31-4e88-9220-e0df07fbc148",
+    "jobId": "0b13b2a1-0f31-4e88-9220-e0df07fbc148",
+    "proofDigest": "1e9b1ef1f3bbe22e80c2c476a8ca3075fc74adc2dcdfe2b36a6a92b3a71c7f61",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "61db565cf9bcbb196e255e7101c53c563a20722c676a6eb560ebf64265a09857",
-    "enqueuedAt": "2026-12-27T20:48:27.240Z",
+    "submissionKey": "eaa165c11d5495a6e2a669d2b0664126284a649d906c04035b7235cef78ac919",
+    "enqueuedAt": "2026-12-27T20:48:28.331Z",
     "recoveredJobIds": [
-      "cc32e95a-9948-4bac-8bee-16350d938726"
+      "67749d62-da42-4de2-b04e-3922f281ee81"
     ],
     "boat": {
-      "memoryReplayOf": "cc32e95a-9948-4bac-8bee-16350d938726",
-      "setupLease": 1798408965943,
-      "retryAt": 1798409055943,
-      "assignedAt": 1798408949054,
-      "stagedAt": 1798408972407,
-      "retiredWorkerId": "bx_mqhfbykh",
-      "allocationPinned": true,
+      "memoryReplayOf": "67749d62-da42-4de2-b04e-3922f281ee81",
+      "retiredWorkerId": "bx_zpa89x7n",
       "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
-      "track": "critical-line",
-      "previousRecordId": "distinct-k30-dual-gram-midpoint-v2",
-      "issuedAt": 1798408939971,
-      "startedAt": 1798408942840,
-      "workerId": "bx_y5gsnqez",
-      "uploaded": true
+      "track": "simple-zeros",
+      "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
+      "issuedAt": 1798408779886
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-0b13b2a1-0f31-4e88-9220-e0df07fbc148",
-      "jobId": "0b13b2a1-0f31-4e88-9220-e0df07fbc148",
-      "proofDigest": "1e9b1ef1f3bbe22e80c2c476a8ca3075fc74adc2dcdfe2b36a6a92b3a71c7f61",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "eaa165c11d5495a6e2a669d2b0664126284a649d906c04035b7235cef78ac919",
-      "enqueuedAt": "2026-12-27T20:48:28.331Z",
-      "recoveredJobIds": [
-        "67749d62-da42-4de2-b04e-3922f281ee81"
-      ],
-      "boat": {
-        "memoryReplayOf": "67749d62-da42-4de2-b04e-3922f281ee81",
-        "retiredWorkerId": "bx_zpa89x7n",
-        "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
-        "track": "simple-zeros",
-        "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
-        "issuedAt": 1798408779886
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "c67e097f-1e17-4f94-9b37-aee9eb01f68d",
+      "proofDigest": "6c451dfa6b45ef44c571ae3d3f0eb671c423dee9bc0af8161a48edc63a1e1c29",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/3109645006892cd4e19b771c5f1fecc91be7754a/submissions/sharp-dyads-iv-k30-gram-refit-distinct-v4",
+      "completedAt": "2026-12-28T00:38:20.329Z",
+      "recoveredJobIds": [
+        "cc32e95a-9948-4bac-8bee-16350d938726"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "cc32e95a-9948-4bac-8bee-16350d938726"
+    },
     {
       "jobId": "3ff46e42-43ac-4dfa-9913-f82d42a3854f",
       "proofDigest": "e4720277fe9f244820c083fb0f7aa3f5bbb73d01142aeb63f85c2ba56110ec67",
@@ -3341,16 +3327,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-08T17:12:38.542Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "8e55fce1-0259-4f00-a317-fa5e1e403454",
-      "proofDigest": "cc34b14e3401a939b595ac541d66943856cdb6e254993db5398e3f337293bce0",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/ada8f0af0433366e8b5dd05b76f211d95085bdde/submissions/knausgard-ten-hw50-order36",
-      "completedAt": "2026-11-08T13:11:13.718Z",
       "logArchived": true
     }
   ],
