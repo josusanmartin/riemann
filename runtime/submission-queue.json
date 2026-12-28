@@ -31,9 +31,10 @@
       "boat": {
         "setupLease": 1798494833282,
         "retryAt": 1798494923282,
-        "baseCommitSha": "6d24a9b367efeb73ed8271e45f8fbf677bac362f",
+        "allocationPinned": true,
+        "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
         "track": "critical-line",
-        "previousRecordId": "distinct-moment-227-v1",
+        "previousRecordId": "sharp-dyads-v-227-joint-distinct-v1",
         "issuedAt": 1798474170241,
         "startedAt": 1798494833282
       }
