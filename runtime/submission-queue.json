@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "67749d62-da42-4de2-b04e-3922f281ee81",
+      "setupLease": 1798418312103,
+      "retryAt": 1798418402103,
       "retiredWorkerId": "bx_zpa89x7n",
+      "allocationPinned": true,
       "baseCommitSha": "699f141de1c27e483573eed3658d567b8bdbc9b8",
       "track": "simple-zeros",
       "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
       "issuedAt": 1798408779886,
-      "startedAt": 1798418312103,
-      "setupLease": 1798418312103,
-      "retryAt": 1798418402103
+      "startedAt": 1798418312103
     }
   },
   "pending": [],
