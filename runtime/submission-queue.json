@@ -14,9 +14,8 @@
       "memoryReplayOf": "6d3ad9e6-fcea-4592-9088-e75a62ebb87b",
       "setupLease": 1798453928796,
       "retryAt": 1798454018796,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798453910836,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798453933669,
       "retiredWorkerId": "bx_mh6594yx",
       "allocationPinned": true,
       "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
@@ -24,7 +23,8 @@
       "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-second-moment",
       "issuedAt": 1798453900928,
       "startedAt": 1798453903966,
-      "workerId": "bx_x9sx52sg"
+      "workerId": "bx_x9sx52sg",
+      "uploaded": true
     }
   },
   "pending": [
