@@ -11,7 +11,10 @@
       "baseCommitSha": "995423b49b3dea304f5521df01cafdd94151cbca",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-iv-k30-gram-refit-simple-v4",
-      "issuedAt": 1798453787678
+      "issuedAt": 1798453787678,
+      "startedAt": 1798468039209,
+      "setupLease": 1798468039209,
+      "retryAt": 1798468129209
     }
   },
   "pending": [
@@ -23,13 +26,13 @@
       "submissionKey": "e759938f6d905fffd6583a2eb8595922c2db14a3578fd52987eaba3612e7de30",
       "enqueuedAt": "2026-12-28T10:29:43.997Z",
       "boat": {
+        "setupLease": 1798468039210,
+        "retryAt": 1798468129210,
         "baseCommitSha": "995423b49b3dea304f5521df01cafdd94151cbca",
         "track": "critical-line",
         "previousRecordId": "distinct-moment-227-v1",
         "issuedAt": 1798453783997,
-        "startedAt": 1798468039210,
-        "setupLease": 1798468039210,
-        "retryAt": 1798468129210
+        "startedAt": 1798468039210
       }
     },
     {
