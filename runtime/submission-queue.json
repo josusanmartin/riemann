@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-1f82d127-fc17-4b07-b1d4-e7818f6a1364",
-    "jobId": "1f82d127-fc17-4b07-b1d4-e7818f6a1364",
+    "sandboxId": "boat-d92f1ae0-6e7b-44a5-85f5-b55d48cd9795",
+    "jobId": "d92f1ae0-6e7b-44a5-85f5-b55d48cd9795",
     "proofDigest": "3a9151d09a4dfecc6f6539aa60d86b36034f645380a847ffdee35c11004ffc9d",
     "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
     "submissionKey": "63b1eb76570164b2755080ce90fd78a1988c2c44c32a7bf2efddaa4b3ca299d3",
     "enqueuedAt": "2026-12-28T01:13:46.325Z",
+    "recoveredJobIds": [
+      "1f82d127-fc17-4b07-b1d4-e7818f6a1364"
+    ],
     "boat": {
-      "setupLease": 1798424603431,
-      "retryAt": 1798424693431,
-      "assignedAt": 1798424584109,
-      "stagedAt": 1798424610900,
-      "allocationPinned": true,
+      "memoryReplayOf": "1f82d127-fc17-4b07-b1d4-e7818f6a1364",
+      "retiredWorkerId": "bx_k3gdm2zy",
       "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
-      "issuedAt": 1798420426325,
-      "startedAt": 1798424568763,
-      "workerId": "bx_k3gdm2zy",
-      "uploaded": true
+      "issuedAt": 1798429239290
     }
   },
   "pending": [
