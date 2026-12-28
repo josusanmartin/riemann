@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-73b2c04a-9136-412a-852d-562fb4c4fa17",
-    "jobId": "73b2c04a-9136-412a-852d-562fb4c4fa17",
-    "proofDigest": "1faf48a10aa8eac050eb2af308d3bf4f316eb8c0208202f1197cd64f0ec20f69",
+    "sandboxId": "boat-6d3ad9e6-fcea-4592-9088-e75a62ebb87b",
+    "jobId": "6d3ad9e6-fcea-4592-9088-e75a62ebb87b",
+    "proofDigest": "842923cdaec6389b2324a1086434d3e28111f34ddd26a7af00899bfc00038dd0",
     "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
-    "submissionKey": "1568723b95865e4dee8f2ef9a7e32f1e8924c90e6157035c586a1626f0423062",
-    "enqueuedAt": "2026-12-28T01:13:51.458Z",
-    "recoveredJobIds": [
-      "f2032747-0e42-4ff2-a8af-29455cd4c87e"
-    ],
+    "submissionKey": "8b6557ff9cdb1eeaad691fa17d647cafb316dc91d9d2905dc43001a70c094a33",
+    "enqueuedAt": "2026-12-28T01:13:57.004Z",
     "boat": {
-      "memoryReplayOf": "f2032747-0e42-4ff2-a8af-29455cd4c87e",
-      "setupLease": 1798437820984,
-      "retryAt": 1798437910984,
-      "assignedAt": 1798437803800,
-      "stagedAt": 1798437827799,
-      "retiredWorkerId": "bx_cydab93k",
-      "allocationPinned": true,
       "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
-      "track": "simple-or-double",
-      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
-      "issuedAt": 1798428938406,
-      "startedAt": 1798437797523,
-      "workerId": "bx_7qtf49gr",
-      "uploaded": true
+      "track": "second-moment",
+      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-second-moment",
+      "issuedAt": 1798420437003
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-6d3ad9e6-fcea-4592-9088-e75a62ebb87b",
-      "jobId": "6d3ad9e6-fcea-4592-9088-e75a62ebb87b",
-      "proofDigest": "842923cdaec6389b2324a1086434d3e28111f34ddd26a7af00899bfc00038dd0",
-      "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
-      "submissionKey": "8b6557ff9cdb1eeaad691fa17d647cafb316dc91d9d2905dc43001a70c094a33",
-      "enqueuedAt": "2026-12-28T01:13:57.004Z",
-      "boat": {
-        "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
-        "track": "second-moment",
-        "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-second-moment",
-        "issuedAt": 1798420437003
-      }
-    },
     {
       "sandboxId": "boat-b2ed4800-3f87-49b7-9326-a4f55b8f23b1",
       "jobId": "b2ed4800-3f87-49b7-9326-a4f55b8f23b1",
@@ -58,6 +31,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "73b2c04a-9136-412a-852d-562fb4c4fa17",
+      "proofDigest": "1faf48a10aa8eac050eb2af308d3bf4f316eb8c0208202f1197cd64f0ec20f69",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-28T09:06:06.876Z",
+      "recoveredJobIds": [
+        "f2032747-0e42-4ff2-a8af-29455cd4c87e"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "f2032747-0e42-4ff2-a8af-29455cd4c87e"
+    },
     {
       "jobId": "d92f1ae0-6e7b-44a5-85f5-b55d48cd9795",
       "proofDigest": "3a9151d09a4dfecc6f6539aa60d86b36034f645380a847ffdee35c11004ffc9d",
@@ -3354,16 +3349,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/bdb89b8713f924891299140d2fbb68b0e2cfb2ba/submissions/beiyi-ten-d400-t024",
       "completedAt": "2026-11-12T09:13:44.804Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "47e76ed9-7d98-494e-901f-e0fe0c1edd8a",
-      "proofDigest": "bfd4fb57fe5fdefd45fac0b1e9b878aca18eb4546008854b826f1fdea002cd7e",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/45a34a0a552c8ad579ecfbb112b9765610bea472/submissions/knausgard-d250-hw50",
-      "completedAt": "2026-11-09T14:31:05.404Z",
       "logArchived": true
     }
   ],
