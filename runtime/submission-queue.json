@@ -60,6 +60,20 @@
         "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
         "issuedAt": 1798453927797
       }
+    },
+    {
+      "sandboxId": "boat-40f3a471-902e-4ec8-8165-f05bd4369bcd",
+      "jobId": "40f3a471-902e-4ec8-8165-f05bd4369bcd",
+      "proofDigest": "4b0954362da3b838e4afb19172536dbdf286b6277eaf479367370982036f9d3d",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "189d84566d3ecf222484346b18b91d262b11e652c8c59b21eb70d52841cca8e0",
+      "enqueuedAt": "2026-12-28T16:09:30.242Z",
+      "boat": {
+        "baseCommitSha": "6d24a9b367efeb73ed8271e45f8fbf677bac362f",
+        "track": "critical-line",
+        "previousRecordId": "distinct-moment-227-v1",
+        "issuedAt": 1798474170241
+      }
     }
   ],
   "completed": [
@@ -3397,7 +3411,8 @@
     "attempts": {
       "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 4,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2,
-      "a9ea741547436db338da8a829411a52934c8fc89dda81748643cd5a6a08313e7": 1
+      "a9ea741547436db338da8a829411a52934c8fc89dda81748643cd5a6a08313e7": 1,
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
     }
   }
 }
