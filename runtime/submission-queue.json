@@ -55,6 +55,20 @@
         "previousRecordId": "sharp-dyads-iv-k30-gram-refit-simple-v4",
         "issuedAt": 1798453787678
       }
+    },
+    {
+      "sandboxId": "boat-247c4e3c-6a95-4f35-88c9-8ec62474628e",
+      "jobId": "247c4e3c-6a95-4f35-88c9-8ec62474628e",
+      "proofDigest": "db47735ed1e19f8fcc418564ac124b48551e0f4bfc3b2d68fe6870b92d790459",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "e759938f6d905fffd6583a2eb8595922c2db14a3578fd52987eaba3612e7de30",
+      "enqueuedAt": "2026-12-28T10:29:43.997Z",
+      "boat": {
+        "baseCommitSha": "995423b49b3dea304f5521df01cafdd94151cbca",
+        "track": "critical-line",
+        "previousRecordId": "distinct-moment-227-v1",
+        "issuedAt": 1798453783997
+      }
     }
   ],
   "completed": [
@@ -3383,7 +3397,7 @@
     "day": "2026-12-28",
     "attempts": {
       "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 4,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2
     }
   }
 }
