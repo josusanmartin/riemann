@@ -10,6 +10,7 @@
     "boat": {
       "setupLease": 1798424568763,
       "retryAt": 1798424658763,
+      "allocationPinned": true,
       "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
