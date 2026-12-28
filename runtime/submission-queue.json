@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "b2ed4800-3f87-49b7-9326-a4f55b8f23b1",
       "setupLease": 1798461129665,
-      "retryAt": 1798461219665,
+      "retryAt": 1798461226719,
+      "assignedAt": 1798461136719,
       "retiredWorkerId": "bx_sbh7rjt2",
       "allocationPinned": true,
       "baseCommitSha": "995423b49b3dea304f5521df01cafdd94151cbca",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-iv-k30-gram-refit-simple-v4",
       "issuedAt": 1798452548915,
-      "startedAt": 1798461129665
+      "startedAt": 1798461129665,
+      "workerId": "bx_a8ndww5s"
     }
   },
   "pending": [
