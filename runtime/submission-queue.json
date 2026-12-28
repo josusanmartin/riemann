@@ -10,6 +10,7 @@
     "boat": {
       "setupLease": 1798448773935,
       "retryAt": 1798448863935,
+      "allocationPinned": true,
       "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
       "track": "second-moment",
       "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-second-moment",
@@ -26,13 +27,13 @@
       "submissionKey": "a246e58f9811be34640e28b7f5a9ea701c8075132838501f903aae52837d9896",
       "enqueuedAt": "2026-12-28T01:14:02.123Z",
       "boat": {
+        "setupLease": 1798448773936,
+        "retryAt": 1798448863936,
         "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
         "track": "simple-zeros",
         "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
         "issuedAt": 1798420442123,
-        "startedAt": 1798448773936,
-        "setupLease": 1798448773936,
-        "retryAt": 1798448863936
+        "startedAt": 1798448773936
       }
     }
   ],
