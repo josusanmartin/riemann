@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-28T01:13:46.325Z",
     "boat": {
       "setupLease": 1798424568763,
-      "retryAt": 1798424658763,
+      "retryAt": 1798424674109,
+      "assignedAt": 1798424584109,
       "allocationPinned": true,
       "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
       "issuedAt": 1798420426325,
-      "startedAt": 1798424568763
+      "startedAt": 1798424568763,
+      "workerId": "bx_k3gdm2zy"
     }
   },
   "pending": [
