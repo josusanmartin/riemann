@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1798424603431,
       "retryAt": 1798424693431,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798424584109,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798424610900,
       "allocationPinned": true,
       "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-iv-k30-gram-refit-distinct-v4",
       "issuedAt": 1798420426325,
       "startedAt": 1798424568763,
-      "workerId": "bx_k3gdm2zy"
+      "workerId": "bx_k3gdm2zy",
+      "uploaded": true
     }
   },
   "pending": [
