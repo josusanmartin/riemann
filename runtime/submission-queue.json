@@ -69,6 +69,20 @@
         "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-second-moment",
         "issuedAt": 1798420437003
       }
+    },
+    {
+      "sandboxId": "boat-b2ed4800-3f87-49b7-9326-a4f55b8f23b1",
+      "jobId": "b2ed4800-3f87-49b7-9326-a4f55b8f23b1",
+      "proofDigest": "3b61c4720422426dc879bcfffb80a69e497d932080a6139777414a93eea343c5",
+      "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
+      "submissionKey": "a246e58f9811be34640e28b7f5a9ea701c8075132838501f903aae52837d9896",
+      "enqueuedAt": "2026-12-28T01:14:02.123Z",
+      "boat": {
+        "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
+        "track": "simple-zeros",
+        "previousRecordId": "simple-k30-dual-gram-midpoint-v2",
+        "issuedAt": 1798420442123
+      }
     }
   ],
   "completed": [
@@ -3384,7 +3398,7 @@
   "daily": {
     "day": "2026-12-28",
     "attempts": {
-      "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 3
+      "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b": 4
     }
   }
 }
