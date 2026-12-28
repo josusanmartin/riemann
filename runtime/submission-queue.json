@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-b80b0235-88e6-4056-8ca8-3f8cc8fe7b91",
-    "jobId": "b80b0235-88e6-4056-8ca8-3f8cc8fe7b91",
-    "proofDigest": "842923cdaec6389b2324a1086434d3e28111f34ddd26a7af00899bfc00038dd0",
+    "sandboxId": "boat-08875794-b1f2-4afe-8371-5000525a7974",
+    "jobId": "08875794-b1f2-4afe-8371-5000525a7974",
+    "proofDigest": "3b61c4720422426dc879bcfffb80a69e497d932080a6139777414a93eea343c5",
     "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
-    "submissionKey": "8b6557ff9cdb1eeaad691fa17d647cafb316dc91d9d2905dc43001a70c094a33",
-    "enqueuedAt": "2026-12-28T01:13:57.004Z",
+    "submissionKey": "a246e58f9811be34640e28b7f5a9ea701c8075132838501f903aae52837d9896",
+    "enqueuedAt": "2026-12-28T01:14:02.123Z",
     "recoveredJobIds": [
-      "6d3ad9e6-fcea-4592-9088-e75a62ebb87b"
+      "b2ed4800-3f87-49b7-9326-a4f55b8f23b1"
     ],
     "boat": {
-      "memoryReplayOf": "6d3ad9e6-fcea-4592-9088-e75a62ebb87b",
-      "setupLease": 1798453928796,
-      "retryAt": 1798454018796,
-      "assignedAt": 1798453910836,
-      "stagedAt": 1798453933669,
-      "retiredWorkerId": "bx_mh6594yx",
-      "allocationPinned": true,
-      "baseCommitSha": "16f26d219712a2b72a9e6c8fa4b3f7d17e6aa320",
-      "track": "second-moment",
-      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-second-moment",
-      "issuedAt": 1798453900928,
-      "startedAt": 1798453903966,
-      "workerId": "bx_x9sx52sg",
-      "uploaded": true
+      "memoryReplayOf": "b2ed4800-3f87-49b7-9326-a4f55b8f23b1",
+      "retiredWorkerId": "bx_sbh7rjt2",
+      "baseCommitSha": "995423b49b3dea304f5521df01cafdd94151cbca",
+      "track": "simple-zeros",
+      "previousRecordId": "sharp-dyads-iv-k30-gram-refit-simple-v4",
+      "issuedAt": 1798452548915
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-08875794-b1f2-4afe-8371-5000525a7974",
-      "jobId": "08875794-b1f2-4afe-8371-5000525a7974",
-      "proofDigest": "3b61c4720422426dc879bcfffb80a69e497d932080a6139777414a93eea343c5",
-      "ownerKey": "5d7d427bdf9343b07db80681d4093360a6cbcb751e627edb5d69b96b8e67686b",
-      "submissionKey": "a246e58f9811be34640e28b7f5a9ea701c8075132838501f903aae52837d9896",
-      "enqueuedAt": "2026-12-28T01:14:02.123Z",
-      "recoveredJobIds": [
-        "b2ed4800-3f87-49b7-9326-a4f55b8f23b1"
-      ],
-      "boat": {
-        "memoryReplayOf": "b2ed4800-3f87-49b7-9326-a4f55b8f23b1",
-        "retiredWorkerId": "bx_sbh7rjt2",
-        "baseCommitSha": "995423b49b3dea304f5521df01cafdd94151cbca",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-iv-k30-gram-refit-simple-v4",
-        "issuedAt": 1798452548915
-      }
-    },
     {
       "sandboxId": "boat-41c97d7e-7c1a-44df-8b12-2e799b127163",
       "jobId": "41c97d7e-7c1a-44df-8b12-2e799b127163",
@@ -91,6 +64,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "b80b0235-88e6-4056-8ca8-3f8cc8fe7b91",
+      "proofDigest": "842923cdaec6389b2324a1086434d3e28111f34ddd26a7af00899bfc00038dd0",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/08465b173c61c3d451fa6af6e447f1dac7f0e734/submissions/moment-moment-227-v1",
+      "completedAt": "2026-12-28T12:31:58.156Z",
+      "recoveredJobIds": [
+        "6d3ad9e6-fcea-4592-9088-e75a62ebb87b"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "6d3ad9e6-fcea-4592-9088-e75a62ebb87b"
+    },
     {
       "jobId": "73b2c04a-9136-412a-852d-562fb4c4fa17",
       "proofDigest": "1faf48a10aa8eac050eb2af308d3bf4f316eb8c0208202f1197cd64f0ec20f69",
@@ -3399,16 +3386,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/fe796b7a07c2f759370dfdea1d9560f243395534/submissions/knausgard-ten-win10-lp",
       "completedAt": "2026-11-12T11:37:21.604Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "2ebd1ee8-67df-41b2-b3fc-19ef3ff52d04",
-      "proofDigest": "e44356e020263b6e870ff990adf029c1d888da4ad51135aff71cd814b4f0743c",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/bdb89b8713f924891299140d2fbb68b0e2cfb2ba/submissions/beiyi-ten-d400-t024",
-      "completedAt": "2026-11-12T09:13:44.804Z",
       "logArchived": true
     }
   ],
