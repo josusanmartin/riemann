@@ -3697,5 +3697,31 @@
     "pullRequestUrl": null,
     "summary": "Assuming RH, the asymptotic proportion of distinct zeros on the critical line is at least 85.762412170882% on both (T, 2T] and (0, T]. The denominator counts every zero with multiplicity. This extends Kristian Muri Knausgård’s Gram certificate to all 227 supported words of length at most two. We retain our 30 selected detectors and fit ten additional rows in both primary factors. We use N Thomson’s midpoint argument for the residuals.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "moment-moment-227-v1",
+    "track": "second-moment",
+    "date": "2026-12-28",
+    "author": "Sofia de la Cerda",
+    "github": "SofiaSL",
+    "title": "Certified second-moment bound 0.778335651788692627911813557185",
+    "method": "Use 227 moment coordinates and 30 detectors. Fit ten new rows per primary factor. Check the slope and apply the reciprocal transformation.",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.778335651788692627911813557185",
+    "scorePercent": "77.8335651788692627911813557185",
+    "exactRational": {
+      "numerator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "denominator": "1284792746807756634801960408991916755317016311202490095284364061434171459842263111297272770163903577907821436977591493547208577004147821380961943040648884987089284973089305820115305378297157585656528"
+    },
+    "exactExpression": "(1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 : ℝ) / 1284792746807756634801960408991916755317016311202490095284364061434171459842263111297272770163903577907821436977591493547208577004147821380961943040648884987089284973089305820115305378297157585656528",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/08465b173c61c3d451fa6af6e447f1dac7f0e734/submissions/moment-moment-227-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/08465b173c61c3d451fa6af6e447f1dac7f0e734/submissions/moment-moment-227-v1/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, the reciprocal of the asymptotic upper bound for the sum of squared multiplicities per zero is at least 77.833565178869% on both (T, 2T] and (0, T]. The denominator counts every zero with multiplicity. This extends Kristian Muri Knausgård’s Gram certificate to all 227 supported words of length at most two. We retain our 30 selected detectors and fit ten additional rows in both primary factors. The extra slope is at least one half, allowing the reciprocal transformation.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
