@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-5105fe08-bcb2-4a98-a171-0a1e29e01f25",
-    "jobId": "5105fe08-bcb2-4a98-a171-0a1e29e01f25",
-    "proofDigest": "33c159fc5a298c578ff7cbb6b4d1a3ee1ded3cf9a3fab79656926709d5906706",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "124531012724896eab161daea4b7f0a75142325c4917c4996c264b6b869e05b0",
-    "enqueuedAt": "2026-12-29T11:50:54.576Z",
-    "recoveredJobIds": [
-      "7698bedd-2d62-4bf9-8449-393ef71a6ccc"
-    ],
+    "sandboxId": "boat-6254c221-7bd3-4034-a48b-1c82027e9ca9",
+    "jobId": "6254c221-7bd3-4034-a48b-1c82027e9ca9",
+    "proofDigest": "d411548c50572086854ba98bf7d778a4acd81a68c90f32f680753de27462afd9",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "faaaa0a96fa2f69f3bfb3c6263a944545dd4eefa0fb89093d4f94b1af25a6ba8",
+    "enqueuedAt": "2026-12-29T13:07:53.993Z",
     "boat": {
-      "memoryReplayOf": "7698bedd-2d62-4bf9-8449-393ef71a6ccc",
-      "setupLease": 1798575686658,
-      "retryAt": 1798575776658,
-      "assignedAt": 1798575668821,
-      "stagedAt": 1798575693225,
-      "retiredWorkerId": "bx_pewt2kaf",
-      "allocationPinned": true,
       "baseCommitSha": "11230e0379bd0f2d7ffd4dcb2b1acde262268fda",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-      "issuedAt": 1798565042065,
-      "startedAt": 1798575662178,
-      "workerId": "bx_59xmvr8w",
-      "uploaded": true
+      "track": "simple-zeros",
+      "previousRecordId": "sharp-dyads-v-227-joint-simple-v2",
+      "issuedAt": 1798549673992
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-6254c221-7bd3-4034-a48b-1c82027e9ca9",
-      "jobId": "6254c221-7bd3-4034-a48b-1c82027e9ca9",
-      "proofDigest": "d411548c50572086854ba98bf7d778a4acd81a68c90f32f680753de27462afd9",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "faaaa0a96fa2f69f3bfb3c6263a944545dd4eefa0fb89093d4f94b1af25a6ba8",
-      "enqueuedAt": "2026-12-29T13:07:53.993Z",
-      "boat": {
-        "baseCommitSha": "11230e0379bd0f2d7ffd4dcb2b1acde262268fda",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-v-227-joint-simple-v2",
-        "issuedAt": 1798549673992
-      }
-    },
     {
       "sandboxId": "boat-3a98eb4d-b267-4441-b527-05ffd4fa9a10",
       "jobId": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
@@ -72,6 +45,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "5105fe08-bcb2-4a98-a171-0a1e29e01f25",
+      "proofDigest": "33c159fc5a298c578ff7cbb6b4d1a3ee1ded3cf9a3fab79656926709d5906706",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-29T23:23:05.532Z",
+      "recoveredJobIds": [
+        "7698bedd-2d62-4bf9-8449-393ef71a6ccc"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "7698bedd-2d62-4bf9-8449-393ef71a6ccc"
+    },
     {
       "jobId": "98e422f2-3fdc-404d-b52b-7ea716b42d32",
       "proofDigest": "a4d8396722b7ca241cb2a2c51ec903eeb0e627610c8955e2a7694d2e540444af",
@@ -3396,24 +3391,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/1cd9ef738bed46f8064c6f4f88fda7d94309dcab/submissions/ajp88-distinct-spacing-hw-pi46",
       "completedAt": "2026-11-22T12:17:23.915Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "3d3d5423-f06d-4867-94fa-a21888b7cd68",
-      "proofDigest": "ca2b5fea864feabc0768f7c76025e5a48c554bc2fb9015579062ea0473adeea8",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-22T07:23:48.341Z",
       "logArchived": true
     }
   ],
