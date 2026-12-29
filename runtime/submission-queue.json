@@ -11,9 +11,10 @@
       "setupLease": 1798538730008,
       "retryAt": 1798538820008,
       "setupIssue": "Waiting for the new record to reach the deployed verifier",
-      "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
+      "allocationPinned": true,
+      "baseCommitSha": "11230e0379bd0f2d7ffd4dcb2b1acde262268fda",
       "track": "simple-zeros",
-      "previousRecordId": "simple-moment-227-v1",
+      "previousRecordId": "sharp-dyads-v-227-joint-simple-v2",
       "issuedAt": 1798509462817,
       "startedAt": 1798538730008
     }
