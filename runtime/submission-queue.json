@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "456fff7b-b29b-4512-8ab3-c2363fc54c95",
+      "setupLease": 1798554380311,
+      "retryAt": 1798554470311,
       "retiredWorkerId": "bx_mzf7ma84",
+      "allocationPinned": true,
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
       "track": "second-moment",
       "previousRecordId": "moment-moment-227-v1",
       "issuedAt": 1798540365980,
-      "startedAt": 1798554380311,
-      "setupLease": 1798554380311,
-      "retryAt": 1798554470311
+      "startedAt": 1798554380311
     }
   },
   "pending": [
