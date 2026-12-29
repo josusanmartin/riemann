@@ -14,9 +14,8 @@
       "memoryReplayOf": "2561d0aa-7e17-4d90-9995-ce2de44de5d1",
       "setupLease": 1798527226762,
       "retryAt": 1798527316762,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798527209448,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798527232963,
       "retiredWorkerId": "bx_2mxtcv7d",
       "allocationPinned": true,
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
@@ -24,7 +23,8 @@
       "previousRecordId": "simple-moment-227-v1",
       "issuedAt": 1798518459126,
       "startedAt": 1798527201905,
-      "workerId": "bx_btdy8342"
+      "workerId": "bx_btdy8342",
+      "uploaded": true
     }
   },
   "pending": [
