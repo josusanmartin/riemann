@@ -3853,5 +3853,31 @@
     "pullRequestUrl": null,
     "summary": "Sharp Dyads V retains the 227-coordinate joint Gram fit, 30 detectors, dyadic factors and exact bound from N Thomson's Sharp Dyads V Distinct v1, built on Sofia de la Cerda's 227-coordinate certificate and K. M. Knausgård's STVA method. This version proves equivalent trace and midpoint computations and uses sparse projections for the moment and detector checks. The counting inequality transfers the distinct bound to simple zeros under RH in both windows.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "batchelor-ig-227-simple-v1",
+    "track": "simple-zeros",
+    "date": "2026-12-29",
+    "author": "MurrayBatchelor",
+    "github": "MurrayBatchelor",
+    "title": "Certified simple-zero bound 0.715248295586608815081200000000",
+    "method": "227-coordinate Gram factorisation with integer coordinate optimisation, 30 detectors, exact midpoint residual correction and distinct-to-simple multiplicity transfer.",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.715248295586608815081200000000",
+    "scorePercent": "71.5248295586608815081200000000",
+    "exactRational": {
+      "numerator": "1788120738966522037703",
+      "denominator": "2500000000000000000000"
+    },
+    "exactExpression": "(1788120738966522037703 : ℝ) / 2500000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/bb0ea2905800969565c179947869c7ea44aad84a/submissions/batchelor-ig-227-simple-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/bb0ea2905800969565c179947869c7ea44aad84a/submissions/batchelor-ig-227-simple-v1/proof/Project.zip",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, at least 71.52482955866088150812% of the nontrivial zeros of the Riemann zeta function are simple. The certificate builds on N Thomson's Sharp Dyads V construction, retaining the coupled conjugate factor and refitting 9,363 integer entries of the simple Gram factor. The improved distinct-zero bound is transferred to simplicity using the exact multiplicity-counting inequality. Both dyadic and cumulative height intervals are formally verified in Lean.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
