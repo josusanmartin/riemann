@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-4938dcc3-6868-40db-a331-0583d9b55ca6",
-    "jobId": "4938dcc3-6868-40db-a331-0583d9b55ca6",
-    "proofDigest": "8f121098cdbb0cd9d900f34fc849bf722c6bbdb5d349be7b04462461bed97b5c",
+    "sandboxId": "boat-6d771249-682d-4d23-8dad-e0cdeda32b38",
+    "jobId": "6d771249-682d-4d23-8dad-e0cdeda32b38",
+    "proofDigest": "e714f739e53c90ea39dc239655b49c3e11a022df0109f58f95588ccee2a0e18d",
     "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
-    "submissionKey": "dff5c69349cfca9e5fa0aafcee7fb345164918bfcce17a8f4984e671f8bfb978",
-    "enqueuedAt": "2026-12-29T01:57:42.818Z",
+    "submissionKey": "af142b30c1b1da588a064500429c0a2c1d5aa8de5e44f57d9d28871282b1bd16",
+    "enqueuedAt": "2026-12-29T02:32:56.073Z",
     "recoveredJobIds": [
-      "4e4ffa8f-56d9-42cf-943c-47b7ea31d6f9"
+      "456fff7b-b29b-4512-8ab3-c2363fc54c95"
     ],
     "boat": {
-      "memoryReplayOf": "4e4ffa8f-56d9-42cf-943c-47b7ea31d6f9",
-      "setupLease": 1798544719369,
-      "retryAt": 1798544809369,
-      "assignedAt": 1798544701704,
-      "stagedAt": 1798544725326,
-      "retiredWorkerId": "bx_4c3k9d6x",
-      "allocationPinned": true,
-      "baseCommitSha": "11230e0379bd0f2d7ffd4dcb2b1acde262268fda",
-      "track": "simple-zeros",
-      "previousRecordId": "sharp-dyads-v-227-joint-simple-v2",
-      "issuedAt": 1798544692093,
-      "startedAt": 1798544695473,
-      "workerId": "bx_nr29s7b9",
-      "uploaded": true
+      "memoryReplayOf": "456fff7b-b29b-4512-8ab3-c2363fc54c95",
+      "retiredWorkerId": "bx_mzf7ma84",
+      "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
+      "track": "second-moment",
+      "previousRecordId": "moment-moment-227-v1",
+      "issuedAt": 1798540365980
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-6d771249-682d-4d23-8dad-e0cdeda32b38",
-      "jobId": "6d771249-682d-4d23-8dad-e0cdeda32b38",
-      "proofDigest": "e714f739e53c90ea39dc239655b49c3e11a022df0109f58f95588ccee2a0e18d",
-      "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
-      "submissionKey": "af142b30c1b1da588a064500429c0a2c1d5aa8de5e44f57d9d28871282b1bd16",
-      "enqueuedAt": "2026-12-29T02:32:56.073Z",
-      "recoveredJobIds": [
-        "456fff7b-b29b-4512-8ab3-c2363fc54c95"
-      ],
-      "boat": {
-        "memoryReplayOf": "456fff7b-b29b-4512-8ab3-c2363fc54c95",
-        "retiredWorkerId": "bx_mzf7ma84",
-        "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
-        "track": "second-moment",
-        "previousRecordId": "moment-moment-227-v1",
-        "issuedAt": 1798540365980
-      }
-    },
     {
       "sandboxId": "boat-46aa8725-ef14-402a-8bf3-a709156dca7a",
       "jobId": "46aa8725-ef14-402a-8bf3-a709156dca7a",
@@ -119,6 +92,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "4938dcc3-6868-40db-a331-0583d9b55ca6",
+      "proofDigest": "8f121098cdbb0cd9d900f34fc849bf722c6bbdb5d349be7b04462461bed97b5c",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/bb0ea2905800969565c179947869c7ea44aad84a/submissions/batchelor-ig-227-simple-v1",
+      "completedAt": "2026-12-29T14:26:08.937Z",
+      "recoveredJobIds": [
+        "4e4ffa8f-56d9-42cf-943c-47b7ea31d6f9"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "4e4ffa8f-56d9-42cf-943c-47b7ea31d6f9"
+    },
     {
       "jobId": "c92ff42a-6135-46da-a0d1-44b1681c63b8",
       "proofDigest": "967c76fb28f915e813c0204df51240534ae65106f718b5b41ad7c4c68de9e0f2",
@@ -3436,16 +3423,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6ce9ca317d22f2a183115b1f3928d6309895927f/submissions/distinct-multiplicity-surplus",
       "completedAt": "2026-11-22T00:16:18.089Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "e15a0f35-5e54-44cd-ae1a-e46105e93985",
-      "proofDigest": "1eb0e6a08bfa9c5707693fb181734ecce42819bddf5ed75be280beca1c0ff84d",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/2d9bdfdb4164fd76dc762207a4a60fd973765e8a/submissions/knausgard-rh-gd1-floor",
-      "completedAt": "2026-11-21T21:59:54.943Z",
       "logArchived": true
     }
   ],
