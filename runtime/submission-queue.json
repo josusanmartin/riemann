@@ -11,7 +11,10 @@
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
       "track": "simple-or-double",
       "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
-      "issuedAt": 1798511710348
+      "issuedAt": 1798511710348,
+      "startedAt": 1798564683249,
+      "setupLease": 1798564683249,
+      "retryAt": 1798564773249
     }
   },
   "pending": [
@@ -23,13 +26,13 @@
       "submissionKey": "faf318bd25e4e02d696d9ab891fd8d6188ba70e9e3b96dbc979f61a2a0a7c058",
       "enqueuedAt": "2026-12-29T02:50:28.841Z",
       "boat": {
+        "setupLease": 1798564683861,
+        "retryAt": 1798564773861,
         "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
         "track": "critical-line",
         "previousRecordId": "sharp-dyads-v-227-joint-distinct-v1",
         "issuedAt": 1798512628840,
-        "startedAt": 1798564683861,
-        "setupLease": 1798564683861,
-        "retryAt": 1798564773861
+        "startedAt": 1798564683861
       }
     },
     {
