@@ -97,6 +97,20 @@
         "previousRecordId": "moment-moment-227-v1",
         "issuedAt": 1798511576073
       }
+    },
+    {
+      "sandboxId": "boat-46aa8725-ef14-402a-8bf3-a709156dca7a",
+      "jobId": "46aa8725-ef14-402a-8bf3-a709156dca7a",
+      "proofDigest": "5e84e9a6b24cdf3de9499df5ad7cd8be8ab9f7ff80824c23d062d084111a7cab",
+      "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
+      "submissionKey": "c51a238a896e0f38781cff8099761b49be01f3b2ad0264bca32c694dcd01d044",
+      "enqueuedAt": "2026-12-29T02:35:10.348Z",
+      "boat": {
+        "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
+        "track": "simple-or-double",
+        "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
+        "issuedAt": 1798511710348
+      }
     }
   ],
   "completed": [
@@ -3440,7 +3454,7 @@
   "daily": {
     "day": "2026-12-29",
     "attempts": {
-      "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 3
+      "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 4
     }
   }
 }
