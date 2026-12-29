@@ -17,7 +17,12 @@ const releases = [
   {
     id: "public-names", date: "2026-12-29", category: "Attribution",
     title: "Edit your name on a published proof",
-    body: <p>Sign in with the GitHub account you used to submit. Choose <strong>Edit name &amp; details</strong> beside the published attempt, enter a name or pseudonym, and save. This changes the credit for that record only. Its score, URL, GitHub login and original verification evidence stay the same. For older records without an account ID, use the privacy contact.</p>,
+    body: <>
+      <p>You can now correct the name on one leaderboard entry without resubmitting your proof or using a daily slot.</p>
+      <p>Sign in with the GitHub account you used to submit. In <strong>My submissions</strong>, choose <strong>Edit name &amp; details</strong> beside the published attempt. Enter your name or pseudonym, or choose <strong>Use GitHub handle</strong>. Select <strong>Save name</strong>.</p>
+      <p>The new credit appears on the leaderboard, record page, share card, archive and proof library. Cached previews may take a few minutes to update.</p>
+      <p>Your other submissions, GitHub login, score, record URL and original verification evidence stay unchanged. For older entries without a linked account ID, contact us through the privacy page.</p>
+    </>,
     links: [["My submissions", "/dashboard"], ["Privacy and attribution", "/privacy"]],
   },
   {
