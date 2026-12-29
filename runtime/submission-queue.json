@@ -28,16 +28,16 @@
       "boat": {
         "setupLease": 1798537674110,
         "retryAt": 1798537764110,
-        "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
         "assignedAt": 1798537657606,
-        "lastProviderStatus": 400,
+        "stagedAt": 1798537681383,
         "allocationPinned": true,
         "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
         "track": "second-moment",
         "previousRecordId": "moment-moment-227-v1",
         "issuedAt": 1798511576073,
         "startedAt": 1798537648408,
-        "workerId": "bx_mzf7ma84"
+        "workerId": "bx_mzf7ma84",
+        "uploaded": true
       }
     },
     {
