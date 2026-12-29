@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-two-level-hats-distinct",
+  "track": "critical-line",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "1715263047578402528766197099146024979166081416523177939392991674858008987810862399121212613971675967930570988683880348851362377674594620855753591078662963681398451147139276989495380311310197093179562",
+    "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. The lower bound for distinct critical-line zeros is 85.763152378920% on (T, 2T] and (0, T] under RH. Extends knausgard-rh-wave2-stva217-k30-s33-distinct-v16 with 20 fine hat letters, that peaks at odd multiples of 1/40, used as 20 extra coordinates (237 in all) and as window letters, giving 40 windows at pgrid 40 (two-level hat relation, decoder-computed Lint). Detector entries for the fine hats are checked exactly (exact rationals for detW, integer FastZ40 for detGW/detGW2). The 10 shared PSD factors are low-rank on the 2^-32 QR grid (Ue1 52, Ue2 68, Uo1 48, Uo2 62, W3 39, Y1M 84, Z2 34, Z3 60, loc2 104, m2 100), and 25 Feng detectors, 5 two-mark detectors fewer than V16, keep the check within the time limit. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=20 hats + 20 fine 1/40 hats, 40 windows at pgrid 40, 237 coords, 10 low-rank shared PSD blocks, K=25 Feng detectors (6 std+9 mk1+10 mk2), 2^-32 grid, pure-Z SpecZ.",
+  "model": "Claude Opus 5.5 + Google Gemini 4 Neon",
+  "harness": "Claude; Antigravity",
+  "license": "Apache-2.0"
+}
