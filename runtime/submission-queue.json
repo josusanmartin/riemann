@@ -16,7 +16,10 @@
       "baseCommitSha": "30b26f0ba5bac0bb2ae00676a0dac4235c9961fa",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-      "issuedAt": 1798587049400
+      "issuedAt": 1798587049400,
+      "startedAt": 1798587052725,
+      "setupLease": 1798587052725,
+      "retryAt": 1798587142725
     }
   },
   "pending": [
