@@ -1,47 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-d37aa645-261f-4cd7-85fd-1604563f1734",
-    "jobId": "d37aa645-261f-4cd7-85fd-1604563f1734",
-    "proofDigest": "4115a5160aa14b82ece8e8d7f8e71a56b95dfede671949ee2c0bb66400400dd1",
-    "ownerKey": "a9ea741547436db338da8a829411a52934c8fc89dda81748643cd5a6a08313e7",
-    "submissionKey": "b04e323a3e95a4a0102dc0ce39f5ba0b27c7ca61b8c601c7598aa27e648ad5e4",
-    "enqueuedAt": "2026-12-28T10:32:07.797Z",
+    "sandboxId": "boat-ae56d64c-2c04-4b80-a04c-4dcdd4528265",
+    "jobId": "ae56d64c-2c04-4b80-a04c-4dcdd4528265",
+    "proofDigest": "4b0954362da3b838e4afb19172536dbdf286b6277eaf479367370982036f9d3d",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "189d84566d3ecf222484346b18b91d262b11e652c8c59b21eb70d52841cca8e0",
+    "enqueuedAt": "2026-12-28T16:09:30.242Z",
+    "recoveredJobIds": [
+      "40f3a471-902e-4ec8-8165-f05bd4369bcd"
+    ],
     "boat": {
-      "setupLease": 1798494862426,
-      "retryAt": 1798494952426,
-      "assignedAt": 1798494842300,
-      "stagedAt": 1798494869660,
-      "allocationPinned": true,
-      "baseCommitSha": "995423b49b3dea304f5521df01cafdd94151cbca",
-      "track": "simple-or-double",
-      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
-      "issuedAt": 1798453927797,
-      "startedAt": 1798494833281,
-      "workerId": "bx_2by8jmhg",
-      "uploaded": true
+      "memoryReplayOf": "40f3a471-902e-4ec8-8165-f05bd4369bcd",
+      "retiredWorkerId": "bx_2qcy4mm6",
+      "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
+      "track": "critical-line",
+      "previousRecordId": "sharp-dyads-v-227-joint-distinct-v1",
+      "issuedAt": 1798495103076
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-ae56d64c-2c04-4b80-a04c-4dcdd4528265",
-      "jobId": "ae56d64c-2c04-4b80-a04c-4dcdd4528265",
-      "proofDigest": "4b0954362da3b838e4afb19172536dbdf286b6277eaf479367370982036f9d3d",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "189d84566d3ecf222484346b18b91d262b11e652c8c59b21eb70d52841cca8e0",
-      "enqueuedAt": "2026-12-28T16:09:30.242Z",
-      "recoveredJobIds": [
-        "40f3a471-902e-4ec8-8165-f05bd4369bcd"
-      ],
-      "boat": {
-        "memoryReplayOf": "40f3a471-902e-4ec8-8165-f05bd4369bcd",
-        "retiredWorkerId": "bx_2qcy4mm6",
-        "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-v-227-joint-distinct-v1",
-        "issuedAt": 1798495103076
-      }
-    },
     {
       "sandboxId": "boat-7fbba120-12b1-463b-b827-5080acc30a34",
       "jobId": "7fbba120-12b1-463b-b827-5080acc30a34",
@@ -72,6 +50,24 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "d37aa645-261f-4cd7-85fd-1604563f1734",
+      "proofDigest": "4115a5160aa14b82ece8e8d7f8e71a56b95dfede671949ee2c0bb66400400dd1",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-29T00:55:47.929Z",
+      "logArchived": true
+    },
     {
       "jobId": "d354aab9-ce04-4c1a-b7ff-f0c4a3ab246f",
       "proofDigest": "155a59e1af4d3b463ead32a9d555bf6954a8eddeb5d7ae37ba69dda75d356d3f",
@@ -3388,16 +3384,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/a3cc59dd21fadc2177cc01ea4fad3226b814f20d/submissions/bakken-ten-hw-one-unit",
       "completedAt": "2026-11-19T00:33:17.400Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "245153f1-6ff0-4523-a340-1e5110f488e6",
-      "proofDigest": "92176ae01b7df15072a51180d8ec7ae576111c7f19d31b082be742e56b74edbb",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/08b92821712037ac092b83609892cedc4904ef29/submissions/beiyi-ten-parent-cover-t039",
-      "completedAt": "2026-11-18T13:19:09.071Z",
       "logArchived": true
     }
   ],
