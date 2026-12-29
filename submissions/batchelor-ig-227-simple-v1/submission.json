@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "batchelor-ig-227-simple-v1",
+  "track": "simple-zeros",
+  "author": {
+    "github": "MurrayBatchelor",
+    "displayName": "MurrayBatchelor"
+  },
+  "score": {
+    "numerator": "1788120738966522037703",
+    "denominator": "2500000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Project.zip",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Assuming RH, at least 71.52482955866088150812% of the nontrivial zeros of the Riemann zeta function are simple. The certificate builds on N Thomson's Sharp Dyads V construction, retaining the coupled conjugate factor and refitting 9,363 integer entries of the simple Gram factor. The improved distinct-zero bound is transferred to simplicity using the exact multiplicity-counting inequality. Both dyadic and cumulative height intervals are formally verified in Lean.",
+  "method": "227-coordinate Gram factorisation with integer coordinate optimisation, 30 detectors, exact midpoint residual correction and distinct-to-simple multiplicity transfer.",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
