@@ -83,6 +83,20 @@
         "previousRecordId": "simple-moment-227-v1",
         "issuedAt": 1798509462817
       }
+    },
+    {
+      "sandboxId": "boat-456fff7b-b29b-4512-8ab3-c2363fc54c95",
+      "jobId": "456fff7b-b29b-4512-8ab3-c2363fc54c95",
+      "proofDigest": "e714f739e53c90ea39dc239655b49c3e11a022df0109f58f95588ccee2a0e18d",
+      "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
+      "submissionKey": "af142b30c1b1da588a064500429c0a2c1d5aa8de5e44f57d9d28871282b1bd16",
+      "enqueuedAt": "2026-12-29T02:32:56.073Z",
+      "boat": {
+        "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
+        "track": "second-moment",
+        "previousRecordId": "moment-moment-227-v1",
+        "issuedAt": 1798511576073
+      }
     }
   ],
   "completed": [
@@ -3426,7 +3440,7 @@
   "daily": {
     "day": "2026-12-29",
     "attempts": {
-      "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 2
+      "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 3
     }
   }
 }
