@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-98e422f2-3fdc-404d-b52b-7ea716b42d32",
     "jobId": "98e422f2-3fdc-404d-b52b-7ea716b42d32",
@@ -24,25 +24,22 @@
   },
   "pending": [
     {
-      "sandboxId": "boat-7698bedd-2d62-4bf9-8449-393ef71a6ccc",
-      "jobId": "7698bedd-2d62-4bf9-8449-393ef71a6ccc",
+      "sandboxId": "boat-5105fe08-bcb2-4a98-a171-0a1e29e01f25",
+      "jobId": "5105fe08-bcb2-4a98-a171-0a1e29e01f25",
       "proofDigest": "33c159fc5a298c578ff7cbb6b4d1a3ee1ded3cf9a3fab79656926709d5906706",
       "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
       "submissionKey": "124531012724896eab161daea4b7f0a75142325c4917c4996c264b6b869e05b0",
       "enqueuedAt": "2026-12-29T11:50:54.576Z",
+      "recoveredJobIds": [
+        "7698bedd-2d62-4bf9-8449-393ef71a6ccc"
+      ],
       "boat": {
-        "setupLease": 1798564744005,
-        "retryAt": 1798564834005,
-        "assignedAt": 1798564722659,
-        "stagedAt": 1798564752803,
-        "allocationPinned": true,
+        "memoryReplayOf": "7698bedd-2d62-4bf9-8449-393ef71a6ccc",
+        "retiredWorkerId": "bx_pewt2kaf",
         "baseCommitSha": "11230e0379bd0f2d7ffd4dcb2b1acde262268fda",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-        "issuedAt": 1798545054576,
-        "startedAt": 1798564703136,
-        "workerId": "bx_pewt2kaf",
-        "uploaded": true
+        "issuedAt": 1798565042065
       }
     },
     {
