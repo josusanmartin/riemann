@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-28T18:10:04.781Z",
     "boat": {
       "setupLease": 1798515381838,
-      "retryAt": 1798515471838,
+      "retryAt": 1798515485352,
+      "assignedAt": 1798515395352,
       "allocationPinned": true,
       "baseCommitSha": "6d24a9b367efeb73ed8271e45f8fbf677bac362f",
       "track": "simple-or-double",
       "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
       "issuedAt": 1798481404780,
-      "startedAt": 1798515381838
+      "startedAt": 1798515381838,
+      "workerId": "bx_ujyjm8n4"
     }
   },
   "pending": [
