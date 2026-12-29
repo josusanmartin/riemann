@@ -10,16 +10,16 @@
     "boat": {
       "setupLease": 1798586619382,
       "retryAt": 1798586709382,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798586603750,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798586625039,
       "allocationPinned": true,
       "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
       "track": "simple-zeros",
       "previousRecordId": "batchelor-ig-227-simple-v1",
       "issuedAt": 1798549673992,
       "startedAt": 1798586591508,
-      "workerId": "bx_mmgpg5wm"
+      "workerId": "bx_mmgpg5wm",
+      "uploaded": true
     }
   },
   "pending": [
