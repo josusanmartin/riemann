@@ -97,6 +97,20 @@
         "previousRecordId": "sharp-dyads-v-227-joint-simple-v2",
         "issuedAt": 1798549673992
       }
+    },
+    {
+      "sandboxId": "boat-3a98eb4d-b267-4441-b527-05ffd4fa9a10",
+      "jobId": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
+      "proofDigest": "cf373fbd84809ab3d22e00c838e934c2d81806801b2cbdf82ec72561ca10a67f",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "beee13c255ee7b377501e497ca47b743f7b473f80b59bf1e26aa873cd26d956d",
+      "enqueuedAt": "2026-12-29T15:10:56.417Z",
+      "boat": {
+        "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
+        "track": "simple-zeros",
+        "previousRecordId": "batchelor-ig-227-simple-v1",
+        "issuedAt": 1798557056417
+      }
     }
   ],
   "completed": [
@@ -3440,7 +3454,7 @@
       "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 4,
       "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1,
       "a9ea741547436db338da8a829411a52934c8fc89dda81748643cd5a6a08313e7": 1,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1,
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2,
       "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
     }
   }
