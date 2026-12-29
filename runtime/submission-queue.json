@@ -1,47 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-6d771249-682d-4d23-8dad-e0cdeda32b38",
-    "jobId": "6d771249-682d-4d23-8dad-e0cdeda32b38",
-    "proofDigest": "e714f739e53c90ea39dc239655b49c3e11a022df0109f58f95588ccee2a0e18d",
+    "sandboxId": "boat-46aa8725-ef14-402a-8bf3-a709156dca7a",
+    "jobId": "46aa8725-ef14-402a-8bf3-a709156dca7a",
+    "proofDigest": "5e84e9a6b24cdf3de9499df5ad7cd8be8ab9f7ff80824c23d062d084111a7cab",
     "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
-    "submissionKey": "af142b30c1b1da588a064500429c0a2c1d5aa8de5e44f57d9d28871282b1bd16",
-    "enqueuedAt": "2026-12-29T02:32:56.073Z",
-    "recoveredJobIds": [
-      "456fff7b-b29b-4512-8ab3-c2363fc54c95"
-    ],
+    "submissionKey": "c51a238a896e0f38781cff8099761b49be01f3b2ad0264bca32c694dcd01d044",
+    "enqueuedAt": "2026-12-29T02:35:10.348Z",
     "boat": {
-      "memoryReplayOf": "456fff7b-b29b-4512-8ab3-c2363fc54c95",
-      "setupLease": 1798554406788,
-      "retryAt": 1798554496788,
-      "assignedAt": 1798554387646,
-      "stagedAt": 1798554414810,
-      "retiredWorkerId": "bx_mzf7ma84",
-      "allocationPinned": true,
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
-      "track": "second-moment",
-      "previousRecordId": "moment-moment-227-v1",
-      "issuedAt": 1798540365980,
-      "startedAt": 1798554380311,
-      "workerId": "bx_p2zk6854",
-      "uploaded": true
+      "track": "simple-or-double",
+      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
+      "issuedAt": 1798511710348
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-46aa8725-ef14-402a-8bf3-a709156dca7a",
-      "jobId": "46aa8725-ef14-402a-8bf3-a709156dca7a",
-      "proofDigest": "5e84e9a6b24cdf3de9499df5ad7cd8be8ab9f7ff80824c23d062d084111a7cab",
-      "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
-      "submissionKey": "c51a238a896e0f38781cff8099761b49be01f3b2ad0264bca32c694dcd01d044",
-      "enqueuedAt": "2026-12-29T02:35:10.348Z",
-      "boat": {
-        "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
-        "track": "simple-or-double",
-        "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
-        "issuedAt": 1798511710348
-      }
-    },
     {
       "sandboxId": "boat-eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
       "jobId": "eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
@@ -114,6 +87,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "6d771249-682d-4d23-8dad-e0cdeda32b38",
+      "proofDigest": "e714f739e53c90ea39dc239655b49c3e11a022df0109f58f95588ccee2a0e18d",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/08539776b707d1a1ac7a9020cd259c7d8f857197/submissions/batchelor-ig-227-second-moment-v1",
+      "completedAt": "2026-12-29T17:17:41.333Z",
+      "recoveredJobIds": [
+        "456fff7b-b29b-4512-8ab3-c2363fc54c95"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "456fff7b-b29b-4512-8ab3-c2363fc54c95"
+    },
     {
       "jobId": "4938dcc3-6868-40db-a331-0583d9b55ca6",
       "proofDigest": "8f121098cdbb0cd9d900f34fc849bf722c6bbdb5d349be7b04462461bed97b5c",
@@ -3436,16 +3423,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-22T00:16:26.544Z"
-    },
-    {
-      "jobId": "f291fb25-ebe3-4cbe-83bb-0d66dcbbec15",
-      "proofDigest": "f183b1c80a17593d4c8804ae3a052bf9cbf553bb5169253636538dd53be2254c",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6ce9ca317d22f2a183115b1f3928d6309895927f/submissions/distinct-multiplicity-surplus",
-      "completedAt": "2026-11-22T00:16:18.089Z",
-      "logArchived": true
     }
   ],
   "daily": {
