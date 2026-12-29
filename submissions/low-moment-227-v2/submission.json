@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "low-moment-227-v2",
+  "track": "simple-or-double",
+  "author": {
+    "github": "SofiaSL",
+    "displayName": "Sofia de la Cerda"
+  },
+  "score": {
+    "numerator": "77131539501592030740394711245647472317150888695693369336439034037599206316325222096443293288647969043185645144918248586992063517717284854989551936655069932888783164589416630849079687974271397166534590",
+    "denominator": "78877546352764167854084765473047561759287627940876545715693253751851512267572088014632349576225907948178426056903785920579782594958323104822912112892867900289977397780042092358939878435872637052961781"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Assuming RH, the asymptotic proportion of zeros of multiplicity at most two is at least 97.786433615260% on both (T, 2T] and (0, T]. The denominator counts every zero with multiplicity. This extends Kristian Muri Knausgård’s Gram certificate to all 227 supported words of length at most two. We retain our 30 selected detectors and fit ten additional rows in both primary factors. We count a double zero twice and fit twelve extra rows in each of the two remaining multiplicity blocks.",
+  "method": "Use 227 moment coordinates and 30 detectors. Fit ten new rows per primary factor. Fit twelve new rows in each of Z2 and Z3. Check the midpoint estimate in batches of 1120 events.",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
