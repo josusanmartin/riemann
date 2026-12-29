@@ -1,37 +1,20 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
-    "jobId": "eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
-    "proofDigest": "e7b9002896c1dd223a6d01508e15229b07c49bf0d7011fbf71eec0fa0b792acf",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "faf318bd25e4e02d696d9ab891fd8d6188ba70e9e3b96dbc979f61a2a0a7c058",
-    "enqueuedAt": "2026-12-29T02:50:28.841Z",
+    "sandboxId": "boat-98e422f2-3fdc-404d-b52b-7ea716b42d32",
+    "jobId": "98e422f2-3fdc-404d-b52b-7ea716b42d32",
+    "proofDigest": "a4d8396722b7ca241cb2a2c51ec903eeb0e627610c8955e2a7694d2e540444af",
+    "ownerKey": "a9ea741547436db338da8a829411a52934c8fc89dda81748643cd5a6a08313e7",
+    "submissionKey": "f19363983eb882745caa257ca5f1ecfaa1bf62563935ad5a713a561ae93bf4ac",
+    "enqueuedAt": "2026-12-29T07:39:52.028Z",
     "boat": {
-      "setupLease": 1798564683861,
-      "retryAt": 1798564773861,
-      "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
-      "track": "critical-line",
-      "previousRecordId": "sharp-dyads-v-227-joint-distinct-v1",
-      "issuedAt": 1798512628840,
-      "startedAt": 1798564683861
+      "baseCommitSha": "cf639169545d1ac1980d16b2c5c01d82b6a26d22",
+      "track": "simple-or-double",
+      "previousRecordId": "low-moment-227-v2",
+      "issuedAt": 1798529992027
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-98e422f2-3fdc-404d-b52b-7ea716b42d32",
-      "jobId": "98e422f2-3fdc-404d-b52b-7ea716b42d32",
-      "proofDigest": "a4d8396722b7ca241cb2a2c51ec903eeb0e627610c8955e2a7694d2e540444af",
-      "ownerKey": "a9ea741547436db338da8a829411a52934c8fc89dda81748643cd5a6a08313e7",
-      "submissionKey": "f19363983eb882745caa257ca5f1ecfaa1bf62563935ad5a713a561ae93bf4ac",
-      "enqueuedAt": "2026-12-29T07:39:52.028Z",
-      "boat": {
-        "baseCommitSha": "cf639169545d1ac1980d16b2c5c01d82b6a26d22",
-        "track": "simple-or-double",
-        "previousRecordId": "low-moment-227-v2",
-        "issuedAt": 1798529992027
-      }
-    },
     {
       "sandboxId": "boat-7698bedd-2d62-4bf9-8449-393ef71a6ccc",
       "jobId": "7698bedd-2d62-4bf9-8449-393ef71a6ccc",
@@ -76,6 +59,23 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
+      "proofDigest": "e7b9002896c1dd223a6d01508e15229b07c49bf0d7011fbf71eec0fa0b792acf",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-29T17:18:09.868Z"
+    },
     {
       "jobId": "46aa8725-ef14-402a-8bf3-a709156dca7a",
       "proofDigest": "5e84e9a6b24cdf3de9499df5ad7cd8be8ab9f7ff80824c23d062d084111a7cab",
@@ -3401,16 +3401,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-22T05:00:38.544Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "13bbfda0-df84-4ca6-9b17-b08374841ad2",
-      "proofDigest": "ead618cefbde7cd25bd12efe5e313935a3d4d97ec4d8a88a825ff2d217c5e879",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/005a55fe448f089e93217fd83beff5cec7fecc59/submissions/all-distinct-spacing",
-      "completedAt": "2026-11-22T02:50:50.080Z",
       "logArchived": true
     }
   ],
