@@ -6,15 +6,17 @@ import { ZetaField } from "@/components/zeta-field";
 import { BoundChart } from "@/components/bound-chart";
 import { Leaderboard } from "@/components/leaderboard";
 import { VerificationPipeline } from "@/components/verification-pipeline";
-import { contract, getCurrentRecord, getRecords } from "@/lib/records";
+import { contract, getCurrentRecord } from "@/lib/records";
+import { displayRecords } from "@/lib/display-records";
 import { compactCertificateUrl } from "@/lib/compact-replay";
 import { repository, repositoryUrl } from "@/lib/site";
 import { truncateDecimalString } from "@/components/format";
 import { CodeBlock } from "@/components/code-block";
 
-export default function Home() {
-  const current = getCurrentRecord();
-  const history = getRecords();
+export default async function Home() {
+  const history = (await displayRecords()).filter(r => r.track === "critical-line");
+  const currentId = getCurrentRecord().id;
+  const current = history.find(record => record.id === currentId)!;
   const repoName = repository.split("/").at(-1) ?? "riemann";
   const quickstart = `git clone ${repositoryUrl}.git
 cd ${repoName}

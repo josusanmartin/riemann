@@ -12,27 +12,24 @@ import {
   ChevronDown,
 } from "lucide-react";
 import { compactReplay, compactCertificateUrl } from "@/lib/compact-replay";
-import { creditCorrections, getRecord, records } from "@/lib/records";
+import { createHash } from "node:crypto";
+import { displayRecord } from "@/lib/display-records";
 import { formatRecordTime, recordVerifiedAt } from "@/lib/record-times";
 import { recordPresentation } from "./presentation";
 import styles from "./record.module.css";
 
 type PageProps = { params: Promise<{ id: string }> };
 
-export function generateStaticParams() {
-  return records.map((record) => ({ id: record.id }));
-}
-
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
-  const record = getRecord((await params).id);
+  const record = await displayRecord((await params).id);
   if (!record) return { title: "Record not found" };
   const { score, heading, status } = recordPresentation(record);
   const title = `At least ${score} · ${heading}`;
   const description = `${record.author} · ${status}. ${record.method}`;
   const url = `/submissions/${record.id}`;
-  const imageVersion = creditCorrections.has(record.id) ? 5 : (compactCertificateUrl(record) ? 4 : 3);
+  const imageVersion = createHash("sha256").update(record.author).digest("hex").slice(0, 12);
   const image = {
     url: `${url}/share-image?v=${imageVersion}`,
     width: 1200,
@@ -61,7 +58,7 @@ export async function generateMetadata({
 }
 
 export default async function SubmissionPage({ params }: PageProps) {
-  const record = getRecord((await params).id);
+  const record = await displayRecord((await params).id);
   if (!record) notFound();
   const { score, heading, status } = recordPresentation(record);
   const board = competitions[competitionTrackSchema.parse(record.track)].board.split("#")[0];

@@ -1,20 +1,15 @@
 import { ImageResponse } from "next/og";
 import { compactCertificateUrl } from "@/lib/compact-replay";
-import { getRecord, records } from "@/lib/records";
+import { displayRecord } from "@/lib/display-records";
 import { recordPresentation } from "../presentation";
 
-// Each deployment has an immutable record set. Render share images once.
-export const dynamic = "force-static";
-export const dynamicParams = false;
-export function generateStaticParams() {
-  return records.map(({ id }) => ({ id }));
-}
+export const dynamic = "force-dynamic";
 
 export async function GET(
   _request: Request,
   { params }: { params: Promise<{ id: string }> },
 ) {
-  const record = getRecord((await params).id);
+  const record = await displayRecord((await params).id);
   if (!record) return new Response(null, { status: 404 });
   const { score, status, heading } = recordPresentation(record);
   return new ImageResponse(
@@ -77,6 +72,6 @@ export async function GET(
         </div>
       </div>
     ),
-    { width: 1200, height: 630 },
+    { width: 1200, height: 630, headers: { "Cache-Control": "public, max-age=0, s-maxage=300, must-revalidate" } },
   );
 }

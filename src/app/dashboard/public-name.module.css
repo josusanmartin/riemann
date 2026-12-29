@@ -1,0 +1,13 @@
+.form { background:var(--paper); border:1px solid var(--line); padding:clamp(16px,3vw,26px); border-radius:var(--radius-md); margin:18px 0 24px; color:var(--ink); scroll-margin-top:96px; }
+.header,.controls { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+.header { justify-content:space-between; }
+.form p { margin:10px 0 0; font-size:.88rem; line-height:1.55; color:#465a51; max-width:76ch; overflow-wrap:anywhere; }
+.form .record { font-family:monospace; margin-top:4px; }
+.form label { display:block; font-size:.92rem; font-weight:700; margin:20px 0 6px; }
+.controls input { background:var(--white); font:inherit; border:1px solid #71897d; padding:10px 14px; border-radius:10px; min-width:0; flex:1 1 270px; }
+.controls button { min-height:46px; }
+.controls button:disabled,.handle:disabled { cursor:default; opacity:.65; }
+.handle { border:0; padding:0; font:inherit; background:none; color:var(--forest); text-decoration:underline; text-underline-offset:3px; font-size:.85rem; margin-top:12px; font-weight:650; }
+.form [role="alert"] { color:#983d22; font-weight:650; }
+.form [role="status"] { color:var(--forest); font-weight:650; }
+@media(max-width:540px) { .controls button { width:100%; } }

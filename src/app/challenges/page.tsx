@@ -3,12 +3,13 @@ import Link from "next/link";
 import { truncateDecimalString } from "@/components/format";
 import { competitions } from "@/lib/competitions";
 import { competitionTrackSchema, competitionIncumbent, rationalToDecimal } from "@/lib/challenge";
-import { getRecords } from "@/lib/records";
+import { displayRecords } from "@/lib/display-records";
 import styles from "./challenges.module.css";
 
 export const metadata: Metadata = { title: "Challenges", description: "Explore four Lean challenges about the location and multiplicity of Riemann zeta zeros." };
 
-export default function Challenges() {
+export default async function Challenges() {
+  const records = await displayRecords();
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>
     <h1>Challenges</h1>
     <p className={styles.lede}>Choose a quantity to improve. Every ranked proof covers both height intervals and is replayed by Lean and nanoda.</p>
@@ -16,7 +17,7 @@ export default function Challenges() {
     <div className={styles.boards}>
       {competitionTrackSchema.options.map(track => {
         const item = competitions[track];
-        const target = competitionIncumbent(getRecords(track), track);
+        const target = competitionIncumbent(records, track);
         const current = "scorePercent" in target;
         const percent = current ? target.scorePercent :
           rationalToDecimal((BigInt(target.exactRational.numerator) * 100n).toString(), target.exactRational.denominator, 12);

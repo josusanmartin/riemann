@@ -11,12 +11,12 @@ import { verificationAttestationSchema } from "./challenge";
 
 it("keeps the opening threshold separate from accepted records and defaults legacy queries to distinct", async () => {
   const query = (suffix: string) => GET(new Request("https://example.test/api/leaderboard" + suffix));
-  const simple = await query("?track=simple-zeros").json();
+  const simple = await (await query("?track=simple-zeros")).json();
   expect(simple.records.every((r: { track: string }) => r.track === "simple-zeros")).toBe(true);
   expect(simple.current?.id ?? null).toBe(getRecords("simple-zeros").at(-1)?.id ?? null);
   expect(simple.entryThreshold).toEqual(competitionIncumbent(records, "simple-zeros").exactRational);
-  expect((await query("").json()).track).toBe("critical-line");
-  expect(query("?track=typo").status).toBe(400);
+  expect((await (await query("")).json()).track).toBe("critical-line");
+  expect((await query("?track=typo")).status).toBe(400);
 });
 
 it("binds the proof digest, attestation and incumbent to the selected challenge", () => {
@@ -74,9 +74,9 @@ it("generates different trusted Lean statements from the same claimed score", as
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
-it("keeps the pre-RH milestone as history without accepting a separate competition", () => {
+it("keeps the pre-RH milestone as history without accepting a separate competition", async () => {
   expect(boardIds).not.toContain("unconditional");
-  expect(GET(new Request("https://example.test/api/leaderboard?track=unconditional")).status).toBe(400);
+  expect((await GET(new Request("https://example.test/api/leaderboard?track=unconditional"))).status).toBe(400);
   expect(records.find(record => record.id === "bakken-ten-hw-one-unit")).toMatchObject({
     track: "critical-line", status: "kernel-verified",
   });

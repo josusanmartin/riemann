@@ -3,7 +3,7 @@ import Link from "next/link";
 import { CodeBlock } from "@/components/code-block";
 import { boardIds, competitionTrackSchema } from "@/lib/challenge";
 import { competitions } from "@/lib/competitions";
-import { publicRecords } from "@/lib/records";
+import { displayRecords } from "@/lib/display-records";
 import { acceptedProofExamples } from "@/lib/accepted-proof-examples";
 import { truncateDecimalString } from "@/components/format";
 import { proofLibrary } from "@/lib/proof-library";
@@ -46,7 +46,7 @@ export default async function Library({ searchParams }: { searchParams: Promise<
   const selected = competitionTrackSchema.safeParse((await searchParams).track);
   const track = selected.success ? selected.data : undefined;
   const ranked = proofLibrary("ranked", track);
-  const accepted = acceptedProofExamples(publicRecords);
+  const accepted = acceptedProofExamples(await displayRecords());
   return <main id="main-content" className={`shell section-space ${styles.directory}`}>
     <Link className="text-link" href="/challenges">← Challenges</Link>
     <h1>Proof library</h1>
