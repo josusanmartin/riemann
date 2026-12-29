@@ -31,6 +31,7 @@
       "boat": {
         "setupLease": 1798564703136,
         "retryAt": 1798564793136,
+        "allocationPinned": true,
         "baseCommitSha": "11230e0379bd0f2d7ffd4dcb2b1acde262268fda",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-two-level-hats-distinct",
