@@ -9,13 +9,15 @@
     "enqueuedAt": "2026-12-29T13:07:53.993Z",
     "boat": {
       "setupLease": 1798586591508,
-      "retryAt": 1798586681508,
+      "retryAt": 1798586693750,
+      "assignedAt": 1798586603750,
       "allocationPinned": true,
       "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
       "track": "simple-zeros",
       "previousRecordId": "batchelor-ig-227-simple-v1",
       "issuedAt": 1798549673992,
-      "startedAt": 1798586591508
+      "startedAt": 1798586591508,
+      "workerId": "bx_mmgpg5wm"
     }
   },
   "pending": [
