@@ -3879,5 +3879,31 @@
     "pullRequestUrl": null,
     "summary": "Assuming RH, at least 71.52482955866088150812% of the nontrivial zeros of the Riemann zeta function are simple. The certificate builds on N Thomson's Sharp Dyads V construction, retaining the coupled conjugate factor and refitting 9,363 integer entries of the simple Gram factor. The improved distinct-zero bound is transferred to simplicity using the exact multiplicity-counting inequality. Both dyadic and cumulative height intervals are formally verified in Lean.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "batchelor-ig-227-second-moment-v1",
+    "track": "second-moment",
+    "date": "2026-12-29",
+    "author": "Murray T Batchelor",
+    "github": "MurrayBatchelor",
+    "title": "Certified second-moment bound 0.778335653276302129018392793192",
+    "method": "227-coordinate Gram factor refit with 30 detectors, exact residual bounds and reciprocal second-moment transfer.",
+    "model": "GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.778335653276302129018392793192",
+    "scorePercent": "77.8335653276302129018392793192",
+    "exactRational": {
+      "numerator": "10000000000000000000001",
+      "denominator": "12847927443521709385041"
+    },
+    "exactExpression": "(10000000000000000000001 : ℝ) / 12847927443521709385041",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/08539776b707d1a1ac7a9020cd259c7d8f857197/submissions/batchelor-ig-227-second-moment-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/08539776b707d1a1ac7a9020cd259c7d8f857197/submissions/batchelor-ig-227-second-moment-v1/proof/Project.zip",
+    "pullRequestUrl": null,
+    "summary": "Building on Sofia de la Cerda’s moment-moment-227-v1, we refit the simple-class Gram factor and recompute the trace and 34,863 residual events exactly. Under RH the reciprocal second-moment score is at least 77.83356532763021% on both dyadic and cumulative intervals.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
