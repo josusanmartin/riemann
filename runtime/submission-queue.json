@@ -9,13 +9,12 @@
     "enqueuedAt": "2026-12-29T01:57:42.818Z",
     "boat": {
       "setupLease": 1798537818801,
-      "retryAt": 1798537908801,
+      "retryAt": 1798537833411,
       "setupIssue": "Waiting for the new record to reach the deployed verifier",
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
       "track": "simple-zeros",
       "previousRecordId": "simple-moment-227-v1",
-      "issuedAt": 1798509462817,
-      "startedAt": 1798537818801
+      "issuedAt": 1798509462817
     }
   },
   "pending": [
