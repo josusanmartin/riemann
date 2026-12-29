@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "7fbba120-12b1-463b-b827-5080acc30a34",
       "setupLease": 1798518546183,
-      "retryAt": 1798518636183,
+      "retryAt": 1798518643837,
+      "assignedAt": 1798518553837,
       "retiredWorkerId": "bx_ujyjm8n4",
       "allocationPinned": true,
       "baseCommitSha": "6d24a9b367efeb73ed8271e45f8fbf677bac362f",
       "track": "simple-or-double",
       "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
       "issuedAt": 1798518543135,
-      "startedAt": 1798518546183
+      "startedAt": 1798518546183,
+      "workerId": "bx_mgk9e3wk"
     }
   },
   "pending": [
