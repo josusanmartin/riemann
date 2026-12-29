@@ -16,7 +16,10 @@
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
       "track": "simple-zeros",
       "previousRecordId": "simple-moment-227-v1",
-      "issuedAt": 1798518459126
+      "issuedAt": 1798518459126,
+      "startedAt": 1798527201905,
+      "setupLease": 1798527201905,
+      "retryAt": 1798527291905
     }
   },
   "pending": [
