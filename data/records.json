@@ -3801,5 +3801,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. The lower bound for distinct critical-line zeros is 85.763152378920% on (T, 2T] and (0, T] under RH. Extends knausgard-rh-wave2-stva217-k30-s33-distinct-v16 with 20 fine hat letters, that peaks at odd multiples of 1/40, used as 20 extra coordinates (237 in all) and as window letters, giving 40 windows at pgrid 40 (two-level hat relation, decoder-computed Lint). Detector entries for the fine hats are checked exactly (exact rationals for detW, integer FastZ40 for detGW/detGW2). The 10 shared PSD factors are low-rank on the 2^-32 QR grid (Ue1 52, Ue2 68, Uo1 48, Uo2 62, W3 39, Y1M 84, Z2 34, Z3 60, loc2 104, m2 100), and 25 Feng detectors, 5 two-mark detectors fewer than V16, keep the check within the time limit. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "low-moment-227-v2",
+    "track": "simple-or-double",
+    "date": "2026-12-29",
+    "author": "Sofia de la Cerda",
+    "github": "SofiaSL",
+    "title": "Certified simple-or-double bound 0.977864336152604594510763993283",
+    "method": "Use 227 moment coordinates and 30 detectors. Fit ten new rows per primary factor. Fit twelve new rows in each of Z2 and Z3. Check the midpoint estimate in batches of 1120 events.",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.977864336152604594510763993283",
+    "scorePercent": "97.7864336152604594510763993283",
+    "exactRational": {
+      "numerator": "77131539501592030740394711245647472317150888695693369336439034037599206316325222096443293288647969043185645144918248586992063517717284854989551936655069932888783164589416630849079687974271397166534590",
+      "denominator": "78877546352764167854084765473047561759287627940876545715693253751851512267572088014632349576225907948178426056903785920579782594958323104822912112892867900289977397780042092358939878435872637052961781"
+    },
+    "exactExpression": "(77131539501592030740394711245647472317150888695693369336439034037599206316325222096443293288647969043185645144918248586992063517717284854989551936655069932888783164589416630849079687974271397166534590 : ℝ) / 78877546352764167854084765473047561759287627940876545715693253751851512267572088014632349576225907948178426056903785920579782594958323104822912112892867900289977397780042092358939878435872637052961781",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/9af7eee7657450e0f3ccf95bb81981655cc6cadf/submissions/low-moment-227-v2/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/9af7eee7657450e0f3ccf95bb81981655cc6cadf/submissions/low-moment-227-v2/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Assuming RH, the asymptotic proportion of zeros of multiplicity at most two is at least 97.786433615260% on both (T, 2T] and (0, T]. The denominator counts every zero with multiplicity. This extends Kristian Muri Knausgård’s Gram certificate to all 227 supported words of length at most two. We retain our 30 selected detectors and fit ten additional rows in both primary factors. We count a double zero twice and fit twelve extra rows in each of the two remaining multiplicity blocks.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
