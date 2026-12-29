@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "2561d0aa-7e17-4d90-9995-ce2de44de5d1",
       "setupLease": 1798527201905,
-      "retryAt": 1798527291905,
+      "retryAt": 1798527299448,
+      "assignedAt": 1798527209448,
       "retiredWorkerId": "bx_2mxtcv7d",
       "allocationPinned": true,
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
       "track": "simple-zeros",
       "previousRecordId": "simple-moment-227-v1",
       "issuedAt": 1798518459126,
-      "startedAt": 1798527201905
+      "startedAt": 1798527201905,
+      "workerId": "bx_btdy8342"
     }
   },
   "pending": [
