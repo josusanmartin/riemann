@@ -8,13 +8,13 @@
     "submissionKey": "e2604f6922dadde7d127b70cef1414d43905211475ee992fbb2e02cc0adadca0",
     "enqueuedAt": "2026-12-29T01:52:08.782Z",
     "boat": {
+      "setupLease": 1798537637799,
+      "retryAt": 1798537727799,
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-v-227-joint-distinct-v1",
       "issuedAt": 1798509128782,
-      "startedAt": 1798537637799,
-      "setupLease": 1798537637799,
-      "retryAt": 1798537727799
+      "startedAt": 1798537637799
     }
   },
   "pending": [
@@ -29,7 +29,10 @@
         "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
         "track": "simple-zeros",
         "previousRecordId": "simple-moment-227-v1",
-        "issuedAt": 1798509462817
+        "issuedAt": 1798509462817,
+        "startedAt": 1798537637800,
+        "setupLease": 1798537637800,
+        "retryAt": 1798537727800
       }
     },
     {
