@@ -30,13 +30,15 @@
       "enqueuedAt": "2026-12-29T11:50:54.576Z",
       "boat": {
         "setupLease": 1798564703136,
-        "retryAt": 1798564793136,
+        "retryAt": 1798564812659,
+        "assignedAt": 1798564722659,
         "allocationPinned": true,
         "baseCommitSha": "11230e0379bd0f2d7ffd4dcb2b1acde262268fda",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-two-level-hats-distinct",
         "issuedAt": 1798545054576,
-        "startedAt": 1798564703136
+        "startedAt": 1798564703136,
+        "workerId": "bx_pewt2kaf"
       }
     },
     {
