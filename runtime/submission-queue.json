@@ -9,14 +9,15 @@
     "enqueuedAt": "2026-12-29T01:57:42.818Z",
     "boat": {
       "setupLease": 1798538730008,
-      "retryAt": 1798538820008,
-      "setupIssue": "Waiting for the new record to reach the deployed verifier",
+      "retryAt": 1798538828108,
+      "assignedAt": 1798538738108,
       "allocationPinned": true,
       "baseCommitSha": "11230e0379bd0f2d7ffd4dcb2b1acde262268fda",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-v-227-joint-simple-v2",
       "issuedAt": 1798509462817,
-      "startedAt": 1798538730008
+      "startedAt": 1798538730008,
+      "workerId": "bx_4c3k9d6x"
     }
   },
   "pending": [
