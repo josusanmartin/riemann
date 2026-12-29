@@ -1,40 +1,23 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-46aa8725-ef14-402a-8bf3-a709156dca7a",
-    "jobId": "46aa8725-ef14-402a-8bf3-a709156dca7a",
-    "proofDigest": "5e84e9a6b24cdf3de9499df5ad7cd8be8ab9f7ff80824c23d062d084111a7cab",
-    "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
-    "submissionKey": "c51a238a896e0f38781cff8099761b49be01f3b2ad0264bca32c694dcd01d044",
-    "enqueuedAt": "2026-12-29T02:35:10.348Z",
+    "sandboxId": "boat-eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
+    "jobId": "eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
+    "proofDigest": "e7b9002896c1dd223a6d01508e15229b07c49bf0d7011fbf71eec0fa0b792acf",
+    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+    "submissionKey": "faf318bd25e4e02d696d9ab891fd8d6188ba70e9e3b96dbc979f61a2a0a7c058",
+    "enqueuedAt": "2026-12-29T02:50:28.841Z",
     "boat": {
+      "setupLease": 1798564683861,
+      "retryAt": 1798564773861,
       "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
-      "track": "simple-or-double",
-      "previousRecordId": "knausgard-rh-wave2-stva217-k30-s33-simple-or-double",
-      "issuedAt": 1798511710348,
-      "startedAt": 1798564683249,
-      "setupLease": 1798564683249,
-      "retryAt": 1798564773249
+      "track": "critical-line",
+      "previousRecordId": "sharp-dyads-v-227-joint-distinct-v1",
+      "issuedAt": 1798512628840,
+      "startedAt": 1798564683861
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
-      "jobId": "eef9b1bb-1e8a-4c85-97cc-96df87ad7ea8",
-      "proofDigest": "e7b9002896c1dd223a6d01508e15229b07c49bf0d7011fbf71eec0fa0b792acf",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "faf318bd25e4e02d696d9ab891fd8d6188ba70e9e3b96dbc979f61a2a0a7c058",
-      "enqueuedAt": "2026-12-29T02:50:28.841Z",
-      "boat": {
-        "setupLease": 1798564683861,
-        "retryAt": 1798564773861,
-        "baseCommitSha": "bf19b64be676d66f5b1cc59fd52a71e97fbc9ff9",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-v-227-joint-distinct-v1",
-        "issuedAt": 1798512628840,
-        "startedAt": 1798564683861
-      }
-    },
     {
       "sandboxId": "boat-98e422f2-3fdc-404d-b52b-7ea716b42d32",
       "jobId": "98e422f2-3fdc-404d-b52b-7ea716b42d32",
@@ -93,6 +76,23 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "46aa8725-ef14-402a-8bf3-a709156dca7a",
+      "proofDigest": "5e84e9a6b24cdf3de9499df5ad7cd8be8ab9f7ff80824c23d062d084111a7cab",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-29T17:18:14.764Z"
+    },
     {
       "jobId": "6d771249-682d-4d23-8dad-e0cdeda32b38",
       "proofDigest": "e714f739e53c90ea39dc239655b49c3e11a022df0109f58f95588ccee2a0e18d",
@@ -3412,23 +3412,6 @@
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/005a55fe448f089e93217fd83beff5cec7fecc59/submissions/all-distinct-spacing",
       "completedAt": "2026-11-22T02:50:50.080Z",
       "logArchived": true
-    },
-    {
-      "jobId": "6e1ab03f-f38e-4ce4-a31a-a1a07c5e3381",
-      "proofDigest": "a89d02035d102e14afc6b0c98cd87373b7d9bd032e94ac6770a5667bfc2c77b5",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Another proof became the record while this one was waiting in the queue. It was not run, because a result checked against the old record could not be published.",
-      "feedback": {
-        "code": "record-superseded",
-        "stage": "submission",
-        "title": "A new record was accepted first",
-        "detail": "Another proof became the record while this one was waiting in the queue. It was not run, because a result checked against the old record could not be published.",
-        "action": "Check the new record. If your score still beats it, submit the same source again.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-22T00:16:26.544Z"
     }
   ],
   "daily": {
