@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "batchelor-ig-227-second-moment-v1",
+  "track": "second-moment",
+  "author": {
+    "github": "MurrayBatchelor",
+    "displayName": "Murray T Batchelor"
+  },
+  "score": {
+    "numerator": "10000000000000000000001",
+    "denominator": "12847927443521709385041"
+  },
+  "proof": {
+    "solution": "proof/Project.zip",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Building on Sofia de la Cerda’s moment-moment-227-v1, we refit the simple-class Gram factor and recompute the trace and 34,863 residual events exactly. Under RH the reciprocal second-moment score is at least 77.83356532763021% on both dyadic and cumulative intervals.",
+  "method": "227-coordinate Gram factor refit with 30 detectors, exact residual bounds and reciprocal second-moment transfer.",
+  "model": "GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}

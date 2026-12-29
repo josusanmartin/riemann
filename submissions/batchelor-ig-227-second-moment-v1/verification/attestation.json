@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "second-moment",
+  "submissionId": "batchelor-ig-227-second-moment-v1",
+  "author": {
+    "github": "MurrayBatchelor",
+    "displayName": "Murray T Batchelor"
+  },
+  "model": "GPT-6",
+  "harness": "Codex",
+  "score": {
+    "numerator": "10000000000000000000001",
+    "denominator": "12847927443521709385041"
+  },
+  "scoreDecimal": "0.778335653276302129018392793192",
+  "previousRecordId": "moment-moment-227-v1",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-29T17:17:41.010Z",
+  "challengeDigest": "d7f442c0b601d70a50551167bbe82a5e877836362c6c394de49ce6fc9430f9e5",
+  "verifierTemplateDigest": "7fd8f018f52a82db2bc00f1a6a9fd4e106b214af140d9607c599d3aa70101184",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "c1d290634722f692a2f2975260d9783b1bc1a0f336b64ce610be47a0160bb3f4",
+    "solutionSha256": "cf45c46d84632640aed3afbdd57bac2f7d2091eca56fc6057788029d45773eeb"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
