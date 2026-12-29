@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ArrowRight, BadgeCheck, BookOpen, UploadCloud, UserCheck } from "lucide-react";
 import { competitionTrackSchema } from "@/lib/challenge";
 import { competitions } from "@/lib/competitions";
-import { publicRecords as allRecords } from "@/lib/records";
+import { displayRecords } from "@/lib/display-records";
 import { truncateDecimalString } from "@/components/format";
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ export default async function SubmissionsIndexPage({ searchParams }: { searchPar
   const query = typeof params.q === "string" ? params.q.trim().slice(0, 120) : "";
   const track = competitionTrackSchema.safeParse(params.track).data;
   const terms = normalizeSearch(query).split(/\s+/).map(term => term.replace(/^@|%$/g, ""));
-  const matches = allRecords.filter(record => {
+  const matches = (await displayRecords()).filter(record => {
     if (track && track !== record.track) return false;
     const searchable = normalizeSearch([
       record.author, record.github, record.id, record.title, record.method,

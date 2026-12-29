@@ -6,7 +6,7 @@ import { ExactBound } from "@/components/exact-bound";
 import { truncateDecimalString } from "@/components/format";
 import { boardRules, competitionIncumbent, competitionTrackSchema, rationalToDecimal } from "@/lib/challenge";
 import { competitions } from "@/lib/competitions";
-import { getRecords } from "@/lib/records";
+import { displayRecords } from "@/lib/display-records";
 import styles from "../challenges.module.css";
 
 type Props = { params: Promise<{ track: string }> };
@@ -34,7 +34,7 @@ function Benchmark({ track }: { track: string }) {
 export default async function Board(props: Props) {
   const track = await selectBoard(props);
   const item = competitions[track];
-  const entries = getRecords(track).filter(record => record.status === "kernel-verified");
+  const entries = (await displayRecords()).filter(record => record.track === track && record.status === "kernel-verified");
   const target = competitionIncumbent(entries, track);
   const current = "scorePercent" in target;
   const percent = current ? target.scorePercent :

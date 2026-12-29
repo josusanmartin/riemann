@@ -15,6 +15,12 @@ export const metadata: Metadata = {
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
   {
+    id: "public-names", date: "2026-12-29", category: "Attribution",
+    title: "Edit your name on a published proof",
+    body: <p>Sign in with the GitHub account you used to submit. Choose <strong>Edit name &amp; details</strong> beside the published attempt, enter a name or pseudonym, and save. This changes the credit for that record only. Its score, URL, GitHub login and original verification evidence stay the same. For older records without an account ID, use the privacy contact.</p>,
+    links: [["My submissions", "/dashboard"], ["Privacy and attribution", "/privacy"]],
+  },
+  {
     id: "project-uploads", date: "2026-12-27", category: "Submissions",
     title: "Submit a multi-file Lean project",
     body: <>

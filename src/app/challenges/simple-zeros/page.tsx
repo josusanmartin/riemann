@@ -2,15 +2,15 @@ import { ExactBound } from "@/components/exact-bound";
 import { ChallengeSwitcher } from "@/components/challenge-switcher";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getRecords } from "@/lib/records";
+import { displayRecords } from "@/lib/display-records";
 import { truncateDecimalString } from "@/components/format";
 import { Leaderboard } from "@/components/leaderboard";
 import styles from "../challenges.module.css";
 
 export const metadata: Metadata = { title: "Simple-zero leaderboard", description: "Prove lower bounds for zeros of multiplicity one in both height intervals." };
 
-export default function SimpleZeros() {
-  const records = getRecords("simple-zeros").filter(record => record.status === "kernel-verified");
+export default async function SimpleZeros() {
+  const records = (await displayRecords()).filter(record => record.track === "simple-zeros" && record.status === "kernel-verified");
   const opening = records[0];
   const current = records.at(-1);
   return <main id="main-content"><ChallengeSwitcher selected="simple-zeros" />

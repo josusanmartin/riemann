@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
 import { boardRules, competitionIncumbent, competitionTrackSchema } from "@/lib/challenge";
-import { getRecords } from "@/lib/records";
+import { displayRecords } from "@/lib/display-records";
 
-export function GET(request: Request): NextResponse {
+export async function GET(request: Request): Promise<NextResponse> {
   const track = competitionTrackSchema.safeParse(new URL(request.url).searchParams.get("track") ?? "critical-line");
   if (!track.success) return NextResponse.json({ error: "invalid_track" }, { status: 400 });
-  const records = getRecords(track.data);
+  const records = (await displayRecords()).filter(record => record.track === track.data);
   const incumbent = competitionIncumbent(records, track.data);
   return NextResponse.json(
     {

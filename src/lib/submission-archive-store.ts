@@ -235,6 +235,21 @@ export async function readVerifierLog(
   return payload;
 }
 
+/** Resolve only a receipt recorded under this immutable GitHub account ID. */
+export async function readOwnedPublication(github: string, githubId: string, jobId: string, options: SubmissionArchiveStoreOptions = {}) {
+  const owner = historyOwnerKeys(github, githubId)[1];
+  if (!owner || !z.string().uuid().safeParse(jobId).success) return null;
+  const { client, tree } = await archiveClientAndTree(options);
+  const prefix = `runtime/history/${owner}/`;
+  const entry = tree.tree.find(file => file.type === "blob" && file.path.startsWith(prefix) && file.path.endsWith("_" + jobId + ".json"));
+  if (!entry) return null;
+  const blob = blobSchema.parse(await client.json(repositoryPath(`git/blobs/${entry.sha}`)));
+  const receipt = queueCompletionReceiptSchema.parse(JSON.parse(Buffer.from(blob.content, "base64").toString("utf8")));
+  if (receipt.jobId !== jobId || receipt.outcome !== "promoted" ||
+      entry.path !== prefix + `${receipt.completedAt}_promoted_${receipt.proofDigest}_${jobId}.json`) return null;
+  return receipt;
+}
+
 /** Scope the index to the authenticated login before resolving any requested attempt or log. */
 export async function readOwnerHistory(github: string, selectedId?: string, options: SubmissionArchiveStoreOptions = {}) {
   const owners = historyOwnerKeys(github, options.githubId);
@@ -247,7 +262,7 @@ export async function readOwnerHistory(github: string, selectedId?: string, opti
   const completed = tree.tree.filter(entry => entry.type === "blob" && prefixes.some(prefix => entry.path.startsWith(prefix)))
     .map(entry => {
       const [date, status, digest, jobId] = entry.path.slice(prefixes[0].length, -5).split("_");
-      return { date, status, digest, jobId, sha: entry.sha };
+      return { date, status, digest, jobId, sha: entry.sha, accountBound: !!owners[1] && entry.path.startsWith(`runtime/history/${owners[1]}/`) };
     }).sort((a, b) => b.date.localeCompare(a.date));
   const stateEntry = tree.tree.find(entry => entry.path === SUBMISSION_QUEUE_PATH);
   if (!stateEntry) throw new Error("Submission queue state unavailable");

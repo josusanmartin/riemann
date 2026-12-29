@@ -1,10 +1,10 @@
-import { publicRecords } from "@/lib/records";
+import { displayRecords } from "@/lib/display-records";
 import { acceptedProofExamples } from "@/lib/accepted-proof-examples";
 
-export function GET() {
+export async function GET() {
   return Response.json({
     schemaVersion: 1,
     kind: "accepted-source",
-    examples: acceptedProofExamples(publicRecords),
+    examples: acceptedProofExamples(await displayRecords()),
   }, { headers: { "Cache-Control": "public, max-age=0, must-revalidate" } });
 }

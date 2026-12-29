@@ -12,6 +12,7 @@ export const records = recordsSchema.parse(recordsJson);
 
 // Contributor-requested website credits are scoped to individual records.
 export const creditCorrections = new Map([
+  ["batchelor-ig-227-simple-v1", "Murray T Batchelor"],
   ["knausgard-rh-hat16-simple-714626", "Kristian Muri Knausgård"],
   ["knausgard-rh-hat16-distinct-857313", "Kristian Muri Knausgård"],
 ]);

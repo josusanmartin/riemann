@@ -24,7 +24,7 @@ describe("accepted source examples", () => {
   });
 
   it("publishes the same examples in the source feed", async () => {
-    const feed = await GET().json();
+    const feed = await (await GET()).json();
     expect(feed.kind).toBe("accepted-source");
     expect(feed.examples).toEqual(acceptedProofExamples(publicRecords));
   });

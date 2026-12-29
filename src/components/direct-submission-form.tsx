@@ -491,7 +491,7 @@ export function DirectSubmissionForm({
         <label>
           <span>Public name on the leaderboard <span className="optional">optional</span></span>
           <input name="displayName" maxLength={100} placeholder={github} disabled={busy} />
-          <small>Leave blank for @{github}, or enter the full name or pseudonym you want published alongside your handle if this proof is accepted.</small>
+          <small>You can edit this public name later in your dashboard. Leave blank for @{github}, or enter the full name or pseudonym you want published alongside your handle if this proof is accepted.</small>
         </label>
         <label>
           <span>Exact numerator p</span>
