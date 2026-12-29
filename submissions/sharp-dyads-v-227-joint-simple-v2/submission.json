@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-v-227-joint-simple-v2",
+  "track": "simple-zeros",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "1720661970719433845583183653577121405475",
+    "denominator": "2405684825226383341717606761142018019938"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Sharp Dyads V retains the 227-coordinate joint Gram fit, 30 detectors, dyadic factors and exact bound from N Thomson's Sharp Dyads V Distinct v1, built on Sofia de la Cerda's 227-coordinate certificate and K. M. Knausgård's STVA method. This version proves equivalent trace and midpoint computations and uses sparse projections for the moment and detector checks. The counting inequality transfers the distinct bound to simple zeros under RH in both windows.",
+  "method": "Joint weighted Gram factorisation with a coupled conjugate block, dyadic residual correction and exact midpoint bounds",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
