@@ -14,9 +14,8 @@
       "memoryReplayOf": "899195a2-2911-497a-a019-d3c3b7024606",
       "setupLease": 1798609381766,
       "retryAt": 1798609471766,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798609365177,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798609387775,
       "retiredWorkerId": "bx_z88yj9sy",
       "allocationPinned": true,
       "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
@@ -24,7 +23,8 @@
       "previousRecordId": "knausgard-rh-two-level-hats-distinct",
       "issuedAt": 1798609356002,
       "startedAt": 1798609359090,
-      "workerId": "bx_7tfywgj6"
+      "workerId": "bx_7tfywgj6",
+      "uploaded": true
     }
   },
   "pending": [
