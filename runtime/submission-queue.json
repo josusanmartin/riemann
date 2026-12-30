@@ -31,7 +31,10 @@
         "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
         "track": "simple-zeros",
         "previousRecordId": "batchelor-ig-227-simple-v1",
-        "issuedAt": 1798625089029
+        "issuedAt": 1798625089029,
+        "startedAt": 1798629482209,
+        "setupLease": 1798629482209,
+        "retryAt": 1798629572209
       }
     }
   ],
