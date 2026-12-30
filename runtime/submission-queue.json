@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-64fbee40-546f-4469-afb0-d4dd8bb5ba01",
     "jobId": "64fbee40-546f-4469-afb0-d4dd8bb5ba01",
@@ -23,26 +23,25 @@
       "startedAt": 1798629482208
     }
   },
-  "pending": [
+  "pending": [],
+  "completed": [
     {
-      "sandboxId": "boat-6d831761-2d24-4844-9ac2-d5b4a00563a9",
       "jobId": "6d831761-2d24-4844-9ac2-d5b4a00563a9",
       "proofDigest": "d411548c50572086854ba98bf7d778a4acd81a68c90f32f680753de27462afd9",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "faaaa0a96fa2f69f3bfb3c6263a944545dd4eefa0fb89093d4f94b1af25a6ba8",
-      "enqueuedAt": "2026-12-30T10:04:49.029Z",
-      "boat": {
-        "setupLease": 1798629482209,
-        "retryAt": 1798629572209,
-        "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
-        "track": "simple-zeros",
-        "previousRecordId": "batchelor-ig-227-simple-v1",
-        "issuedAt": 1798625089029,
-        "startedAt": 1798629482209
-      }
-    }
-  ],
-  "completed": [
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-30T11:18:06.706Z"
+    },
     {
       "jobId": "c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
       "proofDigest": "cf373fbd84809ab3d22e00c838e934c2d81806801b2cbdf82ec72561ca10a67f",
@@ -3412,16 +3411,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0e8241797779e44f69c5fdf15d1f49b6609d0911/submissions/devine-retained-pair-optimal-shift",
       "completedAt": "2026-11-23T03:11:49.980Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "3535b24f-c474-4fc5-95a4-c49eea41cd64",
-      "proofDigest": "d810afd035b9070241184c57921ed3547bcc67f7a9117cab4791d0053c756b66",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e05b8571c1ad2945f9841f97b9d8f78d32afbb9c/submissions/ajp88-retained-pair-shift",
-      "completedAt": "2026-11-23T00:50:54.969Z",
       "logArchived": true
     }
   ],
