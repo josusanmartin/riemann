@@ -1,52 +1,25 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 3,
   "active": {
-    "sandboxId": "boat-c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
-    "jobId": "c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
-    "proofDigest": "cf373fbd84809ab3d22e00c838e934c2d81806801b2cbdf82ec72561ca10a67f",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "beee13c255ee7b377501e497ca47b743f7b473f80b59bf1e26aa873cd26d956d",
-    "enqueuedAt": "2026-12-29T15:10:56.417Z",
+    "sandboxId": "boat-64fbee40-546f-4469-afb0-d4dd8bb5ba01",
+    "jobId": "64fbee40-546f-4469-afb0-d4dd8bb5ba01",
+    "proofDigest": "05b360b814cde1c51655495173d55e424dd4dc03ac8abf39b004f81041a77254",
+    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+    "submissionKey": "22a271057700d851d98085d2c9eb079914630dd2b027c832ef5543ef6adb9c2e",
+    "enqueuedAt": "2026-12-30T03:24:16.829Z",
     "recoveredJobIds": [
-      "3a98eb4d-b267-4441-b527-05ffd4fa9a10"
+      "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2"
     ],
     "boat": {
-      "memoryReplayOf": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
-      "setupLease": 1798620301583,
-      "retryAt": 1798620391583,
-      "assignedAt": 1798620286681,
-      "stagedAt": 1798620307701,
-      "retiredWorkerId": "bx_ew7ygcv2",
-      "allocationPinned": true,
-      "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
-      "track": "simple-zeros",
-      "previousRecordId": "batchelor-ig-227-simple-v1",
-      "issuedAt": 1798609246491,
-      "startedAt": 1798620280517,
-      "workerId": "bx_8ktq3vk4",
-      "uploaded": true
+      "memoryReplayOf": "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2",
+      "retiredWorkerId": "bx_f5h68rz9",
+      "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
+      "track": "critical-line",
+      "previousRecordId": "knausgard-rh-two-level-hats-distinct",
+      "issuedAt": 1798628663863
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-64fbee40-546f-4469-afb0-d4dd8bb5ba01",
-      "jobId": "64fbee40-546f-4469-afb0-d4dd8bb5ba01",
-      "proofDigest": "05b360b814cde1c51655495173d55e424dd4dc03ac8abf39b004f81041a77254",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "22a271057700d851d98085d2c9eb079914630dd2b027c832ef5543ef6adb9c2e",
-      "enqueuedAt": "2026-12-30T03:24:16.829Z",
-      "recoveredJobIds": [
-        "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2"
-      ],
-      "boat": {
-        "memoryReplayOf": "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2",
-        "retiredWorkerId": "bx_f5h68rz9",
-        "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-        "issuedAt": 1798628663863
-      }
-    },
     {
       "sandboxId": "boat-6d831761-2d24-4844-9ac2-d5b4a00563a9",
       "jobId": "6d831761-2d24-4844-9ac2-d5b4a00563a9",
@@ -63,6 +36,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
+      "proofDigest": "cf373fbd84809ab3d22e00c838e934c2d81806801b2cbdf82ec72561ca10a67f",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/a545e400a14305011b19200045590c793b67bea0/submissions/sharp-dyads-vi-237-spectral-simple-v1",
+      "completedAt": "2026-12-30T11:17:51.254Z",
+      "recoveredJobIds": [
+        "3a98eb4d-b267-4441-b527-05ffd4fa9a10"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "3a98eb4d-b267-4441-b527-05ffd4fa9a10"
+    },
     {
       "jobId": "338de670-b5d5-4f36-bd5b-358e9ed838f6",
       "proofDigest": "57adf8c9b3a2ff5c3daff8f26b2bbc4c28f183515c7d537916d4616c0a83290a",
@@ -3429,23 +3416,6 @@
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/e05b8571c1ad2945f9841f97b9d8f78d32afbb9c/submissions/ajp88-retained-pair-shift",
       "completedAt": "2026-11-23T00:50:54.969Z",
       "logArchived": true
-    },
-    {
-      "jobId": "f7065d63-3533-47b1-b021-8b38a860ca43",
-      "proofDigest": "18cb00a342ee66a73927adc7ca34d4ac9cad5bcb966551cc1e0bcfe82d797973",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Another proof became the record while this one was waiting in the queue. It was not run, because a result checked against the old record could not be published.",
-      "feedback": {
-        "code": "record-superseded",
-        "stage": "submission",
-        "title": "A new record was accepted first",
-        "detail": "Another proof became the record while this one was waiting in the queue. It was not run, because a result checked against the old record could not be published.",
-        "action": "Check the new record. If your score still beats it, submit the same source again.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-22T22:09:47.093Z"
     }
   ],
   "daily": {
