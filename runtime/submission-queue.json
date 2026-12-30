@@ -1,48 +1,45 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-3a98eb4d-b267-4441-b527-05ffd4fa9a10",
-    "jobId": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
-    "proofDigest": "cf373fbd84809ab3d22e00c838e934c2d81806801b2cbdf82ec72561ca10a67f",
+    "sandboxId": "boat-899195a2-2911-497a-a019-d3c3b7024606",
+    "jobId": "899195a2-2911-497a-a019-d3c3b7024606",
+    "proofDigest": "57adf8c9b3a2ff5c3daff8f26b2bbc4c28f183515c7d537916d4616c0a83290a",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "beee13c255ee7b377501e497ca47b743f7b473f80b59bf1e26aa873cd26d956d",
-    "enqueuedAt": "2026-12-29T15:10:56.417Z",
+    "submissionKey": "b5ce678c1048ee6145b2a3f2b6a3fa7a089d2eb4efec9850e89d4ddd43e55f30",
+    "enqueuedAt": "2026-12-29T23:53:43.362Z",
     "boat": {
-      "setupLease": 1798608944866,
-      "retryAt": 1798609034866,
-      "assignedAt": 1798608923063,
-      "stagedAt": 1798608952698,
+      "setupLease": 1798608939918,
+      "retryAt": 1798609029918,
+      "assignedAt": 1798608920735,
+      "stagedAt": 1798608948137,
       "allocationPinned": true,
-      "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
-      "track": "simple-zeros",
-      "previousRecordId": "batchelor-ig-227-simple-v1",
-      "issuedAt": 1798557056417,
+      "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
+      "track": "critical-line",
+      "previousRecordId": "knausgard-rh-two-level-hats-distinct",
+      "issuedAt": 1798588423361,
       "startedAt": 1798608911670,
-      "workerId": "bx_ew7ygcv2",
+      "workerId": "bx_z88yj9sy",
       "uploaded": true
     }
   },
   "pending": [
     {
-      "sandboxId": "boat-899195a2-2911-497a-a019-d3c3b7024606",
-      "jobId": "899195a2-2911-497a-a019-d3c3b7024606",
-      "proofDigest": "57adf8c9b3a2ff5c3daff8f26b2bbc4c28f183515c7d537916d4616c0a83290a",
+      "sandboxId": "boat-c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
+      "jobId": "c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
+      "proofDigest": "cf373fbd84809ab3d22e00c838e934c2d81806801b2cbdf82ec72561ca10a67f",
       "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "b5ce678c1048ee6145b2a3f2b6a3fa7a089d2eb4efec9850e89d4ddd43e55f30",
-      "enqueuedAt": "2026-12-29T23:53:43.362Z",
+      "submissionKey": "beee13c255ee7b377501e497ca47b743f7b473f80b59bf1e26aa873cd26d956d",
+      "enqueuedAt": "2026-12-29T15:10:56.417Z",
+      "recoveredJobIds": [
+        "3a98eb4d-b267-4441-b527-05ffd4fa9a10"
+      ],
       "boat": {
-        "setupLease": 1798608939918,
-        "retryAt": 1798609029918,
-        "assignedAt": 1798608920735,
-        "stagedAt": 1798608948137,
-        "allocationPinned": true,
-        "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-        "issuedAt": 1798588423361,
-        "startedAt": 1798608911670,
-        "workerId": "bx_z88yj9sy",
-        "uploaded": true
+        "memoryReplayOf": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
+        "retiredWorkerId": "bx_ew7ygcv2",
+        "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
+        "track": "simple-zeros",
+        "previousRecordId": "batchelor-ig-227-simple-v1",
+        "issuedAt": 1798609246491
       }
     },
     {
