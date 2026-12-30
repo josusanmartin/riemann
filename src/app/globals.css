@@ -4157,3 +4157,27 @@ h3 {
 .selected-project button { color: var(--lime); font-size: .9rem; }
 .file-picker:focus-within { outline: 2px solid currentColor; outline-offset: 4px; }
 @media (max-width: 760px) { .project-guide { grid-template-columns: minmax(0, 1fr); } }
+
+/* Keep working pages close to the data, including at tablet widths. */
+.header-inner { height: 56px; gap: 16px; }
+.header-inner .desktop-nav { gap: clamp(12px, 2vw, 26px); }
+.section-space { padding-block: clamp(22px, 3.5vw, 46px); }
+.site-footer { padding-top: 26px; }
+.footer-grid { padding-bottom: 20px; gap: 28px; }
+.footer-brand { margin-bottom: 10px; }
+.footer-links > div { gap: 5px; }
+.footer-bottom { padding-block: 12px; color: #b7c8c0; font-size: .73rem; }
+.footer-grid > div:first-child > p {color: #aec4b9;}
+.submissions-index h1 { font-size: clamp(2rem,4vw,2.6rem); margin: .4rem 0; }
+.submissions-index .submissions-lede, .submissions-index .archive-search {margin: .5rem 0 1rem;}
+.submissions-index .submissions-list {gap:0; margin-top:.6rem;}
+.submissions-item { padding: .6rem .8rem; border-radius:0; border-width:0 0 1px; gap: .3rem .9rem;}
+.submissions-item:hover { transform:none; background:#edf3e6; }
+.submissions-main strong,.submissions-score { font-size:.91rem; }
+.submissions-main small {display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; line-height:1.45; }
+.submissions-score {font-variant-numeric:tabular-nums;}
+@media(max-width:780px) {
+  .header-inner {gap:8px;}
+  .submissions-item {grid-template-areas:"year score" "main main" "badge badge";}
+  .submissions-main small {-webkit-line-clamp: 1;}
+}

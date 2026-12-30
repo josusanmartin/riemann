@@ -21,8 +21,7 @@ export default async function Challenges() {
         const current = "scorePercent" in target;
         const percent = current ? target.scorePercent :
           rationalToDecimal((BigInt(target.exactRational.numerator) * 100n).toString(), target.exactRational.denominator, 12);
-        return <article key={track} className={track === "simple-on-line" ? styles.independent : undefined}>
-          {track === "simple-on-line" && <span className="eyebrow">Without the supplied RH proof</span>}
+        return <article key={track}>
           <h2>{item.title}</h2><p>{item.description}</p>
           <strong>{truncateDecimalString(percent, 10)}%</strong>
           <small>{current ? <Link className="text-link" href={`/submissions/${target.id}`}>{target.author} · View proof</Link> : "Opening target · first record open"}</small>
