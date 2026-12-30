@@ -75,7 +75,7 @@ jobs:
           if not e["CUBICLE_KEY"].startswith("cbk_") or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,62}", e["CUBICLE_ORG"]):
               raise SystemExit("Cubicle credentials are missing or invalid")
           check = urllib.request.Request("https://api.cubicle.sh/v1/boxes?limit=1&org=" + e["CUBICLE_ORG"],
-              headers={"Authorization": "Bearer " + e["CUBICLE_KEY"]})
+              headers={"User-Agent": "Riemann-Deployment/1.0", "Authorization": "Bearer " + e["CUBICLE_KEY"]})
           with urllib.request.urlopen(check,timeout=20) as res:
               if not isinstance(json.load(res).get("items"), list):
                   raise SystemExit("Cubicle did not confirm access")
