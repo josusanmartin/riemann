@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-338de670-b5d5-4f36-bd5b-358e9ed838f6",
-    "jobId": "338de670-b5d5-4f36-bd5b-358e9ed838f6",
-    "proofDigest": "57adf8c9b3a2ff5c3daff8f26b2bbc4c28f183515c7d537916d4616c0a83290a",
+    "sandboxId": "boat-c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
+    "jobId": "c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
+    "proofDigest": "cf373fbd84809ab3d22e00c838e934c2d81806801b2cbdf82ec72561ca10a67f",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "b5ce678c1048ee6145b2a3f2b6a3fa7a089d2eb4efec9850e89d4ddd43e55f30",
-    "enqueuedAt": "2026-12-29T23:53:43.362Z",
+    "submissionKey": "beee13c255ee7b377501e497ca47b743f7b473f80b59bf1e26aa873cd26d956d",
+    "enqueuedAt": "2026-12-29T15:10:56.417Z",
     "recoveredJobIds": [
-      "899195a2-2911-497a-a019-d3c3b7024606"
+      "3a98eb4d-b267-4441-b527-05ffd4fa9a10"
     ],
     "boat": {
-      "memoryReplayOf": "899195a2-2911-497a-a019-d3c3b7024606",
-      "setupLease": 1798609381766,
-      "retryAt": 1798609471766,
-      "assignedAt": 1798609365177,
-      "stagedAt": 1798609387775,
-      "retiredWorkerId": "bx_z88yj9sy",
-      "allocationPinned": true,
-      "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-      "issuedAt": 1798609356002,
-      "startedAt": 1798609359090,
-      "workerId": "bx_7tfywgj6",
-      "uploaded": true
+      "memoryReplayOf": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
+      "retiredWorkerId": "bx_ew7ygcv2",
+      "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
+      "track": "simple-zeros",
+      "previousRecordId": "batchelor-ig-227-simple-v1",
+      "issuedAt": 1798609246491
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
-      "jobId": "c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
-      "proofDigest": "cf373fbd84809ab3d22e00c838e934c2d81806801b2cbdf82ec72561ca10a67f",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "beee13c255ee7b377501e497ca47b743f7b473f80b59bf1e26aa873cd26d956d",
-      "enqueuedAt": "2026-12-29T15:10:56.417Z",
-      "recoveredJobIds": [
-        "3a98eb4d-b267-4441-b527-05ffd4fa9a10"
-      ],
-      "boat": {
-        "memoryReplayOf": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
-        "retiredWorkerId": "bx_ew7ygcv2",
-        "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
-        "track": "simple-zeros",
-        "previousRecordId": "batchelor-ig-227-simple-v1",
-        "issuedAt": 1798609246491
-      }
-    },
     {
       "sandboxId": "boat-0fb77462-ca21-4a8d-8c76-d0cb9afc06e2",
       "jobId": "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2",
@@ -63,6 +36,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "338de670-b5d5-4f36-bd5b-358e9ed838f6",
+      "proofDigest": "57adf8c9b3a2ff5c3daff8f26b2bbc4c28f183515c7d537916d4616c0a83290a",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-30T08:44:34.262Z",
+      "recoveredJobIds": [
+        "899195a2-2911-497a-a019-d3c3b7024606"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "899195a2-2911-497a-a019-d3c3b7024606"
+    },
     {
       "jobId": "141ae383-b0bf-4516-8966-74395b84eaf5",
       "proofDigest": "d411548c50572086854ba98bf7d778a4acd81a68c90f32f680753de27462afd9",
@@ -3424,16 +3419,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-22T22:09:47.093Z"
-    },
-    {
-      "jobId": "373d81c5-7cde-485a-b1d0-a65b536e9bc2",
-      "proofDigest": "c45b985fa6cc45cecccb34f71d0a9a19b7d51be097d7aaa25a576a2057047913",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d6be7c1bf5f6351fe82aaf48d14f88dc94a7a6b2/submissions/devine-retained-pair-quartic",
-      "completedAt": "2026-11-22T22:09:40.287Z",
-      "logArchived": true
     }
   ],
   "daily": {
