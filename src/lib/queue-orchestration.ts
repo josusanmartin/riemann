@@ -143,7 +143,7 @@ export async function advanceVerificationQueue(
   const collect = (transition: QueueAdvance) => {
     if (!transition.advanced) return;
     if (transition.next) ready.push(transition.next);
-    if (transition.additionalNext) ready.push(transition.additionalNext);
+    if (transition.additionalNext) ready.push(...transition.additionalNext);
   };
   collect(advance);
   let started: QueuedVerificationJob | null = null;

@@ -275,12 +275,12 @@ export async function reconcileBoat(job: QueuedVerificationJob, receiptReady = f
       result.completedAt,
     );
     // The receipt is now durable. Release the 16 GB VM even if the 32 GB
-    // replacement must wait for the other board to finish.
+    // replacement must wait for an earlier memory retry.
     await stopBoatWorker(workerId!).catch(() => undefined);
     const inspection = await inspectVerificationJob(retry.jobId);
     if (inspection.status === "queued") return {
       status: "running" as const, proofDigest: job.proofDigest,
-      message: "The 32 GB memory retry is queued until the other worker finishes.",
+      message: "The 32 GB memory retry is queued until the current 32 GB retry finishes.",
     };
     scheduleBoatSetup(retry);
     return {

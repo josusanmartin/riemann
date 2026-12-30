@@ -115,7 +115,7 @@ export const queueCompletionReceiptSchema = z
 
 export const submissionQueueStateSchema = z
   .object({
-    schemaVersion: z.union([z.literal(1), z.literal(2)]),
+    schemaVersion: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     active: queuedVerificationJobSchema.nullable(),
     pending: z.array(queuedVerificationJobSchema).max(MAX_QUEUED_SUBMISSIONS),
     completed: z.array(queueCompletionReceiptSchema).max(MAX_COMPLETED_RECEIPTS),
@@ -165,25 +165,38 @@ export type QueuedVerificationJob = z.infer<typeof queuedVerificationJobSchema>;
 export type QueueCompletionReceipt = z.infer<typeof queueCompletionReceiptSchema>;
 export type SubmissionQueueState = z.infer<typeof submissionQueueStateSchema>;
 
-// Two standard workers can serve different boards. Large retries and legacy jobs run alone.
+const MAX_PARALLEL_BOARDS = 3;
 export function orderedJobs(state: SubmissionQueueState): QueuedVerificationJob[] {
   return state.active ? [state.active, ...state.pending] : [...state.pending];
 }
 
-function exclusive(job: QueuedVerificationJob) {
-  return !job.boat || Boolean(job.boat.memoryReplayOf);
+function boardOf(job: QueuedVerificationJob): CompetitionTrack {
+  return job.boat?.track ?? "critical-line";
 }
 
+// Keep the first job per board in order, even while it waits for the large slot.
+// Legacy jobs are a barrier. They do not have the Boat isolation contract.
 export function runnableJobs(state: SubmissionQueueState): QueuedVerificationJob[] {
-  const first = state.active;
-  if (!first) return [];
-  if (!exclusive(first)) {
-    for (const job of state.pending) {
-      if (exclusive(job)) break;
-      if ((job.boat?.track ?? "critical-line") !== (first.boat?.track ?? "critical-line")) return [first, job];
+  if (!state.active) return [];
+  const running: QueuedVerificationJob[] = [];
+  const seen = new Set<CompetitionTrack>();
+  let large = false;
+  for (const job of orderedJobs(state)) {
+    if (!job.boat) {
+      if (!running.length) running.push(job);
+      break;
     }
+    const board = boardOf(job);
+    if (seen.has(board)) continue;
+    seen.add(board);
+    if (job.boat.memoryReplayOf) {
+      if (large) continue;
+      large = true;
+    }
+    running.push(job);
+    if (running.length === MAX_PARALLEL_BOARDS) break;
   }
-  return [first];
+  return running;
 }
 
 function withJobs(state: SubmissionQueueState, jobs: QueuedVerificationJob[]): SubmissionQueueState {
@@ -194,15 +207,13 @@ function queuePosition(state: SubmissionQueueState, job: QueuedVerificationJob):
   if (runnableJobs(state).some(active => active.jobId === job.jobId)) return 0;
   const jobs = orderedJobs(state);
   const ahead = jobs.slice(0, jobs.findIndex(entry => entry.jobId === job.jobId));
-  if (exclusive(job)) return ahead.length;
-  // All earlier jobs must finish before an exclusive worker can run.
+  if (!job.boat) return ahead.length;
   let blockers = 0;
   for (const [index, entry] of ahead.entries()) {
-    if (exclusive(entry)) blockers = index + 1;
-    else if ((entry.boat?.track ?? "critical-line") === (job.boat?.track ?? "critical-line")) blockers++;
+    if (!entry.boat) blockers = index + 1;
+    else if (boardOf(entry) === boardOf(job) || (job.boat.memoryReplayOf && entry.boat.memoryReplayOf)) blockers++;
   }
-  // When two other tracks occupy the pool, the next distinct board must wait too.
-  return Math.max(1, blockers, ahead.length - 1);
+  return Math.max(1, blockers, ahead.length - MAX_PARALLEL_BOARDS + 1);
 }
 
 function updateLiveJob(state: SubmissionQueueState, originalId: string, replacement: QueuedVerificationJob) {
@@ -248,7 +259,7 @@ export type OwnerQueueInspection =
 
 export type QueueAdvance = {
   advanced: boolean;
-  additionalNext?: QueuedVerificationJob;
+  additionalNext?: QueuedVerificationJob[];
   next: QueuedVerificationJob | null;
   receipt: QueueCompletionReceipt | null;
 };
@@ -512,11 +523,11 @@ export function completeQueueState(
     daily,
     completed: [receipt, ...parsed.completed].slice(0, MAX_COMPLETED_RECEIPTS),
   });
-  const [next, additionalNext] = runnableJobs(updated).filter(job => !survivors.some(other => other.jobId === job.jobId));
+  const [next, ...additionalNext] = runnableJobs(updated).filter(job => !survivors.some(other => other.jobId === job.jobId));
   return {
     state: updated,
     changed: true,
-    result: { advanced: true, next: next ?? null, ...(additionalNext && { additionalNext }), receipt },
+    result: { advanced: true, next: next ?? null, ...(additionalNext.length > 0 && { additionalNext }), receipt },
     files: [{
       path: `runtime/history/${active.ownerKey}/${receipt.completedAt}_${receipt.outcome}_${receipt.proofDigest}_${jobId}.json`,
       content: JSON.stringify(receipt),
@@ -766,11 +777,14 @@ async function writeStateCommit(
   additionalFiles: CommitFile[] = [],
 ): Promise<string> {
   const commit = await getCommit(client, head);
+  // Older publishers cannot safely recover a third worker or a mixed-size pool.
+  const running = runnableJobs(state);
+  const schemaVersion = running.length <= 1 ? 1 :
+    running.length === 2 && !running.some(job => job.boat?.memoryReplayOf) ? 2 : 3;
   const files = [
     {
       path: SUBMISSION_QUEUE_PATH,
-      // A single-worker deployment must fail closed while two boards are live.
-      content: `${JSON.stringify({ ...state, schemaVersion: runnableJobs(state).length > 1 ? 2 : 1 }, null, 2)}\n`,
+      content: `${JSON.stringify({ ...state, schemaVersion }, null, 2)}\n`,
     },
     ...additionalFiles,
   ];
@@ -1035,11 +1049,13 @@ export function retryBoatMemoryState(
     boat: { track: boat.track, baseCommitSha: boat.baseCommitSha, previousRecordId: boat.previousRecordId,
       issuedAt, memoryReplayOf: active.jobId, retiredWorkerId: boat.workerId },
   });
-  // Let a peer already holding a slot finish. Put the exclusive retry ahead
-  // of all waiting jobs so a stream of standard submissions cannot starve it.
+  // Preserve running peers and earlier retries. Keep this retry ahead of
+  // subsequent uploads on its board, even when the large slot is occupied.
   const peers = running.filter(job => job.jobId !== expected.jobId);
   const waiting = orderedJobs(state).filter(job => !running.some(activeJob => activeJob.jobId === job.jobId));
-  return { state: withJobs(state, [...peers, retry, ...waiting]), result: retry, changed: true };
+  const insertAt = waiting.findIndex(job => !job.boat?.memoryReplayOf);
+  waiting.splice(insertAt < 0 ? waiting.length : insertAt, 0, retry);
+  return { state: withJobs(state, [...peers, ...waiting]), result: retry, changed: true };
 }
 
 export function retryBoatAfterOom(

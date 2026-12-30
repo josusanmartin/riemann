@@ -15,6 +15,12 @@ export const metadata: Metadata = {
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
   {
+    id: "parallel-retries", date: "2026-12-30", category: "Verification",
+    title: "Verify proofs on three boards at once",
+    body: <p>A 32 GB memory retry can now run alongside two standard workers on other leaderboards. Each board still processes its proofs in order. If two proofs need more memory, the second keeps its place while it waits for the larger worker.</p>,
+    links: [["Worker and queue limits", "/challenge#sandbox"]],
+  },
+  {
     id: "simple-on-line", date: "2026-12-30", category: "Challenges",
     title: "Compete on simple zeros on the line without RH",
     body: <p>The fifth challenge counts only simple zeros on the critical line. Explore the opening threshold, Yi Liu’s research target and a Lean example that turns a dyadic proof into a cumulative bound. Submit a file or ZIP, or use <code>--track simple-on-line</code> with the latest CLI.</p>,
