@@ -6,18 +6,18 @@ export const cubicleSelected = () => process.env.RIEMANN_VERIFIER_PROVIDER === "
 export const cubicleConfigured = () => Boolean(process.env.RIEMANN_CUBICLE_API_KEY &&
   /^[a-z0-9][a-z0-9-]{0,62}$/.test(process.env.RIEMANN_CUBICLE_ORG ?? ""));
 export const cubicleId = z.string().regex(/^cb_[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/);
-const token = z.string().uuid();
+const uuid = z.string().uuid();
 const sha = z.string().regex(/^[0-9a-f]{40}$/);
 const digest = z.string().regex(/^[0-9a-f]{64}$/);
 const service = "riemann-verifier-v1";
 const prefix = "/home/cubicle/";
 const ttl = limits.workerLifetimeSeconds;
-const pinSchema = z.object({ jobId: token, kind: z.enum(["competitive", "flow"]), sha });
+const pinSchema = z.object({ jobId: uuid, kind: z.enum(["competitive", "flow", "qualification"]), sha });
 type Pin = z.infer<typeof pinSchema>;
-const labels = z.object({ service: z.literal(service), kind: pinSchema.shape.kind, job: token,
+const labels = z.object({ service: z.literal(service), kind: pinSchema.shape.kind, job: uuid,
   revision: sha, digest, size: z.enum(["large","xlarge"]) });
 const boxSchema = z.object({
-  id: token, org: z.object({ name: z.string() }), name: z.string(), state: z.string(),
+  id: uuid, org: z.object({ name: z.string() }), name: z.string(), state: z.string(),
   baseImage: z.literal("ubuntu-ci"), environment: z.null(), sourceSnapshotId: z.null(), forkedFrom: z.null(),
   size: labels.shape.size, labels, createdAt: z.string().datetime(), pauseOnIdleSeconds: z.literal(600),
 });
@@ -27,7 +27,7 @@ export class CubicleError extends Error {
 export class CubicleIdentityError extends Error {
   constructor() { super("Cubicle worker identity mismatch"); }
 }
-function endpoint(id: string) { return "/boxes/" + token.parse(cubicleId.parse(id).slice(3)); }
+function endpoint(id: string) { return "/boxes/" + uuid.parse(cubicleId.parse(id).slice(3)); }
 
 async function request(path: string, method = "GET", data?: object | string, key?: string, timeoutMs = 15000) {
   if (!cubicleConfigured()) throw new Error("Missing Cubicle configuration");
@@ -78,7 +78,7 @@ export async function createCubicle(pin: Pin, proofDigest: string, large: boolea
 
 async function list() {
   const boxes = [];
-  const query = new URLSearchParams({org:process.env.RIEMANN_CUBICLE_ORG ?? "",label:"service="+service});
+  const query = new URLSearchParams({org:process.env.RIEMANN_CUBICLE_ORG ?? "",label:"service:"+service});
   for (let i=0;i<20;i++) {
     const page = z.object({items:z.array(z.unknown()),next:z.string().nullable()}).parse(await json("/boxes?"+query));
     for (const raw of page.items) boxes.push(inspect(raw));
@@ -88,7 +88,7 @@ async function list() {
   throw new Error("Cubicle worker listing incomplete");
 }
 export async function findCubicle(jobId: string) {
-  token.parse(jobId);
+  uuid.parse(jobId);
   const found = (await list()).filter(b => b.labels.job === jobId && b.labels.kind==="competitive");
   if (found.length>1) throw new CubicleIdentityError();
   return found.length ? "cb_"+found[0].id : undefined;
@@ -148,7 +148,7 @@ export async function stageCubicle(id:string, manifest:string, solution:string, 
   pinSchema.parse(pin);digest.parse(proofDigest);
   if (notification && notification.jobId!==pin.jobId) throw new CubicleIdentityError();
   const path=endpoint(id);
-  const until=Date.now()+(pin.kind==="flow"?115000:45000);
+  const until=Date.now()+(pin.kind==="competitive"?45000:115000);
   let b=inspect(await json(path),id,pin);
   while (["creating","starting"].includes(b.state) && Date.now()<until) {
     await new Promise(resolve=>setTimeout(resolve,1500));
@@ -167,7 +167,7 @@ printf '%s\\n' ${pin.sha} > riemann-source-revision.tmp
 mv riemann-source-revision.tmp riemann-source-revision
 exec bash riemann-site/boat/verify-job.sh ${proofDigest} ${pin.kind} ${b.size==="xlarge"?"28G":"12G"}`;
   const cmd=await json(path+"/commands","POST",{argv:["/bin/bash","-c",setup],timeoutSeconds:ttl,wait:false},"check-"+pin.jobId);
-  token.parse(cmd.id);
+  uuid.parse(cmd.id);
   while (true) {
     try { await assertCubicle(id,pin); break; }
     catch (e) {
@@ -188,11 +188,19 @@ export async function cubicleState(id:string, proofDigest:string) {
   const path=endpoint(id);
   const b=inspect(await json(path),id);
   if(b.labels.digest!==proofDigest) throw new CubicleIdentityError();
-  if (b.state!=="running") return "failed";
+  if (["failed", "deleting"].includes(b.state)) return "failed";
   const cmds=z.object({items:z.array(z.object({state:z.string(),exitCode:z.number().nullable()})),next:z.string().nullable()})
     .parse(await json(path+"/commands"));
   if(cmds.items.length!==1 || cmds.next) throw new CubicleIdentityError();
   const entry=cmds.items[0];
   if(entry.state==="pending"||entry.state==="running") return "running";
-  return entry.state==="complete" && entry.exitCode===0 ? "done":"failed";
+  if (entry.state!=="complete" || entry.exitCode!==0) return "failed";
+  // A missed callback may leave the receipt on a paused disk before the next
+  // scheduled sweep. Resume only the completed, identified box to read it.
+  if (b.state==="paused") {
+    const resumed=inspect(await json(path+"/start","POST",{wait:false}),id);
+    if (resumed.labels.digest!==proofDigest) throw new CubicleIdentityError();
+    return resumed.state==="running" ? "done":"restoring";
+  }
+  return b.state==="running" ? "done":"restoring";
 }

@@ -68,6 +68,7 @@ it("rejects a matching label with a different git checkout",async()=>{
 it("recovers allocations without creating duplicate workers or deleting other resources",async()=>{
   fetcher.mockImplementation(async ()=>Response.json({items:[box],next:null}));
   expect(await findCompetitiveWorker(jobId)).toBe(id);
+  expect(new URL(fetcher.mock.calls[0][0]).searchParams.get("label")).toBe("service:riemann-verifier-v1");
   expect(await verifierCapacityBusy([jobId])).toBe(false);
   expect(await verifierCapacityBusy([])).toBe(true);
   fetcher.mockResolvedValueOnce(Response.json({...box,name:"other-job"}));
@@ -102,4 +103,19 @@ it("reaps only retired verifier boxes and preserves a live queue slot",async()=>
     .mockResolvedValueOnce(Response.json(retired)).mockResolvedValueOnce(new Response(null,{status:204}));
   await reapCubicle([]);
   expect(fetcher.mock.calls.at(-1)?.[1].method).toBe("DELETE");
+});
+
+it("resumes a paused completed box to collect the receipt without rerunning the proof",async()=>{
+  fetcher.mockResolvedValueOnce(Response.json({...box,state:"paused"}))
+    .mockResolvedValueOnce(Response.json({items:[{state:"complete",exitCode:0}],next:null}))
+    .mockResolvedValueOnce(Response.json({...box,state:"starting"}));
+  expect(await boatResult(id,Date.now()+10000,"demo",digest)).toBeNull();
+  expect(fetcher.mock.calls.at(-1)?.[0]).toContain("/start");
+  expect(fetcher.mock.calls.filter(([,init])=>init.method==="POST")).toHaveLength(1);
+});
+
+it("refuses a result box with a different source digest",async()=>{
+  fetcher.mockResolvedValueOnce(Response.json({...box,labels:{...box.labels,digest:"c".repeat(64)}}));
+  await expect(boatResult(id,Date.now()+10000,"demo",digest)).rejects.toThrow(CubicleIdentityError);
+  expect(fetcher).toHaveBeenCalledTimes(1);
 });

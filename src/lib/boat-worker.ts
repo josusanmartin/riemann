@@ -293,6 +293,7 @@ export async function boatResult(
       return unavailable(`The ${provider} worker expired before returning a receipt.`);
     throw error;
   }
+  if (info.setupStatus === "restoring" && Date.now() < expires + 180_000) return null;
   const stopped = info.setupStatus === "failed" || info.state === "error" || info.state === "archived";
   if (!stopped && (receiptReady || info.setupStatus === "done")) {
     const result = e2bVerificationResultSchema.parse(JSON.parse(await readBoatFile(id, "riemann-receipt.json")));

@@ -12,6 +12,7 @@ const call = () => POST(new Request("https://example.com/api/admin/boat-smoke", 
 const fetchBoat = vi.fn();
 
 beforeEach(() => {
+  vi.stubEnv("RIEMANN_VERIFIER_PROVIDER", "boat");
   vi.stubEnv("RIEMANN_FLOW_TEST_GITHUB", "operator:123");
   vi.stubEnv("RIEMANN_BOAT_SANDBOX_ID", "bx_23456789");
   vi.stubEnv("BOAT_API_KEY", "fixture");
@@ -26,6 +27,12 @@ afterEach(() => {
 });
 
 describe("Boat operator test", () => {
+  it("does not start a legacy sandbox when Cubicle is selected", async () => {
+    vi.stubEnv("RIEMANN_VERIFIER_PROVIDER", "cubicle");
+    expect((await call()).status).toBe(503);
+    expect(fetchBoat).not.toHaveBeenCalled();
+  });
+
   it("requires an allowed operator before calling Boat", async () => {
     getSession.mockResolvedValue({ user: { githubLogin: "guest" } });
     expect((await call()).status).toBe(403);

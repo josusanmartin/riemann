@@ -2,6 +2,7 @@
 import base64
 import hashlib
 import json
+import os
 from pathlib import Path
 import sys
 import time
@@ -19,6 +20,8 @@ for attempt in range(18):
         with urllib.request.urlopen(query, timeout=12) as response:
             health = json.load(response)
         if (health.get("verifierIdentity", {}).get("expectedCommit") == bundle["revision"]
+            and (not os.getenv("EXPECT_PROVIDER") or health.get("verifierProvider")==os.environ["EXPECT_PROVIDER"])
+            and health.get("status") == "ok"
             and health.get("expectedVerifierTemplateDigest") == template
             and health.get("expectedChallengeDigest") == challenge):
             print("Verified both production publisher fingerprints for", bundle["revision"])

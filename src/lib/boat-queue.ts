@@ -203,7 +203,7 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
   } catch (error) {
     if (error instanceof BoatSetupFinished) throw error;
     if (error instanceof BoatIdentityMismatchError || error instanceof CubicleIdentityError) return finishSetupFailure(current, "Boat worker identity mismatch.", "The worker did not match the pinned job, role or source revision.");
-    const issue = `${operation}: ${setupIssue(error)}`;
+    const issue = `${operation}: ${setupIssue(error)}`.replaceAll("Boat",cubicleSelected() ? "Cubicle" : "Boat");
     // A cold worker can reject a fixed file operation before its checkout or
     // inbox is ready. Retry that phase on this VM within the existing deadline.
     const permanent = (error instanceof BoatError || error instanceof CubicleError) && ([401, 402, 403, 422].includes(error.status) ||

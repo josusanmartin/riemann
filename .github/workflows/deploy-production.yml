@@ -9,6 +9,10 @@ on:
         description: Pause new competitive uploads on this deployment while admitted jobs finish
         type: boolean
         default: false
+      sync_cubicle_key:
+        description: Install the dedicated Cubicle key and organization as production secrets
+        type: boolean
+        default: false
       sync_boat_key:
         description: Copy the scoped verifier key into the production project's sensitive environment
         type: boolean
@@ -56,6 +60,36 @@ jobs:
               if json.load(response).get("failed"): raise SystemExit("Sensitive variable update failed")
           PYTHON
 
+      - name: Install Cubicle credentials for the production project
+        if: github.ref == 'refs/heads/main' && (inputs.sync_cubicle_key || vars.RIEMANN_SYNC_CUBICLE == '1')
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ vars.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ vars.VERCEL_PROJECT_ID }}
+          CUBICLE_KEY: ${{ secrets.RIEMANN_CUBICLE_API_KEY }}
+          CUBICLE_ORG: ${{ secrets.RIEMANN_CUBICLE_ORG }}
+        run: |
+          python3 - <<'PYTHON'
+          import json, os, re, urllib.request
+          e = os.environ
+          if not e["CUBICLE_KEY"].startswith("cbk_") or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,62}", e["CUBICLE_ORG"]):
+              raise SystemExit("Cubicle credentials are missing or invalid")
+          check = urllib.request.Request("https://api.cubicle.sh/v1/boxes?limit=1&org=" + e["CUBICLE_ORG"],
+              headers={"Authorization": "Bearer " + e["CUBICLE_KEY"]})
+          with urllib.request.urlopen(check,timeout=20) as res:
+              if not isinstance(json.load(res).get("items"), list):
+                  raise SystemExit("Cubicle did not confirm access")
+          url = f'https://api.vercel.com/v10/projects/{e["VERCEL_PROJECT_ID"]}/env?teamId={e["VERCEL_ORG_ID"]}&upsert=true'
+          for key in ["CUBICLE_ORG","CUBICLE_KEY"]:
+              name = "RIEMANN_CUBICLE_ORG" if key == "CUBICLE_ORG" else "RIEMANN_CUBICLE_API_KEY"
+              payload = {"key":name,"value":e[key],"type":"sensitive","target":["production"]}
+              req = urllib.request.Request(url, data=json.dumps(payload).encode(),
+                  headers={"Authorization":"Bearer "+e["VERCEL_TOKEN"],"Content-Type":"application/json"})
+              with urllib.request.urlopen(req,timeout=30) as res:
+                  if json.load(res).get("failed"):
+                      raise SystemExit("Failed to install production verifier credentials")
+          PYTHON
+
       - name: Deploy the exact main commit
         if: github.ref == 'refs/heads/main'
         env:
@@ -91,6 +125,8 @@ jobs:
 
       - name: Confirm the live publisher fingerprints
         if: github.ref == 'refs/heads/main'
+        env:
+          EXPECT_PROVIDER: ${{ vars.RIEMANN_VERIFIER_PROVIDER }}
         run: python3 scripts/check-publication-release.py publication-material.bin
 
       - name: Confirm leaderboard history, exact scores and evidence links

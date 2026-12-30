@@ -46,7 +46,7 @@ export async function POST(request: Request): Promise<Response> {
   if (!boatSelected() || !boatConfigured() || !compactRuntimePinned() || !(await publicationReady())) {
     return noStore(503, {
       error: "verifier_unavailable",
-      message: "The compact Boat verifier is unavailable on this deployment.",
+      message: "The compact verifier is unavailable on this deployment.",
     });
   }
 

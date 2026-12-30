@@ -3,7 +3,7 @@ import "server-only";
 const sandboxIdPattern = /^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/;
 
 export function isBoatSmokeConfigured(): boolean {
-  return Boolean(process.env.BOAT_API_KEY && sandboxIdPattern.test(process.env.RIEMANN_BOAT_SANDBOX_ID ?? ""));
+  return process.env.RIEMANN_VERIFIER_PROVIDER === "boat" && Boolean(process.env.BOAT_API_KEY && sandboxIdPattern.test(process.env.RIEMANN_BOAT_SANDBOX_ID ?? ""));
 }
 
 export async function runBoatSmoke(): Promise<"passed" | "failed" | "busy"> {

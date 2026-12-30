@@ -73,7 +73,7 @@ export async function GET(request: Request): Promise<Response> {
       }));
       const jobs = results.flatMap(result => result.status === "fulfilled" ? [result.value] : []);
       for (const result of results) {
-        if (result.status === "rejected") console.error("Boat sweep failed", result.reason);
+        if (result.status === "rejected") console.error("Verifier sweep failed", result.reason);
       }
       if (jobs.length !== running.length) return noStore(503, { error: "sweep_failed", jobs });
       const finished = jobs.find(job => job.status !== "running");

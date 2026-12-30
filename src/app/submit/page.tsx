@@ -2,6 +2,7 @@ import { truncateDecimalString } from "@/components/format";
 import { ExactBound } from "@/components/exact-bound";
 import { verificationDuration } from "@/lib/verification-duration";
 import { compactRuntimePinned } from "@/lib/compact-runtime";
+import { cubicleSelected } from "@/lib/cubicle-worker";
 import { boatSelected,boatConfigured } from "@/lib/boat-worker";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -111,7 +112,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         </div>
         <p><strong>{dailyUsage ? `${uploadsRemaining} of ${dailyLimit} uploads remaining` : `${dailyLimit} uploads per UTC day`}</strong> · Resets at 00:00 UTC · 2 MB per file · 20 MB extracted per ZIP · {verificationDuration} per attempt</p>
         <p>Use a single Lean file or a <a href="#projects">project ZIP</a>. <a href="#starter-template">Required statements</a></p>
-        <p>We archive admitted source privately. Accepted proofs are published under Apache-2.0. <Link href="/privacy">Privacy and attribution</Link></p>
+        <p>A private {cubicleSelected() ? "Cubicle" : "Boat"} worker checks each submission. We archive admitted source privately. Accepted proofs are published under Apache-2.0. <Link href="/privacy">Privacy and attribution</Link></p>
         {github && !session?.user.githubId && isGitHubAuthConfigured && (
           <form action={signInToAccountView.bind(null, track)} className="submission-locked-card">
             <p>Refresh your GitHub sign-in to attach new submissions to your permanent account ID.</p>
