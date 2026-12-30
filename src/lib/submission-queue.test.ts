@@ -13,6 +13,7 @@ import {
   completeVerificationJob,
   createEmptyQueueState,
   retryBoatMemoryState,
+  runnableJobs,
   MAX_COMPLETED_RECEIPTS,
   DailySubmissionLimitError,
   enqueueVerificationJob,
@@ -923,7 +924,7 @@ describe("parallel leaderboard scheduling", () => {
     expect(lookup("simple-zeros")).toEqual({ status: "missing" });
   });
 
-  it("limits four independent boards to two standard workers", () => {
+  it("limits four independent boards to three workers", () => {
     let state = createEmptyQueueState("2026-08-11");
     const boards = ["critical-line", "simple-zeros", "second-moment", "simple-or-double"] as const;
     for (const [index, track] of boards.entries()) {
@@ -931,9 +932,9 @@ describe("parallel leaderboard scheduling", () => {
       state = enqueueQueueState(state, job, "solver", ownerSecret, firstDay).state;
     }
     expect(boards.map((_, i) => inspectQueueState(state, input(i + 1).jobId).status))
-      .toEqual(["active", "active", "queued", "queued"]);
+      .toEqual(["active", "active", "active", "queued"]);
     state = completeQueueState(state, input(2).jobId, finish).state;
-    expect(inspectQueueState(state, input(3).jobId).status).toBe("active");
+    expect(inspectQueueState(state, input(4).jobId).status).toBe("active");
   });
 
   it("starts the other board immediately and advances only the board that finished", () => {
@@ -948,29 +949,67 @@ describe("parallel leaderboard scheduling", () => {
     expect(inspectQueueState(next.state, input(3).jobId).status).toBe("completed");
     expect(next.state.daily.attempts).toEqual(state.daily.attempts);
   });
-  it.each([1, 3])("waits for the other active board before running the exclusive retry of job %i", i => {
+  it.each([1, 3])("runs the memory retry of job %i beside a different board", i => {
     const state = fixture();
-    const original = [state.active!, ...state.pending].find(job => job.jobId === input(i).jobId)!;
+    const original = runnableJobs(state).find(job => job.jobId === input(i).jobId)!;
     original.boat = { ...original.boat!, uploaded: true, workerId: "bx_23456789" };
     const peer = input(i === 1 ? 3 : 1).jobId;
     const retry = retryBoatMemoryState(state, original, input(8).jobId, firstDay.getTime());
-    expect(inspectQueueState(retry.state, original.jobId).status).toBe("queued");
+    expect(inspectQueueState(retry.state, original.jobId).status).toBe("active");
     expect(retryBoatMemoryState(retry.state, original, input(9).jobId, firstDay.getTime()).changed).toBe(false);
     expect(inspectQueueState(retry.state, peer).status).toBe("active");
-    const solo = completeQueueState(retry.state, peer, finish);
-    expect(solo.result.next?.jobId).toBe(input(8).jobId);
-    expect(inspectQueueState(solo.state, input(2).jobId).status).toBe("queued");
-    expect(inspectQueueState(solo.state, input(4).jobId).status).toBe("queued");
-    const after = completeQueueState(solo.state, input(8).jobId, finish);
-    expect([after.result.next?.jobId, after.result.additionalNext?.jobId].sort()).toEqual([input(2).jobId, input(4).jobId]);
+    expect(inspectQueueState(retry.state, input(i + 1).jobId).status).toBe("queued");
+    const advanced = completeQueueState(retry.state, peer, finish);
+    expect(advanced.result.next?.jobId).toBe(input(i === 1 ? 4 : 2).jobId);
+    expect(inspectQueueState(advanced.state, input(8).jobId).status).toBe("active");
+    const after = completeQueueState(advanced.state, input(8).jobId, finish);
+    expect(after.result.next?.jobId).toBe(input(i + 1).jobId);
+    expect(after.state.daily).toEqual(state.daily);
+  });
+
+  it("reserves each retry’s board and serves other boards while the large worker is busy", () => {
+    let state = fixture();
+    const retry = (id: number, next: number) => {
+      const job = runnableJobs(state).find(j => j.jobId === input(id).jobId)!;
+      job.boat = { ...job.boat!, uploaded: true, workerId: "bx_23456789" };
+      state = retryBoatMemoryState(state, job, input(next).jobId, firstDay.getTime()).state;
+    };
+    retry(1, 8);
+    retry(3, 9);
+    expect(runnableJobs(state).map(job => job.jobId)).toEqual([input(8).jobId]);
+    for (const [i, track] of (["simple-or-double", "second-moment"] as const).entries()) {
+      state = enqueueQueueState(state, { ...input(i+5), boat: { track, previousRecordId: "previous",
+        baseCommitSha: "a".repeat(40), issuedAt: firstDay.getTime() } }, "other", ownerSecret, firstDay).state;
+    }
+    const ids = () => runnableJobs(state).map(job => job.jobId).sort();
+    expect(ids()).toEqual([5,6,8].map(i => input(i).jobId));
+    retry(5, 10);
+    expect(ids()).toEqual([6,8].map(i => input(i).jobId));
+    for (const current of [8, 9]) {
+      state = completeQueueState(state, input(current).jobId, finish).state;
+      expect(ids()).toContain(input(current + 1).jobId);
+      expect(ids()).toContain(input(6).jobId);
+      expect(runnableJobs(state).filter(job => job.boat?.memoryReplayOf)).toHaveLength(1);
+    }
+  });
+
+  it("dispatches all three boards when a legacy job releases its exclusive slot", () => {
+    let state = enqueueQueueState(createEmptyQueueState("2026-08-11"), input(1), "solver", ownerSecret, firstDay).state;
+    for (const [i, track] of (["critical-line", "simple-zeros", "second-moment"] as const).entries()) {
+      state = enqueueQueueState(state, { ...input(i+2), boat: { track, previousRecordId: "previous",
+        baseCommitSha: "a".repeat(40), issuedAt: firstDay.getTime() } }, "solver", ownerSecret, firstDay).state;
+    }
+    expect(runnableJobs(state)).toHaveLength(1);
+    const { result } = completeQueueState(state, input(1).jobId, finish);
+    expect([result.next, ...result.additionalNext ?? []].map(j => j?.jobId)).toEqual([2,3,4].map(i=>input(i).jobId));
   });
 });
 
-it("persists independent setup leases and receipts when both boards update concurrently", async () => {
+it("persists independent setup leases and receipts when three boards update concurrently", async () => {
   const github = fakeQueueGitHub();
   const options = { token: "fixture", ownerSecret, archiveKey, now: firstDay, fetchImplementation: github.fetchImplementation };
   const ids: string[] = [];
-  for (const [i, track] of (["critical-line", "simple-zeros"] as const).entries()) {
+  for (const [i, track] of (["critical-line", "simple-zeros", "second-moment"] as const).entries()) {
     const archived = archivedInput(i + 1, "solver");
     const manifest = JSON.stringify({ ...JSON.parse(archived.archive.manifest), track });
     const boat = { track, baseCommitSha: "a".repeat(40), previousRecordId: "old", issuedAt: firstDay.getTime() };
@@ -982,7 +1021,7 @@ it("persists independent setup leases and receipts when both boards update concu
   const claims = await Promise.all(ids.map(id => claimBoatSetup(id, firstDay.getTime(), options)));
   expect(claims.every(claim => claim.claimed)).toBe(true);
   expect(claims[0].eligibleIds).toEqual(ids);
-  expect(JSON.parse(github.latestState()).schemaVersion).toBe(2);
+  expect(JSON.parse(github.latestState()).schemaVersion).toBe(3);
   github.synchronizeNextPatches(2);
   await Promise.all(ids.map(id => completeVerificationJob(id, {
     outcome: "rejected", promotionStatus: null, message: "test", evidenceUrl: null,
