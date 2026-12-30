@@ -55,6 +55,20 @@
         "previousRecordId": "knausgard-rh-two-level-hats-distinct",
         "issuedAt": 1798588423361
       }
+    },
+    {
+      "sandboxId": "boat-0fb77462-ca21-4a8d-8c76-d0cb9afc06e2",
+      "jobId": "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2",
+      "proofDigest": "05b360b814cde1c51655495173d55e424dd4dc03ac8abf39b004f81041a77254",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "22a271057700d851d98085d2c9eb079914630dd2b027c832ef5543ef6adb9c2e",
+      "enqueuedAt": "2026-12-30T03:24:16.829Z",
+      "boat": {
+        "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
+        "track": "critical-line",
+        "previousRecordId": "knausgard-rh-two-level-hats-distinct",
+        "issuedAt": 1798601056828
+      }
     }
   ],
   "completed": [
@@ -3420,13 +3434,9 @@
     }
   ],
   "daily": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "attempts": {
-      "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 4,
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2,
-      "a9ea741547436db338da8a829411a52934c8fc89dda81748643cd5a6a08313e7": 1,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 3,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
+      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1
     }
   }
 }
