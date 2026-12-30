@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-vi-237-spectral-simple-v1",
+  "track": "simple-zeros",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "357632582909863728435586842871841555426139266225000999359501162821629178839327400211465986056023714709470644146849474979541344428822866598697570467956057704838295052971759443045252567648613752732793",
+    "denominator": "500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Sharp Dyads VI Simple extends K. M. Knausgård's 237-coordinate two-level hats proof. Split the two multiple-class residuals into the trivial and sign representations of C2. Distribute the sign discrepancy over matching monomial pairs on all 70 Z2/Z3 coordinates. Refit Y1M and m2 jointly by a weighted spectral decomposition with separate conjugate rows, then correct the rounding residual on the dyadic grid. Recompute all 39,903 contributions. Apply N Thomson's Sharp Dyads IV multiplicity transfer to both intervals under RH. Compared with MurrayBatchelor's batchelor-ig-227-simple-v1, which refits the Sharp Dyads V simple factor.",
+  "method": "C2 sign projection on 70 coordinates, a joint 237-coordinate weighted spectral Gram fit, orthogonal rounding and exact multiplicity transfer",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
