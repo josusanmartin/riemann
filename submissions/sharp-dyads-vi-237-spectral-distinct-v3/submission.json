@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-vi-237-spectral-distinct-v3",
+  "track": "critical-line",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "1715265165819727456871173685743683110852278532450001998719002325643258357678654800422931972112047429418941288293698949959082688857645733197395140935912115409676590105943518886090505135297227505465586",
+    "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Sharp Dyads VI Distinct v3 uses the 237-coordinate certificate verified in N Thomson's sharp-dyads-vi-237-spectral-simple-v1. It applies Distinct67.record directly on (T, 2T] and (0, T], omitting the simple-zero transfer. The construction extends Kristian Muri Knausgård's knausgard-rh-two-level-hats-distinct with a C2 sign correction across 70 coordinates and a joint spectral fit of Y1M and m2 on the dyadic grid. All 32 packed proof chunks and the numerical witnesses are unchanged from the accepted Simple proof.",
+  "method": "C2 sign correction, joint spectral Gram fit and direct application of the two distinct-zero bounds",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
