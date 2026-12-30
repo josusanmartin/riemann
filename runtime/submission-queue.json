@@ -1,34 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-87338e63-d28d-4f00-80e7-c1e15981c345",
-    "jobId": "87338e63-d28d-4f00-80e7-c1e15981c345",
-    "proofDigest": "971e7ed6ed81c314680f9ee3c1566c3ff21d7cb75e91dd7e64b17e172d64a7c9",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "5f94961e51493cba6fd1be830a8f4cd5e3c80361b5cb78062809c2f6343501f1",
-    "enqueuedAt": "2026-12-30T13:42:49.945Z",
-    "recoveredJobIds": [
-      "7c58bc07-07c1-4c6c-b258-8ca847708876"
-    ],
-    "boat": {
-      "memoryReplayOf": "7c58bc07-07c1-4c6c-b258-8ca847708876",
-      "setupLease": 1798640875496,
-      "retryAt": 1798640965496,
-      "assignedAt": 1798640856499,
-      "stagedAt": 1798640881378,
-      "retiredWorkerId": "bx_mr5wbhn2",
-      "allocationPinned": true,
-      "baseCommitSha": "fd3aaaecbf92612c919e8c1b015738208bb034a7",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-      "issuedAt": 1798640846098,
-      "startedAt": 1798640849605,
-      "workerId": "bx_a2zv9kp2",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "87338e63-d28d-4f00-80e7-c1e15981c345",
+      "proofDigest": "971e7ed6ed81c314680f9ee3c1566c3ff21d7cb75e91dd7e64b17e172d64a7c9",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/222a5d06e95349dfbb8b32cd2529d58686d801a9/submissions/sharp-dyads-vi-237-spectral-distinct-v3",
+      "completedAt": "2026-12-30T17:06:04.391Z",
+      "recoveredJobIds": [
+        "7c58bc07-07c1-4c6c-b258-8ca847708876"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "7c58bc07-07c1-4c6c-b258-8ca847708876"
+    },
     {
       "jobId": "64fbee40-546f-4469-afb0-d4dd8bb5ba01",
       "proofDigest": "05b360b814cde1c51655495173d55e424dd4dc03ac8abf39b004f81041a77254",
@@ -3417,16 +3405,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6b58b92e1b72a82758322a865192cb5c2bc2767d/submissions/devine-octic-fourier-overlap",
       "completedAt": "2026-11-23T03:57:43.506Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "8c322b24-1785-46b9-b807-7378534fe46e",
-      "proofDigest": "d440bef8939d97205f5486b03c5f7ff6998f77a8dc8ebdadce0eeaef7ee00fbc",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/76849514fb03d02aedcb82c1be4dbf351e8109b1/submissions/beiyi-octic-retained-pair-shift",
-      "completedAt": "2026-11-23T03:30:01.038Z",
       "logArchived": true
     }
   ],
