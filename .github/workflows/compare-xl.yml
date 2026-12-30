@@ -1,0 +1,51 @@
+name: Matched 32 GB qualification
+on:
+  push:
+    branches: ['bench/compare-xl-1230']
+    paths: ['.github/workflows/compare-xl.yml']
+permissions:
+  contents: read
+jobs:
+  launch:
+    if: github.repository == 'josusanmartin/riemann' && github.actor == 'josusanmartin' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      worker: ${{ steps.start.outputs.worker }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - id: start
+        env:
+          BOAT_TEST_KEY: ${{ secrets.RIEMANN_BOAT_API_KEY }}
+        run: python3 .github/scripts/compare-xl.py launch
+  micro:
+    needs: launch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          BOAT_TEST_KEY: ${{ secrets.RIEMANN_BOAT_API_KEY }}
+          WORKER: ${{ needs.launch.outputs.worker }}
+        run: python3 .github/scripts/compare-xl.py micro
+  proof:
+    needs: launch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 205
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          BOAT_TEST_KEY: ${{ secrets.RIEMANN_BOAT_API_KEY }}
+          WORKER: ${{ needs.launch.outputs.worker }}
+        run: python3 .github/scripts/compare-xl.py proof
+      - if: always()
+        env:
+          BOAT_TEST_KEY: ${{ secrets.RIEMANN_BOAT_API_KEY }}
+          WORKER: ${{ needs.launch.outputs.worker }}
+        run: python3 .github/scripts/compare-xl.py stop
