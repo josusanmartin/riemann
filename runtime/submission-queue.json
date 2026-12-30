@@ -11,7 +11,10 @@
       "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
       "track": "simple-zeros",
       "previousRecordId": "batchelor-ig-227-simple-v1",
-      "issuedAt": 1798557056417
+      "issuedAt": 1798557056417,
+      "startedAt": 1798608911670,
+      "setupLease": 1798608911670,
+      "retryAt": 1798609001670
     }
   },
   "pending": [
@@ -23,13 +26,13 @@
       "submissionKey": "b5ce678c1048ee6145b2a3f2b6a3fa7a089d2eb4efec9850e89d4ddd43e55f30",
       "enqueuedAt": "2026-12-29T23:53:43.362Z",
       "boat": {
+        "setupLease": 1798608911670,
+        "retryAt": 1798609001670,
         "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-two-level-hats-distinct",
         "issuedAt": 1798588423361,
-        "startedAt": 1798608911670,
-        "setupLease": 1798608911670,
-        "retryAt": 1798609001670
+        "startedAt": 1798608911670
       }
     },
     {
