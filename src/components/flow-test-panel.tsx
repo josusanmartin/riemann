@@ -1,5 +1,7 @@
 "use client";
 
+import { verificationDuration } from "@/lib/verification-duration";
+
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   CheckCircle2,
@@ -223,7 +225,7 @@ export function FlowTestPanel({
           the candidate at <code>2/3</code>, then replays Anthropic&apos;s checked
           dyadic and cumulative theorems. It uses the pinned production verifier,
           Comparator, Lean, and nanoda, but never promotes a record and does not
-          consume the daily competitive allowance. Allow up to three hours for
+          consume the daily competitive allowance. Allow up to {verificationDuration} for
           verification, plus worker setup. The result appears here when both
           kernels finish.
         </p>
