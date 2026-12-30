@@ -1,52 +1,25 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-436843ca-28ef-4bb6-8fb9-05fce36a24a1",
-    "jobId": "436843ca-28ef-4bb6-8fb9-05fce36a24a1",
-    "proofDigest": "c931b1b0fa721cd08f11febbe7da899828c926ea9293f6e84d7d3d54f025a9bc",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "1a35b393e9d997285b28bb38835fbd66f6ee2c3e5a6db09997b4e8b4e4f5e7bc",
-    "enqueuedAt": "2026-12-29T17:23:22.580Z",
+    "sandboxId": "boat-141ae383-b0bf-4516-8966-74395b84eaf5",
+    "jobId": "141ae383-b0bf-4516-8966-74395b84eaf5",
+    "proofDigest": "d411548c50572086854ba98bf7d778a4acd81a68c90f32f680753de27462afd9",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "faaaa0a96fa2f69f3bfb3c6263a944545dd4eefa0fb89093d4f94b1af25a6ba8",
+    "enqueuedAt": "2026-12-29T13:07:53.993Z",
     "recoveredJobIds": [
-      "82c2ac87-bf84-47bf-bdb8-1c5cd86dadbe"
+      "6254c221-7bd3-4034-a48b-1c82027e9ca9"
     ],
     "boat": {
-      "memoryReplayOf": "82c2ac87-bf84-47bf-bdb8-1c5cd86dadbe",
-      "setupLease": 1798587076645,
-      "retryAt": 1798587166645,
-      "assignedAt": 1798587059481,
-      "stagedAt": 1798587081897,
-      "retiredWorkerId": "bx_ne6qbgnd",
-      "allocationPinned": true,
-      "baseCommitSha": "30b26f0ba5bac0bb2ae00676a0dac4235c9961fa",
-      "track": "critical-line",
-      "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-      "issuedAt": 1798587049400,
-      "startedAt": 1798587052725,
-      "workerId": "bx_prtwtw89",
-      "uploaded": true
+      "memoryReplayOf": "6254c221-7bd3-4034-a48b-1c82027e9ca9",
+      "retiredWorkerId": "bx_mmgpg5wm",
+      "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
+      "track": "simple-zeros",
+      "previousRecordId": "batchelor-ig-227-simple-v1",
+      "issuedAt": 1798586901865
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-141ae383-b0bf-4516-8966-74395b84eaf5",
-      "jobId": "141ae383-b0bf-4516-8966-74395b84eaf5",
-      "proofDigest": "d411548c50572086854ba98bf7d778a4acd81a68c90f32f680753de27462afd9",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "faaaa0a96fa2f69f3bfb3c6263a944545dd4eefa0fb89093d4f94b1af25a6ba8",
-      "enqueuedAt": "2026-12-29T13:07:53.993Z",
-      "recoveredJobIds": [
-        "6254c221-7bd3-4034-a48b-1c82027e9ca9"
-      ],
-      "boat": {
-        "memoryReplayOf": "6254c221-7bd3-4034-a48b-1c82027e9ca9",
-        "retiredWorkerId": "bx_mmgpg5wm",
-        "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
-        "track": "simple-zeros",
-        "previousRecordId": "batchelor-ig-227-simple-v1",
-        "issuedAt": 1798586901865
-      }
-    },
     {
       "sandboxId": "boat-3a98eb4d-b267-4441-b527-05ffd4fa9a10",
       "jobId": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
@@ -77,6 +50,28 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "436843ca-28ef-4bb6-8fb9-05fce36a24a1",
+      "proofDigest": "c931b1b0fa721cd08f11febbe7da899828c926ea9293f6e84d7d3d54f025a9bc",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-30T02:32:52.229Z",
+      "recoveredJobIds": [
+        "82c2ac87-bf84-47bf-bdb8-1c5cd86dadbe"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "82c2ac87-bf84-47bf-bdb8-1c5cd86dadbe"
+    },
     {
       "jobId": "5105fe08-bcb2-4a98-a171-0a1e29e01f25",
       "proofDigest": "33c159fc5a298c578ff7cbb6b4d1a3ee1ded3cf9a3fab79656926709d5906706",
@@ -3413,16 +3408,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b4eac24d64f8cb9573cb8cfc83a6b32dce0c5b50/submissions/knausgard-rh-third-moment-quartic",
       "completedAt": "2026-11-22T13:28:21.939Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "8c4c6551-d164-420a-b05b-e8eb1cf89ece",
-      "proofDigest": "99fb5b3ad95240cd6c7694c23057cbed8dbf0f4875468d197263351422e6877f",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/1cd9ef738bed46f8064c6f4f88fda7d94309dcab/submissions/ajp88-distinct-spacing-hw-pi46",
-      "completedAt": "2026-11-22T12:17:23.915Z",
       "logArchived": true
     }
   ],
