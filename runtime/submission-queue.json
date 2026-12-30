@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "899195a2-2911-497a-a019-d3c3b7024606",
       "setupLease": 1798609359090,
-      "retryAt": 1798609449090,
+      "retryAt": 1798609455177,
+      "assignedAt": 1798609365177,
       "retiredWorkerId": "bx_z88yj9sy",
       "allocationPinned": true,
       "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-two-level-hats-distinct",
       "issuedAt": 1798609356002,
-      "startedAt": 1798609359090
+      "startedAt": 1798609359090,
+      "workerId": "bx_7tfywgj6"
     }
   },
   "pending": [
