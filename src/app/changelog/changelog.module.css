@@ -1,39 +1,24 @@
-.page { max-width: 1010px; padding-block: clamp(44px, 6vw, 88px); }
-.intro { padding-bottom: clamp(32px, 4vw, 56px); }
-.intro h1 { font-size: clamp(3.2rem, 7vw, 5.4rem); margin: .55rem 0 1rem; }
-.intro p { font-size: 1.06rem; max-width: 65ch; margin: 0; color: #435952; }
-.release {
-  display: grid;
-  grid-template-columns: 21% minmax(0, 1fr);
-  border-top: 1px solid var(--line);
-  padding-block: clamp(32px, 4vw, 52px);
-  scroll-margin-top: 76px;
-}
-.meta { display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; padding-top: .2rem; }
-.meta time { font-weight: 720; font-size: .94rem; font-variant-numeric: tabular-nums; }
-.meta span { color: var(--forest); font-size: .81rem; font-weight: 650; }
-.release:first-of-type .meta span { padding: .2rem .65rem; background: var(--lime); border-radius: 6px; }
-.entry { max-width: 720px; overflow-wrap: anywhere; }
-.entry h2 { font-size: clamp(1.86rem, 3.3vw, 2.7rem); line-height: 1.09; margin-bottom: 1rem; }
-.entry h2 svg { display: inline-block; color: var(--forest-bright); }
-.entry h2 a:hover { color: var(--forest-bright); }
-.entry p { line-height: 1.7; color: #394e48; margin: .85rem 0; }
-.entry code { font-size: .88em; background: var(--paper-warm); padding: .1em .22em; border-radius: 4px; }
-.limits { margin-block: 1.35rem; padding: 1.3rem .6rem; display: grid; grid-template-columns: repeat(3, 1fr); background: var(--ink); border-radius: var(--radius-md); }
-.limits div { display: flex; flex-direction: column-reverse; gap: .2rem; padding-inline: clamp(10px, 2vw, 28px); }
-.limits div + div { border-left: 1px solid #45655b; }
-.limits dt { color: #d7e5df; font-size: .83rem; }
-.limits dd { color: var(--lime); font-size: clamp(1.35rem, 3vw, 2.15rem); font-weight: 650; letter-spacing: -.04em; line-height: 1.15; margin: 0; }
-.links { display: flex; flex-wrap: wrap; column-gap: 1.35rem; row-gap: .65rem; margin-top: 1.3rem; }
-.test { border: 1px solid var(--line); background: var(--white); padding: .88rem 1rem; border-radius: 12px; margin-top: 1.3rem; }
-.test summary { font-size: .94rem; font-weight: 650; color: var(--forest); }
-.test p { font-size: .94rem; }
-@media (max-width: 760px) {
-  .release { grid-template-columns: minmax(0,1fr); gap: .85rem; }
-  .meta { flex-direction: row; align-items: center; gap: 1rem; padding: 0; }
-  .meta time { font-size: .86rem; }
-  .limits { padding: 1.05rem .15rem; }
-  .limits div { padding-inline: 8px; justify-content: flex-end; }
-  .limits dt { font-size: .74rem; }
-  .limits dd { font-size: clamp(1.06rem, 5vw, 1.42rem); }
+.page {max-width:1020px;padding-block:1.6rem 2.5rem;}
+.intro,.links,.page a {display:flex;align-items:center;gap:.35rem;}
+.intro {justify-content:space-between;flex-wrap:wrap;margin-bottom:1.2rem;}
+.intro h1 {font-size:clamp(2rem,4vw,2.4rem);margin:0;}
+.page a {display:inline-flex;color:var(--forest);font-size:.83rem;font-weight:600;}
+.page a:hover {text-decoration:underline;}
+.release {border-bottom:1px solid var(--line);background:var(--white);}
+.release:first-of-type {border-top:2px solid var(--forest);}
+.release summary {display:grid;grid-template-columns:7rem 8.5rem minmax(0,1fr) auto;gap:.5rem;align-items:center;padding:.74rem 1rem;font-size:.92rem;line-height:1.4;}
+.release summary::-webkit-details-marker {display:none;}
+.release summary:hover,.release[open] summary {background:#e8efe2;}
+.release time {font-variant-numeric:tabular-nums;color:#4f6159;font-size:.82rem;}
+.release summary span {color:var(--forest);font-size:.8rem;font-weight:600;}
+.release strong {font-weight:600;}
+.release[open] summary svg {transform:rotate(90deg);}
+.entry {padding:.65rem 2rem 1rem 17.5rem;scroll-margin-top:8rem;overflow-wrap:anywhere;}
+.entry p {font-size:.89rem;line-height:1.55;color:#394e48;margin:0 0 .55rem;}
+.links {flex-wrap:wrap;gap:.4rem 1.2rem;}
+@media(max-width:720px) {
+  .release summary {grid-template-columns:auto 1fr auto;gap:.16rem .75rem;padding:.65rem .75rem;}
+  .release summary svg {grid-column:3;grid-row:1/3;}
+  .release strong {grid-column:1/3;}
+  .entry {padding:.65rem .75rem 1rem;scroll-margin-top:10rem;}
 }

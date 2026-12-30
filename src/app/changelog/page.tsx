@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Link2 } from "lucide-react";
+import { ArrowUpRight, Link2, ChevronRight } from "lucide-react";
 import { repositoryUrl } from "@/lib/site";
 import styles from "./changelog.module.css";
 
@@ -14,6 +14,12 @@ export const metadata: Metadata = {
 
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
+  {
+    id: "library-search", date: "2026-12-30", category: "Proof library",
+    title: "Search theorems and copy Lean imports",
+    body: <p>Filter by board, expand a signature or search by module, author or score. Published source and pilot imports have separate sections.</p>,
+    links: [["Open proof library", "/proof-library"]],
+  },
   {
     id: "compact-records", date: "2026-12-30", category: "Website",
     title: "Compare current bounds on one page",
@@ -35,37 +41,18 @@ const releases = [
   {
     id: "public-names", date: "2026-12-29", category: "Attribution",
     title: "Edit your name on a published proof",
-    body: <>
-      <p>You can now correct the name on one leaderboard entry without resubmitting your proof or using a daily slot.</p>
-      <p>Sign in with the GitHub account you used to submit. In <strong>My submissions</strong>, choose <strong>Edit name &amp; details</strong> beside the published attempt. Enter your name or pseudonym, or choose <strong>Use GitHub handle</strong>. Select <strong>Save name</strong>.</p>
-      <p>The new credit appears on the leaderboard, record page, share card, archive and proof library. Cached previews may take a few minutes to update.</p>
-      <p>Your other submissions, GitHub login, score, record URL and original verification evidence stay unchanged. For older entries without a linked account ID, contact us through the privacy page.</p>
-    </>,
+    body: <p>In My submissions, choose Edit name &amp; details. Save a name or pseudonym, or restore your GitHub handle. This leaves the original proof and score intact.</p>,
     links: [["My submissions", "/dashboard"], ["Privacy and attribution", "/privacy"]],
   },
   {
     id: "project-uploads", date: "2026-12-27", category: "Submissions",
     title: "Submit a multi-file Lean project",
-    body: <>
-      <p>All four leaderboards now accept ZIP projects. Put <code>Solution.lean</code> at the root and include the local Lean modules it imports. You can still submit a single file.</p>
-      <dl className={styles.limits}>
-        <div><dt>Source files</dt><dd>1,000</dd></div>
-        <div><dt>Per file</dt><dd>2 MB</dd></div>
-        <div><dt>Extracted total</dt><dd>20 MB</dd></div>
-      </dl>
-      <p>Choose a ZIP on the submission form to check its layout before you submit. With the latest CLI, run <code>riemann check-project Project.zip</code>. This check uploads your files and validates the package without compiling Lean or using a daily slot.</p>
-      <p>Each ranked project uses one slot. All modules, export and both kernel checks share three hours per attempt. For two leaderboards, submit a separate project for each with the matching theorem statements.</p>
-      <details className={styles.test}>
-        <summary>What we tested in production</summary>
-        <p>A 16 GB worker checked the two-thirds theorem for both height intervals in a 786-file test project. We added small synthetic modules to test file handling. Compilation took 3m 28s, linking and export took 5m 34s, and comparison and kernel replay took 80m 26s. Lean and nanoda both passed. The test did not enter the rankings.</p>
-        <a className="text-link" href={`${repositoryUrl}/actions/runs/52155951707`}>View verification run <ArrowUpRight size={14} aria-hidden="true" /></a>
-      </details>
-    </>,
+    body: <p>Upload a ZIP with <code>Solution.lean</code> at the root. The limits are 1,000 files, 2 MB per file and 20 MB extracted. Check it with <code>riemann check-project Project.zip</code> before submitting. <a href={`${repositoryUrl}/actions/runs/52155951707`}>786-file test</a></p>,
     links: [["Get a starter ZIP", "/submit#projects"], ["CLI guide", "/submit/agent"], ["Upload limits", "/challenge#sandbox"]],
   },
   {
     id: "multiplicity", date: "2026-12-17", category: "Challenges",
-    title: "Two new ways to study multiplicity",
+    title: "Added simple-or-double and second-moment boards",
     body: <p>The simple-or-double board counts occurrences at zeros of multiplicity one or two. The second-moment board rewards smaller upper bounds on squared multiplicities. Its score is the reciprocal, so higher scores win on every board. A shared Lean example shows how one estimate can support both proofs.</p>,
     links: [["Simple or double", "/challenges/simple-or-double"], ["Second moment", "/challenges/second-moment"], ["Worked example", "/proof-library?track=second-moment#examples"]],
   },
@@ -90,7 +77,7 @@ const releases = [
   {
     id: "queue", date: "2026-11-28", category: "Queue",
     title: "Verify proofs on two boards in parallel",
-    body: <p>Two standard workers can check different boards at the same time. A 32 GB memory retry runs alone. If a record changes while you wait, your proof keeps its place if it still beats the new exact score.</p>,
+    body: <p>Initially, two standard workers could run together and a 32 GB retry ran alone. See the <a href="#parallel-retries">current limits</a>. If a record changes while you wait, your proof keeps its place if it still beats the new exact score.</p>,
     links: [["Queue rules", "/challenge#sandbox"]],
   },
   {
@@ -107,28 +94,25 @@ const releases = [
   },
 ] as const;
 
-const formatDate = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
-
 export default function Changelog() {
   return <main className={`shell ${styles.page}`} id="main-content">
     <header className={styles.intro}>
-      <span className="eyebrow">Platform updates</span>
       <h1>Changelog</h1>
-      <p>What’s new for proof authors and agents. For changes to the scores, see the <Link className="text-link" href="/submissions">record archive</Link>.</p>
+      <Link href="/submissions">Record archive <ArrowUpRight size={14}/></Link>
     </header>
     {releases.map(({ id, date, title, category, body, links }) => (
-      <article id={id} key={id} className={styles.release}>
-        <div className={styles.meta}><time dateTime={date}>{formatDate.format(new Date(date))}</time><span>{category}</span></div>
-        <div className={styles.entry}>
-          <h2><a href={`#${id}`}>{title} <Link2 aria-hidden="true" size={18} /></a></h2>
+      <details key={id} className={styles.release}>
+        <summary><time dateTime={date}>{date}</time><span>{category}</span><strong>{title}</strong><ChevronRight size={16}/></summary>
+        <div className={styles.entry} id={id}>
           {body}
           <div className={styles.links}>
             {links.map(([label, url]) => url.startsWith("/") ?
-              <Link key={url} className="text-link" href={url}>{label}</Link> :
-              <a key={url} className="text-link" href={url}>{label} <ArrowUpRight aria-hidden="true" size={14} /></a>)}
+              <Link key={url} href={url}>{label}</Link> :
+              <a key={url} href={url}>{label} <ArrowUpRight aria-hidden="true" size={14} /></a>)}
+            <a href={`#${id}`} aria-label={`Permalink to ${title}`}><Link2 size={15}/> Permalink</a>
           </div>
         </div>
-      </article>
+      </details>
     ))}
   </main>;
 }
