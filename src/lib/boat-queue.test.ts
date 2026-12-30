@@ -34,7 +34,7 @@ vi.mock("./boat-worker", () => ({
   stageBoatFiles: m.upload,
   boatResult: m.result,
   stopBoatWorker: m.stop,
-  workerLifetime: 12000000,
+  workerLifetime: 22800000,
 }));
 vi.mock("./queue-orchestration", () => ({
   advanceVerificationQueue: m.advance,
@@ -144,6 +144,8 @@ describe("competitive Boat queue", () => {
     expect(m.result).not.toHaveBeenCalled();
     job.boat!.uploaded = true;
     expect(await reconcileBoat(job)).toMatchObject({ stage: "checking", message: expect.stringContaining("compact RH proof") });
+    job.boat!.track = "simple-on-line";
+    expect(await reconcileBoat(job)).toMatchObject({ stage: "checking", message: expect.stringContaining("without the supplied RH proof") });
   });
   it("recovers a failed upload on the same worker", async () => {
     m.upload.mockRejectedValueOnce(new Error("network"));

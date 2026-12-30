@@ -4,7 +4,7 @@ import { boardIds, boardRules, competitionIncumbent } from "./challenge";
 import { assertCurrentRecord, buildRecordEntry } from "./github-promotion";
 import { prepareDirectSubmission } from "./direct-submission";
 import { GET } from "../app/api/leaderboard/route";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { assertValidAttestation } from "./attestation";
 import { contract } from "./records";
 import { verificationAttestationSchema } from "./challenge";
@@ -65,6 +65,13 @@ it("generates different trusted Lean statements from the same claimed score", as
       const template = readFileSync(join("challenge/templates", boardRules[track].template), "utf8");
       expect(reference).toBe(template);
       const spec = readFileSync(join(out, "comparator/ChallengeDeps/CandidateSpec.lean"), "utf8");
+      expect(existsSync(join(out, "comparator/no-rh"))).toBe(!boardRules[track].rh);
+      expect(existsSync(join(out, "comparator/Main.lean"))).toBe(boardRules[track].rh);
+      if (track === "simple-on-line") {
+        expect(reference).toContain("≤ Zeta23.N0simple T (2 * T)");
+        expect(reference).toContain("≤ Zeta23.N0simple 0 T");
+        expect(reference).not.toMatch(/N0star|Nsimple|import Main/);
+      }
       expect(spec.includes("import Main")).toBe(boardRules[track].rh);
       expect(spec.includes("import Multiplicity")).toBe(["simple-or-double", "second-moment"].includes(track));
       expect(spec).toContain(incumbent.exactExpression);
@@ -80,4 +87,20 @@ it("keeps the pre-RH milestone as history without accepting a separate competiti
   expect(records.find(record => record.id === "bakken-ten-hw-one-unit")).toMatchObject({
     track: "critical-line", status: "kernel-verified",
   });
+});
+
+it("separates the published opening threshold from research goals and accepted records", async () => {
+  const track = "simple-on-line";
+  const opening = competitionIncumbent([], track);
+  expect(opening.exactRational).toEqual({ numerator: "1669159", denominator: "2478195" });
+  const result = await (await GET(new Request("https://example.test/api/leaderboard?track=" + track))).json();
+  expect(result.includesRH).toBe(false);
+  if (!getRecords(track).length) expect(result).toMatchObject({ current: null, entryThreshold: opening.exactRational, records: [] });
+  const candidate = (numerator: string, denominator: string) => prepareDirectSubmission({
+    id: "opening-check", displayName: "Tester", method: "Threshold",
+    summary: "Check the exact opening score for simple zeros on the line.",
+    score: { numerator, denominator }, solution: "-- test fixture", acceptLicense: true,
+  }, "tester", opening, track);
+  expect(() => candidate("1669159", "2478195")).toThrow("strictly exceed");
+  expect(candidate("6736", "10000").submission.track).toBe(track);
 });

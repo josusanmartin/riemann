@@ -3,7 +3,7 @@ import { ArrowUpRight, Search, Terminal } from "lucide-react";
 import { BoundChart } from "@/components/bound-chart";
 import { Leaderboard, exactValue } from "@/components/leaderboard";
 import { ScoreCopy } from "@/components/score-copy";
-import { boardIds, competitionIncumbent, rationalToDecimal } from "@/lib/challenge";
+import { boardIds, boardRules, competitionIncumbent, rationalToDecimal } from "@/lib/challenge";
 import { competitions } from "@/lib/competitions";
 import { displayRecords } from "@/lib/display-records";
 import { truncateDecimalString } from "@/components/format";
@@ -31,7 +31,7 @@ export default async function Home() {
         const percent = current ? target.scorePercent : rationalToDecimal((BigInt(target.exactRational.numerator)*100n).toString(), target.exactRational.denominator,12);
         const detail = current ? `/submissions/${target.id}` : item.board;
         return <tr key={track}>
-          <th scope="row"><Link href={item.board}>{item.title}</Link></th>
+          <th scope="row"><Link href={item.board}>{item.title}{!boardRules[track].rh && " · no RH"}</Link></th>
           <td className={styles.value}>
             <Link href={detail}>{truncateDecimalString(percent,10)}%</Link>
             <ScoreCopy value={exactValue(target)} label={item.title}/>
@@ -45,20 +45,6 @@ export default async function Home() {
           </td>
         </tr>;
       })}
-        <tr>
-          <th scope="row"><Link href="/challenges/simple-on-line">Simple zeros on the critical line · no RH</Link></th>
-          <td className={styles.value}>
-            <Link href="/challenges/simple-on-line">67.3538200181%</Link>
-            <ScoreCopy value="1669159/2478195" label="Simple zeros on the critical line"/>
-          </td>
-          <td className={styles.author}>Opening threshold</td>
-          <td className={styles.date}>Unclaimed</td>
-          <td className={styles.evidence}>
-            <Link href="/challenges/simple-on-line#rules">Rules</Link>
-            <a href="/previews/SimpleOnLine.lean" download>Starter</a>
-            <Link href="/challenges/simple-on-line">Preview</Link>
-          </td>
-        </tr>
       </tbody>
     </table>
     <nav className={styles.tools} aria-label="Research tools">

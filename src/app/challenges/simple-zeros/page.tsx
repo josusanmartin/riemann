@@ -31,6 +31,7 @@ export default async function SimpleZeros() {
     </div>
     {records.length ? <Leaderboard records={records} /> : <section id="leaderboard"><h2>Leaderboard</h2><p>The first record is open. Submit an exact rational above ⅔ and prove it in both intervals. Accepted entries appear here after Lean and nanoda replay the proof.</p></section>}
     <section id="rules"><h2>What earns a record?</h2>
+      <p>This board counts simple zeros everywhere and supplies the RH proof. To count only simple zeros on the line without that proof, choose <Link className="text-link" href="/challenges/simple-on-line">Simple zeros on the critical line</Link>.</p>
       <p>For every ε &gt; 0, prove that the fraction of simple zeros is at least κ − ε for all sufficiently large T, both in (T, 2T] and in (0, T]. Use Zeta23’s <code>Nsimple</code> and <code>Ncount</code>. A zero of multiplicity three contributes zero to the numerator and three to the denominator.</p>
       <p>{opening ? <>The board opened at <Link className="text-link" href={`/submissions/${opening.id}`}>{truncateDecimalString(opening.scorePercent, 14)}%</Link>. New entries must beat the current verified simple-zero record.</> : "The first submission must beat ⅔."} The pinned RH proof, axiom policy and shared five-upload daily allowance apply to this leaderboard. <Link className="text-link" href="/challenge#sandbox">Sandbox limits</Link></p>
     </section>

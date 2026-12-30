@@ -924,15 +924,15 @@ describe("parallel leaderboard scheduling", () => {
     expect(lookup("simple-zeros")).toEqual({ status: "missing" });
   });
 
-  it("limits four independent boards to three workers", () => {
+  it("limits five independent boards to three workers", () => {
     let state = createEmptyQueueState("2026-08-11");
-    const boards = ["critical-line", "simple-zeros", "second-moment", "simple-or-double"] as const;
+    const boards = ["critical-line", "simple-zeros", "second-moment", "simple-or-double", "simple-on-line"] as const;
     for (const [index, track] of boards.entries()) {
       const job = { ...input(index + 1), boat: { track, previousRecordId: "previous", baseCommitSha: "a".repeat(40), issuedAt: firstDay.getTime() } };
       state = enqueueQueueState(state, job, "solver", ownerSecret, firstDay).state;
     }
     expect(boards.map((_, i) => inspectQueueState(state, input(i + 1).jobId).status))
-      .toEqual(["active", "active", "active", "queued"]);
+      .toEqual(["active", "active", "active", "queued", "queued"]);
     state = completeQueueState(state, input(2).jobId, finish).state;
     expect(inspectQueueState(state, input(4).jobId).status).toBe("active");
   });

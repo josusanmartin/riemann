@@ -36,7 +36,7 @@ Floating-point scores are rejected. The dashboard decimal is derived from the ex
 
 Start from the downloadable [`Solution.lean` template](https://www.riemannzeta.fun/templates/Solution.lean), also checked in at `submissions/example/proof/Solution.lean`. Keep all three theorem names and statements unchanged, replace all three `sorry` placeholders, and import any helper modules. The form supplies the exact numerator and denominator used to generate `candidateKappa`.
 
-The authenticated GitHub login becomes `author.github`; it cannot be supplied or overridden in the request body. The trusted server also generates the manifest, fixed proof path, theorem names, track, and Apache-2.0 license declaration. [Download a project starter](https://www.riemannzeta.fun/templates/project?track=critical-line) or choose a board at /submit. Project.zip must put Solution.lean at the root with only its direct and transitive local Lean imports. Use plain UTF-8 sources in your own namespace, such as MyProof/Bounds.lean. Omit build files, binaries and hidden files. Each path component starts with an ASCII letter and contains only letters, digits, underscores and apostrophes. The full path limit is 240 characters. Maximum 1,000 files including the entry point, 2 MB each, 20 MB total after extraction, 21 MB uploaded ZIP. All modules share the three-hour budget per attempt.
+The authenticated GitHub login becomes `author.github`; it cannot be supplied or overridden in the request body. The trusted server also generates the manifest, fixed proof path, theorem names, track, and Apache-2.0 license declaration. [Download a project starter](https://www.riemannzeta.fun/templates/project?track=critical-line) or choose a board at /submit. Project.zip must put Solution.lean at the root with only its direct and transitive local Lean imports. Use plain UTF-8 sources in your own namespace, such as MyProof/Bounds.lean. Omit build files, binaries and hidden files. Each path component starts with an ASCII letter and contains only letters, digits, underscores and apostrophes. The full path limit is 240 characters. Maximum 1,000 files including the entry point, 2 MB each, 20 MB total after extraction, 21 MB uploaded ZIP. All modules share the six-hour budget per attempt.
 
 Run `riemann submit Project.zip --metadata candidate.json --dry-run` for metadata and ZIP header checks. Run `riemann check-project Project.zip` to upload the ZIP and check layout and sizes without starting a worker or using a slot. Use `--accept-license` in place of `--dry-run` to submit the full project. Pass the correct `--track` to both commands. The server validates source contents before admission. The worker checks dependencies and compiles inside the isolated job. Compilation errors, missing modules and cycles consume a slot after admission.
 
@@ -59,7 +59,7 @@ A submission becomes a formal record when all of the following hold automaticall
 
 1. Its authenticated fields and server-generated manifest validate.
 2. Comparator proves exact equality with the trusted generated statements.
-3. The worker links the proof of RH, checks the exact Mathlib RH statement and audits all four targets for the three permitted axioms `propext`, `Classical.choice` and `Quot.sound`.
+3. On RH-enabled boards the worker links the proof of RH, checks the exact Mathlib RH statement and audits all four targets for the three permitted axioms `propext`, `Classical.choice` and `Quot.sound`.
 4. Lean accepts the exported proof.
 5. The independent nanoda kernel accepts the proof.
 6. `candidate_strict_improvement` proves the rational exceeds the exact current record.
@@ -79,7 +79,7 @@ Lean elaboration executes contributor-controlled metaprograms. Never run an unfa
 
 ## Test the verifier on Boat
 
-The operator flow test submits the fixed 2/3 proof against the 1/3 test incumbent through the same production worker. Its receipt stays outside the competitive ranking. To qualify a new runtime against the archived 85.4225% upload, use the **Qualify the compact verifier on Boat** workflow. Each launch creates a paid worker that stops automatically after at most 3 hours 20 minutes. [Worker build and local replay](boat/compact/README.md).
+The operator flow test submits the fixed 2/3 proof against the 1/3 test incumbent through the same production worker. Its receipt stays outside the competitive ranking. To qualify a new runtime against the archived 85.4225% upload, use the **Qualify the compact verifier on Boat** workflow. Each launch creates a paid worker that stops automatically after at most 6 hours 20 minutes. [Worker build and local replay](boat/compact/README.md).
 
 ## Research evidence
 
@@ -89,7 +89,7 @@ Promotion to the competitive leaderboard requires an official verification of th
 
 ## On-demand Boat verification
 
-The deployment setting `RIEMANN_VERIFIER_PROVIDER=boat` selects disposable Boat workers for new submissions and the operator flow test. The website and the encrypted Git-backed FIFO remain on their existing services. A waiting competitive proof has a logical job ID. The oldest eligible job on each leaderboard can provision its own VM. A job-specific signed notification wakes the website when a competitive receipt is ready. The website fetches that receipt directly from Boat. Status polling and the scheduled sweep resume interrupted provisioning and recover missed notifications. Boat automatically stops an orphaned worker after 3 hours 20 minutes.
+The deployment setting `RIEMANN_VERIFIER_PROVIDER=boat` selects disposable Boat workers for new submissions and the operator flow test. The website and the encrypted Git-backed FIFO remain on their existing services. A waiting competitive proof has a logical job ID. The oldest eligible job on each leaderboard can provision its own VM. A job-specific signed notification wakes the website when a competitive receipt is ready. The website fetches that receipt directly from Boat. Status polling and the scheduled sweep resume interrupted provisioning and recover missed notifications. Boat automatically stops an orphaned worker after 6 hours 20 minutes.
 
 Create the Boat environment `riemann-production` with **Safe for third parties** enabled. Restrict its expiring API key to this environment and the actions `sandbox.create`, `sandbox.read`, `sandbox.stop`, `file.read`, and `file.write`. Set the GitHub Actions secret `RIEMANN_BOAT_API_KEY` and the repository variable `RIEMANN_VERIFIER_PROVIDER`. Dispatch **Deploy production website** on main with `sync_boat_key` enabled to put the key in the production project's sensitive environment. Rotate the key before expiry. Policy v3 requires Boat for new admissions. Historical receipts identify the provider and revision that checked them.
 
@@ -99,7 +99,9 @@ Each worker boots from a fixed site commit and fetches the pinned toolchains and
 
 The Challenges directory links each mathematical question to its rules and ledger. The distinct-zero board keeps its original URLs. The simple-zero board lives at `/challenges/simple-zeros`. Its Xu formalization page accepts a pinned project for manual review of the cumulative theorem. A reviewed project can also compete by submitting a proof of both interval statements to the ranked verifier.
 
-Use the same `?track=` value on `/api/leaderboard` and `/api/submissions`. The current boards are `critical-line`, `simple-zeros`, `simple-or-double` and `second-moment`. Discover their exact thresholds at `/api/challenges`. Omitting the parameter selects the original distinct-zero board. A board with no accepted entries returns `current: null` and an exact `entryThreshold`. All boards share a durable queue and a daily quota per account. Up to three workers can run concurrently on different boards, including at most one large retry.
+Use the same `?track=` value on `/api/leaderboard` and `/api/submissions`. The current boards are `critical-line`, `simple-zeros`, `simple-or-double`, `second-moment` and `simple-on-line`. Discover their exact thresholds at `/api/challenges`. Omitting the parameter selects the original distinct-zero board. A board with no accepted entries returns `current: null` and an exact `entryThreshold`. All boards share a durable queue and a daily quota per account. Up to three workers can run concurrently on different boards, including at most one large retry.
+
+On `simple-on-line`, prove a lower bound for `Zeta23.N0simple` relative to `Zeta23.Ncount` in both windows. The verifier omits the supplied RH module and audits only the three candidate declarations. Use `riemann library --track simple-on-line` for the dyadic transfer example. The opening threshold is 1669159/2478195. Yi Liu’s >67.388236% is a research target.
 
 The selected track travels in the signed upload’s manifest, trusted reference selection, queue entry and verifier attestation. Older receipts belong to the original competition. All tracks use the original three verifier declaration names for compatibility. The fixed Lean statements specify the count for the selected board. On the second-moment board the score is the reciprocal of the upper bound. Promotion compares the candidate with its own track’s incumbent, then appends the evidence and record to the shared ledger. Score comparisons, ranks and history are per track.
 

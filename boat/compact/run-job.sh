@@ -41,13 +41,25 @@ fi
 ln -s "$runtime/deps/zeta/ChallengeDeps.olean" "$work/spec/ChallengeDeps.olean"
 { echo 'import LegacyFinsetSyntax'; cat "$prepared/comparator/ChallengeDeps/CandidateSpec.lean"; } > "$work/spec/ChallengeDeps/CandidateSpec.lean"
 install -m 444 "$prepared/comparator/Challenge/Candidate.lean" "$work/ref/Reference.lean"
-base="$runtime/compat:$(find "$runtime/deps" -mindepth 1 -maxdepth 1 -type d | sort | paste -sd:):$prefix/lib/lean"
 foundation=compact
-clean="$work/spec:$runtime/interface:$base"
+runtime_mounts="$runtime"
 if [[ -f "$prepared/comparator/no-rh" ]]; then
   foundation=unconditional
-  clean="$work/spec:$base"
+  # The upstream project lives under deps/compact, separately from both Main wrappers.
+  # Mount only the ordinary dependencies, even for projects with local imports.
+  runtime_mounts="$runtime/compat $runtime/checker"
 fi
+base="$runtime/compat"
+while read -r dep; do
+  if [[ "$foundation" == unconditional ]]; then
+    [[ "$dep" != "$runtime/deps/compact" ]] || continue
+    runtime_mounts+=" $dep"
+  fi
+  base+=":$dep"
+done < <(find "$runtime/deps" -mindepth 1 -maxdepth 1 -type d | sort)
+base+=":$prefix/lib/lean"
+clean="$work/spec:$base"
+if [[ "$foundation" == compact ]]; then clean="$work/spec:$runtime/interface:$base"; fi
 if [[ -f "$prepared/comparator/Multiplicity.lean" ]]; then
   install -m 444 "$prepared/comparator/Multiplicity.lean" "$work/spec/Multiplicity.lean"
   (cd "$work/spec" && LEAN_PATH="$clean" lean -j2 -o Multiplicity.olean Multiplicity.lean)
@@ -69,7 +81,7 @@ isolated() {
   systemd-run --unit="$unit" --quiet --wait --pipe --service-type=exec --uid="$user" \
     --working-directory="$directory" --setenv=PATH="$PATH" --setenv=LEAN_NUM_THREADS=2 --setenv=LEAN_ABORT_ON_PANIC=1 \
     -p "RootDirectory=$jail" -p MountAPIVFS=yes \
-    -p "BindReadOnlyPaths=/usr -/etc/ld.so.cache $prefix $runtime $here $work" \
+    -p "BindReadOnlyPaths=/usr -/etc/ld.so.cache $prefix $runtime_mounts $here $work" \
     -p PrivateNetwork=yes -p RestrictAddressFamilies=AF_UNIX -p 'SystemCallFilter=~@network-io' \
     -p SystemCallArchitectures=native -p SystemCallErrorNumber=EPERM -p NoNewPrivileges=yes -p ProtectSystem=strict -p ProtectHome=yes \
     -p PrivateTmp=yes -p PrivateDevices=yes -p ProtectProc=invisible -p ProtectControlGroups=yes \
@@ -89,6 +101,10 @@ chmod 666 "$work/spec/write-probe"
 isolated proofcheck "$work/input" -p "BindPaths=$work/candidate" -p "ReadWritePaths=$work/candidate" -- \
   /usr/bin/python3 -c '
 import errno, os, socket, sys
+if sys.argv[2] == "unconditional":
+    for path in ("interface", "foundation", "deps/compact"):
+        if os.path.exists(os.path.join(sys.argv[3], path)):
+            raise SystemExit("Unexpected RH module in isolated runtime")
 for create in (lambda: socket.socket(socket.AF_INET, socket.SOCK_STREAM), socket.socketpair):
     try:
         create()
@@ -102,7 +118,7 @@ except OSError as error:
         raise
 else:
     raise SystemExit("Worker mount is writable")
-' "$work/spec/write-probe"
+' "$work/spec/write-probe" "$foundation" "$runtime"
 rm "$work/spec/write-probe"
 # This directory is the only persistent write destination of the submitted Lean program.
 echo "Compiling the submitted source ($foundation)."

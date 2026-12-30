@@ -87,9 +87,10 @@ await assertRegularLeanTree(project ? projectRoot : proofDirectory);
 
 const solution = await readFile(project ? join(projectRoot, "Solution.lean") : solutionPath, "utf8");
 
-await writeFile(join(workspace, "comparator", "Main.lean"), await readTemplate("Main.lean"));
-
 const rules = boardRules[submission.track];
+if (rules.rh) {
+  await writeFile(join(workspace, "comparator", "Main.lean"), await readTemplate("Main.lean"));
+}
 let specTemplate = await readTemplate("CandidateSpec.lean.tmpl");
 if (!rules.rh) {
   specTemplate = specTemplate.replace("import Main\n", "");

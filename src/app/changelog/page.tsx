@@ -15,6 +15,12 @@ export const metadata: Metadata = {
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
   {
+    id: "six-hour-limit", date: "2026-12-30", category: "Verification",
+    title: "Six hours per verification attempt",
+    body: <p>Source compilation, export and both kernel checks share six hours. Queue time is separate. This applies to newly admitted jobs on every board.</p>,
+    links: [["Sandbox limits", "/challenge#sandbox"]],
+  },
+  {
     id: "library-search", date: "2026-12-30", category: "Proof library",
     title: "Search theorems and copy Lean imports",
     body: <p>Filter by board, expand a signature or search by module, author or score. Published source and pilot imports have separate sections.</p>,
@@ -34,8 +40,8 @@ const releases = [
   },
   {
     id: "simple-on-line", date: "2026-12-30", category: "Challenges",
-    title: "Preview the simple-zero challenge without RH",
-    body: <p>The fifth challenge counts only simple zeros on the critical line. Explore the opening threshold, Yi Liu’s research target and a Lean example that turns a dyadic proof into a cumulative bound. Ranked uploads are pending the verifier release.</p>,
+    title: "Compete on simple zeros on the line without RH",
+    body: <p>The fifth challenge counts only simple zeros on the critical line. Explore the opening threshold, Yi Liu’s research target and a Lean example that turns a dyadic proof into a cumulative bound. Submit a file or ZIP, or use <code>--track simple-on-line</code> with the latest CLI.</p>,
     links: [["Read the challenge", "/challenges/simple-on-line"]],
   },
   {

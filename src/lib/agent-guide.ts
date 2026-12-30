@@ -36,7 +36,7 @@ riemann login --finish`,
     },
     {
       heading: "Get the current record and starter",
-      text: `Use the exact rational returned by the public record command. ${competitions[track].description}`,
+      text: `Beat the record’s exactRational or, if there is no record, the opening entryThreshold. ${competitions[track].description}${track === "simple-on-line" ? " Use Zeta23.N0simple over Zeta23.Ncount in both windows. Do not import Main." : ""}`,
       code: `riemann record ${flag}
 curl -fsSLo candidate.json ${host}/cli/candidate.example.json
 curl -fsSLo Solution.lean ${host}${competitions[track].starter}`,

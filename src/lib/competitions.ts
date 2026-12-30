@@ -22,6 +22,11 @@ export const competitions = {
     description: "Tighten the upper bound on the sum of squared multiplicities per zero. The ranked score is its reciprocal.",
     board: "/challenges/second-moment", rules: "/challenges/second-moment", starter: "/templates/Second.lean",
   },
+  "simple-on-line": {
+    title: "Simple zeros on the critical line", shortTitle: "Simple on line · no RH",
+    description: "Prove how many zeros are both simple and on the critical line without using the supplied RH proof.",
+    board: "/challenges/simple-on-line", rules: "/challenges/simple-on-line", starter: "/templates/SimpleOnLine.lean",
+  },
 } satisfies Record<CompetitionTrack, {
   title: string; shortTitle: string; description: string; board: string; rules: string; starter: string;
 }>;
