@@ -1,0 +1,35 @@
+name: Read paired Lean timing
+on:
+  push:
+    branches: ['bench/compare-xl-1230']
+    paths: ['.github/workflows/read-xl.yml']
+permissions:
+  contents: read
+jobs:
+  read:
+    if: github.repository == 'josusanmartin/riemann' && github.actor == 'josusanmartin'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - env:
+          BOAT_TEST_KEY: ${{ secrets.RIEMANN_BOAT_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.error, urllib.request
+          url='https://boat.dev/api/v1/sandboxes/bx_nm3tmw5m'
+          def get(path):
+              req=urllib.request.Request(url+path,headers={'Authorization':'Bearer '+os.environ['BOAT_TEST_KEY']})
+              with urllib.request.urlopen(req,timeout=20) as r:return json.load(r)
+          for i in range(24):
+              info=get('')['sandbox']
+              assert info['labels']['revision']=='944f7b4ba3cc4ab62e04cca34eac6906b35f045d'
+              print("Status",info['state'],info.get("setupStatus"),info.get("createdAt"),flush=True)
+              try:
+                  print("Timing",json.loads(get('/files?path=bench.json&encoding=utf8')['content']))
+                  print("Stages",get('/files?path=riemann-stages.tsv&encoding=utf8')['content'][:900])
+                  break
+              except urllib.error.HTTPError as e:
+                  if e.code not in (400,404,409) or info.get('setupStatus')=='failed':raise
+                  time.sleep(10)
+          else: raise TimeoutError("Missing benchmark output")
+          PY
