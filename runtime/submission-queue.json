@@ -8,13 +8,14 @@
     "submissionKey": "5f94961e51493cba6fd1be830a8f4cd5e3c80361b5cb78062809c2f6343501f1",
     "enqueuedAt": "2026-12-30T13:42:49.945Z",
     "boat": {
+      "setupLease": 1798640452584,
+      "retryAt": 1798640542584,
+      "allocationPinned": true,
       "baseCommitSha": "fd3aaaecbf92612c919e8c1b015738208bb034a7",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-two-level-hats-distinct",
       "issuedAt": 1798638169944,
-      "startedAt": 1798640452584,
-      "setupLease": 1798640452584,
-      "retryAt": 1798640542584
+      "startedAt": 1798640452584
     }
   },
   "pending": [],
