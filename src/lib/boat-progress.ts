@@ -11,7 +11,9 @@ export function boatProgress(job: QueuedVerificationJob) {
   const info = {
     allocation: "Requesting a Boat worker. The median assignment took 3 seconds. Worker setup has a 3-minute retry window.",
     staging: "Sending the saved proof to the assigned worker. The median upload took 4 seconds.",
-    checking: "The worker checks the submitted source, links the selected board’s dependencies, then replays the exported certificate in two kernels. Replay time depends on the proof.",
+    checking: b.track === "simple-on-line"
+      ? "The worker checks the submitted source without the supplied RH proof, then replays the exported certificate in two kernels. Replay time depends on the proof."
+      : "The worker checks the submitted source, links the compact RH proof, then replays the exported certificate in two kernels. Replay time depends on the proof.",
   };
   const diagnostic = !b.uploaded && b.setupIssue ? ` Last setup issue: ${b.setupIssue}.` : "";
   return {
