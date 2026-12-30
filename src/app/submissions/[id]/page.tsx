@@ -133,6 +133,14 @@ export default async function SubmissionPage({ params }: PageProps) {
                 </dd>
               </div>
             )}
+            {record.track === "simple-on-line" && !record.rhFoundationCommit && record.status === "kernel-verified" && (
+              <div>
+                <dt>Independent replay</dt>
+                <dd>Lean and nanoda checked both bounds without the supplied RH proof.
+                  {record.sourceUrl.endsWith("/submission.json") && <> <a href={new URL("verification/attestation.json", record.sourceUrl).href}>Verification receipt</a></>}
+                </dd>
+              </div>
+            )}
             {certificateUrl && (
               <div>
                 <dt>Compact RH replay</dt>

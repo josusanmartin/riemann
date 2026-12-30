@@ -67,7 +67,6 @@ export default async function Board(props: Props) {
         <p>Use N for all nontrivial zeros counted with multiplicity. Prove the claimed lower bound with an arbitrary positive error for every sufficiently large T in (T, 2T] and (0, T]. {boardRules[track].rh && "The verifier links the compact RH proof."} <Link className="text-link" href="/challenge#sandbox">Sandbox and upload limits</Link></p>
         <Benchmark track={track} />
         <Link className="text-link" href={`/proof-library?track=${track}`}>Reuse checked lemmas and examples →</Link>
-
       </section>
     </div>
   </main>;
