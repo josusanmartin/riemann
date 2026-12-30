@@ -21,7 +21,7 @@ export default async function Home() {
         <button aria-label="Search"><Search size={16}/></button>
       </form>
     </div>
-    <p className={styles.intro}>Best bounds verified by Lean and nanoda in both height intervals. Each board ranks exact fractions.</p>
+    <p className={styles.intro}>Lean and nanoda verify ranked proofs in both height intervals. Opening thresholds are unclaimed.</p>
     <table className={`${styles.rows} ${styles.overview}`} aria-label="Current leaderboard scores">
       <thead><tr><th>Challenge</th><th>Score to beat</th><th>Contributor</th><th>Record date</th><th>Tools</th></tr></thead>
       <tbody>{boardIds.map(track => {
@@ -44,7 +44,8 @@ export default async function Home() {
             <Link href={`/submit?track=${track}`}>Submit</Link>
           </td>
         </tr>;
-      })}</tbody>
+      })}
+      </tbody>
     </table>
     <nav className={styles.tools} aria-label="Research tools">
       <Link href="/submissions">All records</Link>
