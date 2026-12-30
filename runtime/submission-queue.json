@@ -41,6 +41,20 @@
         "previousRecordId": "knausgard-rh-two-level-hats-distinct",
         "issuedAt": 1798601056828
       }
+    },
+    {
+      "sandboxId": "boat-6d831761-2d24-4844-9ac2-d5b4a00563a9",
+      "jobId": "6d831761-2d24-4844-9ac2-d5b4a00563a9",
+      "proofDigest": "d411548c50572086854ba98bf7d778a4acd81a68c90f32f680753de27462afd9",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "faaaa0a96fa2f69f3bfb3c6263a944545dd4eefa0fb89093d4f94b1af25a6ba8",
+      "enqueuedAt": "2026-12-30T10:04:49.029Z",
+      "boat": {
+        "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
+        "track": "simple-zeros",
+        "previousRecordId": "batchelor-ig-227-simple-v1",
+        "issuedAt": 1798625089029
+      }
     }
   ],
   "completed": [
@@ -3432,7 +3446,8 @@
   "daily": {
     "day": "2026-12-30",
     "attempts": {
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1
+      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1,
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 1
     }
   }
 }
