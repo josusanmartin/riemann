@@ -59,7 +59,7 @@ A submission becomes a formal record when all of the following hold automaticall
 
 1. Its authenticated fields and server-generated manifest validate.
 2. Comparator proves exact equality with the trusted generated statements.
-3. The worker links the proof of RH, checks the exact Mathlib RH statement and audits all four targets for the three permitted axioms `propext`, `Classical.choice` and `Quot.sound`.
+3. On RH-enabled boards the worker links the proof of RH, checks the exact Mathlib RH statement and audits all four targets for the three permitted axioms `propext`, `Classical.choice` and `Quot.sound`.
 4. Lean accepts the exported proof.
 5. The independent nanoda kernel accepts the proof.
 6. `candidate_strict_improvement` proves the rational exceeds the exact current record.
@@ -99,7 +99,9 @@ Each worker boots from a fixed site commit and fetches the pinned toolchains and
 
 The Challenges directory links each mathematical question to its rules and ledger. The distinct-zero board keeps its original URLs. The simple-zero board lives at `/challenges/simple-zeros`. Its Xu formalization page accepts a pinned project for manual review of the cumulative theorem. A reviewed project can also compete by submitting a proof of both interval statements to the ranked verifier.
 
-Use the same `?track=` value on `/api/leaderboard` and `/api/submissions`. The current boards are `critical-line`, `simple-zeros`, `simple-or-double` and `second-moment`. Discover their exact thresholds at `/api/challenges`. Omitting the parameter selects the original distinct-zero board. A board with no accepted entries returns `current: null` and an exact `entryThreshold`. All boards share a durable queue and a daily quota per account. Up to two standard workers can run concurrently on different boards. A large retry runs alone.
+Use the same `?track=` value on `/api/leaderboard` and `/api/submissions`. The current boards are `critical-line`, `simple-zeros`, `simple-or-double`, `second-moment` and `simple-on-line`. Discover their exact thresholds at `/api/challenges`. Omitting the parameter selects the original distinct-zero board. A board with no accepted entries returns `current: null` and an exact `entryThreshold`. All boards share a durable queue and a daily quota per account. Up to two standard workers can run concurrently on different boards. A large retry runs alone.
+
+On `simple-on-line`, prove a lower bound for `Zeta23.N0simple` relative to `Zeta23.Ncount` in both windows. The verifier omits the supplied RH module and audits only the three candidate declarations. Use `riemann library --track simple-on-line` for the dyadic transfer example. The opening threshold is 1669159/2478195. Yi Liu’s >67.388236% is a research target.
 
 The selected track travels in the signed upload’s manifest, trusted reference selection, queue entry and verifier attestation. Older receipts belong to the original competition. All tracks use the original three verifier declaration names for compatibility. The fixed Lean statements specify the count for the selected board. On the second-moment board the score is the reciprocal of the upper bound. Promotion compares the candidate with its own track’s incumbent, then appends the evidence and record to the shared ledger. Score comparisons, ranks and history are per track.
 

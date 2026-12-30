@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 const releases = [
   {
     id: "simple-on-line", date: "2026-12-30", category: "Challenges",
-    title: "Preview the simple-zero challenge without RH",
-    body: <p>The fifth challenge counts only simple zeros on the critical line. Explore the opening threshold, Yi Liu’s research target and a Lean example that turns a dyadic proof into a cumulative bound. Ranked uploads are pending the verifier release.</p>,
+    title: "Compete on simple zeros on the line without RH",
+    body: <p>The fifth challenge counts only simple zeros on the critical line. Explore the opening threshold, Yi Liu’s research target and a Lean example that turns a dyadic proof into a cumulative bound. Submit a file or ZIP, or use <code>--track simple-on-line</code> with the latest CLI.</p>,
     links: [["Read the challenge", "/challenges/simple-on-line"]],
   },
   {

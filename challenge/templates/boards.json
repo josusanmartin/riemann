@@ -14,5 +14,9 @@
   "second-moment": {
     "template": "Second.Candidate.lean", "rh": true, "multiplicity": true,
     "opening": { "numerator": "1250", "denominator": "1651" }
+  },
+  "simple-on-line": {
+    "template": "SimpleOnLine.Candidate.lean", "rh": false, "multiplicity": false,
+    "opening": { "numerator": "1669159", "denominator": "2478195" }
   }
 }

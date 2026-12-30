@@ -1,3 +1,4 @@
+import { assertValidAttestation } from "./attestation";
 import { improvingFixtureScore } from "../../scripts/fixture-score";
 import nanodaRelease from "../../boat/compact/nanoda-release.json";
 import { strToU8, zipSync } from "fflate";
@@ -168,6 +169,13 @@ async function fixture(recordsSnapshot = canonicalRecordsSnapshot, track: Compet
 }
 
 describe("automatic GitHub record promotion", () => {
+  it("rejects a receipt linked to RH on the independent board", async () => {
+    const { prepared, result } = await fixture(canonicalRecordsSnapshot, "simple-on-line");
+    const a = { ...result.attestation, rhFoundationCommit: contract.trustedUpstream.rh.commit };
+    expect(() => assertValidAttestation(prepared.submission, a, contract, a.challengeDigest, a.verifierTemplateDigest))
+      .toThrow("different RH foundation");
+  });
+
   it.each(boardIds)("publishes %s evidence and its ledger through one non-forced ref update", async track => {
     const baseCommitSha = "a".repeat(40);
     const github = fakeGitHub(baseCommitSha);

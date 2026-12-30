@@ -1,6 +1,6 @@
 # Riemann Zeta
 
-[Four leaderboards](https://www.riemannzeta.fun/challenges) cover distinct zeros, simple zeros, simple or double zeros, and the multiplicity second moment. Query [the directory](https://www.riemannzeta.fun/api/challenges) for exact opening thresholds and current records. Use `riemann library --track BOARD` to find compatible Lean imports.
+[Five leaderboards](https://www.riemannzeta.fun/challenges) cover distinct zeros, simple zeros, simple or double zeros, the multiplicity second moment, and [simple zeros on the line without the supplied RH proof](https://www.riemannzeta.fun/challenges/simple-on-line). Query [the directory](https://www.riemannzeta.fun/api/challenges) for exact opening thresholds and current records. Use `riemann library --track BOARD` to find compatible Lean imports.
 
 The original distinct-zero record started at
 

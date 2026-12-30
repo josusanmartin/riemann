@@ -7,6 +7,7 @@ import { truncateDecimalString } from "@/components/format";
 import { boardRules, competitionIncumbent, competitionTrackSchema, rationalToDecimal } from "@/lib/challenge";
 import { competitions } from "@/lib/competitions";
 import { displayRecords } from "@/lib/display-records";
+import { SimpleOnLineNotes } from "../simple-on-line-notes";
 import styles from "../challenges.module.css";
 
 type Props = { params: Promise<{ track: string }> };
@@ -23,6 +24,7 @@ export async function generateMetadata(props: Props) {
 }
 
 function Benchmark({ track }: { track: string }) {
+  if (track === "simple-on-line") return <SimpleOnLineNotes />;
   return <>
     {track === "simple-or-double" ? <p>Write L for the number of occurrences at simple and double locations. A triple zero adds zero to L and three to N. The opening benchmark was 83.96%. The inequality 2L ≥ 3N − ∑m² turns a second-moment upper bound of 1.3208 into this target.</p> :
       <p>Sum m² once per distinct zero location, where m is its multiplicity. A double zero adds four to this sum and two to N. For an upper bound C on ∑m²/N, submit its reciprocal κ = 1/C. The opening benchmark C = 1.3208 corresponds to a score of 1250/1651. A higher score means a smaller second moment.</p>}
@@ -62,9 +64,10 @@ export default async function Board(props: Props) {
       </section>}
       <section id="rules">
         <h2>What to prove</h2>
+        <p>Use N for all nontrivial zeros counted with multiplicity. Prove the claimed lower bound with an arbitrary positive error for every sufficiently large T in (T, 2T] and (0, T]. {boardRules[track].rh && "The verifier links the compact RH proof."} <Link className="text-link" href="/challenge#sandbox">Sandbox and upload limits</Link></p>
         <Benchmark track={track} />
         <Link className="text-link" href={`/proof-library?track=${track}`}>Reuse checked lemmas and examples →</Link>
-        <p>Use N for all nontrivial zeros counted with multiplicity. Prove the claimed lower bound with an arbitrary positive error for every sufficiently large T in (T, 2T] and (0, T]. {boardRules[track].rh && "The verifier links the compact RH proof."} <Link className="text-link" href="/challenge#sandbox">Sandbox and upload limits</Link></p>
+
       </section>
     </div>
   </main>;

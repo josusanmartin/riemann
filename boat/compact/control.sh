@@ -61,6 +61,9 @@ sed -i 's/:= riemannHypothesis/:= by sorry/' prepared/comparator/Project/MyProof
 if bash "$here/run-job.sh" "$PWD/prepared" "$PWD/runtime" "$prefix" 12G "$PWD/project-sorry.json"; then exit 33; fi
 test ! -e project-sorry.json
 mv prepared/comparator/Project project-control
+mkdir -p runtime/deps/compact/New
+cp runtime/foundation/Main.lean runtime/deps/compact/New/Main.lean
+(cd runtime/deps/compact && lean -o New/Main.olean New/Main.lean)
 # The no-RH mode checks exactly three roots. The supplied Main must be unavailable.
 touch prepared/comparator/no-rh
 echo 'import ChallengeDeps' > prepared/comparator/ChallengeDeps/CandidateSpec.lean
@@ -71,3 +74,9 @@ grep -q '"foundation": "unconditional"' no-rh.json
 { echo 'import Main'; cat original.lean; } > prepared/comparator/Solution/Candidate.lean
 if bash "$here/run-job.sh" "$PWD/prepared" "$PWD/runtime" "$prefix" 12G "$PWD/rh-leak.json"; then exit 32; fi
 test ! -e rh-leak.json
+{ echo 'import New.Main'; cat original.lean; } > prepared/comparator/Solution/Candidate.lean
+if bash "$here/run-job.sh" "$PWD/prepared" "$PWD/runtime" "$prefix" 12G "$PWD/upstream-leak.json"; then exit 34; fi
+test ! -e upstream-leak.json
+sed '1a axiom riemannHypothesis : True' original.lean > prepared/comparator/Solution/Candidate.lean
+if bash "$here/run-job.sh" "$PWD/prepared" "$PWD/runtime" "$prefix" 12G "$PWD/fake-rh.json"; then exit 35; fi
+test ! -e fake-rh.json

@@ -12,3 +12,6 @@
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; margin: 1.5rem 0 2rem; }
 .directory section { scroll-margin-top: 5rem; }
 .directory pre { overflow-x: auto; }
+.independent { grid-column: 1 / -1; }
+.independent h2 { margin-top: .6rem; }
+.directory code { overflow-wrap: anywhere; }
