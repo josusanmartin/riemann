@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 3,
   "active": {
     "sandboxId": "boat-c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
     "jobId": "c5ace53d-938d-449d-b3d5-bbe4d7a172a1",
@@ -39,7 +39,10 @@
         "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-        "issuedAt": 1798601056828
+        "issuedAt": 1798601056828,
+        "startedAt": 1798628265174,
+        "setupLease": 1798628265174,
+        "retryAt": 1798628355174
       }
     },
     {
