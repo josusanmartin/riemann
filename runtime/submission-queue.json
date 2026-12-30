@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "3a98eb4d-b267-4441-b527-05ffd4fa9a10",
+      "setupLease": 1798620280517,
+      "retryAt": 1798620370517,
       "retiredWorkerId": "bx_ew7ygcv2",
+      "allocationPinned": true,
       "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
       "track": "simple-zeros",
       "previousRecordId": "batchelor-ig-227-simple-v1",
       "issuedAt": 1798609246491,
-      "startedAt": 1798620280517,
-      "setupLease": 1798620280517,
-      "retryAt": 1798620370517
+      "startedAt": 1798620280517
     }
   },
   "pending": [
