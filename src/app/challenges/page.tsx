@@ -33,6 +33,11 @@ export default async function Challenges() {
         </article>;
       })}
     </div>
+    <section id="preview">
+      <h2>Simple zeros on the critical line</h2>
+      <p>Preview the fifth challenge. Improve on 67.3538200181% without the supplied RH proof. Ranked uploads will open after the verifier update.</p>
+      <Link className="text-link" href="/challenges/simple-on-line">Read the rules and download the Lean statements →</Link>
+    </section>
     <section id="reuse">
       <h2>One estimate can help two boards</h2>
       <p>A smaller second moment also limits how many zeros have multiplicity three or higher. Use the checked Lean conversion to turn your estimate into a simple-or-double bound. Each board checks its own submission.</p>

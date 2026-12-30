@@ -91,6 +91,11 @@
     ],
     "examples": [
       {
+        "title": "Simple zeros on the line in both windows",
+        "description": "Use simpleOnLineCumulative to derive the cumulative estimate from your dyadic bound without importing Main.",
+        "url": "https://www.riemannzeta.fun/proof-examples/SimpleOnLine.lean"
+      },
+      {
         "title": "Derive the cumulative bound from your dyadic proof",
         "description": "For distinct zeros on the line, apply cumulativeFromDyadic to your bound and its dyadic proof. The library handles the sum over windows.",
         "url": "https://www.riemannzeta.fun/proof-examples/DyadicToCumulative.lean"

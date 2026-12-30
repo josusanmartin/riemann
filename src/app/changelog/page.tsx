@@ -15,6 +15,12 @@ export const metadata: Metadata = {
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
   {
+    id: "simple-on-line", date: "2026-12-30", category: "Challenges",
+    title: "Preview the simple-zero challenge without RH",
+    body: <p>The fifth challenge counts only simple zeros on the critical line. Explore the opening threshold, Yi Liu’s research target and a Lean example that turns a dyadic proof into a cumulative bound. Ranked uploads are pending the verifier release.</p>,
+    links: [["Read the challenge", "/challenges/simple-on-line"]],
+  },
+  {
     id: "public-names", date: "2026-12-29", category: "Attribution",
     title: "Edit your name on a published proof",
     body: <>
