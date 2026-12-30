@@ -1,49 +1,43 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-64fbee40-546f-4469-afb0-d4dd8bb5ba01",
-    "jobId": "64fbee40-546f-4469-afb0-d4dd8bb5ba01",
-    "proofDigest": "05b360b814cde1c51655495173d55e424dd4dc03ac8abf39b004f81041a77254",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "22a271057700d851d98085d2c9eb079914630dd2b027c832ef5543ef6adb9c2e",
-    "enqueuedAt": "2026-12-30T03:24:16.829Z",
-    "recoveredJobIds": [
-      "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2"
-    ],
+    "sandboxId": "boat-7c58bc07-07c1-4c6c-b258-8ca847708876",
+    "jobId": "7c58bc07-07c1-4c6c-b258-8ca847708876",
+    "proofDigest": "971e7ed6ed81c314680f9ee3c1566c3ff21d7cb75e91dd7e64b17e172d64a7c9",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "5f94961e51493cba6fd1be830a8f4cd5e3c80361b5cb78062809c2f6343501f1",
+    "enqueuedAt": "2026-12-30T13:42:49.945Z",
     "boat": {
-      "memoryReplayOf": "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2",
-      "setupLease": 1798629511287,
-      "retryAt": 1798629601287,
-      "assignedAt": 1798629491882,
-      "stagedAt": 1798629517358,
-      "retiredWorkerId": "bx_f5h68rz9",
-      "allocationPinned": true,
-      "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
+      "baseCommitSha": "fd3aaaecbf92612c919e8c1b015738208bb034a7",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-      "issuedAt": 1798628663863,
-      "startedAt": 1798629482208,
-      "workerId": "bx_cbjbezry",
-      "uploaded": true
+      "issuedAt": 1798638169944
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-7c58bc07-07c1-4c6c-b258-8ca847708876",
-      "jobId": "7c58bc07-07c1-4c6c-b258-8ca847708876",
-      "proofDigest": "971e7ed6ed81c314680f9ee3c1566c3ff21d7cb75e91dd7e64b17e172d64a7c9",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "5f94961e51493cba6fd1be830a8f4cd5e3c80361b5cb78062809c2f6343501f1",
-      "enqueuedAt": "2026-12-30T13:42:49.945Z",
-      "boat": {
-        "baseCommitSha": "fd3aaaecbf92612c919e8c1b015738208bb034a7",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-        "issuedAt": 1798638169944
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "64fbee40-546f-4469-afb0-d4dd8bb5ba01",
+      "proofDigest": "05b360b814cde1c51655495173d55e424dd4dc03ac8abf39b004f81041a77254",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+      "feedback": {
+        "code": "verification-timeout",
+        "stage": "runtime",
+        "title": "Verification timed out",
+        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
+        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-30T14:20:46.076Z",
+      "recoveredJobIds": [
+        "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "0fb77462-ca21-4a8d-8c76-d0cb9afc06e2"
+    },
     {
       "jobId": "6d831761-2d24-4844-9ac2-d5b4a00563a9",
       "proofDigest": "d411548c50572086854ba98bf7d778a4acd81a68c90f32f680753de27462afd9",
@@ -3420,16 +3414,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/76849514fb03d02aedcb82c1be4dbf351e8109b1/submissions/beiyi-octic-retained-pair-shift",
       "completedAt": "2026-11-23T03:30:01.038Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "d4ee7fc8-91e3-4cbc-b696-f7c57e2b821e",
-      "proofDigest": "4a5250f42f43a32eb07b80b2242b4050c8c04a2cddf699887a59fa6e8f137004",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0e8241797779e44f69c5fdf15d1f49b6609d0911/submissions/devine-retained-pair-optimal-shift",
-      "completedAt": "2026-11-23T03:11:49.980Z",
       "logArchived": true
     }
   ],
