@@ -10,6 +10,7 @@
     "boat": {
       "setupLease": 1798608911670,
       "retryAt": 1798609001670,
+      "allocationPinned": true,
       "baseCommitSha": "ac2372369b10f112b0a567bc35e2474de07e48b1",
       "track": "simple-zeros",
       "previousRecordId": "batchelor-ig-227-simple-v1",
