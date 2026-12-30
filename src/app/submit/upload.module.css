@@ -1,0 +1,22 @@
+.upload,.reference {font-size:.91rem; padding-block:1.5rem;}
+.top {display:grid; grid-template-columns:minmax(0,1fr) minmax(17rem,21rem); gap:1rem; align-items:center;}
+.top h1 {font-size:clamp(1.9rem,3.8vw,2.55rem); margin:.5rem 0; line-height:1.12;}
+.top p,.upload > p,.reference p {margin:.3rem 0; max-width:90ch;}
+.upload > p {font-size:.85rem; color:#42564f;}
+.upload > p:last-of-type {margin-bottom:1.2rem;}
+.tools {display:flex; flex-wrap:wrap; gap:.25rem 1.15rem; margin:.75rem 0; align-items:center;}
+.tools a,.top a,.reference a,.upload > p a {font-weight:600; color:var(--forest); font-size:.85rem; text-decoration:underline; text-underline-offset:.2em;}
+.tools a {padding-block:.32rem;}
+.reference {border-top:1px solid var(--line); padding-top:0;}
+.reference h2 {font-size:1.5rem;margin:1.25rem 0 .45rem;scroll-margin-top:5rem;}
+.reference summary {font-weight:600;margin:.7rem 0;}
+@media(max-width:780px){.top{grid-template-columns:1fr;}.upload{padding-top:.8rem;}.tools{gap:.15rem .85rem;}}
+
+.top h1 span {display:inline-block; font:600 .94rem/1.5 var(--font-sans); letter-spacing:0; color:var(--forest); vertical-align:middle; padding:.2rem .55rem; background:#e2ebdb; border-radius:4px;}
+.reference [id] {scroll-margin-top:5rem;}
+.upload :global(.submission-locked-card) {padding:1rem; gap:.75rem; border-radius:8px;}
+@media(max-width:620px) {
+  .top h1 span {display:table; margin-top:.4rem;}
+  .upload :global(.submission-locked-card) > svg {display:none;}
+  .upload :global(.submission-locked-card) form {order:-1;}
+}

@@ -15,6 +15,12 @@ export const metadata: Metadata = {
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
   {
+    id: "compact-records", date: "2026-12-30", category: "Website",
+    title: "Compare current bounds on one page",
+    body: <p>The homepage now lists every active board with its exact score to copy, contributor, rules and starter. Expand a method for details or open the record history for charts. The upload form now comes before the longer instructions.</p>,
+    links: [["Current bounds", "/"], ["Record archive", "/submissions"]],
+  },
+  {
     id: "parallel-retries", date: "2026-12-30", category: "Verification",
     title: "Verify proofs on three boards at once",
     body: <p>A 32 GB memory retry can now run alongside two standard workers on other leaderboards. Each board still processes its proofs in order. If two proofs need more memory, the second keeps its place while it waits for the larger worker.</p>,
