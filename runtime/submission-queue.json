@@ -38,16 +38,16 @@
       "boat": {
         "setupLease": 1798628287128,
         "retryAt": 1798628377128,
-        "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
         "assignedAt": 1798628272086,
-        "lastProviderStatus": 400,
+        "stagedAt": 1798628296293,
         "allocationPinned": true,
         "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-two-level-hats-distinct",
         "issuedAt": 1798601056828,
         "startedAt": 1798628265174,
-        "workerId": "bx_f5h68rz9"
+        "workerId": "bx_f5h68rz9",
+        "uploaded": true
       }
     },
     {
