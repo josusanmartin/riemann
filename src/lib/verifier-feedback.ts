@@ -150,7 +150,7 @@ export function describeVerifierRejection(
       retryable: true,
     });
   }
-  if (fallbackMessage.startsWith("The Boat worker ")) {
+  if (fallbackMessage.startsWith("The Boat worker ") || fallbackMessage.startsWith("The Cubicle worker ")) {
     return feedback({
       code: "verifier-infrastructure", stage: "infrastructure",
       title: "Worker stopped before returning a verdict",

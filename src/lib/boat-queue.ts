@@ -1,3 +1,4 @@
+import { cubicleSelected, CubicleError, CubicleIdentityError } from "./cubicle-worker";
 import { isPublicationMismatch } from "./publication-feedback";
 import { boatCompletionToken } from "./boat-completion-token";
 import { after } from "next/server";
@@ -72,7 +73,8 @@ export async function boatMetadata(job: QueuedVerificationJob) {
 class BoatSetupFinished extends Error {}
 
 function setupIssue(error: unknown) {
-  if (error instanceof BoatIdentityMismatchError) return "The worker did not match the pinned job, role or source revision";
+  if (error instanceof CubicleError) return error.message;
+  if (error instanceof BoatIdentityMismatchError || error instanceof CubicleIdentityError) return "The worker did not match the pinned job, role or source revision";
   if (error instanceof Error && error.message === "Boat verifier checkout is still preparing") return "Waiting for the pinned verifier checkout";
   if (error instanceof BoatError && error.status === 402) return "Boat requires payment (HTTP 402)";
   if (error instanceof BoatError && [401, 403].includes(error.status)) return `Boat denied verifier access (HTTP ${error.status})`;
@@ -85,6 +87,12 @@ function setupIssue(error: unknown) {
 async function finishSetupFailure(job: QueuedVerificationJob, message: string, issue?: string): Promise<never> {
   const b = job.boat!;
   const baseFeedback = describeVerifierRejection("", message);
+  if (cubicleSelected()) {
+    message = message.replaceAll("Boat", "Cubicle");
+    baseFeedback.title = baseFeedback.title.replaceAll("Boat", "Cubicle");
+    baseFeedback.detail = baseFeedback.detail.replaceAll("Boat", "Cubicle");
+    issue = issue?.replaceAll("Boat", "Cubicle");
+  }
   const diagnostic = issue ?? b.setupIssue;
   const feedback = {
     ...baseFeedback,
@@ -194,11 +202,11 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
     return await updateBoatJob(job.jobId, lease, { uploaded: true, stagedAt: Date.now(), setupIssue: undefined, lastProviderStatus: undefined });
   } catch (error) {
     if (error instanceof BoatSetupFinished) throw error;
-    if (error instanceof BoatIdentityMismatchError) return finishSetupFailure(current, "Boat worker identity mismatch.", "The worker did not match the pinned job, role or source revision.");
-    const issue = `${operation}: ${setupIssue(error)}`;
+    if (error instanceof BoatIdentityMismatchError || error instanceof CubicleIdentityError) return finishSetupFailure(current, "Boat worker identity mismatch.", "The worker did not match the pinned job, role or source revision.");
+    const issue = `${operation}: ${setupIssue(error)}`.replaceAll("Boat",cubicleSelected() ? "Cubicle" : "Boat");
     // A cold worker can reject a fixed file operation before its checkout or
     // inbox is ready. Retry that phase on this VM within the existing deadline.
-    const permanent = error instanceof BoatError && ([401, 402, 403, 422].includes(error.status) ||
+    const permanent = (error instanceof BoatError || error instanceof CubicleError) && ([401, 402, 403, 422].includes(error.status) ||
       (error.status === 400 && !current.boat?.workerId));
     if (permanent) return finishSetupFailure(current, "Boat declined worker setup.", issue);
     if (!b.workerId && Date.now() - b.startedAt! >= setupLimitMs) {
@@ -206,7 +214,7 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
     }
     console.warn("Retrying Boat setup", { jobId: job.jobId, issue });
     return updateBoatJob(job.jobId, lease, {
-      setupIssue: issue, lastProviderStatus: error instanceof BoatError ? error.status : undefined,
+      setupIssue: issue, lastProviderStatus: error instanceof BoatError || error instanceof CubicleError ? error.status : undefined,
       retryAt: Date.now() + setupRetryMs,
     });
   }

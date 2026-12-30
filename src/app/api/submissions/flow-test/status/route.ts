@@ -116,7 +116,7 @@ export async function GET(request: Request): Promise<Response> {
     const stop=()=>id ? stopBoatWorker(id) : killE2BSandbox(job.sandboxId);
     const result = id ? await boatResult(id,job.issuedAt+workerLifetime,job.submissionId,job.proofDigest)
       : await readE2BVerification(job.sandboxId, job.jobId);
-    if (id && !result) return noStore(200,{status:"running",submissionId:job.submissionId,proofDigest:job.proofDigest,message:"Boat is preparing or checking the pinned proof."});
+    if (id && !result) return noStore(200,{status:"running",submissionId:job.submissionId,proofDigest:job.proofDigest,message:"The worker is preparing or checking the pinned proof."});
     if (!result) {
       const elapsedMs = Math.max(0, Date.now() - job.issuedAt);
       if (elapsedMs >= FLOW_TEST_OPERATIONAL_LIMIT_MS) {

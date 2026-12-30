@@ -27,3 +27,18 @@ it("requires a matching digest when E2B is active", async () => {
   vi.stubEnv("E2B_TEMPLATE_DIGEST", missing.expectedVerifierTemplateDigest);
   expect(await (await GET()).json()).toMatchObject({ verifierTemplateIdentityConfigured: true, e2bTemplateIdentityConfigured: true });
 });
+
+it("reports Cubicle only when selected, and fails closed if credentials are missing",async()=>{
+  vi.stubEnv("RIEMANN_VERIFIER_PROVIDER","cubicle");
+  vi.stubEnv("RIEMANN_BOAT_API_KEY","legacy");
+  vi.stubEnv("RIEMANN_CUBICLE_API_KEY","");
+  vi.stubEnv("RIEMANN_CUBICLE_ORG","test-org");
+  expect(await (await GET()).json()).toMatchObject({
+    verifierProvider:"cubicle", cubicleConfigured:false, directSubmissionsConfigured:false,
+    verificationSeconds:21600, workerLifetimeSeconds:22800,
+  });
+  vi.stubEnv("RIEMANN_CUBICLE_API_KEY","test-credential");
+  const body=await (await GET()).json();
+  expect(body).toMatchObject({verifierIdentity:{provider:"cubicle"},cubicleConfigured:true});
+  expect(JSON.stringify(body)).not.toContain("test-credential");
+});

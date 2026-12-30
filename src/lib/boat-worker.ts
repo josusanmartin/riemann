@@ -1,3 +1,8 @@
+import {
+  cubicleSelected, cubicleConfigured, cubicleId, createCubicle, findCubicle,
+  deleteCubicle, assertCubicle, stageCubicle, readCubicleFile, cubicleState, cubicleBusy,
+  CubicleError,
+} from "./cubicle-worker";
 import limits from "../../boat/compact/time-limits.json";
 import { readBoundedText } from "./request-json";
 import { randomUUID } from "node:crypto";
@@ -5,15 +10,17 @@ import { z } from "zod";
 import { e2bVerificationResultSchema } from "./e2b-verifier";
 import type { PreparedDirectSubmission } from "./direct-submission";
 
+// Keep the signed queue protocol stable. New allocations follow the selected
+// provider. Reads, cleanup and callbacks always follow the durable worker ID.
 export function boatSelected() {
-  return process.env.RIEMANN_VERIFIER_PROVIDER === "boat";
+  return cubicleSelected() || process.env.RIEMANN_VERIFIER_PROVIDER === "boat";
 }
 export function boatConfigured() {
-  return !!process.env.RIEMANN_BOAT_API_KEY;
+  return cubicleSelected() ? cubicleConfigured() : !!process.env.RIEMANN_BOAT_API_KEY;
 }
 export const workerId = z
   .string()
-  .regex(/^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/);
+  .regex(/^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/).or(cubicleId);
 export const workerLifetime = limits.workerLifetimeSeconds * 1000;
 const commit = z.string().regex(/^[0-9a-f]{40}$/);
 const digest = z.string().regex(/^[0-9a-f]{64}$/);
@@ -83,6 +90,7 @@ export async function createBoatWorker(
   z.string().uuid().parse(jobId);
   commit.parse(sha);
   digest.parse(proofDigest);
+  if (cubicleSelected()) return createCubicle({jobId,kind,sha},proofDigest,highMemory);
   const setupScript = `set -euo pipefail
 cd "$HOME"
 git init -q riemann-site
@@ -119,6 +127,7 @@ exec bash riemann-site/boat/verify-job.sh ${proofDigest} ${kind} ${highMemory ? 
 /** Recover an allocation whose POST response or queue commit was lost. */
 export async function findCompetitiveWorker(jobId: string) {
   z.string().uuid().parse(jobId);
+  if (cubicleSelected()) return findCubicle(jobId);
   const label = encodeURIComponent(`job=${jobId}`);
   const data = await api(`/sandboxes?label=${label}`, "GET", undefined, undefined, 15_000);
   const matches = z.array(z.object({
@@ -131,6 +140,7 @@ export async function findCompetitiveWorker(jobId: string) {
 }
 
 export async function stopBoatWorker(id: string) {
+  if (cubicleId.safeParse(id).success) return deleteCubicle(id);
   try {
     await api(`/sandboxes/${workerId.parse(id)}/stop`, "POST", {});
   } catch (error) {
@@ -144,6 +154,7 @@ export async function stopBoatWorker(id: string) {
 }
 
 export async function assertBoatWorkerIdentity(id: string, pin: WorkerPin) {
+  if (cubicleId.safeParse(id).success) return assertCubicle(id,pin);
   commit.parse(pin.sha);
   z.string().uuid().parse(pin.jobId);
   const worker = `/sandboxes/${workerId.parse(id)}`;
@@ -188,6 +199,7 @@ export async function stageBoatFiles(
   notification?: { jobId: string; token: string },
 ) {
   if (notification && notification.jobId !== pin.jobId) throw new BoatIdentityMismatchError();
+  if (cubicleId.safeParse(id).success) return stageCubicle(id,manifest,solution,proofDigest,pin,notification);
   await assertBoatWorkerIdentity(id, pin);
   const worker = `/sandboxes/${workerId.parse(id)}`;
   const path = `${worker}/files`;
@@ -227,6 +239,7 @@ export async function stageBoatFiles(
 }
 
 export async function readBoatFile(id: string, file: string, timeoutMs = 75_000, operation?: string): Promise<string> {
+  if (cubicleId.safeParse(id).success) return readCubicleFile(id,file,timeoutMs);
   const data = await api(
     `/sandboxes/${workerId.parse(id)}/files?path=${encodeURIComponent(file)}&encoding=utf8`,
     "GET", undefined, undefined, timeoutMs, operation,
@@ -270,14 +283,17 @@ export async function boatResult(
     log,
     message,
   });
+  const cubicle = cubicleId.safeParse(id).success;
+  const provider = cubicle ? "Cubicle" : "Boat";
   let info;
   try {
-    info = (await api(`/sandboxes/${workerId.parse(id)}`)).sandbox;
+    info = cubicle ? { setupStatus: await cubicleState(id,proofDigest), state: "running" } : (await api(`/sandboxes/${workerId.parse(id)}`)).sandbox;
   } catch (error) {
-    if (error instanceof BoatError && error.status === 404)
-      return unavailable("The Boat worker expired before returning a receipt.");
+    if ((error instanceof BoatError || error instanceof CubicleError) && error.status === 404)
+      return unavailable(`The ${provider} worker expired before returning a receipt.`);
     throw error;
   }
+  if (info.setupStatus === "restoring" && Date.now() < expires + 180_000) return null;
   const stopped = info.setupStatus === "failed" || info.state === "error" || info.state === "archived";
   if (!stopped && (receiptReady || info.setupStatus === "done")) {
     const result = e2bVerificationResultSchema.parse(JSON.parse(await readBoatFile(id, "riemann-receipt.json")));
@@ -286,8 +302,8 @@ export async function boatResult(
   }
   if (stopped || Date.now() >= expires) {
     const message = stopped
-      ? "The Boat worker stopped before sealing a verification result."
-      : "The Boat worker reached its operational time limit.";
+      ? `The ${provider} worker stopped before sealing a verification result.`
+      : `The ${provider} worker reached its operational time limit.`;
     // Only the isolated proof process output is suitable for submitters.
     const output = await readBoatFile(id, "riemann-proof.log").catch(() => "");
     return unavailable(message, await withWorkerTimeline(id, output ? output.slice(-100_000) : message));
@@ -298,6 +314,7 @@ export async function boatResult(
 // Include workers still shutting down: their VM can outlive its queue receipt.
 // Account-wide non-verifier workloads are outside this scheduler.
 export async function verifierCapacityBusy(eligibleIds: string[]) {
+  if (cubicleSelected()) return cubicleBusy(eligibleIds);
   const query = new URLSearchParams({ label: "service=riemann",
     state: "init,provisioning,provisioned,cloning,ready,idle,running,archiving" });
   const box = z.object({ labels: z.record(z.string(), z.string()) });
@@ -314,6 +331,7 @@ export async function verifierCapacityBusy(eligibleIds: string[]) {
 }
 
 export async function activeBoatFlow() {
+  if (cubicleSelected()) return cubicleBusy(null);
   const data = await api("/sandboxes?label=kind%3Dflow", "GET", undefined, undefined, 15_000);
   return z
     .array(
@@ -350,8 +368,9 @@ export async function startBoatFlow(
     await stopBoatWorker(id).catch(() => undefined);
     throw error;
   }
-  return { jobId, sandboxId: `boat-${id.slice(3)}` };
+  return { jobId, sandboxId: cubicleId.safeParse(id).success ? `boat-cb-${id.slice(3)}` : `boat-${id.slice(3)}` };
 }
 export function flowWorkerId(handle: string) {
+  if (handle.startsWith("boat-cb-")) return cubicleId.parse(`cb_${handle.slice(8)}`);
   return workerId.parse(`bx_${handle.slice(5)}`);
 }

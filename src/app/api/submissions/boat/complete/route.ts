@@ -6,7 +6,7 @@ export const runtime = "nodejs";
 export const maxDuration = 300;
 
 // A worker can announce only its own job. The server reads the actual receipt
-// from Boat and uses the ordinary archive and promotion gates.
+// from the assigned provider and uses the ordinary archive and promotion gates.
 export async function POST(request: Request) {
   const jobId = request.headers.get("x-riemann-job") ?? "";
   const digest = request.headers.get("x-riemann-digest") ?? "";

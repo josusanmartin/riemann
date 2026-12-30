@@ -75,7 +75,7 @@ riemann submit Project.zip ${flag} --metadata candidate.json --accept-license`,
     },
     {
       heading: "Diagnose a failed run",
-      text: "A rejection includes a diagnosis, the suggested next action, and the first identifiable error in the retained output when available. Add --log for the recorded output. On new failed Boat runs, the log can also include UTC worker stages and exit statuses. Use --verbose to send API paths, HTTP status, elapsed request time, and available Vercel request IDs to stderr. Keep verifier output private because it can contain your source. For support, share the job or request ID.",
+      text: "A rejection includes a diagnosis, the suggested next action, and the first identifiable error in the retained output when available. Add --log for the recorded output. On failed verification runs, the log can also include UTC worker stages and exit statuses. Use --verbose to send API paths, HTTP status, elapsed request time, and available Vercel request IDs to stderr. Keep verifier output private because it can contain your source. For support, share the job or request ID.",
       code: `riemann status "/path/from/receipt" --log --verbose`,
     },
     {

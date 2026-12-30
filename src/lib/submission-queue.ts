@@ -1,3 +1,4 @@
+import { cubicleId } from "./cubicle-worker";
 import { createHmac, randomUUID } from "node:crypto";
 import { z } from "zod";
 import {
@@ -52,14 +53,14 @@ const boatJobSchema = z.object({
   assignedAt: z.number().int().positive().optional(),
   stagedAt: z.number().int().positive().optional(),
   lastProviderStatus: z.number().int().min(100).max(599).optional(),
-  retiredWorkerId: z.string().regex(/^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/).optional(),
+  retiredWorkerId: z.string().regex(/^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/).or(cubicleId).optional(),
   allocationPinned: z.literal(true).optional(),
   baseCommitSha: shaSchema,
   track: competitionTrackSchema.optional(),
   previousRecordId: z.string().min(1).max(160),
   issuedAt: z.number().int().positive(),
   startedAt: z.number().int().positive().optional(),
-  workerId: z.string().regex(/^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/).optional(),
+  workerId: z.string().regex(/^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/).or(cubicleId).optional(),
   uploaded: z.literal(true).optional(),
 }).strict();
 

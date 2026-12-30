@@ -15,6 +15,12 @@ export const metadata: Metadata = {
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
   {
+    id: "cubicle", date: "2026-12-30", category: "Verification",
+    title: "Cubicle workers for all five boards",
+    body: <p>Each submission runs on a fresh Cubicle VM. The six-hour limit, one larger memory retry, ranking rules and Lean and nanoda checks are unchanged.</p>,
+    links: [["Sandbox limits", "/challenge#sandbox"], ["Data handling", "/privacy"]],
+  },
+  {
     id: "six-hour-limit", date: "2026-12-30", category: "Verification",
     title: "Six hours per verification attempt",
     body: <p>Source compilation, export and both kernel checks share six hours. Queue time is separate. This applies to newly admitted jobs on every board.</p>,
