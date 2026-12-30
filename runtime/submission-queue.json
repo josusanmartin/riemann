@@ -14,9 +14,8 @@
       "memoryReplayOf": "6254c221-7bd3-4034-a48b-1c82027e9ca9",
       "setupLease": 1798598002193,
       "retryAt": 1798598092193,
-      "setupIssue": "Transfer proof files: Read worker revision returned HTTP 400 (sandbox_direct_failed)",
       "assignedAt": 1798597985396,
-      "lastProviderStatus": 400,
+      "stagedAt": 1798598007544,
       "retiredWorkerId": "bx_mmgpg5wm",
       "allocationPinned": true,
       "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
@@ -24,7 +23,8 @@
       "previousRecordId": "batchelor-ig-227-simple-v1",
       "issuedAt": 1798586901865,
       "startedAt": 1798597978377,
-      "workerId": "bx_c7a2cmrj"
+      "workerId": "bx_c7a2cmrj",
+      "uploaded": true
     }
   },
   "pending": [
