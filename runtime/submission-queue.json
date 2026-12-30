@@ -1,25 +1,22 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-899195a2-2911-497a-a019-d3c3b7024606",
-    "jobId": "899195a2-2911-497a-a019-d3c3b7024606",
+    "sandboxId": "boat-338de670-b5d5-4f36-bd5b-358e9ed838f6",
+    "jobId": "338de670-b5d5-4f36-bd5b-358e9ed838f6",
     "proofDigest": "57adf8c9b3a2ff5c3daff8f26b2bbc4c28f183515c7d537916d4616c0a83290a",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
     "submissionKey": "b5ce678c1048ee6145b2a3f2b6a3fa7a089d2eb4efec9850e89d4ddd43e55f30",
     "enqueuedAt": "2026-12-29T23:53:43.362Z",
+    "recoveredJobIds": [
+      "899195a2-2911-497a-a019-d3c3b7024606"
+    ],
     "boat": {
-      "setupLease": 1798608939918,
-      "retryAt": 1798609029918,
-      "assignedAt": 1798608920735,
-      "stagedAt": 1798608948137,
-      "allocationPinned": true,
+      "memoryReplayOf": "899195a2-2911-497a-a019-d3c3b7024606",
+      "retiredWorkerId": "bx_z88yj9sy",
       "baseCommitSha": "9bd1a5fd2e9ea50910c9e47659f205741fd2732f",
       "track": "critical-line",
       "previousRecordId": "knausgard-rh-two-level-hats-distinct",
-      "issuedAt": 1798588423361,
-      "startedAt": 1798608911670,
-      "workerId": "bx_z88yj9sy",
-      "uploaded": true
+      "issuedAt": 1798609356002
     }
   },
   "pending": [
