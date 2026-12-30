@@ -97,7 +97,7 @@ export default function ChallengePage() {
       <section className="shell rule-section" id="sandbox" aria-labelledby="sandbox-title">
         <div className="section-heading split-heading">
           <div><h2 id="sandbox-title">Sandbox and upload limits</h2></div>
-          <p>Each competitive proof runs in an isolated Boat worker. A timeout or memory failure leaves the proposed bound unverified.</p>
+          <p>Each competitive proof runs in an isolated verification worker. A timeout or memory failure leaves the proposed bound unverified.</p>
         </div>
         <dl className="sandbox-limits">
           <div><dt>Source and dependencies</dt><dd>Submit <code>Solution.lean</code> alone or at the root of a ZIP with its imported Lean modules. Include up to 1,000 UTF-8 files, 2,000,000 bytes per file and 20,000,000 bytes total after extraction. The ZIP itself may be up to 21,000,000 bytes. The site and CLI split uploads into parts.</dd></div>

@@ -1,3 +1,4 @@
+import { cubicleConfigured, cubicleSelected } from "@/lib/cubicle-worker";
 import timeLimits from "../../../../boat/compact/time-limits.json";
 import nanodaRelease from "../../../../boat/compact/nanoda-release.json";
 import { compactRuntimePinned } from "@/lib/compact-runtime";
@@ -34,11 +35,12 @@ export async function GET(): Promise<NextResponse> {
   const [expectedVerifierTemplateDigest, expectedChallengeDigest] = await checkTrustedFiles();
   const trustedMaterialAvailable = Boolean(expectedChallengeDigest);
   const isBoat = boatSelected();
+  const provider = cubicleSelected() ? "cubicle" : isBoat ? "boat" : "e2b";
   const sourceCommit = deploymentVerifierCommit();
   const deploymentIdentityConfigured = sourceCommit !== null;
   const e2bTemplateIdentityConfigured = e2bTemplatePinMatches(expectedVerifierTemplateDigest);
   const verifierIdentity = isBoat
-    ? { provider: "boat", pinType: "git-commit", expectedCommit: sourceCommit,
+    ? { provider, pinType: "git-commit", expectedCommit: sourceCommit,
         configured: Boolean(sourceCommit && expectedVerifierTemplateDigest && trustedMaterialAvailable) }
     : { provider: "e2b", pinType: "template-digest", expectedDigest: expectedVerifierTemplateDigest,
         configured: e2bTemplateIdentityConfigured };
@@ -51,7 +53,7 @@ export async function GET(): Promise<NextResponse> {
     status: directSubmissionsConfigured ? "ok" : "degraded",
     admissionsPaused: process.env.SUBMISSIONS_PAUSED === "1",
     acceptingSubmissions: directSubmissionsConfigured && process.env.SUBMISSIONS_PAUSED !== "1",
-    checkScope: isBoat ? "configuration-only; each Boat job checks its worker identity and checked-out source revision before proof transfer, and its attestation digest before publication" : "configuration-only; each upload checks the actual sandbox identity before admission",
+    checkScope: isBoat ? "configuration-only; each job checks its worker identity and checked-out source revision before proof transfer, and its attestation digest before publication" : "configuration-only; each upload checks the actual sandbox identity before admission",
     service: "riemann-fail",
     verificationPolicyVersion: contract.schemaVersion,
     ...(isBoat && timeLimits),
@@ -69,8 +71,9 @@ export async function GET(): Promise<NextResponse> {
         process.env.AUTH_GITHUB_SECRET &&
         process.env.AUTH_SECRET,
     ),
-    verifierProvider: boatSelected() ? "boat" : "e2b",
-    boatConfigured: boatConfigured(),
+    verifierProvider: provider,
+    boatConfigured: Boolean(process.env.RIEMANN_BOAT_API_KEY),
+    cubicleConfigured: cubicleConfigured(),
     e2bConfigured,
     e2bTemplate: getE2BTemplate(),
     expectedVerifierTemplateDigest,

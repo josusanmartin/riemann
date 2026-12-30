@@ -36,9 +36,14 @@ bash boat/compact/install-toolchain.sh "$root/lean"
 enter_stage foundation
 bash boat/compact/install-runtime.sh "$root/runtime" "$root/site/challenge/compact-runtime.json"
 enter_stage node-dependencies
-source "$HOME/.nvm/nvm.sh" --no-use
-nvm install 22
-nvm use 22
+if [[ -f "$HOME/.nvm/nvm.sh" ]]; then
+  source "$HOME/.nvm/nvm.sh" --no-use
+  nvm install 22
+  nvm use 22
+else
+  # The Cubicle Ubuntu CI image ships with Node 22 on PATH.
+  [[ $(node -p 'process.versions.node.split(".")[0]') == 22 ]]
+fi
 # Install the fingerprinted worker dependencies outside the immutable lock directory.
 cp e2b/runtime/package.json e2b/runtime/package-lock.json .
 npm ci --ignore-scripts --no-audit --no-fund

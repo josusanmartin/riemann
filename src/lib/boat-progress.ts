@@ -9,7 +9,7 @@ export function boatProgress(job: QueuedVerificationJob) {
   const b = job.boat!;
   const stage = b.uploaded ? "checking" : b.workerId ? "staging" : "allocation";
   const info = {
-    allocation: "Requesting a Boat worker. The median assignment took 3 seconds. Worker setup has a 3-minute retry window.",
+    allocation: "Requesting an isolated worker. The median assignment took 3 seconds. Worker setup has a 3-minute retry window.",
     staging: "Sending the saved proof to the assigned worker. The median upload took 4 seconds.",
     checking: b.track === "simple-on-line"
       ? "The worker checks the submitted source without the supplied RH proof, then replays the exported certificate in two kernels. Replay time depends on the proof."

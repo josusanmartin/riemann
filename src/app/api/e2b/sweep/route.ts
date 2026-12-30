@@ -1,3 +1,4 @@
+import { reapCubicle } from "@/lib/cubicle-worker";
 import { reconcileBoat } from "@/lib/boat-queue";
 import { timingSafeEqual } from "node:crypto";
 import {
@@ -54,6 +55,7 @@ export async function GET(request: Request): Promise<Response> {
   let activeQueueJob: QueuedVerificationJob | null = null;
   try {
     const running = await getRunnableVerificationJobs();
+    await reapCubicle(running.map(j => j.jobId)).catch(() => console.error("Cubicle cleanup pending"));
     activeQueueJob = running[0] ?? null;
     if (!activeQueueJob) return noStore(200, { status: "idle" });
     if (activeQueueJob.boat) {
