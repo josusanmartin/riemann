@@ -1,52 +1,25 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 3,
   "active": {
-    "sandboxId": "boat-725ee1f5-26fc-4d6a-bf23-7e9c452ac50b",
-    "jobId": "725ee1f5-26fc-4d6a-bf23-7e9c452ac50b",
-    "proofDigest": "4327bf3135e278ab33dc2f94cdc41ff19798d01c44dcd468b489b7047182e755",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "accc433ecf2f8f6ff8a4a9757e2469e4b36b24f2c45d7f0ca182047e40bd0d80",
-    "enqueuedAt": "2026-12-31T02:58:06.904Z",
+    "sandboxId": "boat-38a229e5-470c-4675-bf3c-81c5aec93810",
+    "jobId": "38a229e5-470c-4675-bf3c-81c5aec93810",
+    "proofDigest": "9303e25a9b7261a266243f008aa18d6fb024b7c13d02a089134d8a42ed7e9b0e",
+    "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
+    "submissionKey": "c80e7a7341a1f7bfdcfda1334902c1be5403e31a120be46db40b61e5cc4a5343",
+    "enqueuedAt": "2026-12-31T07:18:31.787Z",
     "recoveredJobIds": [
-      "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1"
+      "a6c88c09-512e-4f98-aeb7-1df9e59f0303"
     ],
     "boat": {
-      "memoryReplayOf": "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1",
-      "setupLease": 1798696113779,
-      "retryAt": 1798696210222,
-      "assignedAt": 1798696120222,
-      "stagedAt": 1798696143556,
-      "retiredWorkerId": "cb_de159744-0bd9-4b09-84c4-4d26a0d3ab50",
-      "allocationPinned": true,
-      "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
-      "track": "simple-zeros",
-      "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
-      "issuedAt": 1798686296483,
-      "startedAt": 1798696113779,
-      "workerId": "cb_ce3d6851-f385-4c1f-86a2-0be6e8325592",
-      "uploaded": true
+      "memoryReplayOf": "a6c88c09-512e-4f98-aeb7-1df9e59f0303",
+      "retiredWorkerId": "cb_758b1ad7-a8e3-49f4-93ff-865a94381628",
+      "baseCommitSha": "d66ad0b6fa97adde90fe0b08fffd77846deefd85",
+      "track": "critical-line",
+      "previousRecordId": "beiyi-spectral-237-t074",
+      "issuedAt": 1798702356063
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-38a229e5-470c-4675-bf3c-81c5aec93810",
-      "jobId": "38a229e5-470c-4675-bf3c-81c5aec93810",
-      "proofDigest": "9303e25a9b7261a266243f008aa18d6fb024b7c13d02a089134d8a42ed7e9b0e",
-      "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-      "submissionKey": "c80e7a7341a1f7bfdcfda1334902c1be5403e31a120be46db40b61e5cc4a5343",
-      "enqueuedAt": "2026-12-31T07:18:31.787Z",
-      "recoveredJobIds": [
-        "a6c88c09-512e-4f98-aeb7-1df9e59f0303"
-      ],
-      "boat": {
-        "memoryReplayOf": "a6c88c09-512e-4f98-aeb7-1df9e59f0303",
-        "retiredWorkerId": "cb_758b1ad7-a8e3-49f4-93ff-865a94381628",
-        "baseCommitSha": "d66ad0b6fa97adde90fe0b08fffd77846deefd85",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-spectral-237-t074",
-        "issuedAt": 1798702356063
-      }
-    },
     {
       "sandboxId": "boat-722a3a52-2634-48e1-83c1-f0e531b11c47",
       "jobId": "722a3a52-2634-48e1-83c1-f0e531b11c47",
@@ -77,6 +50,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "725ee1f5-26fc-4d6a-bf23-7e9c452ac50b",
+      "proofDigest": "4327bf3135e278ab33dc2f94cdc41ff19798d01c44dcd468b489b7047182e755",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/f520064cc1d802006984b606588e5fed52949411/submissions/beiyi-spectral-237-t074-simple",
+      "completedAt": "2026-12-31T09:08:39.582Z",
+      "recoveredJobIds": [
+        "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1"
+    },
     {
       "jobId": "d3f5aa49-6fd2-4400-8661-7c2fcdf0d651",
       "proofDigest": "a77dd8ab443ca2663299e767db817276d3f264ae5fbe7b465d8afa1dafdbb0c9",
@@ -3473,16 +3460,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/8a9752062a97549bfe6ea2e7b38d7b1f8cb83cbc/submissions/devine-degree32-retained-pair",
       "completedAt": "2026-11-23T07:12:13.048Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "8c1bbeb5-bad8-4e78-9062-7c81b32b79a6",
-      "proofDigest": "196136e5329f10393fc5aa6f121d55db33c34d8a31a88c01888de5cef36b08ce",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/3f0789a16c8b4056a62b41023ce75abb4a8ef019/submissions/beiyi-octic-joint-overlap",
-      "completedAt": "2026-11-23T05:47:21.025Z",
       "logArchived": true
     }
   ],
