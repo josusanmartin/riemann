@@ -93,28 +93,6 @@
       }
     },
     {
-      "sandboxId": "boat-fbb7b42b-87a4-452e-8e93-454cad44df01",
-      "jobId": "fbb7b42b-87a4-452e-8e93-454cad44df01",
-      "proofDigest": "d709515751766c666bc6860a1a26834a5d8f78833a164e69e075acdd1903c013",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "c9525c1d73f3ae3583dbb666de2ee943b9d83c30e6011d9c15343a24603be86a",
-      "enqueuedAt": "2026-12-31T10:40:26.597Z",
-      "boat": {
-        "setupLease": 1798713633453,
-        "retryAt": 1798713729503,
-        "assignedAt": 1798713639503,
-        "stagedAt": 1798713663492,
-        "allocationPinned": true,
-        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-        "track": "simple-or-double",
-        "previousRecordId": "low-moment-227-v2",
-        "issuedAt": 1798713626596,
-        "startedAt": 1798713633453,
-        "workerId": "cb_4e6927c7-f276-4808-9732-6db22adc057b",
-        "uploaded": true
-      }
-    },
-    {
       "sandboxId": "boat-8ebc6c72-b9ee-451e-a69d-75091fdc2dab",
       "jobId": "8ebc6c72-b9ee-451e-a69d-75091fdc2dab",
       "proofDigest": "dfe57abbed7a53cb6a4d4edbad7f9dfc65b2a61af26c92925fbf097feba238e3",
@@ -130,6 +108,24 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "fbb7b42b-87a4-452e-8e93-454cad44df01",
+      "proofDigest": "d709515751766c666bc6860a1a26834a5d8f78833a164e69e075acdd1903c013",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Worker stopped before returning a verdict",
+        "detail": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+        "action": "Check the recorded output or send the proof digest to the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-31T11:05:57.425Z",
+      "logArchived": true
+    },
     {
       "jobId": "725ee1f5-26fc-4d6a-bf23-7e9c452ac50b",
       "proofDigest": "4327bf3135e278ab33dc2f94cdc41ff19798d01c44dcd468b489b7047182e755",
@@ -3530,16 +3526,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-23T08:55:20.900Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "724ffe65-f394-4932-9100-6db23cba976d",
-      "proofDigest": "76e21a9f51d17d09c8dc2006984511fcccf9c8191ea93c9ee2acae9a45b41fa2",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/8a9752062a97549bfe6ea2e7b38d7b1f8cb83cbc/submissions/devine-degree32-retained-pair",
-      "completedAt": "2026-11-23T07:12:13.048Z",
       "logArchived": true
     }
   ],
