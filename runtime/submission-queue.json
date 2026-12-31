@@ -96,6 +96,20 @@
         "workerId": "cb_5b97b2ad-f1b0-4d89-a169-1497ab867b58",
         "uploaded": true
       }
+    },
+    {
+      "sandboxId": "boat-cbaa2b0b-a5f6-43b1-a35d-0da2a1d304f4",
+      "jobId": "cbaa2b0b-a5f6-43b1-a35d-0da2a1d304f4",
+      "proofDigest": "77760b5478dd578209af707c7ab3a24f76311645407df976039f8c4e8ce55a8f",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "ba00ce8b13cbe57b2f1e063ab1ec8d3430e7c07a55ea04fb4357337d49baa86b",
+      "enqueuedAt": "2026-12-31T15:13:50.306Z",
+      "boat": {
+        "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
+        "track": "critical-line",
+        "previousRecordId": "sharp-dyads-vii-237-grid-distinct-v1",
+        "issuedAt": 1798730030306
+      }
     }
   ],
   "completed": [
@@ -3558,7 +3572,7 @@
       "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 5,
       "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 2,
       "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 2,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2,
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 3,
       "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 3
     }
   }
