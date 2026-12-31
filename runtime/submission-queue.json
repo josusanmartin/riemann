@@ -39,7 +39,10 @@
         "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
-        "issuedAt": 1798685886903
+        "issuedAt": 1798685886903,
+        "startedAt": 1798685894252,
+        "setupLease": 1798685894252,
+        "retryAt": 1798685984252
       }
     }
   ],
