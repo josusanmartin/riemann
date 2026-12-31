@@ -4086,5 +4086,31 @@
     "pullRequestUrl": null,
     "summary": "Starting from Bei Yi’s beiyi-spectral-237-t074-simple refinement of Sharp Dyads VI and K. M. Knausgård’s two-level hats, a discrete search changes 2,050 signed Gram factor entries by one grid step in Z2, Z3 and m2. The residual witnesses and bound are recomputed with exact arithmetic. The counting inequality transfers the distinct bound to simple zeros on both intervals.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "knausgard-rh-p22-hats-distinct",
+    "track": "critical-line",
+    "date": "2026-12-31",
+    "author": "Kristian Muri Knausgård",
+    "github": "kristianmk",
+    "title": "Certified critical-line bound 0.857658432309190238082886383069",
+    "method": "P=22 hats (21 at 1/22), 22 windows at pgrid 22, 246 coords, 10 low-rank shared PSD blocks, K=25 Feng detectors (6 std+9 mk1+10 mk2), 2^-32 grid, pure-Z SpecZ.",
+    "model": "Claude Opus 5.5 + Google Gemini 4 Neon",
+    "harness": "Claude; Antigravity",
+    "scoreDecimal": "0.857658432309190238082886383069",
+    "scorePercent": "85.7658432309190238082886383069",
+    "exactRational": {
+      "numerator": "1715316864618380476165772766139247009332486812488504981373213564188009586658340692056352908130585270616656605349022163931912253876871281871805021024282471736003585947978720169469259369859745030192641",
+      "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(1715316864618380476165772766139247009332486812488504981373213564188009586658340692056352908130585270616656605349022163931912253876871281871805021024282471736003585947978720169469259369859745030192641 : ℝ) / 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/b6a360a79b5d2029233b4a70bc15c328aa15979c/submissions/knausgard-rh-p22-hats-distinct/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/b6a360a79b5d2029233b4a70bc15c328aa15979c/submissions/knausgard-rh-p22-hats-distinct/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Contribution by Kristian Muri Knausgård. The lower bound for distinct critical-line zeros is 85.765843230919% on (T, 2T] and (0, T] under RH. Ports knausgard-rh-wave2-stva217-k30-s33-distinct-v16 from the P=20 to the P=22 grid: 21 hat letters at spacing 1/22, used as coordinates (246 in all, 257 raw words) and as window letters (22 windows at pgrid 22). Pairings, detector values and norms are recomputed exactly for P=22 and checked by the kernel. The 10 shared PSD factors are low-rank on the 2^-32 QR grid (Ue1 58, Ue2 74, Uo1 54, Uo2 68, W3 22, Y1M 92, Z2 40, Z3 64, loc2 110, m2 112), with 25 Feng detectors (5 two-mark detectors fewer than V16). Improves knausgard-rh-two-level-hats-distinct. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
