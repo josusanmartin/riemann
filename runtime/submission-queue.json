@@ -8,13 +8,14 @@
     "submissionKey": "ea5419886f5dbc9981c2b3016a2724cd7a9df862e2454f19d7ff3f4e7cbee317",
     "enqueuedAt": "2026-12-31T02:25:38.376Z",
     "boat": {
+      "setupLease": 1798683945627,
+      "retryAt": 1798684035627,
+      "allocationPinned": true,
       "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-vi-237-spectral-distinct-v3",
       "issuedAt": 1798683938376,
-      "startedAt": 1798683945627,
-      "setupLease": 1798683945627,
-      "retryAt": 1798684035627
+      "startedAt": 1798683945627
     }
   },
   "pending": [],
