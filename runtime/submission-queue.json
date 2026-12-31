@@ -9,13 +9,12 @@
     "enqueuedAt": "2026-12-31T10:26:08.604Z",
     "boat": {
       "setupLease": 1798715888963,
-      "retryAt": 1798715978963,
+      "retryAt": 1798715901777,
       "setupIssue": "Waiting for another verifier sandbox to stop",
       "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
       "track": "critical-line",
       "previousRecordId": "beiyi-spectral-237-t074",
-      "issuedAt": 1798712768604,
-      "startedAt": 1798715888963
+      "issuedAt": 1798712768604
     }
   },
   "pending": [
