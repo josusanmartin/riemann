@@ -33,6 +33,7 @@
       "boat": {
         "setupLease": 1798715164404,
         "retryAt": 1798715254404,
+        "allocationPinned": true,
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "second-moment",
         "previousRecordId": "batchelor-ig-227-second-moment-v1",
