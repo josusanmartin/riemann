@@ -46,23 +46,6 @@
       }
     },
     {
-      "sandboxId": "boat-0e81752a-2f67-4bcf-8326-43860dfb7f8f",
-      "jobId": "0e81752a-2f67-4bcf-8326-43860dfb7f8f",
-      "proofDigest": "9303e25a9b7261a266243f008aa18d6fb024b7c13d02a089134d8a42ed7e9b0e",
-      "ownerKey": "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203",
-      "submissionKey": "c80e7a7341a1f7bfdcfda1334902c1be5403e31a120be46db40b61e5cc4a5343",
-      "enqueuedAt": "2026-12-31T12:56:35.942Z",
-      "boat": {
-        "setupLease": 1798748085456,
-        "retryAt": 1798748175456,
-        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-spectral-237-t074",
-        "issuedAt": 1798721795942,
-        "startedAt": 1798748085456
-      }
-    },
-    {
       "sandboxId": "boat-cbaa2b0b-a5f6-43b1-a35d-0da2a1d304f4",
       "jobId": "cbaa2b0b-a5f6-43b1-a35d-0da2a1d304f4",
       "proofDigest": "77760b5478dd578209af707c7ab3a24f76311645407df976039f8c4e8ce55a8f",
@@ -92,6 +75,23 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "0e81752a-2f67-4bcf-8326-43860dfb7f8f",
+      "proofDigest": "9303e25a9b7261a266243f008aa18d6fb024b7c13d02a089134d8a42ed7e9b0e",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-31T20:14:52.459Z"
+    },
     {
       "jobId": "52f8a706-0d3e-4d08-a3b3-ad86932963cc",
       "proofDigest": "7d4e0589c6e4edafbb2426f968b0b58f542bfe3eacced7bfb86a7811df9056d7",
@@ -3542,15 +3542,6 @@
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d4d280813d0b4f2a8fbb89229755b24f1dfee63e/submissions/knausgard-rh-reflected-kernel-8542",
       "completedAt": "2026-11-25T17:42:07.033Z",
       "logArchived": true
-    },
-    {
-      "jobId": "df9fa3b5-dec5-4e78-8f9a-8460c1a4da6e",
-      "proofDigest": "ddbfead69878f56c4b73429bd912f5c3030839019d94a729636c95dc924a14df",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Boat worker provisioning expired.",
-      "evidenceUrl": null,
-      "completedAt": "2026-11-25T14:16:01.438Z"
     }
   ],
   "daily": {
