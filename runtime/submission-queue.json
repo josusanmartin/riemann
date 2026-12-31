@@ -38,6 +38,7 @@
         "setupLease": 1798726240218,
         "retryAt": 1798726339857,
         "assignedAt": 1798726249857,
+        "stagedAt": 1798726277835,
         "retiredWorkerId": "cb_69db370b-d162-4f39-bf50-02756b1e0134",
         "allocationPinned": true,
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
@@ -45,7 +46,8 @@
         "previousRecordId": "beiyi-spectral-237-t074-simple",
         "issuedAt": 1798716274762,
         "startedAt": 1798726240218,
-        "workerId": "cb_9661d36b-02ac-4ec8-983d-e60fdf40e2fd"
+        "workerId": "cb_9661d36b-02ac-4ec8-983d-e60fdf40e2fd",
+        "uploaded": true
       }
     },
     {
