@@ -88,13 +88,14 @@
       "submissionKey": "9f3d788d3d1c6ccd82335d014341f9481f0a1c7663d68b7b061c9affb8993fee",
       "enqueuedAt": "2026-12-31T23:17:28.699Z",
       "boat": {
-        "setupLease": 1798761298080,
-        "retryAt": 1798761312766,
+        "setupLease": 1798761315358,
+        "retryAt": 1798761405358,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
         "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
         "track": "simple-or-double",
         "previousRecordId": "low-moment-227-v2",
-        "issuedAt": 1798759048699
+        "issuedAt": 1798759048699,
+        "startedAt": 1798761315358
       }
     }
   ],
