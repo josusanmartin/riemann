@@ -97,13 +97,14 @@
       "submissionKey": "f5f2fc34a063f259fa2781b7c339dedb14341112fa877a7f52fb1ba755975c2b",
       "enqueuedAt": "2026-12-31T13:48:50.732Z",
       "boat": {
+        "setupLease": 1798724933913,
+        "retryAt": 1798725023913,
+        "allocationPinned": true,
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-on-line",
         "previousRecordId": "simple-on-line:opening",
         "issuedAt": 1798724930720,
-        "startedAt": 1798724933913,
-        "setupLease": 1798724933913,
-        "retryAt": 1798725023913
+        "startedAt": 1798724933913
       }
     }
   ],
