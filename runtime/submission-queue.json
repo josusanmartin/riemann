@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-52f8a706-0d3e-4d08-a3b3-ad86932963cc",
     "jobId": "52f8a706-0d3e-4d08-a3b3-ad86932963cc",
@@ -48,25 +48,22 @@
       }
     },
     {
-      "sandboxId": "boat-9ea37f22-4dea-4396-9f54-f55593b03e68",
-      "jobId": "9ea37f22-4dea-4396-9f54-f55593b03e68",
+      "sandboxId": "boat-6b7d752e-9812-4b5c-8860-6652b08d06a6",
+      "jobId": "6b7d752e-9812-4b5c-8860-6652b08d06a6",
       "proofDigest": "0388581f8bdad0adf2ddd5fea07340e1f3f5cdfa6d32e53d7201adb741f471a2",
       "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
       "submissionKey": "d038bb865eb1b97f014ae3522f6028040edbf12ad3498ea3e9b9fbe7f1a75e7f",
       "enqueuedAt": "2026-12-31T11:57:16.669Z",
+      "recoveredJobIds": [
+        "9ea37f22-4dea-4396-9f54-f55593b03e68"
+      ],
       "boat": {
-        "setupLease": 1798738275882,
-        "retryAt": 1798738372935,
-        "assignedAt": 1798738282935,
-        "stagedAt": 1798738309109,
-        "allocationPinned": true,
+        "memoryReplayOf": "9ea37f22-4dea-4396-9f54-f55593b03e68",
+        "retiredWorkerId": "cb_408d7341-5dc9-478c-8309-293bdb84b06f",
         "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
-        "issuedAt": 1798718236668,
-        "startedAt": 1798738275882,
-        "workerId": "cb_408d7341-5dc9-478c-8309-293bdb84b06f",
-        "uploaded": true
+        "issuedAt": 1798738605207
       }
     },
     {
