@@ -16,7 +16,10 @@
       "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-vi-237-spectral-distinct-v3",
-      "issuedAt": 1798684314556
+      "issuedAt": 1798684314556,
+      "startedAt": 1798684317696,
+      "setupLease": 1798684317696,
+      "retryAt": 1798684407696
     }
   },
   "pending": [],
