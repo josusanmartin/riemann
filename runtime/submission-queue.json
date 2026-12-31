@@ -15,6 +15,7 @@
       "setupLease": 1798761177964,
       "retryAt": 1798761278858,
       "assignedAt": 1798761188858,
+      "stagedAt": 1798761212898,
       "retiredWorkerId": "cb_408d7341-5dc9-478c-8309-293bdb84b06f",
       "allocationPinned": true,
       "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
@@ -22,7 +23,8 @@
       "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
       "issuedAt": 1798738605207,
       "startedAt": 1798761177964,
-      "workerId": "cb_393b346a-c2c1-42e8-8f00-6e5f7b718328"
+      "workerId": "cb_393b346a-c2c1-42e8-8f00-6e5f7b718328",
+      "uploaded": true
     }
   },
   "pending": [
