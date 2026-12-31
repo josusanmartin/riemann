@@ -1,54 +1,40 @@
 {
   "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-d3f5aa49-6fd2-4400-8661-7c2fcdf0d651",
-    "jobId": "d3f5aa49-6fd2-4400-8661-7c2fcdf0d651",
-    "proofDigest": "a77dd8ab443ca2663299e767db817276d3f264ae5fbe7b465d8afa1dafdbb0c9",
+    "sandboxId": "boat-725ee1f5-26fc-4d6a-bf23-7e9c452ac50b",
+    "jobId": "725ee1f5-26fc-4d6a-bf23-7e9c452ac50b",
+    "proofDigest": "4327bf3135e278ab33dc2f94cdc41ff19798d01c44dcd468b489b7047182e755",
     "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "ea5419886f5dbc9981c2b3016a2724cd7a9df862e2454f19d7ff3f4e7cbee317",
-    "enqueuedAt": "2026-12-31T02:25:38.376Z",
+    "submissionKey": "accc433ecf2f8f6ff8a4a9757e2469e4b36b24f2c45d7f0ca182047e40bd0d80",
+    "enqueuedAt": "2026-12-31T02:58:06.904Z",
     "recoveredJobIds": [
-      "f9c53b1f-ab49-49bf-8969-8b161a79efd8"
+      "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1"
     ],
     "boat": {
-      "memoryReplayOf": "f9c53b1f-ab49-49bf-8969-8b161a79efd8",
-      "setupLease": 1798684317696,
-      "retryAt": 1798684414413,
-      "assignedAt": 1798684324413,
-      "stagedAt": 1798684350354,
-      "retiredWorkerId": "cb_cd6fdd5c-bcaa-423b-9712-58acf71d4199",
-      "allocationPinned": true,
+      "memoryReplayOf": "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1",
+      "retiredWorkerId": "cb_de159744-0bd9-4b09-84c4-4d26a0d3ab50",
       "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
-      "track": "critical-line",
-      "previousRecordId": "sharp-dyads-vi-237-spectral-distinct-v3",
-      "issuedAt": 1798684314556,
-      "startedAt": 1798684317696,
-      "workerId": "cb_d69fe37e-ff11-466c-821e-5007fab9551b",
-      "uploaded": true
+      "track": "simple-zeros",
+      "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
+      "issuedAt": 1798686296483
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-725ee1f5-26fc-4d6a-bf23-7e9c452ac50b",
-      "jobId": "725ee1f5-26fc-4d6a-bf23-7e9c452ac50b",
-      "proofDigest": "4327bf3135e278ab33dc2f94cdc41ff19798d01c44dcd468b489b7047182e755",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "accc433ecf2f8f6ff8a4a9757e2469e4b36b24f2c45d7f0ca182047e40bd0d80",
-      "enqueuedAt": "2026-12-31T02:58:06.904Z",
-      "recoveredJobIds": [
-        "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1"
-      ],
-      "boat": {
-        "memoryReplayOf": "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1",
-        "retiredWorkerId": "cb_de159744-0bd9-4b09-84c4-4d26a0d3ab50",
-        "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
-        "issuedAt": 1798686296483
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "d3f5aa49-6fd2-4400-8661-7c2fcdf0d651",
+      "proofDigest": "a77dd8ab443ca2663299e767db817276d3f264ae5fbe7b465d8afa1dafdbb0c9",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/37274b3405c9dd53a2954b5875207970ff1174c9/submissions/beiyi-spectral-237-t074",
+      "completedAt": "2026-12-31T05:48:07.245Z",
+      "recoveredJobIds": [
+        "f9c53b1f-ab49-49bf-8969-8b161a79efd8"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "f9c53b1f-ab49-49bf-8969-8b161a79efd8"
+    },
     {
       "jobId": "87338e63-d28d-4f00-80e7-c1e15981c345",
       "proofDigest": "971e7ed6ed81c314680f9ee3c1566c3ff21d7cb75e91dd7e64b17e172d64a7c9",
@@ -3441,16 +3427,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/3f0789a16c8b4056a62b41023ce75abb4a8ef019/submissions/beiyi-octic-joint-overlap",
       "completedAt": "2026-11-23T05:47:21.025Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "015bf1fc-b4c1-4199-af01-a09ccec8232a",
-      "proofDigest": "a8afb1d1eff6debae2551f2b4610737c12d3f17516273f1365de6c5ed5d73e04",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/6b58b92e1b72a82758322a865192cb5c2bc2767d/submissions/devine-octic-fourier-overlap",
-      "completedAt": "2026-11-23T03:57:43.506Z",
       "logArchived": true
     }
   ],
