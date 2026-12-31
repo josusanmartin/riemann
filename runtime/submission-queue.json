@@ -16,7 +16,10 @@
       "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
-      "issuedAt": 1798738605207
+      "issuedAt": 1798738605207,
+      "startedAt": 1798761177964,
+      "setupLease": 1798761177964,
+      "retryAt": 1798761267964
     }
   },
   "pending": [
