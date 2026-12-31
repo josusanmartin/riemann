@@ -35,14 +35,14 @@
       ],
       "boat": {
         "memoryReplayOf": "37716670-9a40-4a32-8598-24c6f569e9be",
+        "setupLease": 1798726221833,
+        "retryAt": 1798726311833,
         "retiredWorkerId": "cb_69db370b-d162-4f39-bf50-02756b1e0134",
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-zeros",
         "previousRecordId": "beiyi-spectral-237-t074-simple",
         "issuedAt": 1798716274762,
-        "startedAt": 1798726221833,
-        "setupLease": 1798726221833,
-        "retryAt": 1798726311833
+        "startedAt": 1798726221833
       }
     },
     {
@@ -56,7 +56,10 @@
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "critical-line",
         "previousRecordId": "beiyi-spectral-237-t074",
-        "issuedAt": 1798718116911
+        "issuedAt": 1798718116911,
+        "startedAt": 1798726221835,
+        "setupLease": 1798726221835,
+        "retryAt": 1798726311835
       }
     },
     {
