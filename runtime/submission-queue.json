@@ -1,29 +1,24 @@
 {
   "schemaVersion": 3,
   "active": {
-    "sandboxId": "boat-823e269b-e4cd-4342-9116-54bd127db0ef",
-    "jobId": "823e269b-e4cd-4342-9116-54bd127db0ef",
-    "proofDigest": "a26d890e40332614b4665fc8447238112fa5ca6b6cf0ceb467dd1e1088615589",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "9cf9af23edb8eebe26266ba6faf349c7e4beebcd0afa6c2004b346cda51fe0c0",
-    "enqueuedAt": "2026-12-31T10:26:08.604Z",
-    "recoveredJobIds": [
-      "f8c773e5-6eab-4aa2-9533-b7bc27769b95"
-    ],
+    "sandboxId": "boat-7a04b9bb-8651-4ece-8bf8-c8585bf0b315",
+    "jobId": "7a04b9bb-8651-4ece-8bf8-c8585bf0b315",
+    "proofDigest": "3271eb2d47fd68a7f42142287a9f83c9a7675fea8abd75c67e71dcc4435e7a5b",
+    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+    "submissionKey": "f5f2fc34a063f259fa2781b7c339dedb14341112fa877a7f52fb1ba755975c2b",
+    "enqueuedAt": "2026-12-31T13:48:50.732Z",
     "boat": {
-      "memoryReplayOf": "f8c773e5-6eab-4aa2-9533-b7bc27769b95",
-      "setupLease": 1798716231536,
-      "retryAt": 1798716328200,
-      "assignedAt": 1798716238200,
-      "stagedAt": 1798716262862,
-      "retiredWorkerId": "cb_bb2b1a0f-f58f-4ddf-9e63-0fafcda6e9de",
+      "setupLease": 1798724933913,
+      "retryAt": 1798725030035,
+      "assignedAt": 1798724940035,
+      "stagedAt": 1798724989858,
       "allocationPinned": true,
       "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-      "track": "critical-line",
-      "previousRecordId": "beiyi-spectral-237-t074",
-      "issuedAt": 1798716228348,
-      "startedAt": 1798716231536,
-      "workerId": "cb_94e169b1-9062-4959-b377-588b46febe93",
+      "track": "simple-on-line",
+      "previousRecordId": "simple-on-line:opening",
+      "issuedAt": 1798724930720,
+      "startedAt": 1798724933913,
+      "workerId": "cb_7c60d04a-3c90-4f49-b48c-23f05c763c23",
       "uploaded": true
     }
   },
@@ -88,31 +83,23 @@
         "previousRecordId": "beiyi-spectral-237-t074",
         "issuedAt": 1798721795942
       }
-    },
-    {
-      "sandboxId": "boat-7a04b9bb-8651-4ece-8bf8-c8585bf0b315",
-      "jobId": "7a04b9bb-8651-4ece-8bf8-c8585bf0b315",
-      "proofDigest": "3271eb2d47fd68a7f42142287a9f83c9a7675fea8abd75c67e71dcc4435e7a5b",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "f5f2fc34a063f259fa2781b7c339dedb14341112fa877a7f52fb1ba755975c2b",
-      "enqueuedAt": "2026-12-31T13:48:50.732Z",
-      "boat": {
-        "setupLease": 1798724933913,
-        "retryAt": 1798725030035,
-        "assignedAt": 1798724940035,
-        "stagedAt": 1798724989858,
-        "allocationPinned": true,
-        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-        "track": "simple-on-line",
-        "previousRecordId": "simple-on-line:opening",
-        "issuedAt": 1798724930720,
-        "startedAt": 1798724933913,
-        "workerId": "cb_7c60d04a-3c90-4f49-b48c-23f05c763c23",
-        "uploaded": true
-      }
     }
   ],
   "completed": [
+    {
+      "jobId": "823e269b-e4cd-4342-9116-54bd127db0ef",
+      "proofDigest": "a26d890e40332614b4665fc8447238112fa5ca6b6cf0ceb467dd1e1088615589",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b664e97c012278cc4f2bab110b043fff4d332b1e/submissions/sharp-dyads-vii-237-grid-distinct-v1",
+      "completedAt": "2026-12-31T14:10:09.930Z",
+      "recoveredJobIds": [
+        "f8c773e5-6eab-4aa2-9533-b7bc27769b95"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "f8c773e5-6eab-4aa2-9533-b7bc27769b95"
+    },
     {
       "jobId": "722a3a52-2634-48e1-83c1-f0e531b11c47",
       "proofDigest": "261bd0fab5f4c7d5010a62590ad4c76f1f9c6e3c373ba5bebe3098d22cc328a1",
@@ -3549,16 +3536,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d9a129b6a6cc25c0fa981333e4234c1527448c7d/submissions/devine-tight85-triple-v4",
       "completedAt": "2026-11-24T01:33:46.457Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "ee2348a9-9623-4c17-a82e-afc8199a7b13",
-      "proofDigest": "88100c70f3329c11969451558eb9276e1b176a2b850673380671864f13a16ced",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b29b1e00a36282fdfcaa5fcca777c195605def19/submissions/devine-tight85-triple-v3",
-      "completedAt": "2026-11-23T21:00:47.226Z",
       "logArchived": true
     }
   ],
