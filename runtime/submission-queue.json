@@ -16,7 +16,10 @@
       "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
       "track": "simple-or-double",
       "previousRecordId": "low-moment-227-v2",
-      "issuedAt": 1798732903269
+      "issuedAt": 1798732903269,
+      "startedAt": 1798748085455,
+      "setupLease": 1798748085455,
+      "retryAt": 1798748175455
     }
   },
   "pending": [
@@ -47,13 +50,13 @@
       "submissionKey": "c80e7a7341a1f7bfdcfda1334902c1be5403e31a120be46db40b61e5cc4a5343",
       "enqueuedAt": "2026-12-31T12:56:35.942Z",
       "boat": {
+        "setupLease": 1798748085456,
+        "retryAt": 1798748175456,
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "critical-line",
         "previousRecordId": "beiyi-spectral-237-t074",
         "issuedAt": 1798721795942,
-        "startedAt": 1798748085456,
-        "setupLease": 1798748085456,
-        "retryAt": 1798748175456
+        "startedAt": 1798748085456
       }
     },
     {
