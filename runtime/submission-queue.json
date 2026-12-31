@@ -86,7 +86,10 @@
         "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
         "track": "simple-or-double",
         "previousRecordId": "low-moment-227-v2",
-        "issuedAt": 1798727253721
+        "issuedAt": 1798727253721,
+        "startedAt": 1798727257258,
+        "setupLease": 1798727257258,
+        "retryAt": 1798727347258
       }
     }
   ],
