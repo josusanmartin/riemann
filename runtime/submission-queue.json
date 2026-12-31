@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-722a3a52-2634-48e1-83c1-f0e531b11c47",
     "jobId": "722a3a52-2634-48e1-83c1-f0e531b11c47",
@@ -23,28 +23,6 @@
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-8ebc6c72-b9ee-451e-a69d-75091fdc2dab",
-      "jobId": "8ebc6c72-b9ee-451e-a69d-75091fdc2dab",
-      "proofDigest": "dfe57abbed7a53cb6a4d4edbad7f9dfc65b2a61af26c92925fbf097feba238e3",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "1a26841cb21308bde70af9a007c44a06cd5fefde9792ab1fb25e1e75afa514f9",
-      "enqueuedAt": "2026-12-31T10:40:29.009Z",
-      "boat": {
-        "setupLease": 1798715164404,
-        "retryAt": 1798715263331,
-        "assignedAt": 1798715173331,
-        "stagedAt": 1798715198306,
-        "allocationPinned": true,
-        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-        "track": "second-moment",
-        "previousRecordId": "batchelor-ig-227-second-moment-v1",
-        "issuedAt": 1798713629009,
-        "startedAt": 1798715164404,
-        "workerId": "cb_19acc16f-9234-4f5f-920f-aa0accc2c201",
-        "uploaded": true
-      }
-    },
     {
       "sandboxId": "boat-dfb65bc1-ff9f-40e5-981d-31b132c110d5",
       "jobId": "dfb65bc1-ff9f-40e5-981d-31b132c110d5",
@@ -97,6 +75,24 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "8ebc6c72-b9ee-451e-a69d-75091fdc2dab",
+      "proofDigest": "dfe57abbed7a53cb6a4d4edbad7f9dfc65b2a61af26c92925fbf097feba238e3",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Worker stopped before returning a verdict",
+        "detail": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+        "action": "Check the recorded output or send the proof digest to the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-31T11:07:09.041Z",
+      "logArchived": true
+    },
     {
       "jobId": "38a229e5-470c-4675-bf3c-81c5aec93810",
       "proofDigest": "9303e25a9b7261a266243f008aa18d6fb024b7c13d02a089134d8a42ed7e9b0e",
@@ -3509,16 +3505,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/c69fb689d09b361f02b6b5e006f0d7097153c374/submissions/knausgard-rh-bui-heath-brown",
       "completedAt": "2026-11-23T09:52:35.105Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "f4f5298c-4eab-49a4-8f5f-dbc3b905a0b4",
-      "proofDigest": "e5872a376da6c7bdbcdad430fc4f279cc79f3bd70533e5accd7450eed0574620",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/c4c6c89986c34d6c5a16eceb197997c523db2f65/submissions/beiyi-degree32-variable-retained-pair",
-      "completedAt": "2026-11-23T09:20:41.391Z",
       "logArchived": true
     }
   ],
