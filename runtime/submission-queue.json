@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-c1bf77c3-7f3e-4dbb-bb42-c0d9e38323fc",
     "jobId": "c1bf77c3-7f3e-4dbb-bb42-c0d9e38323fc",
@@ -48,6 +48,25 @@
       }
     },
     {
+      "sandboxId": "boat-4924f972-61f1-427c-9d2d-875964155b1a",
+      "jobId": "4924f972-61f1-427c-9d2d-875964155b1a",
+      "proofDigest": "d709515751766c666bc6860a1a26834a5d8f78833a164e69e075acdd1903c013",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "c9525c1d73f3ae3583dbb666de2ee943b9d83c30e6011d9c15343a24603be86a",
+      "enqueuedAt": "2026-12-31T14:27:33.722Z",
+      "recoveredJobIds": [
+        "0ddb6dfa-fdcb-4b89-b569-2347ab20a2f6"
+      ],
+      "boat": {
+        "memoryReplayOf": "0ddb6dfa-fdcb-4b89-b569-2347ab20a2f6",
+        "retiredWorkerId": "cb_5b97b2ad-f1b0-4d89-a169-1497ab867b58",
+        "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
+        "track": "simple-or-double",
+        "previousRecordId": "low-moment-227-v2",
+        "issuedAt": 1798732903269
+      }
+    },
+    {
       "sandboxId": "boat-9ea37f22-4dea-4396-9f54-f55593b03e68",
       "jobId": "9ea37f22-4dea-4396-9f54-f55593b03e68",
       "proofDigest": "0388581f8bdad0adf2ddd5fea07340e1f3f5cdfa6d32e53d7201adb741f471a2",
@@ -73,28 +92,6 @@
         "track": "critical-line",
         "previousRecordId": "beiyi-spectral-237-t074",
         "issuedAt": 1798721795942
-      }
-    },
-    {
-      "sandboxId": "boat-0ddb6dfa-fdcb-4b89-b569-2347ab20a2f6",
-      "jobId": "0ddb6dfa-fdcb-4b89-b569-2347ab20a2f6",
-      "proofDigest": "d709515751766c666bc6860a1a26834a5d8f78833a164e69e075acdd1903c013",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "c9525c1d73f3ae3583dbb666de2ee943b9d83c30e6011d9c15343a24603be86a",
-      "enqueuedAt": "2026-12-31T14:27:33.722Z",
-      "boat": {
-        "setupLease": 1798727257258,
-        "retryAt": 1798727353255,
-        "assignedAt": 1798727263255,
-        "stagedAt": 1798727290982,
-        "allocationPinned": true,
-        "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
-        "track": "simple-or-double",
-        "previousRecordId": "low-moment-227-v2",
-        "issuedAt": 1798727253721,
-        "startedAt": 1798727257258,
-        "workerId": "cb_5b97b2ad-f1b0-4d89-a169-1497ab867b58",
-        "uploaded": true
       }
     },
     {
