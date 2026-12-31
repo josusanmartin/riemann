@@ -61,9 +61,10 @@
         "setupLease": 1798726411456,
         "retryAt": 1798726501456,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
-        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
+        "allocationPinned": true,
+        "baseCommitSha": "966840728a8cce00aefc130fa28ea147aa8080d5",
         "track": "critical-line",
-        "previousRecordId": "beiyi-spectral-237-t074",
+        "previousRecordId": "sharp-dyads-vii-237-grid-distinct-v1",
         "issuedAt": 1798718116911,
         "startedAt": 1798726411456
       }
