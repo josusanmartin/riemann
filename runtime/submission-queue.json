@@ -86,13 +86,15 @@
         "setupLease": 1798727257258,
         "retryAt": 1798727353255,
         "assignedAt": 1798727263255,
+        "stagedAt": 1798727290982,
         "allocationPinned": true,
         "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
         "track": "simple-or-double",
         "previousRecordId": "low-moment-227-v2",
         "issuedAt": 1798727253721,
         "startedAt": 1798727257258,
-        "workerId": "cb_5b97b2ad-f1b0-4d89-a169-1497ab867b58"
+        "workerId": "cb_5b97b2ad-f1b0-4d89-a169-1497ab867b58",
+        "uploaded": true
       }
     }
   ],
