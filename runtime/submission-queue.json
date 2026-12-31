@@ -59,14 +59,15 @@
       "enqueuedAt": "2026-12-31T11:55:16.912Z",
       "boat": {
         "setupLease": 1798726411456,
-        "retryAt": 1798726501456,
-        "setupIssue": "Waiting for the new record to reach the deployed verifier",
+        "retryAt": 1798726509393,
+        "assignedAt": 1798726419393,
         "allocationPinned": true,
         "baseCommitSha": "966840728a8cce00aefc130fa28ea147aa8080d5",
         "track": "critical-line",
         "previousRecordId": "sharp-dyads-vii-237-grid-distinct-v1",
         "issuedAt": 1798718116911,
-        "startedAt": 1798726411456
+        "startedAt": 1798726411456,
+        "workerId": "cb_65c54668-1a2a-4d68-a662-01e87337c226"
       }
     },
     {
