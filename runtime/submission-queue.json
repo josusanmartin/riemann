@@ -39,7 +39,10 @@
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-zeros",
         "previousRecordId": "beiyi-spectral-237-t074-simple",
-        "issuedAt": 1798716274762
+        "issuedAt": 1798716274762,
+        "startedAt": 1798726221833,
+        "setupLease": 1798726221833,
+        "retryAt": 1798726311833
       }
     },
     {
