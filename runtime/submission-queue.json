@@ -94,7 +94,10 @@
         "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
         "track": "second-moment",
         "previousRecordId": "batchelor-ig-227-second-moment-v1",
-        "issuedAt": 1798750622318
+        "issuedAt": 1798750622318,
+        "startedAt": 1798750625846,
+        "setupLease": 1798750625846,
+        "retryAt": 1798750715846
       }
     }
   ],
