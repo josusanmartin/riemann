@@ -29,61 +29,6 @@
   },
   "pending": [
     {
-      "sandboxId": "boat-6b7d752e-9812-4b5c-8860-6652b08d06a6",
-      "jobId": "6b7d752e-9812-4b5c-8860-6652b08d06a6",
-      "proofDigest": "0388581f8bdad0adf2ddd5fea07340e1f3f5cdfa6d32e53d7201adb741f471a2",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "d038bb865eb1b97f014ae3522f6028040edbf12ad3498ea3e9b9fbe7f1a75e7f",
-      "enqueuedAt": "2026-12-31T11:57:16.669Z",
-      "recoveredJobIds": [
-        "9ea37f22-4dea-4396-9f54-f55593b03e68"
-      ],
-      "boat": {
-        "memoryReplayOf": "9ea37f22-4dea-4396-9f54-f55593b03e68",
-        "retiredWorkerId": "cb_408d7341-5dc9-478c-8309-293bdb84b06f",
-        "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
-        "issuedAt": 1798738605207
-      }
-    },
-    {
-      "sandboxId": "boat-85608fb1-da51-49ff-8375-165dbf416865",
-      "jobId": "85608fb1-da51-49ff-8375-165dbf416865",
-      "proofDigest": "5cf04528e6f543b924ceb07aa0f69eedbca4d7e61d508782cd37b310f50ff30e",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "8401b925020a2fe9e67b480454bc2df74244a34272e5c46675eee073ad1923b0",
-      "enqueuedAt": "2026-12-31T18:12:29.727Z",
-      "boat": {
-        "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
-        "issuedAt": 1798740749727
-      }
-    },
-    {
-      "sandboxId": "boat-87db4325-6f28-4629-bf78-77f3949653f7",
-      "jobId": "87db4325-6f28-4629-bf78-77f3949653f7",
-      "proofDigest": "b45b9d570e71f6565cbe89fd6cc2706fb5cfb78f08777870d0b1a7b2edf352e6",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "91c1b827270652f22a756e010946a2a0ea0ad35fb96b677070468c749b74e491",
-      "enqueuedAt": "2026-12-31T20:53:36.718Z",
-      "boat": {
-        "setupLease": 1798750420879,
-        "retryAt": 1798750517777,
-        "assignedAt": 1798750427777,
-        "stagedAt": 1798750454029,
-        "allocationPinned": true,
-        "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-p22-hats-distinct",
-        "issuedAt": 1798750416718,
-        "startedAt": 1798750420879,
-        "workerId": "cb_4bda5bac-34da-49d4-97c2-34fccdd600b8",
-        "uploaded": true
-      }
-    },
-    {
       "sandboxId": "boat-5b9ce505-d12d-475b-9572-ceb17f2eb2e8",
       "jobId": "5b9ce505-d12d-475b-9572-ceb17f2eb2e8",
       "proofDigest": "5227a3fac4ed22e4c12b38d681d632b6daa9bc24c0895b66c8d881c689ec77d1",
@@ -103,6 +48,58 @@
         "startedAt": 1798750625846,
         "workerId": "cb_4d674889-88b6-42b0-bbb5-3e5de30a8ac4",
         "uploaded": true
+      }
+    },
+    {
+      "sandboxId": "boat-6b7d752e-9812-4b5c-8860-6652b08d06a6",
+      "jobId": "6b7d752e-9812-4b5c-8860-6652b08d06a6",
+      "proofDigest": "0388581f8bdad0adf2ddd5fea07340e1f3f5cdfa6d32e53d7201adb741f471a2",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "d038bb865eb1b97f014ae3522f6028040edbf12ad3498ea3e9b9fbe7f1a75e7f",
+      "enqueuedAt": "2026-12-31T11:57:16.669Z",
+      "recoveredJobIds": [
+        "9ea37f22-4dea-4396-9f54-f55593b03e68"
+      ],
+      "boat": {
+        "memoryReplayOf": "9ea37f22-4dea-4396-9f54-f55593b03e68",
+        "retiredWorkerId": "cb_408d7341-5dc9-478c-8309-293bdb84b06f",
+        "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
+        "track": "simple-zeros",
+        "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
+        "issuedAt": 1798738605207
+      }
+    },
+    {
+      "sandboxId": "boat-5359d076-6573-4420-b6b9-f1f9b3cefa08",
+      "jobId": "5359d076-6573-4420-b6b9-f1f9b3cefa08",
+      "proofDigest": "b45b9d570e71f6565cbe89fd6cc2706fb5cfb78f08777870d0b1a7b2edf352e6",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "91c1b827270652f22a756e010946a2a0ea0ad35fb96b677070468c749b74e491",
+      "enqueuedAt": "2026-12-31T20:53:36.718Z",
+      "recoveredJobIds": [
+        "87db4325-6f28-4629-bf78-77f3949653f7"
+      ],
+      "boat": {
+        "memoryReplayOf": "87db4325-6f28-4629-bf78-77f3949653f7",
+        "retiredWorkerId": "cb_4bda5bac-34da-49d4-97c2-34fccdd600b8",
+        "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
+        "track": "critical-line",
+        "previousRecordId": "knausgard-rh-p22-hats-distinct",
+        "issuedAt": 1798750791737
+      }
+    },
+    {
+      "sandboxId": "boat-85608fb1-da51-49ff-8375-165dbf416865",
+      "jobId": "85608fb1-da51-49ff-8375-165dbf416865",
+      "proofDigest": "5cf04528e6f543b924ceb07aa0f69eedbca4d7e61d508782cd37b310f50ff30e",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "8401b925020a2fe9e67b480454bc2df74244a34272e5c46675eee073ad1923b0",
+      "enqueuedAt": "2026-12-31T18:12:29.727Z",
+      "boat": {
+        "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
+        "track": "simple-zeros",
+        "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
+        "issuedAt": 1798740749727
       }
     }
   ],
