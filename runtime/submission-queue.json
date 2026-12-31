@@ -37,13 +37,12 @@
       "enqueuedAt": "2026-12-31T08:03:52.291Z",
       "boat": {
         "setupLease": 1798708347054,
-        "retryAt": 1798708437054,
+        "retryAt": 1798708365416,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
         "baseCommitSha": "d66ad0b6fa97adde90fe0b08fffd77846deefd85",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
-        "issuedAt": 1798704232291,
-        "startedAt": 1798708347054
+        "issuedAt": 1798704232291
       }
     },
     {
