@@ -13,14 +13,16 @@
     "boat": {
       "memoryReplayOf": "bddff475-d3ad-4b39-ad78-00ebca32bd9c",
       "setupLease": 1798738092595,
-      "retryAt": 1798738182595,
+      "retryAt": 1798738193324,
+      "assignedAt": 1798738103324,
       "retiredWorkerId": "cb_65c54668-1a2a-4d68-a662-01e87337c226",
       "allocationPinned": true,
       "baseCommitSha": "966840728a8cce00aefc130fa28ea147aa8080d5",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-vii-237-grid-distinct-v1",
       "issuedAt": 1798726786163,
-      "startedAt": 1798738092595
+      "startedAt": 1798738092595,
+      "workerId": "cb_b8290785-1157-4270-a2a7-e5d39422ec35"
     }
   },
   "pending": [
