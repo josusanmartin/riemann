@@ -16,6 +16,7 @@
       "retryAt": 1798696203779,
       "setupIssue": "Waiting for another verifier sandbox to stop",
       "retiredWorkerId": "cb_de159744-0bd9-4b09-84c4-4d26a0d3ab50",
+      "allocationPinned": true,
       "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
