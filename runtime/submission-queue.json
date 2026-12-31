@@ -36,13 +36,14 @@
       "submissionKey": "accc433ecf2f8f6ff8a4a9757e2469e4b36b24f2c45d7f0ca182047e40bd0d80",
       "enqueuedAt": "2026-12-31T02:58:06.904Z",
       "boat": {
+        "setupLease": 1798685894252,
+        "retryAt": 1798685984252,
+        "allocationPinned": true,
         "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
         "issuedAt": 1798685886903,
-        "startedAt": 1798685894252,
-        "setupLease": 1798685894252,
-        "retryAt": 1798685984252
+        "startedAt": 1798685894252
       }
     }
   ],
