@@ -100,13 +100,15 @@
         "setupLease": 1798724933913,
         "retryAt": 1798725030035,
         "assignedAt": 1798724940035,
+        "stagedAt": 1798724989858,
         "allocationPinned": true,
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-on-line",
         "previousRecordId": "simple-on-line:opening",
         "issuedAt": 1798724930720,
         "startedAt": 1798724933913,
-        "workerId": "cb_7c60d04a-3c90-4f49-b48c-23f05c763c23"
+        "workerId": "cb_7c60d04a-3c90-4f49-b48c-23f05c763c23",
+        "uploaded": true
       }
     }
   ],
