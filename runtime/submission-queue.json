@@ -91,13 +91,14 @@
       "submissionKey": "34693218b6280a65ca8e769b79ed9a1bb6afc1b2ec4dc56e3953a03581f57f27",
       "enqueuedAt": "2026-12-31T20:57:02.318Z",
       "boat": {
+        "setupLease": 1798750625846,
+        "retryAt": 1798750715846,
+        "allocationPinned": true,
         "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
         "track": "second-moment",
         "previousRecordId": "batchelor-ig-227-second-moment-v1",
         "issuedAt": 1798750622318,
-        "startedAt": 1798750625846,
-        "setupLease": 1798750625846,
-        "retryAt": 1798750715846
+        "startedAt": 1798750625846
       }
     }
   ],
