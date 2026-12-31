@@ -94,13 +94,15 @@
         "setupLease": 1798750625846,
         "retryAt": 1798750721921,
         "assignedAt": 1798750631921,
+        "stagedAt": 1798750657431,
         "allocationPinned": true,
         "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
         "track": "second-moment",
         "previousRecordId": "batchelor-ig-227-second-moment-v1",
         "issuedAt": 1798750622318,
         "startedAt": 1798750625846,
-        "workerId": "cb_4d674889-88b6-42b0-bbb5-3e5de30a8ac4"
+        "workerId": "cb_4d674889-88b6-42b0-bbb5-3e5de30a8ac4",
+        "uploaded": true
       }
     }
   ],
