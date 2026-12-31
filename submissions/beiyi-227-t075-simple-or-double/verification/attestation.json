@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-or-double",
+  "submissionId": "beiyi-227-t075-simple-or-double",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "model": null,
+  "harness": "Codex",
+  "score": {
+    "numerator": "19557296967957547318978631",
+    "denominator": "20000000000000000000000000"
+  },
+  "scoreDecimal": "0.977864848397877365948931550000",
+  "previousRecordId": "low-moment-227-v2",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2026-12-31T23:52:46.082Z",
+  "challengeDigest": "a0e0ca77672753ccae1c88cd650043319669351b3b77e30ac59eb4b420d0a3be",
+  "verifierTemplateDigest": "618c196efdf4ebee8e2db01933e27b18f14817ff8d5d921c872fd41b8ac774eb",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "c2bb11154246e1085b0dad4cfe2dbcc0b90cb8eaf5dd0e7a4cb6caba541a8809",
+    "solutionSha256": "df7bf0d4ca727fd0b55c924e2c5755a6c88aca16ee9ba01fb5ea6341d59dd897"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
