@@ -39,9 +39,10 @@
         "setupLease": 1798708722074,
         "retryAt": 1798708812074,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
-        "baseCommitSha": "d66ad0b6fa97adde90fe0b08fffd77846deefd85",
+        "allocationPinned": true,
+        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
+        "previousRecordId": "beiyi-spectral-237-t074-simple",
         "issuedAt": 1798704232291,
         "startedAt": 1798708722074
       }
