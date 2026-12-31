@@ -27,14 +27,15 @@
       "enqueuedAt": "2026-12-31T10:26:12.290Z",
       "boat": {
         "setupLease": 1798715892603,
-        "retryAt": 1798715982603,
-        "setupIssue": "Waiting for another verifier sandbox to stop",
+        "retryAt": 1798715990464,
+        "assignedAt": 1798715900464,
         "allocationPinned": true,
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-zeros",
         "previousRecordId": "beiyi-spectral-237-t074-simple",
         "issuedAt": 1798712772290,
-        "startedAt": 1798715892603
+        "startedAt": 1798715892603,
+        "workerId": "cb_69db370b-d162-4f39-bf50-02756b1e0134"
       }
     }
   ],
