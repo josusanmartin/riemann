@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "beiyi-spectral-237-t074",
+  "track": "critical-line",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "score": {
+    "numerator": "85763258327853737027295633606751404567559744657098446515197519909",
+    "denominator": "100000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Extends N Thomson’s Sharp Dyads VI Distinct v3, based on Kristian Muri Knausgård’s two-level hats. The certificate adjusts three correction weights and increases one m2 factor entry from 108596 to 108597. It retains the verification structure and gives the same improved rational lower bound on both height intervals under RH.",
+  "method": "Refinement of three correction weights and one integer entry of the m2 factor in the 237-coordinate spectral certificate.",
+  "model": null,
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
