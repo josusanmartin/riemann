@@ -72,7 +72,10 @@
         "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-p22-hats-distinct",
-        "issuedAt": 1798750416718
+        "issuedAt": 1798750416718,
+        "startedAt": 1798750420879,
+        "setupLease": 1798750420879,
+        "retryAt": 1798750510879
       }
     }
   ],
