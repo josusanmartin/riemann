@@ -27,12 +27,12 @@
       "enqueuedAt": "2026-12-31T10:26:12.290Z",
       "boat": {
         "setupLease": 1798715870446,
-        "retryAt": 1798715960446,
+        "retryAt": 1798715883505,
+        "setupIssue": "Waiting for another verifier sandbox to stop",
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-zeros",
         "previousRecordId": "beiyi-spectral-237-t074-simple",
-        "issuedAt": 1798712772290,
-        "startedAt": 1798715870446
+        "issuedAt": 1798712772290
       }
     }
   ],
