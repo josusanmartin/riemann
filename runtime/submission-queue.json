@@ -98,6 +98,20 @@
         "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
         "issuedAt": 1798740749727
       }
+    },
+    {
+      "sandboxId": "boat-cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad",
+      "jobId": "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad",
+      "proofDigest": "ca0449090278d267eea9c743d791dc48f15785566304b515f4ae9c7ae39f575e",
+      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
+      "submissionKey": "9f3d788d3d1c6ccd82335d014341f9481f0a1c7663d68b7b061c9affb8993fee",
+      "enqueuedAt": "2026-12-31T23:17:28.699Z",
+      "boat": {
+        "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
+        "track": "simple-or-double",
+        "previousRecordId": "low-moment-227-v2",
+        "issuedAt": 1798759048699
+      }
     }
   ],
   "completed": [
@@ -3584,7 +3598,7 @@
       "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 2,
       "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 2,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 5,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 4
+      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 5
     }
   }
 }
