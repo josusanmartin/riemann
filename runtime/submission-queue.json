@@ -11,6 +11,7 @@
       "setupLease": 1798715903283,
       "retryAt": 1798715993283,
       "setupIssue": "Waiting for another verifier sandbox to stop",
+      "allocationPinned": true,
       "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
       "track": "critical-line",
       "previousRecordId": "beiyi-spectral-237-t074",
