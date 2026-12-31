@@ -15,6 +15,7 @@
       "setupLease": 1798696113779,
       "retryAt": 1798696210222,
       "assignedAt": 1798696120222,
+      "stagedAt": 1798696143556,
       "retiredWorkerId": "cb_de159744-0bd9-4b09-84c4-4d26a0d3ab50",
       "allocationPinned": true,
       "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
@@ -22,7 +23,8 @@
       "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
       "issuedAt": 1798686296483,
       "startedAt": 1798696113779,
-      "workerId": "cb_ce3d6851-f385-4c1f-86a2-0be6e8325592"
+      "workerId": "cb_ce3d6851-f385-4c1f-86a2-0be6e8325592",
+      "uploaded": true
     }
   },
   "pending": [],
