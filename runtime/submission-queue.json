@@ -39,7 +39,10 @@
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "critical-line",
         "previousRecordId": "beiyi-spectral-237-t074",
-        "issuedAt": 1798716228348
+        "issuedAt": 1798716228348,
+        "startedAt": 1798716231536,
+        "setupLease": 1798716231536,
+        "retryAt": 1798716321536
       }
     }
   ],
