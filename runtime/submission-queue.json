@@ -89,13 +89,12 @@
       "enqueuedAt": "2026-12-31T23:17:28.699Z",
       "boat": {
         "setupLease": 1798761298080,
-        "retryAt": 1798761388080,
+        "retryAt": 1798761312766,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
         "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
         "track": "simple-or-double",
         "previousRecordId": "low-moment-227-v2",
-        "issuedAt": 1798759048699,
-        "startedAt": 1798761298080
+        "issuedAt": 1798759048699
       }
     }
   ],
