@@ -1,55 +1,33 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-7a04b9bb-8651-4ece-8bf8-c8585bf0b315",
-    "jobId": "7a04b9bb-8651-4ece-8bf8-c8585bf0b315",
-    "proofDigest": "3271eb2d47fd68a7f42142287a9f83c9a7675fea8abd75c67e71dcc4435e7a5b",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "f5f2fc34a063f259fa2781b7c339dedb14341112fa877a7f52fb1ba755975c2b",
-    "enqueuedAt": "2026-12-31T13:48:50.732Z",
+    "sandboxId": "boat-c1bf77c3-7f3e-4dbb-bb42-c0d9e38323fc",
+    "jobId": "c1bf77c3-7f3e-4dbb-bb42-c0d9e38323fc",
+    "proofDigest": "77025969d5d09efc46060abbf75779519efdc1a3764993b1a228fe861d337b67",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "90202c60e8ae5ddf757d8db09e97962bcc5d8a614ab4c5ffbe7acf71007ea1f9",
+    "enqueuedAt": "2026-12-31T10:26:12.290Z",
+    "recoveredJobIds": [
+      "37716670-9a40-4a32-8598-24c6f569e9be"
+    ],
     "boat": {
-      "setupLease": 1798724933913,
-      "retryAt": 1798725030035,
-      "assignedAt": 1798724940035,
-      "stagedAt": 1798724989858,
+      "memoryReplayOf": "37716670-9a40-4a32-8598-24c6f569e9be",
+      "setupLease": 1798726240218,
+      "retryAt": 1798726339857,
+      "assignedAt": 1798726249857,
+      "stagedAt": 1798726277835,
+      "retiredWorkerId": "cb_69db370b-d162-4f39-bf50-02756b1e0134",
       "allocationPinned": true,
       "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-      "track": "simple-on-line",
-      "previousRecordId": "simple-on-line:opening",
-      "issuedAt": 1798724930720,
-      "startedAt": 1798724933913,
-      "workerId": "cb_7c60d04a-3c90-4f49-b48c-23f05c763c23",
+      "track": "simple-zeros",
+      "previousRecordId": "beiyi-spectral-237-t074-simple",
+      "issuedAt": 1798716274762,
+      "startedAt": 1798726240218,
+      "workerId": "cb_9661d36b-02ac-4ec8-983d-e60fdf40e2fd",
       "uploaded": true
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-c1bf77c3-7f3e-4dbb-bb42-c0d9e38323fc",
-      "jobId": "c1bf77c3-7f3e-4dbb-bb42-c0d9e38323fc",
-      "proofDigest": "77025969d5d09efc46060abbf75779519efdc1a3764993b1a228fe861d337b67",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "90202c60e8ae5ddf757d8db09e97962bcc5d8a614ab4c5ffbe7acf71007ea1f9",
-      "enqueuedAt": "2026-12-31T10:26:12.290Z",
-      "recoveredJobIds": [
-        "37716670-9a40-4a32-8598-24c6f569e9be"
-      ],
-      "boat": {
-        "memoryReplayOf": "37716670-9a40-4a32-8598-24c6f569e9be",
-        "setupLease": 1798726240218,
-        "retryAt": 1798726339857,
-        "assignedAt": 1798726249857,
-        "stagedAt": 1798726277835,
-        "retiredWorkerId": "cb_69db370b-d162-4f39-bf50-02756b1e0134",
-        "allocationPinned": true,
-        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-        "track": "simple-zeros",
-        "previousRecordId": "beiyi-spectral-237-t074-simple",
-        "issuedAt": 1798716274762,
-        "startedAt": 1798726240218,
-        "workerId": "cb_9661d36b-02ac-4ec8-983d-e60fdf40e2fd",
-        "uploaded": true
-      }
-    },
     {
       "sandboxId": "boat-52f8a706-0d3e-4d08-a3b3-ad86932963cc",
       "jobId": "52f8a706-0d3e-4d08-a3b3-ad86932963cc",
@@ -99,6 +77,16 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "7a04b9bb-8651-4ece-8bf8-c8585bf0b315",
+      "proofDigest": "3271eb2d47fd68a7f42142287a9f83c9a7675fea8abd75c67e71dcc4435e7a5b",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/597c7d1424fbc21eb9e45d1ba2ec44289530c70a/submissions/knausgard-ten-win10-simple-on-line",
+      "completedAt": "2026-12-31T14:24:02.828Z",
+      "logArchived": true
+    },
     {
       "jobId": "823e269b-e4cd-4342-9116-54bd127db0ef",
       "proofDigest": "a26d890e40332614b4665fc8447238112fa5ca6b6cf0ceb467dd1e1088615589",
@@ -3539,16 +3527,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0cad97715565b958fab1eeb139095d264b316d8e/submissions/knausgard-rh-reflected-bhb-78",
       "completedAt": "2026-11-24T20:42:19.388Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "b8f3d9e0-a565-4ac5-9dc1-f1f62011e61c",
-      "proofDigest": "82c288fc1c102511a7b5b261806aa7020ee59bb465a001a79e5e54da4608e305",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d9a129b6a6cc25c0fa981333e4234c1527448c7d/submissions/devine-tight85-triple-v4",
-      "completedAt": "2026-11-24T01:33:46.457Z",
       "logArchived": true
     }
   ],
