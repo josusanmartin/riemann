@@ -4060,5 +4060,31 @@
     "proofUrl": "https://github.com/josusanmartin/riemann/blob/597c7d1424fbc21eb9e45d1ba2ec44289530c70a/submissions/knausgard-ten-win10-simple-on-line/proof/Solution.lean",
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. Improves the board's opening threshold 1669159/2478195, the author's Theorem 1.3 (arXiv:2610.08965), by 1.01e-4. Retargets the author's own kernel-verified critical-line entry knausgard-ten-win10-lp (ten-point WCert certificate with the 16-harmonic cosine window and the weights jointly re-optimised by cutting-plane LP) from N0star to N0simple, without RH: its final step already proved the N0simple bound before lifting it to N0star. Two rewrites ported to Lean 4.35 / Mathlib 56a0058; certificate, window and all notices unchanged. win10-lp is derived from Bei Yi's beiyi-ten-d250-t022 and builds on Rishi Khan (TEN), Samuel Lavery's agent team (OpethN/am-cert/bridge-port), R. Arun Chandru (master-of-puppets), Yuhang Shi, ajp88, AMTOPA, Zero Forge/cafeai (zfNat64), Zeta Lab (Thomas Lince), Ainta, typh, dani-ani0, Gebendorfer (Lemma 3.3), Anthropic (Zeta23) and the author's arXiv:2609.33043 and arXiv:2610.08965."
+  },
+  {
+    "id": "sharp-dyads-vii-237-grid-simple-v1",
+    "track": "simple-zeros",
+    "date": "2026-12-31",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified simple-zero bound 0.715265170401858760490052818047",
+    "method": "Sharp Dyads VII, 237-coordinate Gram factor refinement",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.715265170401858760490052818047",
+    "scorePercent": "71.5265170401858760490052818047",
+    "exactRational": {
+      "numerator": "715265170401858760490052818047010865972963979907690242098672559343885084446225702260312918241097587067706645961768289991109051670017855543225538196170904321390959106858536185024807466395791174988824",
+      "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(715265170401858760490052818047010865972963979907690242098672559343885084446225702260312918241097587067706645961768289991109051670017855543225538196170904321390959106858536185024807466395791174988824 : ℝ) / 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/6e84de7abf10a7c3bfb81ce26ba813a85bcc5423/submissions/sharp-dyads-vii-237-grid-simple-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/6e84de7abf10a7c3bfb81ce26ba813a85bcc5423/submissions/sharp-dyads-vii-237-grid-simple-v1/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Starting from Bei Yi’s beiyi-spectral-237-t074-simple refinement of Sharp Dyads VI and K. M. Knausgård’s two-level hats, a discrete search changes 2,050 signed Gram factor entries by one grid step in Z2, Z3 and m2. The residual witnesses and bound are recomputed with exact arithmetic. The counting inequality transfers the distinct bound to simple zeros on both intervals.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
