@@ -12,14 +12,15 @@
     ],
     "boat": {
       "memoryReplayOf": "f9c53b1f-ab49-49bf-8969-8b161a79efd8",
+      "setupLease": 1798684317696,
+      "retryAt": 1798684407696,
       "retiredWorkerId": "cb_cd6fdd5c-bcaa-423b-9712-58acf71d4199",
+      "allocationPinned": true,
       "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-vi-237-spectral-distinct-v3",
       "issuedAt": 1798684314556,
-      "startedAt": 1798684317696,
-      "setupLease": 1798684317696,
-      "retryAt": 1798684407696
+      "startedAt": 1798684317696
     }
   },
   "pending": [],
