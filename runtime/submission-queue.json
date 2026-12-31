@@ -111,6 +111,20 @@
         "startedAt": 1798713633453,
         "workerId": "cb_4e6927c7-f276-4808-9732-6db22adc057b"
       }
+    },
+    {
+      "sandboxId": "boat-8ebc6c72-b9ee-451e-a69d-75091fdc2dab",
+      "jobId": "8ebc6c72-b9ee-451e-a69d-75091fdc2dab",
+      "proofDigest": "dfe57abbed7a53cb6a4d4edbad7f9dfc65b2a61af26c92925fbf097feba238e3",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "1a26841cb21308bde70af9a007c44a06cd5fefde9792ab1fb25e1e75afa514f9",
+      "enqueuedAt": "2026-12-31T10:40:29.009Z",
+      "boat": {
+        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
+        "track": "second-moment",
+        "previousRecordId": "batchelor-ig-227-second-moment-v1",
+        "issuedAt": 1798713629009
+      }
     }
   ],
   "completed": [
@@ -3530,7 +3544,7 @@
   "daily": {
     "day": "2026-12-31",
     "attempts": {
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 3,
+      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 4,
       "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 1,
       "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 2,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2
