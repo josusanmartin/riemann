@@ -36,14 +36,16 @@
       "boat": {
         "memoryReplayOf": "f8c773e5-6eab-4aa2-9533-b7bc27769b95",
         "setupLease": 1798716231536,
-        "retryAt": 1798716321536,
+        "retryAt": 1798716328200,
+        "assignedAt": 1798716238200,
         "retiredWorkerId": "cb_bb2b1a0f-f58f-4ddf-9e63-0fafcda6e9de",
         "allocationPinned": true,
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "critical-line",
         "previousRecordId": "beiyi-spectral-237-t074",
         "issuedAt": 1798716228348,
-        "startedAt": 1798716231536
+        "startedAt": 1798716231536,
+        "workerId": "cb_94e169b1-9062-4959-b377-588b46febe93"
       }
     }
   ],
