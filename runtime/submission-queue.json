@@ -39,6 +39,7 @@
         "retryAt": 1798726330218,
         "setupIssue": "Waiting for another verifier sandbox to stop",
         "retiredWorkerId": "cb_69db370b-d162-4f39-bf50-02756b1e0134",
+        "allocationPinned": true,
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-zeros",
         "previousRecordId": "beiyi-spectral-237-t074-simple",
