@@ -53,13 +53,14 @@
       "submissionKey": "d038bb865eb1b97f014ae3522f6028040edbf12ad3498ea3e9b9fbe7f1a75e7f",
       "enqueuedAt": "2026-12-31T11:57:16.669Z",
       "boat": {
-        "setupLease": 1798738104565,
-        "retryAt": 1798738120687,
+        "setupLease": 1798738123248,
+        "retryAt": 1798738213248,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
         "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
         "track": "simple-zeros",
         "previousRecordId": "beiyi-spectral-237-t074-simple",
-        "issuedAt": 1798718236668
+        "issuedAt": 1798718236668,
+        "startedAt": 1798738123248
       }
     },
     {
