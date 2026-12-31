@@ -1,52 +1,25 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 3,
   "active": {
-    "sandboxId": "boat-52f8a706-0d3e-4d08-a3b3-ad86932963cc",
-    "jobId": "52f8a706-0d3e-4d08-a3b3-ad86932963cc",
-    "proofDigest": "7d4e0589c6e4edafbb2426f968b0b58f542bfe3eacced7bfb86a7811df9056d7",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "06602d24b64faa88b3b30926ca61d50d9227e6ff7380e86b22920e352848000f",
-    "enqueuedAt": "2026-12-31T11:55:16.912Z",
+    "sandboxId": "boat-4924f972-61f1-427c-9d2d-875964155b1a",
+    "jobId": "4924f972-61f1-427c-9d2d-875964155b1a",
+    "proofDigest": "d709515751766c666bc6860a1a26834a5d8f78833a164e69e075acdd1903c013",
+    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+    "submissionKey": "c9525c1d73f3ae3583dbb666de2ee943b9d83c30e6011d9c15343a24603be86a",
+    "enqueuedAt": "2026-12-31T14:27:33.722Z",
     "recoveredJobIds": [
-      "bddff475-d3ad-4b39-ad78-00ebca32bd9c"
+      "0ddb6dfa-fdcb-4b89-b569-2347ab20a2f6"
     ],
     "boat": {
-      "memoryReplayOf": "bddff475-d3ad-4b39-ad78-00ebca32bd9c",
-      "setupLease": 1798738092595,
-      "retryAt": 1798738193324,
-      "assignedAt": 1798738103324,
-      "stagedAt": 1798738143516,
-      "retiredWorkerId": "cb_65c54668-1a2a-4d68-a662-01e87337c226",
-      "allocationPinned": true,
-      "baseCommitSha": "966840728a8cce00aefc130fa28ea147aa8080d5",
-      "track": "critical-line",
-      "previousRecordId": "sharp-dyads-vii-237-grid-distinct-v1",
-      "issuedAt": 1798726786163,
-      "startedAt": 1798738092595,
-      "workerId": "cb_b8290785-1157-4270-a2a7-e5d39422ec35",
-      "uploaded": true
+      "memoryReplayOf": "0ddb6dfa-fdcb-4b89-b569-2347ab20a2f6",
+      "retiredWorkerId": "cb_5b97b2ad-f1b0-4d89-a169-1497ab867b58",
+      "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
+      "track": "simple-or-double",
+      "previousRecordId": "low-moment-227-v2",
+      "issuedAt": 1798732903269
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-4924f972-61f1-427c-9d2d-875964155b1a",
-      "jobId": "4924f972-61f1-427c-9d2d-875964155b1a",
-      "proofDigest": "d709515751766c666bc6860a1a26834a5d8f78833a164e69e075acdd1903c013",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "c9525c1d73f3ae3583dbb666de2ee943b9d83c30e6011d9c15343a24603be86a",
-      "enqueuedAt": "2026-12-31T14:27:33.722Z",
-      "recoveredJobIds": [
-        "0ddb6dfa-fdcb-4b89-b569-2347ab20a2f6"
-      ],
-      "boat": {
-        "memoryReplayOf": "0ddb6dfa-fdcb-4b89-b569-2347ab20a2f6",
-        "retiredWorkerId": "cb_5b97b2ad-f1b0-4d89-a169-1497ab867b58",
-        "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
-        "track": "simple-or-double",
-        "previousRecordId": "low-moment-227-v2",
-        "issuedAt": 1798732903269
-      }
-    },
     {
       "sandboxId": "boat-6b7d752e-9812-4b5c-8860-6652b08d06a6",
       "jobId": "6b7d752e-9812-4b5c-8860-6652b08d06a6",
@@ -110,6 +83,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "52f8a706-0d3e-4d08-a3b3-ad86932963cc",
+      "proofDigest": "7d4e0589c6e4edafbb2426f968b0b58f542bfe3eacced7bfb86a7811df9056d7",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b6a360a79b5d2029233b4a70bc15c328aa15979c/submissions/knausgard-rh-p22-hats-distinct",
+      "completedAt": "2026-12-31T20:14:34.140Z",
+      "recoveredJobIds": [
+        "bddff475-d3ad-4b39-ad78-00ebca32bd9c"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "bddff475-d3ad-4b39-ad78-00ebca32bd9c"
+    },
     {
       "jobId": "c1bf77c3-7f3e-4dbb-bb42-c0d9e38323fc",
       "proofDigest": "77025969d5d09efc46060abbf75779519efdc1a3764993b1a228fe861d337b67",
@@ -3555,16 +3542,6 @@
       "message": "Boat worker provisioning expired.",
       "evidenceUrl": null,
       "completedAt": "2026-11-25T14:16:01.438Z"
-    },
-    {
-      "jobId": "8feed4da-3f8e-4569-89df-e8743a84b886",
-      "proofDigest": "5ee63052a2c0cbf469fbc19007f784ae6e33daf25c00eb96f41e895810555fda",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d897b552a3f5eb467d3372b482a6f44a2707b00d/submissions/beiyi-reflected-moment-t055",
-      "completedAt": "2026-11-25T07:06:28.176Z",
-      "logArchived": true
     }
   ],
   "daily": {
