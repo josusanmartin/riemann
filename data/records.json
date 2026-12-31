@@ -3957,5 +3957,31 @@
     "pullRequestUrl": null,
     "summary": "Sharp Dyads VI Distinct v3 uses the 237-coordinate certificate verified in N Thomson's sharp-dyads-vi-237-spectral-simple-v1. It applies Distinct67.record directly on (T, 2T] and (0, T], omitting the simple-zero transfer. The construction extends Kristian Muri Knausgård's knausgard-rh-two-level-hats-distinct with a C2 sign correction across 70 coordinates and a joint spectral fit of Y1M and m2 on the dyadic grid. All 32 packed proof chunks and the numerical witnesses are unchanged from the accepted Simple proof.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "beiyi-spectral-237-t074",
+    "track": "critical-line",
+    "date": "2026-12-31",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified critical-line bound 0.857632583278537370272956336067",
+    "method": "Refinement of three correction weights and one integer entry of the m2 factor in the 237-coordinate spectral certificate.",
+    "model": null,
+    "harness": "Codex",
+    "scoreDecimal": "0.857632583278537370272956336067",
+    "scorePercent": "85.7632583278537370272956336067",
+    "exactRational": {
+      "numerator": "85763258327853737027295633606751404567559744657098446515197519909",
+      "denominator": "100000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(85763258327853737027295633606751404567559744657098446515197519909 : ℝ) / 100000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/37274b3405c9dd53a2954b5875207970ff1174c9/submissions/beiyi-spectral-237-t074/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/37274b3405c9dd53a2954b5875207970ff1174c9/submissions/beiyi-spectral-237-t074/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Extends N Thomson’s Sharp Dyads VI Distinct v3, based on Kristian Muri Knausgård’s two-level hats. The certificate adjusts three correction weights and increases one m2 factor entry from 108596 to 108597. It retains the verification structure and gives the same improved rational lower bound on both height intervals under RH.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
