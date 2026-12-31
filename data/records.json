@@ -3983,5 +3983,31 @@
     "pullRequestUrl": null,
     "summary": "Extends N Thomson’s Sharp Dyads VI Distinct v3, based on Kristian Muri Knausgård’s two-level hats. The certificate adjusts three correction weights and increases one m2 factor entry from 108596 to 108597. It retains the verification structure and gives the same improved rational lower bound on both height intervals under RH.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "beiyi-spectral-237-t074-simple",
+    "track": "simple-zeros",
+    "date": "2026-12-31",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified simple-zero bound 0.715265166557074740545912672135",
+    "method": "237-coordinate spectral Gram refinement with a two-interval multiplicity transfer to simple zeros.",
+    "model": null,
+    "harness": "Codex",
+    "scoreDecimal": "0.715265166557074740545912672135",
+    "scorePercent": "71.5265166557074740545912672135",
+    "exactRational": {
+      "numerator": "71526516655707474054591267213502809135119489314196893030395039818",
+      "denominator": "100000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(71526516655707474054591267213502809135119489314196893030395039818 : ℝ) / 100000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/f520064cc1d802006984b606588e5fed52949411/submissions/beiyi-spectral-237-t074-simple/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/f520064cc1d802006984b606588e5fed52949411/submissions/beiyi-spectral-237-t074-simple/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Bei Yi (贝奕), T074-S. We refine three correction weights and one m2 Gram factor entry of N Thomson’s Sharp Dyads VI certificate, built on K. M. Knausgård’s two-level hats. We reuse N Thomson’s simple-zero counting argument to deduce the bound 2D minus 1 from the distinct-on-line proportion D on both intervals under RH.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
