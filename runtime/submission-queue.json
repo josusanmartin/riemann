@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-4924f972-61f1-427c-9d2d-875964155b1a",
     "jobId": "4924f972-61f1-427c-9d2d-875964155b1a",
@@ -46,23 +46,6 @@
       }
     },
     {
-      "sandboxId": "boat-cbaa2b0b-a5f6-43b1-a35d-0da2a1d304f4",
-      "jobId": "cbaa2b0b-a5f6-43b1-a35d-0da2a1d304f4",
-      "proofDigest": "77760b5478dd578209af707c7ab3a24f76311645407df976039f8c4e8ce55a8f",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "ba00ce8b13cbe57b2f1e063ab1ec8d3430e7c07a55ea04fb4357337d49baa86b",
-      "enqueuedAt": "2026-12-31T15:13:50.306Z",
-      "boat": {
-        "baseCommitSha": "2f85924653b7166917e957e6fc5973540a1ea119",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-vii-237-grid-distinct-v1",
-        "issuedAt": 1798730030306,
-        "startedAt": 1798748101594,
-        "setupLease": 1798748101594,
-        "retryAt": 1798748191594
-      }
-    },
-    {
       "sandboxId": "boat-85608fb1-da51-49ff-8375-165dbf416865",
       "jobId": "85608fb1-da51-49ff-8375-165dbf416865",
       "proofDigest": "5cf04528e6f543b924ceb07aa0f69eedbca4d7e61d508782cd37b310f50ff30e",
@@ -78,6 +61,23 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "cbaa2b0b-a5f6-43b1-a35d-0da2a1d304f4",
+      "proofDigest": "77760b5478dd578209af707c7ab3a24f76311645407df976039f8c4e8ce55a8f",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-31T20:15:06.328Z"
+    },
     {
       "jobId": "0e81752a-2f67-4bcf-8326-43860dfb7f8f",
       "proofDigest": "9303e25a9b7261a266243f008aa18d6fb024b7c13d02a089134d8a42ed7e9b0e",
@@ -3534,16 +3534,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-26T03:50:54.617Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "29c32699-9012-4a88-91f1-c7857c5ad012",
-      "proofDigest": "ddbfead69878f56c4b73429bd912f5c3030839019d94a729636c95dc924a14df",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/d4d280813d0b4f2a8fbb89229755b24f1dfee63e/submissions/knausgard-rh-reflected-kernel-8542",
-      "completedAt": "2026-11-25T17:42:07.033Z",
       "logArchived": true
     }
   ],
