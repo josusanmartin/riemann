@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-vii-237-grid-simple-v1",
+  "track": "simple-zeros",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "715265170401858760490052818047010865972963979907690242098672559343885084446225702260312918241097587067706645961768289991109051670017855543225538196170904321390959106858536185024807466395791174988824",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Starting from Bei Yi’s beiyi-spectral-237-t074-simple refinement of Sharp Dyads VI and K. M. Knausgård’s two-level hats, a discrete search changes 2,050 signed Gram factor entries by one grid step in Z2, Z3 and m2. The residual witnesses and bound are recomputed with exact arithmetic. The counting inequality transfers the distinct bound to simple zeros on both intervals.",
+  "method": "Sharp Dyads VII, 237-coordinate Gram factor refinement",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
