@@ -13,15 +13,16 @@
     "boat": {
       "memoryReplayOf": "e8d84fba-92fd-4b74-a4be-5cd4f2ece7a1",
       "setupLease": 1798696113779,
-      "retryAt": 1798696203779,
-      "setupIssue": "Waiting for another verifier sandbox to stop",
+      "retryAt": 1798696210222,
+      "assignedAt": 1798696120222,
       "retiredWorkerId": "cb_de159744-0bd9-4b09-84c4-4d26a0d3ab50",
       "allocationPinned": true,
       "baseCommitSha": "24c1cdb87d183d7fb120dd872c3c76f2f941f309",
       "track": "simple-zeros",
       "previousRecordId": "sharp-dyads-vi-237-spectral-simple-v1",
       "issuedAt": 1798686296483,
-      "startedAt": 1798696113779
+      "startedAt": 1798696113779,
+      "workerId": "cb_ce3d6851-f385-4c1f-86a2-0be6e8325592"
     }
   },
   "pending": [],
