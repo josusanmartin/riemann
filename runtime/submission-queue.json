@@ -1,25 +1,17 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-722a3a52-2634-48e1-83c1-f0e531b11c47",
-    "jobId": "722a3a52-2634-48e1-83c1-f0e531b11c47",
-    "proofDigest": "261bd0fab5f4c7d5010a62590ad4c76f1f9c6e3c373ba5bebe3098d22cc328a1",
-    "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
-    "submissionKey": "c3340ad1e524e8f345bab5920201ea0498640fa204255f56a1c8dc25eb3a0f0f",
-    "enqueuedAt": "2026-12-31T08:03:52.291Z",
+    "sandboxId": "boat-f8c773e5-6eab-4aa2-9533-b7bc27769b95",
+    "jobId": "f8c773e5-6eab-4aa2-9533-b7bc27769b95",
+    "proofDigest": "a26d890e40332614b4665fc8447238112fa5ca6b6cf0ceb467dd1e1088615589",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "9cf9af23edb8eebe26266ba6faf349c7e4beebcd0afa6c2004b346cda51fe0c0",
+    "enqueuedAt": "2026-12-31T10:26:08.604Z",
     "boat": {
-      "setupLease": 1798708722074,
-      "retryAt": 1798708824806,
-      "assignedAt": 1798708734806,
-      "stagedAt": 1798708761256,
-      "allocationPinned": true,
       "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-      "track": "simple-zeros",
-      "previousRecordId": "beiyi-spectral-237-t074-simple",
-      "issuedAt": 1798704232291,
-      "startedAt": 1798708722074,
-      "workerId": "cb_59c8eb4b-de99-43cf-a428-8f0d27fa4884",
-      "uploaded": true
+      "track": "critical-line",
+      "previousRecordId": "beiyi-spectral-237-t074",
+      "issuedAt": 1798712768604
     }
   },
   "pending": [
@@ -36,23 +28,27 @@
         "previousRecordId": "beiyi-spectral-237-t074-simple",
         "issuedAt": 1798712772290
       }
-    },
-    {
-      "sandboxId": "boat-f8c773e5-6eab-4aa2-9533-b7bc27769b95",
-      "jobId": "f8c773e5-6eab-4aa2-9533-b7bc27769b95",
-      "proofDigest": "a26d890e40332614b4665fc8447238112fa5ca6b6cf0ceb467dd1e1088615589",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "9cf9af23edb8eebe26266ba6faf349c7e4beebcd0afa6c2004b346cda51fe0c0",
-      "enqueuedAt": "2026-12-31T10:26:08.604Z",
-      "boat": {
-        "baseCommitSha": "53ef713406ac6b073cbe73abdf9f9ef91e4799f9",
-        "track": "critical-line",
-        "previousRecordId": "beiyi-spectral-237-t074",
-        "issuedAt": 1798712768604
-      }
     }
   ],
   "completed": [
+    {
+      "jobId": "722a3a52-2634-48e1-83c1-f0e531b11c47",
+      "proofDigest": "261bd0fab5f4c7d5010a62590ad4c76f1f9c6e3c373ba5bebe3098d22cc328a1",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Worker stopped before returning a verdict",
+        "detail": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+        "action": "Check the recorded output or send the proof digest to the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2026-12-31T11:17:36.790Z",
+      "logArchived": true
+    },
     {
       "jobId": "dfb65bc1-ff9f-40e5-981d-31b132c110d5",
       "proofDigest": "23eae5bb071a3c5c287116f27b2f8d3a5b7e3f077a4261e1ff7b59a592cf04b0",
@@ -3481,16 +3477,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/b29b1e00a36282fdfcaa5fcca777c195605def19/submissions/devine-tight85-triple-v3",
       "completedAt": "2026-11-23T21:00:47.226Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "65ee25ec-e135-481c-afc5-e7ca72833707",
-      "proofDigest": "103ba2d3b77de11de00c2fed8d3a79111644727fe9592b38b3f4c7abc2141c4c",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/c9090d08839b5577835f2470d287a1874038d9e6/submissions/knausgard-rh-bui-heath-brown-deg40",
-      "completedAt": "2026-11-23T15:42:43.647Z",
       "logArchived": true
     }
   ],
