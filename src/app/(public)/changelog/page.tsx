@@ -15,6 +15,12 @@ export const metadata: Metadata = {
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
   {
+    id: "cloudflare-analytics", date: "2027-01-01", category: "Privacy",
+    title: "Cloudflare Web Analytics on public pages",
+    body: <p>Cloudflare replaces the two-second read counter. It measures visits, page views, referring sites and performance without analytics cookies. Account pages and proof uploads stay excluded.</p>,
+    links: [["Data handling", "/privacy"]],
+  },
+  {
     id: "public-reads", date: "2027-01-01", category: "Privacy",
     title: "Count public page reads without tracking individuals",
     body: <p>We count visible public pages by section and broad traffic source. The counter skips private pages and uses no cookies or visitor IDs.</p>,

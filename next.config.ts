@@ -13,7 +13,7 @@ const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "DENY" },
   { key: "X-Permitted-Cross-Domain-Policies", value: "none" },
-  { key: "Referrer-Policy", value: "same-origin" },
+  { key: "Referrer-Policy", value: "strict-origin" },
   {
     key: "Permissions-Policy",
     value: "camera=(), microphone=(), geolocation=(), browsing-topics=()",
@@ -51,6 +51,7 @@ const verifierTemplateBuildFiles = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  experimental: { globalNotFound: true },
   turbopack: { root: process.cwd() },
   outputFileTracingIncludes: {
     "/submit": ["challenge/templates/**/*"],
@@ -73,7 +74,16 @@ const nextConfig: NextConfig = {
     ];
   },
   async headers() {
-    return [{ source: "/(.*)", headers: securityHeaders }];
+    const publicRoutes = [
+      "/", "/challenge", "/challenges/:path*", "/changelog", "/methodology",
+      "/proof-library", "/submissions", "/submissions/:id", "/submit/agent",
+    ];
+    return [
+      { source: "/(.*)", headers: securityHeaders },
+      ...publicRoutes.map(source => ({
+        source, headers: [{ key: "Content-Security-Policy", value: contentPolicy(undefined, true) }],
+      })),
+    ];
   },
 };
 
