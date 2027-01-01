@@ -1,66 +1,29 @@
 {
   "schemaVersion": 3,
   "active": {
-    "sandboxId": "boat-a62b0b7f-b8bb-4ce5-b164-42d02ff0df21",
-    "jobId": "a62b0b7f-b8bb-4ce5-b164-42d02ff0df21",
-    "proofDigest": "5435bd0e640a892ad07405a8995c73c73cc23115e8b5e5e412bc5606739e399b",
+    "sandboxId": "boat-5217cc0e-81ee-40c9-ab7a-33c1f199c098",
+    "jobId": "5217cc0e-81ee-40c9-ab7a-33c1f199c098",
+    "proofDigest": "0d7d15f7f3557b06bc0b8f0311104de91d49d2b05a8d3d33db01d2940e88f330",
     "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "4c735b1918dd5279ec33da8f75dff17096c360425c68206e653df104e0da5d9c",
-    "enqueuedAt": "2027-01-01T19:52:21.622Z",
+    "submissionKey": "88d6ce8e828476cb8a5954164264994cf858368fcf9c246eca830cd77c83fe05",
+    "enqueuedAt": "2027-01-01T19:52:27.434Z",
     "boat": {
-      "setupLease": 1798833145766,
-      "retryAt": 1798833242439,
-      "assignedAt": 1798833152439,
-      "stagedAt": 1798833169592,
+      "setupLease": 1798833157889,
+      "retryAt": 1798833255102,
+      "assignedAt": 1798833165102,
+      "stagedAt": 1798833183469,
       "allocationPinned": true,
       "initialXL": true,
       "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
-      "track": "simple-or-double",
-      "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
-      "issuedAt": 1798833141622,
-      "startedAt": 1798833145766,
-      "workerId": "cb_6131eecd-29d3-450e-acb6-9695ddaa7ef1",
+      "track": "second-moment",
+      "previousRecordId": "knausgard-rh-p22-hats-second-moment",
+      "issuedAt": 1798833147434,
+      "startedAt": 1798833157889,
+      "workerId": "cb_0059ddcb-9495-414e-8695-d109269666c0",
       "uploaded": true
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-5217cc0e-81ee-40c9-ab7a-33c1f199c098",
-      "jobId": "5217cc0e-81ee-40c9-ab7a-33c1f199c098",
-      "proofDigest": "0d7d15f7f3557b06bc0b8f0311104de91d49d2b05a8d3d33db01d2940e88f330",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "88d6ce8e828476cb8a5954164264994cf858368fcf9c246eca830cd77c83fe05",
-      "enqueuedAt": "2027-01-01T19:52:27.434Z",
-      "boat": {
-        "setupLease": 1798833157889,
-        "retryAt": 1798833255102,
-        "assignedAt": 1798833165102,
-        "stagedAt": 1798833183469,
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
-        "track": "second-moment",
-        "previousRecordId": "knausgard-rh-p22-hats-second-moment",
-        "issuedAt": 1798833147434,
-        "startedAt": 1798833157889,
-        "workerId": "cb_0059ddcb-9495-414e-8695-d109269666c0",
-        "uploaded": true
-      }
-    },
-    {
-      "sandboxId": "boat-a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
-      "jobId": "a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
-      "proofDigest": "0b97fe448ecdd12ddea9c3412a232fedd12d2ebdfb17be9726697cfac984a9b1",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "669306e26e6b4f92ff73b84b276d8ea2de933fe443c617b5a45b67f39e0d0ab8",
-      "enqueuedAt": "2027-01-01T22:03:08.605Z",
-      "boat": {
-        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
-        "track": "simple-or-double",
-        "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
-        "issuedAt": 1798840988605
-      }
-    },
     {
       "sandboxId": "boat-1f504dc9-691d-4d2b-9a56-29517bcec04d",
       "jobId": "1f504dc9-691d-4d2b-9a56-29517bcec04d",
@@ -82,6 +45,20 @@
         "startedAt": 1798844456990,
         "workerId": "cb_ab7ac361-370f-4c09-913b-28be2ecef850",
         "uploaded": true
+      }
+    },
+    {
+      "sandboxId": "boat-a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
+      "jobId": "a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
+      "proofDigest": "0b97fe448ecdd12ddea9c3412a232fedd12d2ebdfb17be9726697cfac984a9b1",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "669306e26e6b4f92ff73b84b276d8ea2de933fe443c617b5a45b67f39e0d0ab8",
+      "enqueuedAt": "2027-01-01T22:03:08.605Z",
+      "boat": {
+        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
+        "track": "simple-or-double",
+        "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
+        "issuedAt": 1798840988605
       }
     },
     {
@@ -114,6 +91,16 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "a62b0b7f-b8bb-4ce5-b164-42d02ff0df21",
+      "proofDigest": "5435bd0e640a892ad07405a8995c73c73cc23115e8b5e5e412bc5606739e399b",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/85c6f9fa83fbb23532167105450b7894aeaa109f/submissions/sharp-dyads-vii-246-simple-or-double-v1",
+      "completedAt": "2027-01-01T23:01:55.239Z",
+      "logArchived": true
+    },
     {
       "jobId": "0c909a37-1635-415f-93d2-67b22ece00c4",
       "proofDigest": "cf0133ea6f23cdb7626513efb56ebd0146362de274caa8b35f3bfe960e38418f",
@@ -3567,16 +3554,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-27T21:51:21.787Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "6b8d1685-de53-4b1a-b2b5-38c8eb5d1a99",
-      "proofDigest": "8d4f6cba97e426531398a92ef28749d0d8f54efd2726c5c2c0851f5f6ec43f40",
-      "outcome": "promoted",
-      "promotionStatus": "already-promoted",
-      "message": "Publication recovered from the verified Boat receipt for the identical admitted source. The original publisher had a verifier fingerprint mismatch.",
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/73d24928d2f260ef417e6c39d1cad04dacc2df3f/submissions/knausgard-rh-two-prime-855366",
-      "completedAt": "2026-11-27T15:47:06.049Z",
       "logArchived": true
     }
   ],
