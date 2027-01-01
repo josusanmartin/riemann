@@ -70,14 +70,16 @@
       "enqueuedAt": "2027-01-01T22:03:17.669Z",
       "boat": {
         "setupLease": 1798844546023,
-        "retryAt": 1798844636023,
+        "retryAt": 1798844641447,
+        "assignedAt": 1798844551447,
         "allocationPinned": true,
         "initialXL": true,
         "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
         "track": "simple-on-line",
         "previousRecordId": "knausgard-ten-win10-simple-on-line",
         "issuedAt": 1798840997669,
-        "startedAt": 1798844546023
+        "startedAt": 1798844546023,
+        "workerId": "cb_33309bbb-fc6d-4396-8846-239583e153de"
       }
     }
   ],
