@@ -4242,5 +4242,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. The lower bound for simple-or-double critical-line zero occurrences is 97.787585330244% on (T, 2T] and (0, T] under RH. Ports knausgard-rh-wave2-stva217-k30-s33-simple-or-double from the P=20 to the P=22 grid: 21 hat letters at spacing 1/22, used as coordinates (246 in all, 257 raw words) and as window letters (22 windows at pgrid 22), with exact simple-or-double class weights classA = (1, 1, 0). Pairings, detector values and norms are recomputed exactly for P=22 and checked by the kernel. The 10 shared PSD factors are low-rank on the 2^-30 QR grid (Ue1 50, Ue2 90, Uo1 46, Uo2 84, W3 22, Y1M 68, Z2 26, Z3 56, loc2 126, m2 120), with 25 Feng detectors (6 standard + 9 one-mark + 10 two-mark) and pure-integer SpecZ. Improves knausgard-rh-wave2-stva217-k30-s33-simple-or-double. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "sharp-dyads-vii-246-simple-v1",
+    "track": "simple-zeros",
+    "date": "2027-01-01",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified simple-zero bound 0.715317674797405768312420099227",
+    "method": "Sharp Dyads VII, joint Gram refinement on 246 coordinates",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.715317674797405768312420099227",
+    "scorePercent": "71.5317674797405768312420099227",
+    "exactRational": {
+      "numerator": "715317674797405768312420099227547091775706316170563546000854377993559013075818569129337858491727921754703812975161481483517749909650696481484986508099554383057971047572466819798897269958823591545151",
+      "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(715317674797405768312420099227547091775706316170563546000854377993559013075818569129337858491727921754703812975161481483517749909650696481484986508099554383057971047572466819798897269958823591545151 : ℝ) / 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/a96643a254938943ca0a98a4ecf86c8996eeee33/submissions/sharp-dyads-vii-246-simple-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/a96643a254938943ca0a98a4ecf86c8996eeee33/submissions/sharp-dyads-vii-246-simple-v1/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Jointly refine eight Gram factors of K. M. Knausgård’s P=22 certificate (knausgard-rh-p22-hats-distinct). Alternating integer sweeps change 48,173 entries while preserving signs, zeros and bit lengths. Recompute the 25-detector trace, signed sum and all 43,505 residual charges with exact arithmetic. Transfer the distinct-zero estimate to simple zeros by counting multiplicities on both height intervals.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
