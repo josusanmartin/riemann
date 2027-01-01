@@ -98,6 +98,20 @@
         "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
         "issuedAt": 1798740749727
       }
+    },
+    {
+      "sandboxId": "boat-54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
+      "jobId": "54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
+      "proofDigest": "656cfd6ad89ef7c7d57f79a77b77368b804b8fa2c76176c33cb096512d5221ee",
+      "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
+      "submissionKey": "b1acea8a82d5d90fdcb7d4ecca3b69e7af8dd209a70f328a2b963e158bf6b397",
+      "enqueuedAt": "2027-01-01T00:27:22.613Z",
+      "boat": {
+        "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
+        "track": "critical-line",
+        "previousRecordId": "knausgard-rh-p22-hats-distinct",
+        "issuedAt": 1798763242613
+      }
     }
   ],
   "completed": [
@@ -3569,13 +3583,9 @@
     }
   ],
   "daily": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "attempts": {
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 5,
-      "29eb678e0eaaa5b7cc72af56c16aefa43932816bee4ba687bf27f326ac91d203": 2,
-      "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 2,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 5,
-      "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78": 5
+      "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 1
     }
   }
 }
