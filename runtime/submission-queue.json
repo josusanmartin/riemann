@@ -73,7 +73,10 @@
         "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
         "track": "simple-or-double",
         "previousRecordId": "beiyi-227-t075-simple-or-double",
-        "issuedAt": 1798762829747
+        "issuedAt": 1798762829747,
+        "startedAt": 1798772053460,
+        "setupLease": 1798772053460,
+        "retryAt": 1798772143460
       }
     },
     {
