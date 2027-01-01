@@ -58,7 +58,10 @@
         "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
         "track": "critical-line",
         "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
-        "issuedAt": 1798840981697
+        "issuedAt": 1798840981697,
+        "startedAt": 1798840985560,
+        "setupLease": 1798840985560,
+        "retryAt": 1798841075560
       }
     }
   ],
