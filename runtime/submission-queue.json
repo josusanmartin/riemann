@@ -72,7 +72,10 @@
         "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-vii-246-simple-v1",
-        "issuedAt": 1798840987358
+        "issuedAt": 1798840987358,
+        "startedAt": 1798844441388,
+        "setupLease": 1798844441388,
+        "retryAt": 1798844531388
       }
     },
     {
