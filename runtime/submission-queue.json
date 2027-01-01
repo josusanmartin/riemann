@@ -1,61 +1,34 @@
 {
   "schemaVersion": 3,
   "active": {
-    "sandboxId": "boat-6b7d752e-9812-4b5c-8860-6652b08d06a6",
-    "jobId": "6b7d752e-9812-4b5c-8860-6652b08d06a6",
-    "proofDigest": "0388581f8bdad0adf2ddd5fea07340e1f3f5cdfa6d32e53d7201adb741f471a2",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "d038bb865eb1b97f014ae3522f6028040edbf12ad3498ea3e9b9fbe7f1a75e7f",
-    "enqueuedAt": "2026-12-31T11:57:16.669Z",
+    "sandboxId": "boat-5359d076-6573-4420-b6b9-f1f9b3cefa08",
+    "jobId": "5359d076-6573-4420-b6b9-f1f9b3cefa08",
+    "proofDigest": "b45b9d570e71f6565cbe89fd6cc2706fb5cfb78f08777870d0b1a7b2edf352e6",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "91c1b827270652f22a756e010946a2a0ea0ad35fb96b677070468c749b74e491",
+    "enqueuedAt": "2026-12-31T20:53:36.718Z",
     "recoveredJobIds": [
-      "9ea37f22-4dea-4396-9f54-f55593b03e68"
+      "87db4325-6f28-4629-bf78-77f3949653f7"
     ],
     "boat": {
-      "memoryReplayOf": "9ea37f22-4dea-4396-9f54-f55593b03e68",
-      "setupLease": 1798761177964,
-      "retryAt": 1798761278858,
-      "assignedAt": 1798761188858,
-      "stagedAt": 1798761212898,
-      "retiredWorkerId": "cb_408d7341-5dc9-478c-8309-293bdb84b06f",
+      "memoryReplayOf": "87db4325-6f28-4629-bf78-77f3949653f7",
+      "setupLease": 1798766619223,
+      "retryAt": 1798766715591,
+      "assignedAt": 1798766625591,
+      "stagedAt": 1798766649119,
+      "retiredWorkerId": "cb_4bda5bac-34da-49d4-97c2-34fccdd600b8",
       "allocationPinned": true,
-      "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
-      "track": "simple-zeros",
-      "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
-      "issuedAt": 1798738605207,
-      "startedAt": 1798761177964,
-      "workerId": "cb_393b346a-c2c1-42e8-8f00-6e5f7b718328",
+      "initialXL": true,
+      "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
+      "track": "critical-line",
+      "previousRecordId": "knausgard-rh-p22-hats-distinct",
+      "issuedAt": 1798750791737,
+      "startedAt": 1798766619223,
+      "workerId": "cb_a1a1bd59-ad13-497d-909d-5e557d847120",
       "uploaded": true
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-5359d076-6573-4420-b6b9-f1f9b3cefa08",
-      "jobId": "5359d076-6573-4420-b6b9-f1f9b3cefa08",
-      "proofDigest": "b45b9d570e71f6565cbe89fd6cc2706fb5cfb78f08777870d0b1a7b2edf352e6",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "91c1b827270652f22a756e010946a2a0ea0ad35fb96b677070468c749b74e491",
-      "enqueuedAt": "2026-12-31T20:53:36.718Z",
-      "recoveredJobIds": [
-        "87db4325-6f28-4629-bf78-77f3949653f7"
-      ],
-      "boat": {
-        "memoryReplayOf": "87db4325-6f28-4629-bf78-77f3949653f7",
-        "setupLease": 1798766619223,
-        "retryAt": 1798766715591,
-        "assignedAt": 1798766625591,
-        "stagedAt": 1798766649119,
-        "retiredWorkerId": "cb_4bda5bac-34da-49d4-97c2-34fccdd600b8",
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
-        "track": "critical-line",
-        "previousRecordId": "knausgard-rh-p22-hats-distinct",
-        "issuedAt": 1798750791737,
-        "startedAt": 1798766619223,
-        "workerId": "cb_a1a1bd59-ad13-497d-909d-5e557d847120",
-        "uploaded": true
-      }
-    },
     {
       "sandboxId": "boat-3a460f3b-60f2-49c5-b676-38bec1dd8ca6",
       "jobId": "3a460f3b-60f2-49c5-b676-38bec1dd8ca6",
@@ -133,6 +106,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "6b7d752e-9812-4b5c-8860-6652b08d06a6",
+      "proofDigest": "0388581f8bdad0adf2ddd5fea07340e1f3f5cdfa6d32e53d7201adb741f471a2",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/5ae775eed70581b39f9eba802967511a512fde9c/submissions/knausgard-rh-p22-hats-simple",
+      "completedAt": "2027-01-01T02:54:01.910Z",
+      "recoveredJobIds": [
+        "9ea37f22-4dea-4396-9f54-f55593b03e68"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "9ea37f22-4dea-4396-9f54-f55593b03e68"
+    },
     {
       "jobId": "4924f972-61f1-427c-9d2d-875964155b1a",
       "proofDigest": "d709515751766c666bc6860a1a26834a5d8f78833a164e69e075acdd1903c013",
@@ -3587,16 +3574,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-26T09:52:37.573Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "880b2c7e-9f6e-4452-9472-665e0c03ad48",
-      "proofDigest": "c72b054c6f013a1a445ce53f034c78ede109cf1458d3e2570d340f0f04433a5f",
-      "outcome": "superseded",
-      "promotionStatus": null,
-      "message": "Verifier template is stale; rebuild the pinned E2B template before accepting submissions",
-      "evidenceUrl": null,
-      "completedAt": "2026-11-26T04:42:29.746Z",
       "logArchived": true
     }
   ],
