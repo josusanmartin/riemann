@@ -91,13 +91,15 @@
         "setupLease": 1798762523715,
         "retryAt": 1798762621319,
         "assignedAt": 1798762531319,
+        "stagedAt": 1798762553009,
         "allocationPinned": true,
         "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
         "track": "simple-or-double",
         "previousRecordId": "beiyi-227-t075-simple-or-double",
         "issuedAt": 1798759048699,
         "startedAt": 1798762523715,
-        "workerId": "cb_529342c7-b2dd-4237-8aaf-ca7d45e3289e"
+        "workerId": "cb_529342c7-b2dd-4237-8aaf-ca7d45e3289e",
+        "uploaded": true
       }
     }
   ],
