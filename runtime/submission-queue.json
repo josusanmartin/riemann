@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "active": null,
+  "active": {
+    "sandboxId": "boat-a62b0b7f-b8bb-4ce5-b164-42d02ff0df21",
+    "jobId": "a62b0b7f-b8bb-4ce5-b164-42d02ff0df21",
+    "proofDigest": "5435bd0e640a892ad07405a8995c73c73cc23115e8b5e5e412bc5606739e399b",
+    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+    "submissionKey": "4c735b1918dd5279ec33da8f75dff17096c360425c68206e653df104e0da5d9c",
+    "enqueuedAt": "2027-01-01T19:52:21.622Z",
+    "boat": {
+      "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
+      "track": "simple-or-double",
+      "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
+      "issuedAt": 1798833141622
+    }
+  },
   "pending": [],
   "completed": [
     {
@@ -3468,7 +3481,7 @@
     "day": "2027-01-01",
     "attempts": {
       "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 1,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2
     }
   }
 }
