@@ -11,6 +11,7 @@
       "setupLease": 1798833145766,
       "retryAt": 1798833242439,
       "assignedAt": 1798833152439,
+      "stagedAt": 1798833169592,
       "allocationPinned": true,
       "initialXL": true,
       "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
@@ -18,7 +19,8 @@
       "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
       "issuedAt": 1798833141622,
       "startedAt": 1798833145766,
-      "workerId": "cb_6131eecd-29d3-450e-acb6-9695ddaa7ef1"
+      "workerId": "cb_6131eecd-29d3-450e-acb6-9695ddaa7ef1",
+      "uploaded": true
     }
   },
   "pending": [
