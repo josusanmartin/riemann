@@ -43,6 +43,7 @@
         "setupLease": 1798766619223,
         "retryAt": 1798766715591,
         "assignedAt": 1798766625591,
+        "stagedAt": 1798766649119,
         "retiredWorkerId": "cb_4bda5bac-34da-49d4-97c2-34fccdd600b8",
         "allocationPinned": true,
         "initialXL": true,
@@ -51,7 +52,8 @@
         "previousRecordId": "knausgard-rh-p22-hats-distinct",
         "issuedAt": 1798750791737,
         "startedAt": 1798766619223,
-        "workerId": "cb_a1a1bd59-ad13-497d-909d-5e557d847120"
+        "workerId": "cb_a1a1bd59-ad13-497d-909d-5e557d847120",
+        "uploaded": true
       }
     },
     {
