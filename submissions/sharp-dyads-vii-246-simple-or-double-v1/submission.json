@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-vii-246-simple-or-double-v1",
+  "track": "simple-or-double",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "977878246348161854958689430933016872239493304712480302647724309144347368817588483058608745514259458151250515645412130362315462955629686444912069067242338849759891831095087466141824780007753560347594",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Refine eight Gram factors of Kristian Muri Knausgård’s knausgard-rh-p22-hats-simple-or-double on the original dyadic grid. Alternating integer sweeps modify 51,860 entries while preserving all signs, zeros and bit lengths. Recompute the 25-detector trace, signed sum and 43,505 residual charges. Credit both simple and double occurrences with weights (1,1,0). Apply on both intervals.",
+  "method": "Sharp Dyads VII, joint Gram refinement on 246 coordinates",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
