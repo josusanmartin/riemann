@@ -1,6 +1,6 @@
 import { ExactBound } from "@/components/exact-bound";
 import { verificationDuration, workerDuration } from "@/lib/verification-duration";
-import nanodaRelease from "../../../boat/compact/nanoda-release.json";
+import nanodaRelease from "../../../../boat/compact/nanoda-release.json";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {

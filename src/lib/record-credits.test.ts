@@ -3,7 +3,7 @@ import { applyCredits, parsePublicName, publishedRecordFor, readCredits, writeCr
 import { records, publicRecords } from "./records";
 import { historyOwnerKeys } from "./submission-queue";
 import { readOwnedPublication } from "./submission-archive-store";
-import { savePublicName } from "../app/dashboard/credit-action";
+import { savePublicName } from "../app/(private)/dashboard/credit-action";
 
 const mocks = vi.hoisted(() => ({ session: vi.fn(), tag: vi.fn() }));
 vi.mock("@/auth", () => ({ getSession: mocks.session }));

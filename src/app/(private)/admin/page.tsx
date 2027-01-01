@@ -64,7 +64,8 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
       <Metrics items={[{label:"Active worker jobs",value:desk.active},{label:"Waiting in queue",value:desk.waiting},{label:"Archived sources",value:desk.sources}]} />
       <details>
         <summary>Public traffic metrics</summary>
-        <p>In <a className="text-link" href="https://vercel.com/josus-projects-42b794d2/riemann-fail/observability/cdn-requests?period=1d">Vercel CDN Requests</a>, select Paths and filter by <code>/reads/</code>. Each hit represents a page visible for at least two seconds. The path groups reads by section and traffic source. Repeat visits and some automated browsers can count.</p>
+        <p>Open <a className="text-link" href="https://dash.cloudflare.com/?to=/:account/web-analytics" rel="noreferrer" target="_blank">Cloudflare Web Analytics</a> and select www.riemannzeta.fun for visits, page views, referrers, countries and page speed. Visits can include repeat readers.</p>
+        <p><a className="text-link" href="https://vercel.com/josus-projects-42b794d2/riemann-fail/observability/cdn-requests?period=1d" rel="noreferrer" target="_blank">Vercel requests</a> include API calls, polling and crawlers.</p>
       </details>
       {params.attempt && <section id="attempt" className="history-detail" aria-label="Selected attempt">
         {selected && submission ? <>
