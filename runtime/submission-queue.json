@@ -35,7 +35,10 @@
         "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
         "track": "second-moment",
         "previousRecordId": "knausgard-rh-p22-hats-second-moment",
-        "issuedAt": 1798840995866
+        "issuedAt": 1798840995866,
+        "startedAt": 1798845469495,
+        "setupLease": 1798845469495,
+        "retryAt": 1798845559495
       }
     }
   ],
