@@ -60,7 +60,8 @@
       "boat": {
         "memoryReplayOf": "5b9ce505-d12d-475b-9572-ceb17f2eb2e8",
         "setupLease": 1798766607692,
-        "retryAt": 1798766697692,
+        "retryAt": 1798766703853,
+        "assignedAt": 1798766613853,
         "retiredWorkerId": "cb_4d674889-88b6-42b0-bbb5-3e5de30a8ac4",
         "allocationPinned": true,
         "initialXL": true,
@@ -68,7 +69,8 @@
         "track": "second-moment",
         "previousRecordId": "batchelor-ig-227-second-moment-v1",
         "issuedAt": 1798751027005,
-        "startedAt": 1798766607692
+        "startedAt": 1798766607692,
+        "workerId": "cb_ef542636-735a-410b-82af-f0bd3b81c595"
       }
     },
     {
