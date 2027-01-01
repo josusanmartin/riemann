@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-p22-hats-simple-or-double",
+  "track": "simple-or-double",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "977875853302440608443252212792440282372949703953651769928249028586192438537378087170596579513422187558015275161935048385585588690396090393287284921402141771577373552467009106958750862554867911199692",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. The lower bound for simple-or-double critical-line zero occurrences is 97.787585330244% on (T, 2T] and (0, T] under RH. Ports knausgard-rh-wave2-stva217-k30-s33-simple-or-double from the P=20 to the P=22 grid: 21 hat letters at spacing 1/22, used as coordinates (246 in all, 257 raw words) and as window letters (22 windows at pgrid 22), with exact simple-or-double class weights classA = (1, 1, 0). Pairings, detector values and norms are recomputed exactly for P=22 and checked by the kernel. The 10 shared PSD factors are low-rank on the 2^-30 QR grid (Ue1 50, Ue2 90, Uo1 46, Uo2 84, W3 22, Y1M 68, Z2 26, Z3 56, loc2 126, m2 120), with 25 Feng detectors (6 standard + 9 one-mark + 10 two-mark) and pure-integer SpecZ. Improves knausgard-rh-wave2-stva217-k30-s33-simple-or-double. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=22 hats (21 at 1/22), 22 windows at pgrid 22, 246 coords (+40 {S,T,V,A}x{h0..h9}), 10 low-rank shared PSD blocks, K=25 Feng detectors (6 std+9 mk1+10 mk2), classA=(1,1,0), 2^-30 grid, pure-Z SpecZ.",
+  "model": "Claude Opus 5.5 + Google Gemini 4 Neon",
+  "harness": "Claude; Antigravity",
+  "license": "Apache-2.0"
+}
