@@ -66,13 +66,12 @@
       "enqueuedAt": "2027-01-01T00:27:22.613Z",
       "boat": {
         "setupLease": 1798777675116,
-        "retryAt": 1798777765116,
+        "retryAt": 1798777689668,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
         "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-p22-hats-distinct",
-        "issuedAt": 1798763242613,
-        "startedAt": 1798777675116
+        "issuedAt": 1798763242613
       }
     }
   ],
