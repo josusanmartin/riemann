@@ -1,35 +1,22 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
-    "jobId": "30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
-    "proofDigest": "ca0449090278d267eea9c743d791dc48f15785566304b515f4ae9c7ae39f575e",
-    "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "9f3d788d3d1c6ccd82335d014341f9481f0a1c7663d68b7b061c9affb8993fee",
-    "enqueuedAt": "2026-12-31T23:17:28.699Z",
-    "recoveredJobIds": [
-      "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad"
-    ],
-    "boat": {
-      "memoryReplayOf": "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad",
-      "setupLease": 1798772069097,
-      "retryAt": 1798772164867,
-      "assignedAt": 1798772074867,
-      "stagedAt": 1798772098844,
-      "retiredWorkerId": "cb_529342c7-b2dd-4237-8aaf-ca7d45e3289e",
-      "allocationPinned": true,
-      "initialXL": true,
-      "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
-      "track": "simple-or-double",
-      "previousRecordId": "beiyi-227-t075-simple-or-double",
-      "issuedAt": 1798762829747,
-      "startedAt": 1798772069097,
-      "workerId": "cb_b73fbe54-70e5-43f2-be59-87b505060855",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
+      "proofDigest": "ca0449090278d267eea9c743d791dc48f15785566304b515f4ae9c7ae39f575e",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/9deec0bc41a87ed90ae587fe6dba2d25ad87c20c/submissions/knausgard-rh-p22-hats-simple-or-double",
+      "completedAt": "2027-01-01T05:44:26.482Z",
+      "recoveredJobIds": [
+        "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad"
+    },
     {
       "jobId": "54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
       "proofDigest": "656cfd6ad89ef7c7d57f79a77b77368b804b8fa2c76176c33cb096512d5221ee",
@@ -3482,16 +3469,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-27T13:47:32.687Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "10efd401-ed27-4c90-91c6-4303c532c300",
-      "proofDigest": "8d4f6cba97e426531398a92ef28749d0d8f54efd2726c5c2c0851f5f6ec43f40",
-      "outcome": "promoted",
-      "promotionStatus": "already-promoted",
-      "message": "Publication recovered from the verified Boat receipt for the identical admitted source. The original publisher had a verifier fingerprint mismatch.",
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/73d24928d2f260ef417e6c39d1cad04dacc2df3f/submissions/knausgard-rh-two-prime-855366",
-      "completedAt": "2026-11-27T12:02:55.882Z",
       "logArchived": true
     }
   ],
