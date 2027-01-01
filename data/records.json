@@ -4164,5 +4164,31 @@
     "pullRequestUrl": null,
     "summary": "Contribution by Kristian Muri Knausgård. Extends knausgard-rh-wave2-stva217-k30-s33-simple using the P=22 distinct-zero bound knausgard-rh-p22-hats-distinct of 85.765843230919% (21 hat letters at spacing 1/22, 246 coords, 22 windows at pgrid 22, K=25, 2^-32 grid). Since each multiple zero contributes at least twice to N, N_s >= 2 N_d - N gives at least 71.531686461838% simple zeros asymptotically under RH on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "sharp-dyads-vii-246-distinct-v1",
+    "track": "critical-line",
+    "date": "2027-01-01",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified critical-line bound 0.857658837398702884156210049613",
+    "method": "Sharp Dyads VII, joint Gram refinement on 246 coordinates",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.857658837398702884156210049613",
+    "scorePercent": "85.7658837398702884156210049613",
+    "exactRational": {
+      "numerator": "1715317674797405768312420099227547091775706316170563546000854377993559013075818569129337858491727921754703812975161481483517749909650696481484986508099554383057971047572466819798897269958823591545151",
+      "denominator": "2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(1715317674797405768312420099227547091775706316170563546000854377993559013075818569129337858491727921754703812975161481483517749909650696481484986508099554383057971047572466819798897269958823591545151 : ℝ) / 2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/2f60b5b0c09a9766d92e3157631ffeb84f018268/submissions/sharp-dyads-vii-246-distinct-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/2f60b5b0c09a9766d92e3157631ffeb84f018268/submissions/sharp-dyads-vii-246-distinct-v1/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Jointly refine eight Gram factors of K. M. Knausgård’s P=22 certificate (knausgard-rh-p22-hats-distinct). Alternating integer sweeps change 48,173 entries while preserving signs, zeros and bit lengths. Recompute the 25-detector trace, signed sum and all 43,505 residual charges with exact arithmetic. Apply the distinct-zero estimate on both height intervals.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
