@@ -72,6 +72,7 @@
         "setupLease": 1798772069097,
         "retryAt": 1798772164867,
         "assignedAt": 1798772074867,
+        "stagedAt": 1798772098844,
         "retiredWorkerId": "cb_529342c7-b2dd-4237-8aaf-ca7d45e3289e",
         "allocationPinned": true,
         "initialXL": true,
@@ -80,7 +81,8 @@
         "previousRecordId": "beiyi-227-t075-simple-or-double",
         "issuedAt": 1798762829747,
         "startedAt": 1798772069097,
-        "workerId": "cb_b73fbe54-70e5-43f2-be59-87b505060855"
+        "workerId": "cb_b73fbe54-70e5-43f2-be59-87b505060855",
+        "uploaded": true
       }
     },
     {
