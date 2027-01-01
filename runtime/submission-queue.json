@@ -31,14 +31,16 @@
       "enqueuedAt": "2027-01-01T19:52:27.434Z",
       "boat": {
         "setupLease": 1798833157889,
-        "retryAt": 1798833247889,
+        "retryAt": 1798833255102,
+        "assignedAt": 1798833165102,
         "allocationPinned": true,
         "initialXL": true,
         "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
         "track": "second-moment",
         "previousRecordId": "knausgard-rh-p22-hats-second-moment",
         "issuedAt": 1798833147434,
-        "startedAt": 1798833157889
+        "startedAt": 1798833157889,
+        "workerId": "cb_0059ddcb-9495-414e-8695-d109269666c0"
       }
     }
   ],
