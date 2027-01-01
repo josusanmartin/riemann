@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-vii-246-simple-v1",
+  "track": "simple-zeros",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "715317674797405768312420099227547091775706316170563546000854377993559013075818569129337858491727921754703812975161481483517749909650696481484986508099554383057971047572466819798897269958823591545151",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Jointly refine eight Gram factors of K. M. Knausgård’s P=22 certificate (knausgard-rh-p22-hats-distinct). Alternating integer sweeps change 48,173 entries while preserving signs, zeros and bit lengths. Recompute the 25-detector trace, signed sum and all 43,505 residual charges with exact arithmetic. Transfer the distinct-zero estimate to simple zeros by counting multiplicities on both height intervals.",
+  "method": "Sharp Dyads VII, joint Gram refinement on 246 coordinates",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
