@@ -1,52 +1,29 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-5217cc0e-81ee-40c9-ab7a-33c1f199c098",
-    "jobId": "5217cc0e-81ee-40c9-ab7a-33c1f199c098",
-    "proofDigest": "0d7d15f7f3557b06bc0b8f0311104de91d49d2b05a8d3d33db01d2940e88f330",
-    "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-    "submissionKey": "88d6ce8e828476cb8a5954164264994cf858368fcf9c246eca830cd77c83fe05",
-    "enqueuedAt": "2027-01-01T19:52:27.434Z",
+    "sandboxId": "boat-1f504dc9-691d-4d2b-9a56-29517bcec04d",
+    "jobId": "1f504dc9-691d-4d2b-9a56-29517bcec04d",
+    "proofDigest": "00e8a0a30647283fec1b906a5f2f316dd619e4252f22fdc8deb1876eb789704d",
+    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+    "submissionKey": "7994a1cff446bd84f250191b5f2157b1310cc2334120526634741d072e94726c",
+    "enqueuedAt": "2027-01-01T22:03:07.358Z",
     "boat": {
-      "setupLease": 1798833157889,
-      "retryAt": 1798833255102,
-      "assignedAt": 1798833165102,
-      "stagedAt": 1798833183469,
+      "setupLease": 1798844456990,
+      "retryAt": 1798844553093,
+      "assignedAt": 1798844463093,
+      "stagedAt": 1798844478547,
       "allocationPinned": true,
       "initialXL": true,
       "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
-      "track": "second-moment",
-      "previousRecordId": "knausgard-rh-p22-hats-second-moment",
-      "issuedAt": 1798833147434,
-      "startedAt": 1798833157889,
-      "workerId": "cb_0059ddcb-9495-414e-8695-d109269666c0",
+      "track": "simple-zeros",
+      "previousRecordId": "sharp-dyads-vii-246-simple-v1",
+      "issuedAt": 1798840987358,
+      "startedAt": 1798844456990,
+      "workerId": "cb_ab7ac361-370f-4c09-913b-28be2ecef850",
       "uploaded": true
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-1f504dc9-691d-4d2b-9a56-29517bcec04d",
-      "jobId": "1f504dc9-691d-4d2b-9a56-29517bcec04d",
-      "proofDigest": "00e8a0a30647283fec1b906a5f2f316dd619e4252f22fdc8deb1876eb789704d",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "7994a1cff446bd84f250191b5f2157b1310cc2334120526634741d072e94726c",
-      "enqueuedAt": "2027-01-01T22:03:07.358Z",
-      "boat": {
-        "setupLease": 1798844456990,
-        "retryAt": 1798844553093,
-        "assignedAt": 1798844463093,
-        "stagedAt": 1798844478547,
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-vii-246-simple-v1",
-        "issuedAt": 1798840987358,
-        "startedAt": 1798844456990,
-        "workerId": "cb_ab7ac361-370f-4c09-913b-28be2ecef850",
-        "uploaded": true
-      }
-    },
     {
       "sandboxId": "boat-e4a73aa5-8669-47da-8301-8b30ac105fb1",
       "jobId": "e4a73aa5-8669-47da-8301-8b30ac105fb1",
@@ -63,6 +40,16 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "5217cc0e-81ee-40c9-ab7a-33c1f199c098",
+      "proofDigest": "0d7d15f7f3557b06bc0b8f0311104de91d49d2b05a8d3d33db01d2940e88f330",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/94a141e1ee21481eefe870b8c1f7814582ae4d16/submissions/sharp-dyads-vii-246-second-moment-v1",
+      "completedAt": "2027-01-01T23:17:38.938Z",
+      "logArchived": true
+    },
     {
       "jobId": "4b236143-82a1-4e4c-849e-4f874eaf10da",
       "proofDigest": "d0fae2d5ad2bbdda8c0e474fbba482e1e8215fe8c2eb26d2f2c53f163c8f42ff",
@@ -3504,28 +3491,6 @@
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/72ccf50ede8b3933293de2d891b18be250859334/submissions/devine-xu-joint-certificate-855579",
       "completedAt": "2026-11-28T03:23:49.037Z",
       "logArchived": true
-    },
-    {
-      "jobId": "93b7d587-41d4-470e-9e94-6b572307c48e",
-      "proofDigest": "0c2a676a55a09e8767cfe5458673dfc46b24620a741cc9592f6b4ed727837816",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-28T00:43:01.317Z",
-      "recoveredJobIds": [
-        "03af698b-4dd2-4699-ac1d-da23c37f6201"
-      ],
-      "logArchived": true,
-      "firstAttemptLogId": "03af698b-4dd2-4699-ac1d-da23c37f6201"
     }
   ],
   "daily": {
