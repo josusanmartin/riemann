@@ -40,6 +40,7 @@
         "setupLease": 1798777997386,
         "retryAt": 1798778095371,
         "assignedAt": 1798778005371,
+        "stagedAt": 1798778019171,
         "allocationPinned": true,
         "initialXL": true,
         "baseCommitSha": "5ff68b164475a14542c70af406a5bdd421d66f0d",
@@ -47,7 +48,8 @@
         "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
         "issuedAt": 1798763242613,
         "startedAt": 1798777997386,
-        "workerId": "cb_b4b7b227-1c45-4a5f-ad7b-616df2858bde"
+        "workerId": "cb_b4b7b227-1c45-4a5f-ad7b-616df2858bde",
+        "uploaded": true
       }
     }
   ],
