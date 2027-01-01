@@ -11,7 +11,10 @@
       "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
       "track": "simple-or-double",
       "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
-      "issuedAt": 1798833141622
+      "issuedAt": 1798833141622,
+      "startedAt": 1798833145766,
+      "setupLease": 1798833145766,
+      "retryAt": 1798833235766
     }
   },
   "pending": [],
