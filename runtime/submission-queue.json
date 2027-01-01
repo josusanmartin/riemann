@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 3,
   "active": {
     "sandboxId": "boat-6b7d752e-9812-4b5c-8860-6652b08d06a6",
     "jobId": "6b7d752e-9812-4b5c-8860-6652b08d06a6",
@@ -63,7 +63,10 @@
         "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
         "track": "second-moment",
         "previousRecordId": "batchelor-ig-227-second-moment-v1",
-        "issuedAt": 1798751027005
+        "issuedAt": 1798751027005,
+        "startedAt": 1798766607692,
+        "setupLease": 1798766607692,
+        "retryAt": 1798766697692
       }
     },
     {
