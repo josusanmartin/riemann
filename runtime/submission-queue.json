@@ -65,13 +65,14 @@
       "submissionKey": "b1acea8a82d5d90fdcb7d4ecca3b69e7af8dd209a70f328a2b963e158bf6b397",
       "enqueuedAt": "2027-01-01T00:27:22.613Z",
       "boat": {
-        "setupLease": 1798777727041,
-        "retryAt": 1798777741295,
+        "setupLease": 1798777744175,
+        "retryAt": 1798777834175,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
         "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
         "track": "critical-line",
         "previousRecordId": "knausgard-rh-p22-hats-distinct",
-        "issuedAt": 1798763242613
+        "issuedAt": 1798763242613,
+        "startedAt": 1798777744175
       }
     }
   ],
