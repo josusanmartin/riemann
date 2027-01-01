@@ -1,62 +1,34 @@
 {
   "schemaVersion": 3,
   "active": {
-    "sandboxId": "boat-3a460f3b-60f2-49c5-b676-38bec1dd8ca6",
-    "jobId": "3a460f3b-60f2-49c5-b676-38bec1dd8ca6",
-    "proofDigest": "5227a3fac4ed22e4c12b38d681d632b6daa9bc24c0895b66c8d881c689ec77d1",
+    "sandboxId": "boat-30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
+    "jobId": "30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
+    "proofDigest": "ca0449090278d267eea9c743d791dc48f15785566304b515f4ae9c7ae39f575e",
     "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-    "submissionKey": "34693218b6280a65ca8e769b79ed9a1bb6afc1b2ec4dc56e3953a03581f57f27",
-    "enqueuedAt": "2026-12-31T20:57:02.318Z",
+    "submissionKey": "9f3d788d3d1c6ccd82335d014341f9481f0a1c7663d68b7b061c9affb8993fee",
+    "enqueuedAt": "2026-12-31T23:17:28.699Z",
     "recoveredJobIds": [
-      "5b9ce505-d12d-475b-9572-ceb17f2eb2e8"
+      "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad"
     ],
     "boat": {
-      "memoryReplayOf": "5b9ce505-d12d-475b-9572-ceb17f2eb2e8",
-      "setupLease": 1798766607692,
-      "retryAt": 1798766703853,
-      "assignedAt": 1798766613853,
-      "stagedAt": 1798766639953,
-      "retiredWorkerId": "cb_4d674889-88b6-42b0-bbb5-3e5de30a8ac4",
+      "memoryReplayOf": "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad",
+      "setupLease": 1798772069097,
+      "retryAt": 1798772164867,
+      "assignedAt": 1798772074867,
+      "stagedAt": 1798772098844,
+      "retiredWorkerId": "cb_529342c7-b2dd-4237-8aaf-ca7d45e3289e",
       "allocationPinned": true,
       "initialXL": true,
-      "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
-      "track": "second-moment",
-      "previousRecordId": "batchelor-ig-227-second-moment-v1",
-      "issuedAt": 1798751027005,
-      "startedAt": 1798766607692,
-      "workerId": "cb_ef542636-735a-410b-82af-f0bd3b81c595",
+      "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
+      "track": "simple-or-double",
+      "previousRecordId": "beiyi-227-t075-simple-or-double",
+      "issuedAt": 1798762829747,
+      "startedAt": 1798772069097,
+      "workerId": "cb_b73fbe54-70e5-43f2-be59-87b505060855",
       "uploaded": true
     }
   },
   "pending": [
-    {
-      "sandboxId": "boat-30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
-      "jobId": "30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
-      "proofDigest": "ca0449090278d267eea9c743d791dc48f15785566304b515f4ae9c7ae39f575e",
-      "ownerKey": "557b4d2ebe81875c8e2025e71b9a42c8614243df8e53156e35367eab1a515c78",
-      "submissionKey": "9f3d788d3d1c6ccd82335d014341f9481f0a1c7663d68b7b061c9affb8993fee",
-      "enqueuedAt": "2026-12-31T23:17:28.699Z",
-      "recoveredJobIds": [
-        "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad"
-      ],
-      "boat": {
-        "memoryReplayOf": "cd3c1d68-eb39-4e02-8cf1-f9f7549e56ad",
-        "setupLease": 1798772069097,
-        "retryAt": 1798772164867,
-        "assignedAt": 1798772074867,
-        "stagedAt": 1798772098844,
-        "retiredWorkerId": "cb_529342c7-b2dd-4237-8aaf-ca7d45e3289e",
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
-        "track": "simple-or-double",
-        "previousRecordId": "beiyi-227-t075-simple-or-double",
-        "issuedAt": 1798762829747,
-        "startedAt": 1798772069097,
-        "workerId": "cb_b73fbe54-70e5-43f2-be59-87b505060855",
-        "uploaded": true
-      }
-    },
     {
       "sandboxId": "boat-54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
       "jobId": "54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
@@ -76,6 +48,20 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "3a460f3b-60f2-49c5-b676-38bec1dd8ca6",
+      "proofDigest": "5227a3fac4ed22e4c12b38d681d632b6daa9bc24c0895b66c8d881c689ec77d1",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/818326299d9806793310569e1b93d1aa4eee054e/submissions/knausgard-rh-p22-hats-second-moment",
+      "completedAt": "2027-01-01T04:30:37.009Z",
+      "recoveredJobIds": [
+        "5b9ce505-d12d-475b-9572-ceb17f2eb2e8"
+      ],
+      "logArchived": true,
+      "firstAttemptLogId": "5b9ce505-d12d-475b-9572-ceb17f2eb2e8"
+    },
     {
       "jobId": "85608fb1-da51-49ff-8375-165dbf416865",
       "proofDigest": "5cf04528e6f543b924ceb07aa0f69eedbca4d7e61d508782cd37b310f50ff30e",
@@ -3529,24 +3515,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-27T09:15:30.746Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "031b9d37-8877-4893-a439-84d1b5845d66",
-      "proofDigest": "895c19f2be7947862e3d5070502856519c02c169c103d670f65b76ece48336ed",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-      "feedback": {
-        "code": "verification-timeout",
-        "stage": "runtime",
-        "title": "Verification timed out",
-        "detail": "The checker reached its runtime limit before Lean and both kernels completed. No accepted mathematical verdict was produced.",
-        "action": "Reduce elaboration cost, replace expensive tactics with smaller explicit lemmas, and test the source locally before submitting again.",
-        "retryable": false
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-26T23:18:47.310Z",
       "logArchived": true
     }
   ],
