@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-a62b0b7f-b8bb-4ce5-b164-42d02ff0df21",
     "jobId": "a62b0b7f-b8bb-4ce5-b164-42d02ff0df21",
@@ -21,7 +21,22 @@
       "workerId": "cb_6131eecd-29d3-450e-acb6-9695ddaa7ef1"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-5217cc0e-81ee-40c9-ab7a-33c1f199c098",
+      "jobId": "5217cc0e-81ee-40c9-ab7a-33c1f199c098",
+      "proofDigest": "0d7d15f7f3557b06bc0b8f0311104de91d49d2b05a8d3d33db01d2940e88f330",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "88d6ce8e828476cb8a5954164264994cf858368fcf9c246eca830cd77c83fe05",
+      "enqueuedAt": "2027-01-01T19:52:27.434Z",
+      "boat": {
+        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
+        "track": "second-moment",
+        "previousRecordId": "knausgard-rh-p22-hats-second-moment",
+        "issuedAt": 1798833147434
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "ebf6a3da-f792-4abb-b272-4f3edb228a65",
@@ -3488,7 +3503,7 @@
     "day": "2027-01-01",
     "attempts": {
       "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 1,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 2
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 3
     }
   }
 }
