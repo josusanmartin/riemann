@@ -8,13 +8,15 @@
     "submissionKey": "38c5b71c39a9d2989923a276bf493b775f404200b65173f7ef14b0b82e73a87e",
     "enqueuedAt": "2027-01-01T15:58:48.125Z",
     "boat": {
+      "setupLease": 1798819131635,
+      "retryAt": 1798819221635,
+      "allocationPinned": true,
+      "initialXL": true,
       "baseCommitSha": "5f84c1c7a7fd1a9631c3ebd8593f317066ceadd6",
       "track": "simple-zeros",
       "previousRecordId": "knausgard-rh-p22-hats-simple",
       "issuedAt": 1798819128124,
-      "startedAt": 1798819131635,
-      "setupLease": 1798819131635,
-      "retryAt": 1798819221635
+      "startedAt": 1798819131635
     }
   },
   "pending": [],
