@@ -48,24 +48,6 @@
       }
     },
     {
-      "sandboxId": "boat-a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
-      "jobId": "a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
-      "proofDigest": "0b97fe448ecdd12ddea9c3412a232fedd12d2ebdfb17be9726697cfac984a9b1",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "669306e26e6b4f92ff73b84b276d8ea2de933fe443c617b5a45b67f39e0d0ab8",
-      "enqueuedAt": "2027-01-01T22:03:08.605Z",
-      "boat": {
-        "setupLease": 1798844539066,
-        "retryAt": 1798844629066,
-        "setupIssue": "Waiting for another verifier sandbox to stop",
-        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
-        "track": "simple-or-double",
-        "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
-        "issuedAt": 1798840988605,
-        "startedAt": 1798844539066
-      }
-    },
-    {
       "sandboxId": "boat-e4a73aa5-8669-47da-8301-8b30ac105fb1",
       "jobId": "e4a73aa5-8669-47da-8301-8b30ac105fb1",
       "proofDigest": "ff6e4155a2cc91f32454375fcdaae6bd405b22ab967cd094217c023beb2bfb86",
@@ -95,6 +77,23 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
+      "proofDigest": "0b97fe448ecdd12ddea9c3412a232fedd12d2ebdfb17be9726697cfac984a9b1",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2027-01-01T23:02:23.530Z"
+    },
     {
       "jobId": "a62b0b7f-b8bb-4ce5-b164-42d02ff0df21",
       "proofDigest": "5435bd0e640a892ad07405a8995c73c73cc23115e8b5e5e412bc5606739e399b",
@@ -3540,24 +3539,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-27T22:50:53.558Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "ccdbb35b-f6c2-4449-b8a2-db095015b319",
-      "proofDigest": "0c2a676a55a09e8767cfe5458673dfc46b24620a741cc9592f6b4ed727837816",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Boat declined worker setup.",
-      "feedback": {
-        "code": "verifier-infrastructure",
-        "stage": "infrastructure",
-        "title": "Boat declined worker setup",
-        "detail": "The provider declined a setup request. No proof verdict was recorded.",
-        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-27T21:51:21.787Z",
       "logArchived": true
     }
   ],
