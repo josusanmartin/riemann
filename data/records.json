@@ -4268,5 +4268,31 @@
     "pullRequestUrl": null,
     "summary": "Jointly refine eight Gram factors of K. M. Knausgård’s P=22 certificate (knausgard-rh-p22-hats-distinct). Alternating integer sweeps change 48,173 entries while preserving signs, zeros and bit lengths. Recompute the 25-detector trace, signed sum and all 43,505 residual charges with exact arithmetic. Transfer the distinct-zero estimate to simple zeros by counting multiplicities on both height intervals.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "sharp-dyads-vii-246-simple-or-double-v1",
+    "track": "simple-or-double",
+    "date": "2027-01-01",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified simple-or-double bound 0.977878246348161854958689430933",
+    "method": "Sharp Dyads VII, joint Gram refinement on 246 coordinates",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.977878246348161854958689430933",
+    "scorePercent": "97.7878246348161854958689430933",
+    "exactRational": {
+      "numerator": "977878246348161854958689430933016872239493304712480302647724309144347368817588483058608745514259458151250515645412130362315462955629686444912069067242338849759891831095087466141824780007753560347594",
+      "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(977878246348161854958689430933016872239493304712480302647724309144347368817588483058608745514259458151250515645412130362315462955629686444912069067242338849759891831095087466141824780007753560347594 : ℝ) / 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/85c6f9fa83fbb23532167105450b7894aeaa109f/submissions/sharp-dyads-vii-246-simple-or-double-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/85c6f9fa83fbb23532167105450b7894aeaa109f/submissions/sharp-dyads-vii-246-simple-or-double-v1/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Refine eight Gram factors of Kristian Muri Knausgård’s knausgard-rh-p22-hats-simple-or-double on the original dyadic grid. Alternating integer sweeps modify 51,860 entries while preserving all signs, zeros and bit lengths. Recompute the 25-detector trace, signed sum and 43,505 residual charges. Credit both simple and double occurrences with weights (1,1,0). Apply on both intervals.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
