@@ -55,13 +55,14 @@
       "submissionKey": "669306e26e6b4f92ff73b84b276d8ea2de933fe443c617b5a45b67f39e0d0ab8",
       "enqueuedAt": "2027-01-01T22:03:08.605Z",
       "boat": {
-        "setupLease": 1798844525160,
-        "retryAt": 1798844537728,
+        "setupLease": 1798844539066,
+        "retryAt": 1798844629066,
         "setupIssue": "Waiting for another verifier sandbox to stop",
         "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
         "track": "simple-or-double",
         "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
-        "issuedAt": 1798840988605
+        "issuedAt": 1798840988605,
+        "startedAt": 1798844539066
       }
     },
     {
