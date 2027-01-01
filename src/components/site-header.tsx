@@ -1,9 +1,10 @@
+"use client";
+
 import Link from "next/link";
 import { Github, LogOut } from "lucide-react";
-import { getSession } from "@/auth";
+import { useState, useEffect } from "react";
 import { signOutFromGitHub } from "@/lib/auth-actions";
 import { BrandMark } from "@/components/brand-mark";
-import { isSubmissionArchiveMaintainer } from "@/lib/submission-archive-store";
 import { MobileMenu } from "@/components/mobile-menu";
 
 const primaryLinks = [
@@ -13,43 +14,63 @@ const primaryLinks = [
   { href: "/changelog", label: "Changelog" },
 ];
 
-export async function SiteHeader() {
-  const session = await getSession();
+export function SiteHeader() {
+  const [viewer,setViewer] = useState<{login:string;admin:boolean} | null>(null);
+  useEffect(() => {
+    const controller = new AbortController();
+    async function refresh() {
+      try {
+        const response = await fetch("/api/viewer", {
+          cache: "no-store", signal: controller.signal, redirect: "error",
+        });
+        if (response.ok) setViewer(await response.json());
+      } catch {
+        // Public navigation stays available when the private session is offline.
+      }
+    }
+    void refresh();
+    const restore = (event: PageTransitionEvent) => { if (event.persisted) void refresh(); };
+    window.addEventListener("pageshow", restore);
+    return () => {
+      controller.abort();
+      window.removeEventListener("pageshow", restore);
+    };
+  }, []);
   const navigation = [...primaryLinks, { href: "/dashboard", label: "Dashboard" }];
-  if (isSubmissionArchiveMaintainer(session?.user.githubLogin, session?.user.githubId)) {
+  if (viewer?.admin) {
     navigation.push({ href: "/admin", label: "Admin" });
   }
 
   return (
     <header className="site-header">
       <div className="shell header-inner">
-        <Link className="brand" href="/" aria-label="Riemann zeta function, home">
+        <Link prefetch={false} className="brand" href="/" aria-label="Riemann zeta function, home">
           <BrandMark className="brand-mark" />
           <span>Riemann <span className="brand-sub">zeta function</span></span>
         </Link>
 
         <nav className="desktop-nav" aria-label="Primary navigation">
           {navigation.map((item) => (
-            <Link key={item.href} href={item.href}>
+            <Link prefetch={false} key={item.href} href={item.href}>
               {item.label}
             </Link>
           ))}
         </nav>
 
         <div className="header-auth">
-          {session?.user ? (
+          {viewer ? (
             <>
               <span className="user-handle">
-                @{session.user.githubLogin ?? session.user.name ?? "github"}
+                @{viewer.login}
               </span>
-              <form action={signOutFromGitHub}>
+              <form action={signOutFromGitHub} onSubmit={() => setViewer(null)}>
                 <button className="icon-button" type="submit" aria-label="Sign out">
                   <LogOut size={16} />
                 </button>
               </form>
             </>
           ) : (
-            <Link className="button button-small button-dark" href="/signin">
+            <Link prefetch={false} className="button button-small button-dark" href="/signin">
               <Github size={16} />
               Sign in
             </Link>

@@ -78,16 +78,16 @@ export default async function Library({ searchParams }: { searchParams: Promise<
       </form>
     </header>
     <nav className={styles.filters} aria-label="Filter library by challenge">
-      <Link aria-current={!track ? "page" : undefined} href={url()}>All boards</Link>
-      {boardIds.map(id => <Link key={id} href={url(id)} aria-current={id===track ? "page" : undefined}>{competitions[id].shortTitle}</Link>)}
+      <Link prefetch={false} aria-current={!track ? "page" : undefined} href={url()}>All boards</Link>
+      {boardIds.map(id => <Link prefetch={false} key={id} href={url(id)} aria-current={id===track ? "page" : undefined}>{competitions[id].shortTitle}</Link>)}
     </nav>
-    {empty ? <p>No matches. <Link href="/proof-library">Reset all filters</Link></p> : <>
+    {empty ? <p>No matches. <Link prefetch={false} href="/proof-library">Reset all filters</Link></p> : <>
     <nav className={styles.jump} aria-label="Library sections">
       <a href="#imports">Imports ({modules.length})</a>
       <a href="#examples">Examples ({examples.length})</a>
       <a href="#accepted">Proofs ({sources.length})</a>
       {pilot.length>0 && <a href="#pilot">Pilot</a>}
-      {q && <Link href={url(track,1,"")}>Clear search</Link>}
+      {q && <Link prefetch={false} href={url(track,1,"")}>Clear search</Link>}
     </nav>
     <section id="imports">
       <div className={styles.head}><h2>Ranked imports</h2><a href={track ? `/api/proof-library?track=${track}` : "/api/proof-library"}>Catalog JSON</a></div>
@@ -108,17 +108,17 @@ export default async function Library({ searchParams }: { searchParams: Promise<
       <div className={styles.head}><h2>Published proofs</h2><a href={catalog.acceptedExamplesUrl}>All sources JSON</a></div>
       <p>Adapt these files and credit their authors. Only ranked imports above are available as compiled modules.</p>
       {sources.slice((page-1)*size,page*size).map(e => <article className={styles.source} key={e.id}>
-        <Link href={`/submissions/${e.id}`}>{truncateDecimalString(e.scorePercent,10)}%</Link>
+        <Link prefetch={false} href={`/submissions/${e.id}`}>{truncateDecimalString(e.scorePercent,10)}%</Link>
         <span>{competitions[competitionTrackSchema.parse(e.track)].shortTitle}</span>
-        <Link href={`/submissions/${e.id}`}>{e.author}</Link>
+        <Link prefetch={false} href={`/submissions/${e.id}`}>{e.author}</Link>
         <details><summary><ChevronRight size={14}/><span>{e.method}</span></summary><code>{e.id}</code></details>
         <div><a href={e.proofUrl}>{e.proofUrl.endsWith(".zip") ? "ZIP" : "Lean"}</a><a href={e.receiptUrl}>Receipt</a></div>
       </article>)}
       {!sources.length && <p>No matching published proofs.</p>}
       {pages>1 && <nav className={styles.jump} aria-label="Proof pages">
-        {page>1 && <Link href={url(track,page-1)+"#accepted"}>← Newer</Link>}
+        {page>1 && <Link prefetch={false} href={url(track,page-1)+"#accepted"}>← Newer</Link>}
         Page {page} of {pages}
-        {page<pages && <Link href={url(track,page+1)+"#accepted"}>Older →</Link>}
+        {page<pages && <Link prefetch={false} href={url(track,page+1)+"#accepted"}>Older →</Link>}
       </nav>}
     </section>
     {pilot.length>0 && <section id="pilot">
@@ -131,7 +131,7 @@ export default async function Library({ searchParams }: { searchParams: Promise<
       <summary><ChevronRight size={15}/>Runtime and release policy</summary>
       <p><code>{catalog.leanToolchain}</code> · <code>{catalog.runtimeRelease}</code></p>
       <p>Lean and nanoda replay the dependencies of each result. A ranked proof must improve the exact bound in both windows. Before releasing an import, maintainers pin its source, check its signatures and replay a follow-on proof in the released environment.</p>
-      <p>In the pilot, importing Kristian’s 85.669% proof reduced follow-on compilation from 16 minutes to 2.7 seconds on a 32 GB worker. Kernel replay was still required. <Link href="/methodology">Verification policy</Link></p>
+      <p>In the pilot, importing Kristian’s 85.669% proof reduced follow-on compilation from 16 minutes to 2.7 seconds on a 32 GB worker. Kernel replay was still required. <Link prefetch={false} href="/methodology">Verification policy</Link></p>
     </details>
   </main>;
 }

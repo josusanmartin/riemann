@@ -18,6 +18,14 @@ async function selectBoard({ params }: Props) {
   return parsed.data;
 }
 
+export const revalidate = 300;
+
+export function generateStaticParams() {
+  return competitionTrackSchema.options
+    .filter(track => track !== "critical-line" && track !== "simple-zeros")
+    .map(track => ({ track }));
+}
+
 export async function generateMetadata(props: Props) {
   const board = competitions[await selectBoard(props)];
   return { title: board.title, description: board.description };
@@ -45,7 +53,7 @@ export default async function Board(props: Props) {
   return <main id="main-content">
     <ChallengeSwitcher selected={track} />
     <div className={`shell section-space ${styles.directory}`}>
-      <Link href="/challenges" className="text-link">← All challenges</Link>
+      <Link prefetch={false} href="/challenges" className="text-link">← All challenges</Link>
       <h1>{item.title}</h1>
       <p className={styles.lede}>{item.description}</p>
       <aside className="current-record-chip" aria-label="Score to beat">
@@ -54,19 +62,19 @@ export default async function Board(props: Props) {
         <ExactBound exactRational={target.exactRational} exactExpression={target.exactExpression} />
       </aside>
       <div className={styles.actions}>
-        <Link className="button button-dark" href={`/submit?track=${track}`}>Submit a proof</Link>
+        <Link prefetch={false} className="button button-dark" href={`/submit?track=${track}`}>Submit a proof</Link>
         <a className="text-link" href={item.starter} download>Single-file starter</a>
         <a className="text-link" href={`/templates/project?track=${track}`} download="Project.zip">Project ZIP</a>
-        <Link className="text-link" href={`/submit/agent?track=${track}`}>CLI instructions</Link>
+        <Link prefetch={false} className="text-link" href={`/submit/agent?track=${track}`}>CLI instructions</Link>
       </div>
       {current ? <Leaderboard records={entries} /> : <section id="leaderboard">
         <h2>First record open</h2><p>Prove a score strictly above the exact opening target. Accepted proofs appear here after both kernels verify them.</p>
       </section>}
       <section id="rules">
         <h2>What to prove</h2>
-        <p>Use N for all nontrivial zeros counted with multiplicity. Prove the claimed lower bound with an arbitrary positive error for every sufficiently large T in (T, 2T] and (0, T]. {boardRules[track].rh && "The verifier links the compact RH proof."} <Link className="text-link" href="/challenge#sandbox">Sandbox and upload limits</Link></p>
+        <p>Use N for all nontrivial zeros counted with multiplicity. Prove the claimed lower bound with an arbitrary positive error for every sufficiently large T in (T, 2T] and (0, T]. {boardRules[track].rh && "The verifier links the compact RH proof."} <Link prefetch={false} className="text-link" href="/challenge#sandbox">Sandbox and upload limits</Link></p>
         <Benchmark track={track} />
-        <Link className="text-link" href={`/proof-library?track=${track}`}>Reuse checked lemmas and examples →</Link>
+        <Link prefetch={false} className="text-link" href={`/proof-library?track=${track}`}>Reuse checked lemmas and examples →</Link>
       </section>
     </div>
   </main>;

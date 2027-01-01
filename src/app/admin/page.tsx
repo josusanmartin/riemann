@@ -62,6 +62,10 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
     <WorkspaceHeader admin maintainer github={user.githubLogin}><a className="button button-dark" href={pageLink(page).split("#")[0]}>Refresh queue</a></WorkspaceHeader>
     {desk ? <>
       <Metrics items={[{label:"Active worker jobs",value:desk.active},{label:"Waiting in queue",value:desk.waiting},{label:"Archived sources",value:desk.sources}]} />
+      <details>
+        <summary>Public traffic metrics</summary>
+        <p>In <a className="text-link" href="https://vercel.com/josus-projects-42b794d2/riemann-fail/observability/cdn-requests?period=1d">Vercel CDN Requests</a>, select Paths and filter by <code>/reads/</code>. Each hit represents a page visible for at least two seconds. The path groups reads by section and traffic source. Repeat visits and some automated browsers can count.</p>
+      </details>
       {params.attempt && <section id="attempt" className="history-detail" aria-label="Selected attempt">
         {selected && submission ? <>
           <h2>{submission.submission.id}</h2>

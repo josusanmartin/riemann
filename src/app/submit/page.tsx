@@ -158,7 +158,7 @@ export default async function SubmitPage({ searchParams }: { searchParams: Promi
         </details>
         <h2>Verification and daily limits</h2>
         <p>Jobs run in order on each board. Up to three boards can run concurrently. A private sandbox with outbound network access disabled checks the theorem statements and axioms. Lean and nanoda replay the proof before publication.</p>
-        <p>Queue admission reserves one slot. Setup failure before transfer releases it. Proof errors, rejections and timeouts count. A confirmed memory failure gets one larger-worker retry on the same slot.</p>
+        <p>Queue admission reserves one slot. Setup failure before transfer releases it. Proof errors, rejections and timeouts count. Each proof starts on a 32 GB worker with a 28 GiB verifier cap. Exceeding memory ends the attempt.</p>
         {github && <p>Signed in as @{github}. {dailyUsage ? `${dailyUsage.used} uploads used today.` : "Usage unavailable."}</p>}
         {(track === "critical-line" || track === "simple-zeros") && <a href="https://staging.riemannzeta.fun/">Test a proof export in staging · unranked</a>}
       </section>

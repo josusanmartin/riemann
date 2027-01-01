@@ -361,6 +361,7 @@ export async function startBoatFlow(
     input.baseCommitSha,
     input.proofDigest,
     "flow",
+    true,
   );
   try {
     await stageBoatFiles(id, input.manifest, input.solution, input.proofDigest, { jobId, kind: "flow", sha: input.baseCommitSha });

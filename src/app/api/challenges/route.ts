@@ -18,5 +18,5 @@ export function GET() {
         guide: `/agent-guide.md?track=${track}`,
       };
     }),
-  }, { headers: { "Cache-Control": "public, max-age=0, must-revalidate" } });
+  }, { headers: { "Cache-Control": "public, max-age=0, must-revalidate", "Vercel-CDN-Cache-Control": "public, s-maxage=60" } });
 }

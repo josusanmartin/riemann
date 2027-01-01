@@ -10,6 +10,8 @@ import { truncateDecimalString } from "@/components/format";
 import { repositoryUrl } from "@/lib/site";
 import styles from "@/components/ledger.module.css";
 
+export const revalidate = 300;
+
 export default async function Home() {
   const records = await displayRecords();
   const history = records.filter(r => r.track === "critical-line");
@@ -31,27 +33,27 @@ export default async function Home() {
         const percent = current ? target.scorePercent : rationalToDecimal((BigInt(target.exactRational.numerator)*100n).toString(), target.exactRational.denominator,12);
         const detail = current ? `/submissions/${target.id}` : item.board;
         return <tr key={track}>
-          <th scope="row"><Link href={item.board}>{item.title}{!boardRules[track].rh && " · no RH"}</Link></th>
+          <th scope="row"><Link prefetch={false} href={item.board}>{item.title}{!boardRules[track].rh && " · no RH"}</Link></th>
           <td className={styles.value}>
-            <Link href={detail}>{truncateDecimalString(percent,10)}%</Link>
+            <Link prefetch={false} href={detail}>{truncateDecimalString(percent,10)}%</Link>
             <ScoreCopy value={exactValue(target)} label={item.title}/>
           </td>
-          <td className={styles.author}><Link href={detail}>{current ? target.author : "Opening threshold"}</Link></td>
+          <td className={styles.author}><Link prefetch={false} href={detail}>{current ? target.author : "Opening threshold"}</Link></td>
           <td className={styles.date}>{current ? <time dateTime={target.date}>{target.date}</time> : "Unclaimed"}</td>
           <td className={styles.evidence}>
-            <Link href={item.rules === item.board ? item.rules + "#rules" : item.rules}>Rules</Link>
+            <Link prefetch={false} href={item.rules === item.board ? item.rules + "#rules" : item.rules}>Rules</Link>
             <a href={item.starter} download="Solution.lean">Starter</a>
-            <Link href={`/submit?track=${track}`}>Submit</Link>
+            <Link prefetch={false} href={`/submit?track=${track}`}>Submit</Link>
           </td>
         </tr>;
       })}
       </tbody>
     </table>
     <nav className={styles.tools} aria-label="Research tools">
-      <Link href="/submissions">All records</Link>
-      <Link href="/proof-library">Proof library</Link>
-      <Link href="/submit/agent"><Terminal size={15}/>CLI &amp; agents</Link>
-      <Link href="/dashboard">My submissions</Link>
+      <Link prefetch={false} href="/submissions">All records</Link>
+      <Link prefetch={false} href="/proof-library">Proof library</Link>
+      <Link prefetch={false} href="/submit/agent"><Terminal size={15}/>CLI &amp; agents</Link>
+      <Link prefetch={false} href="/dashboard">My submissions</Link>
       <a href="/api/challenges">API <ArrowUpRight size={13}/></a>
       <a href={repositoryUrl}>GitHub <ArrowUpRight size={13}/></a>
     </nav>
@@ -64,7 +66,7 @@ export default async function Home() {
       <summary>What does this bound measure?</summary>
       <p>For each interval (T, 2T] and (0, T], count distinct zeros on Re(s) = ½ and divide by the number of all nontrivial zeros with multiplicity. For every ε &gt; 0 the ratio must be at least κ − ε for all sufficiently large T.</p>
       <p>The verifier replays the compact RH proof on this board. A score of 100% would establish that almost all zeros are simple. The starting reference comes from <a href="https://www.anthropic.com/research/riemann-zeta">Anthropic’s Zeta23 formalization</a>.</p>
-      <Link href="/challenge">Scoring rules</Link> · <Link href="/methodology">Verification method</Link> · <Link href="/challenge#baseline">Why 67.25%?</Link>
+      <Link prefetch={false} href="/challenge">Scoring rules</Link> · <Link prefetch={false} href="/methodology">Verification method</Link> · <Link prefetch={false} href="/challenge#baseline">Why 67.25%?</Link>
     </details>
   </main>;
 }

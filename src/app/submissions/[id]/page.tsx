@@ -1,3 +1,4 @@
+import { publicRecords } from "@/lib/records";
 import { competitions } from "@/lib/competitions";
 import { competitionTrackSchema } from "@/lib/challenge";
 import { ExactBound } from "@/components/exact-bound";
@@ -19,6 +20,14 @@ import { recordPresentation } from "./presentation";
 import styles from "./record.module.css";
 
 type PageProps = { params: Promise<{ id: string }> };
+
+export const revalidate = 300;
+
+// Limit prerenders to published IDs. Each new record deploys a new ledger.
+export const dynamicParams = false;
+export function generateStaticParams() {
+  return publicRecords.map(({ id }) => ({ id }));
+}
 
 export async function generateMetadata({
   params,

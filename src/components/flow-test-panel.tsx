@@ -1,5 +1,7 @@
 "use client";
 
+import { STATUS_POLL_MS, waitForVisiblePoll } from "@/lib/poll-timing";
+
 import { verificationDuration } from "@/lib/verification-duration";
 
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -59,13 +61,19 @@ export function FlowTestPanel({
   const [log, setLog] = useState("");
   const [feedback, setFeedback] = useState<FlowTestPayload["feedback"]>();
   const pollGeneration = useRef(0);
+  const pollController = useRef<AbortController | null>(null);
   const busy = phase === "starting" || phase === "running";
 
   const poll = useCallback(async (jobToken: string) => {
+    pollController.current?.abort();
+    const controller = new AbortController();
+    pollController.current = controller;
     const generation = ++pollGeneration.current;
     let transientFailures = 0;
+    let delayMs = 1000;
     for (;;) {
-      await new Promise((resolve) => window.setTimeout(resolve, 10_000));
+      if (!await waitForVisiblePoll(delayMs, controller.signal)) return;
+      delayMs = STATUS_POLL_MS;
       if (pollGeneration.current !== generation) return;
       try {
         const response = await fetch(
@@ -73,8 +81,9 @@ export function FlowTestPanel({
           { cache: "no-store", headers: { "X-Verification-Job": jobToken } },
         );
         const payload = (await response.json()) as FlowTestPayload;
+        if (pollGeneration.current !== generation) return;
         if (response.status === 429) {
-          await new Promise(resolve => window.setTimeout(resolve, 60_000));
+          delayMs = Math.max(STATUS_POLL_MS, Number(response.headers.get("retry-after")) * 1000 || 0);
           continue;
         }
         if (!response.ok) {
@@ -108,6 +117,7 @@ export function FlowTestPanel({
         }
         return;
       } catch {
+        if (pollGeneration.current !== generation) return;
         transientFailures += 1;
         setPhase("running");
         setMessage(
@@ -139,11 +149,13 @@ export function FlowTestPanel({
       : undefined;
     return () => {
       if (restoreTimer !== undefined) window.clearTimeout(restoreTimer);
+      pollController.current?.abort();
       pollGeneration.current += 1;
     };
   }, [poll]);
 
   function resetResult(nextSource = source): void {
+    pollController.current?.abort();
     pollGeneration.current += 1;
     setSource(nextSource);
     setPhase("idle");

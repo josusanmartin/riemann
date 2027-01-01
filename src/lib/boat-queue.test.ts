@@ -195,14 +195,27 @@ describe("competitive Boat queue", () => {
     job.boat!.checkerReplayOf = originalId;
     await ensureBoatWorker(job);
     expect(m.archive).toHaveBeenCalledWith(originalId);
-    expect(m.create.mock.calls.map(call => call[4])).toEqual([false]);
+    expect(m.create.mock.calls.map(call => call[4])).toEqual([true]);
     m.result.mockResolvedValue({status:"rejected", submissionId:"candidate", proofDigest, log:"OOM",
       message:kernelOomMessage, completedAt:new Date().toISOString()});
     await reconcileBoat(job);
     expect(m.retry).not.toHaveBeenCalled();
     expect(m.stop).toHaveBeenCalledWith(id);
   });
-  it("replays only a trusted OOM receipt, once, using the original archive", async () => {
+  it("starts on 32 GB and treats an OOM there as terminal", async () => {
+    await ensureBoatWorker(job);
+    expect(job.boat?.initialXL).toBe(true);
+    expect(m.create.mock.calls[0][4]).toBe(true);
+    m.result.mockResolvedValue({status:"rejected", submissionId:"candidate", proofDigest,
+      log:"diagnostic", message:kernelOomMessage, completedAt:new Date().toISOString()});
+    await reconcileBoat(job);
+    expect(m.retry).not.toHaveBeenCalled();
+    expect(m.advance).toHaveBeenCalledWith(job.jobId,expect.objectContaining({
+      feedback:expect.objectContaining({code:"verification-out-of-memory"})}),"diagnostic");
+  });
+
+  it("replays a legacy 16 GB reservation exactly once, using its original archive", async () => {
+    job.boat!.allocationPinned = true;
     await ensureBoatWorker(job);
     const original = job;
     m.result.mockResolvedValue({

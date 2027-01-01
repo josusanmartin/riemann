@@ -15,6 +15,24 @@ export const metadata: Metadata = {
 // Add new releases first. Keep each fragment stable so old announcements still work.
 const releases = [
   {
+    id: "public-reads", date: "2027-01-01", category: "Privacy",
+    title: "Count public page reads without tracking individuals",
+    body: <p>We count visible public pages by section and broad traffic source. The counter skips private pages and uses no cookies or visitor IDs.</p>,
+    links: [["How it works", "/privacy"]],
+  },
+  {
+    id: "direct-xl", date: "2027-01-01", category: "Verification",
+    title: "Proofs start on 32 GB workers",
+    body: <p>All five boards start with a 28 GiB verifier cap on a 32 GB worker. Up to three boards can run at once. A job that reaches the cap ends without a second run. Earlier 16 GB reservations keep their original retry.</p>,
+    links: [["Sandbox limits", "/challenge#sandbox"]],
+  },
+  {
+    id: "quieter-status", date: "2027-01-01", category: "Website",
+    title: "Fewer status requests and faster public pages",
+    body: <p>Public leaderboards and proof pages are cached. After setup the site and updated CLI check progress once a minute. Hidden tabs pause requests and resume when visible. Verification continues on the server.</p>,
+    links: [["Update the CLI", "/submit/agent"], ["My submissions", "/dashboard"]],
+  },
+  {
     id: "cubicle", date: "2026-12-30", category: "Verification",
     title: "Cubicle workers for all five boards",
     body: <p>Each submission runs on a fresh Cubicle VM. The six-hour limit, one larger memory retry, ranking rules and Lean and nanoda checks are unchanged.</p>,
@@ -89,7 +107,7 @@ const releases = [
   {
     id: "queue", date: "2026-11-28", category: "Queue",
     title: "Verify proofs on two boards in parallel",
-    body: <p>Initially, two standard workers could run together and a 32 GB retry ran alone. See the <a href="#parallel-retries">current limits</a>. If a record changes while you wait, your proof keeps its place if it still beats the new exact score.</p>,
+    body: <p>Initially, two standard workers could run together and a 32 GB retry ran alone. See the <a href="#direct-xl">current limits</a>. If a record changes while you wait, your proof keeps its place if it still beats the new exact score.</p>,
     links: [["Queue rules", "/challenge#sandbox"]],
   },
   {
