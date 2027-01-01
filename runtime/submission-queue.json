@@ -58,24 +58,6 @@
       }
     },
     {
-      "sandboxId": "boat-85608fb1-da51-49ff-8375-165dbf416865",
-      "jobId": "85608fb1-da51-49ff-8375-165dbf416865",
-      "proofDigest": "5cf04528e6f543b924ceb07aa0f69eedbca4d7e61d508782cd37b310f50ff30e",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "8401b925020a2fe9e67b480454bc2df74244a34272e5c46675eee073ad1923b0",
-      "enqueuedAt": "2026-12-31T18:12:29.727Z",
-      "boat": {
-        "setupLease": 1798777633351,
-        "retryAt": 1798777723351,
-        "setupIssue": "Waiting for another verifier sandbox to stop",
-        "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
-        "track": "simple-zeros",
-        "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
-        "issuedAt": 1798740749727,
-        "startedAt": 1798777633351
-      }
-    },
-    {
       "sandboxId": "boat-54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
       "jobId": "54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
       "proofDigest": "656cfd6ad89ef7c7d57f79a77b77368b804b8fa2c76176c33cb096512d5221ee",
@@ -91,6 +73,23 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "85608fb1-da51-49ff-8375-165dbf416865",
+      "proofDigest": "5cf04528e6f543b924ceb07aa0f69eedbca4d7e61d508782cd37b310f50ff30e",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+      "feedback": {
+        "code": "record-superseded",
+        "stage": "submission",
+        "title": "A new record was accepted first",
+        "detail": "The queued claim no longer strictly exceeds the current record on this leaderboard.",
+        "action": "A new submission must prove a strictly higher bound.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2027-01-01T04:27:18.033Z"
+    },
     {
       "jobId": "5359d076-6573-4420-b6b9-f1f9b3cefa08",
       "proofDigest": "b45b9d570e71f6565cbe89fd6cc2706fb5cfb78f08777870d0b1a7b2edf352e6",
@@ -3545,16 +3544,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-26T23:18:47.310Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "a773e46d-bafa-46ac-aa21-a57aba443697",
-      "proofDigest": "ca9ed96c4054ab5fb2eb2d97ad817d8e3bf4e202c62cba3f7a49f9f7d796f1d7",
-      "outcome": "superseded",
-      "promotionStatus": null,
-      "message": "Verifier template is stale; rebuild the pinned E2B template before accepting submissions",
-      "evidenceUrl": null,
-      "completedAt": "2026-11-26T11:51:14.929Z",
       "logArchived": true
     }
   ],
