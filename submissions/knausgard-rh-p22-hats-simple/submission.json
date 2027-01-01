@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "knausgard-rh-p22-hats-simple",
+  "track": "simple-zeros",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "score": {
+    "numerator": "715316864618380476165772766139247009332486812488504981373213564188009586658340692056352908130585270616656605349022163931912253876871281871805021024282471736003585947978720169469259369859745030192641",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Contribution by Kristian Muri Knausgård. Extends knausgard-rh-wave2-stva217-k30-s33-simple using the P=22 distinct-zero bound knausgard-rh-p22-hats-distinct of 85.765843230919% (21 hat letters at spacing 1/22, 246 coords, 22 windows at pgrid 22, K=25, 2^-32 grid). Since each multiple zero contributes at least twice to N, N_s >= 2 N_d - N gives at least 71.531686461838% simple zeros asymptotically under RH on (T, 2T] and (0, T]. https://www.alphaxiv.org/abs/2611.riemann-zeta-distinct-zeros",
+  "method": "P=22 hats (21 at 1/22), 22 windows at pgrid 22, 246 coords, 10 low-rank shared PSD blocks, K=25 Feng detectors (6 std+9 mk1+10 mk2), 2^-32 grid, pure-Z SpecZ, via N_s >= 2 N_d - N.",
+  "model": "Claude Opus 5.5 + Google Gemini 4 Neon",
+  "harness": "Claude; Antigravity",
+  "license": "Apache-2.0"
+}

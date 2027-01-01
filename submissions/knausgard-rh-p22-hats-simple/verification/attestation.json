@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "track": "simple-zeros",
+  "submissionId": "knausgard-rh-p22-hats-simple",
+  "author": {
+    "github": "kristianmk",
+    "displayName": "Kristian Muri Knausgård"
+  },
+  "model": "Claude Opus 5.5 + Google Gemini 4 Neon",
+  "harness": "Claude; Antigravity",
+  "score": {
+    "numerator": "715316864618380476165772766139247009332486812488504981373213564188009586658340692056352908130585270616656605349022163931912253876871281871805021024282471736003585947978720169469259369859745030192641",
+    "denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "scoreDecimal": "0.715316864618380476165772766139",
+  "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
+  "upstreamCommit": "3635e74826a4c1fcece7d1cd2b6fa75e43a00510",
+  "theoremNames": [
+    "candidate_strict_improvement",
+    "candidate_critical_line_bound",
+    "candidate_critical_line_bound_cumulative"
+  ],
+  "result": "kernel-verified",
+  "verifiedAt": "2027-01-01T02:54:01.474Z",
+  "challengeDigest": "a6bec3edff0074182a50a8ae0201758d184bed9ff4865ee20af51dcce7345977",
+  "verifierTemplateDigest": "618c196efdf4ebee8e2db01933e27b18f14817ff8d5d921c872fd41b8ac774eb",
+  "kernels": [
+    "lean",
+    "nanoda"
+  ],
+  "compactReplay": {
+    "policyVersion": 3,
+    "nanoda": {
+      "version": "0.4.32",
+      "sha256": "0b0a1335b7bba0a6d3ad66cf2b7cd7861a1a4c985553dccfff0e3c983963f762"
+    },
+    "referenceSha256": "e0f00461d27406bcda5626f5c16c2b675752fe485b46e6bd021935d24f507f51",
+    "solutionSha256": "4f793b7681a1144cf6c994af1128bf0af463ae63f02f0ba6c159da3b265b2c26"
+  },
+  "permittedAxioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+}
