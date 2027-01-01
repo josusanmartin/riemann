@@ -48,29 +48,6 @@
       }
     },
     {
-      "sandboxId": "boat-0c909a37-1635-415f-93d2-67b22ece00c4",
-      "jobId": "0c909a37-1635-415f-93d2-67b22ece00c4",
-      "proofDigest": "cf0133ea6f23cdb7626513efb56ebd0146362de274caa8b35f3bfe960e38418f",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "52366c8071e2c97287806fc60ef210d49419bcbb8492164ae1257153cbf38dc5",
-      "enqueuedAt": "2027-01-01T22:03:01.697Z",
-      "boat": {
-        "setupLease": 1798840985560,
-        "retryAt": 1798841081666,
-        "assignedAt": 1798840991666,
-        "stagedAt": 1798841009179,
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
-        "issuedAt": 1798840981697,
-        "startedAt": 1798840985560,
-        "workerId": "cb_d66f6a78-2f6e-4eea-b780-0082d81a68b5",
-        "uploaded": true
-      }
-    },
-    {
       "sandboxId": "boat-a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
       "jobId": "a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
       "proofDigest": "0b97fe448ecdd12ddea9c3412a232fedd12d2ebdfb17be9726697cfac984a9b1",
@@ -128,6 +105,29 @@
     }
   ],
   "completed": [
+    {
+      "jobId": "0c909a37-1635-415f-93d2-67b22ece00c4",
+      "proofDigest": "cf0133ea6f23cdb7626513efb56ebd0146362de274caa8b35f3bfe960e38418f",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+      "feedback": {
+        "code": "lean-elaboration-failed",
+        "stage": "lean-compilation",
+        "title": "Lean could not elaborate the proof",
+        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
+        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
+        "retryable": false,
+        "location": {
+          "file": "Solution.lean",
+          "line": 20931,
+          "column": 2
+        }
+      },
+      "evidenceUrl": null,
+      "completedAt": "2027-01-01T23:00:33.708Z",
+      "logArchived": true
+    },
     {
       "jobId": "ebf6a3da-f792-4abb-b272-4f3edb228a65",
       "proofDigest": "4e6c6e42a61f44cfa0fe8762c882138cc02131ca1e62a79ec61b3adc3c5de2c5",
@@ -3568,24 +3568,6 @@
       "message": "Publication recovered from the verified Boat receipt for the identical admitted source. The original publisher had a verifier fingerprint mismatch.",
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/73d24928d2f260ef417e6c39d1cad04dacc2df3f/submissions/knausgard-rh-two-prime-855366",
       "completedAt": "2026-11-27T15:47:06.049Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "372bbe68-c967-40ea-9336-f31a57102612",
-      "proofDigest": "8d4f6cba97e426531398a92ef28749d0d8f54efd2726c5c2c0851f5f6ec43f40",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Boat declined worker setup.",
-      "feedback": {
-        "code": "verifier-infrastructure",
-        "stage": "infrastructure",
-        "title": "Boat declined worker setup",
-        "detail": "The provider declined a setup request. No proof verdict was recorded.",
-        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-27T13:47:49.622Z",
       "logArchived": true
     }
   ],
