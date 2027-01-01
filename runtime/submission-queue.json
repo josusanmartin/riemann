@@ -40,9 +40,11 @@
         "setupLease": 1798777997386,
         "retryAt": 1798778087386,
         "setupIssue": "Waiting for another verifier sandbox to stop",
-        "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
+        "allocationPinned": true,
+        "initialXL": true,
+        "baseCommitSha": "5ff68b164475a14542c70af406a5bdd421d66f0d",
         "track": "critical-line",
-        "previousRecordId": "knausgard-rh-p22-hats-distinct",
+        "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
         "issuedAt": 1798763242613,
         "startedAt": 1798777997386
       }
