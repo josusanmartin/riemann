@@ -179,12 +179,12 @@ export async function ensureBoatWorker(job: QueuedVerificationJob) {
           }
           // Commit the target before the provider call: a lost create response
           // can be retried with the same idempotency key and identical checkout.
-          current = await updateBoatJob(job.jobId, lease, { allocationPinned: true,
+          current = await updateBoatJob(job.jobId, lease, { allocationPinned: true, initialXL: true,
             baseCommitSha: changed ? revision : b.baseCommitSha, previousRecordId: incumbent.id });
           b = current.boat!;
         }
         operation = "Create worker";
-        id = await createBoatWorker(job.jobId, b.baseCommitSha, job.proofDigest, "competitive", Boolean(b.memoryReplayOf));
+        id = await createBoatWorker(job.jobId, b.baseCommitSha, job.proofDigest, "competitive", Boolean(b.initialXL || b.memoryReplayOf));
       }
       operation = "Save worker assignment";
       current = await updateBoatJob(job.jobId, lease, { workerId: id, assignedAt: Date.now(), retryAt: Date.now() + 90_000, setupIssue: undefined, lastProviderStatus: undefined });
@@ -274,7 +274,7 @@ export async function reconcileBoat(job: QueuedVerificationJob, receiptReady = f
   if (
     result.status === "rejected" &&
     result.message === kernelOomMessage &&
-    !active.boat?.memoryReplayOf && !active.boat?.checkerReplayOf
+    !active.boat?.initialXL && !active.boat?.memoryReplayOf && !active.boat?.checkerReplayOf
   ) {
     const retry = await retryBoatAfterOom(
       active,
@@ -282,13 +282,12 @@ export async function reconcileBoat(job: QueuedVerificationJob, receiptReady = f
       result.log,
       result.completedAt,
     );
-    // The receipt is now durable. Release the 16 GB VM even if the 32 GB
-    // replacement must wait for an earlier memory retry.
+    // Only 16 GB workers pinned before the upgrade can reach this branch.
     await stopBoatWorker(workerId!).catch(() => undefined);
     const inspection = await inspectVerificationJob(retry.jobId);
     if (inspection.status === "queued") return {
       status: "running" as const, proofDigest: job.proofDigest,
-      message: "The 32 GB memory retry is queued until the current 32 GB retry finishes.",
+      message: "The 32 GB retry is queued for the next available slot.",
     };
     scheduleBoatSetup(retry);
     return {

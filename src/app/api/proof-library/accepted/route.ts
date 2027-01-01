@@ -6,5 +6,5 @@ export async function GET() {
     schemaVersion: 1,
     kind: "accepted-source",
     examples: acceptedProofExamples(await displayRecords()),
-  }, { headers: { "Cache-Control": "public, max-age=0, must-revalidate" } });
+  }, { headers: { "Cache-Control": "public, max-age=0, must-revalidate", "Vercel-CDN-Cache-Control": "public, s-maxage=60" } });
 }

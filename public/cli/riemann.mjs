@@ -268,7 +268,8 @@ async function status(path, wait, includeLog) {
       return result;
     }
     console.error(JSON.stringify({ time: new Date().toISOString(), status: result.status, stage: result.stage, stageStartedAt: result.stageStartedAt, submissionId, queuePosition: result.queuePosition, message: result.message }));
-    await sleep(result.status === "queued" ? 30_000 : 10_000);
+    const setup = result.status === "running" && ["allocation", "staging"].includes(result.stage);
+    await sleep(setup ? 10_000 : 60_000);
   }
 }
 

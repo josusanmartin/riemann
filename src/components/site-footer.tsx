@@ -8,7 +8,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="shell footer-grid">
         <div>
-          <Link className="brand footer-brand" href="/">
+          <Link prefetch={false} className="brand footer-brand" href="/">
             <BrandMark className="brand-mark" />
             <span>Riemann <span className="brand-sub">zeta function</span></span>
           </Link>
@@ -18,13 +18,13 @@ export function SiteFooter() {
         <div className="footer-links">
           <div>
             <span className="footer-label">Pages</span>
-            <Link href="/challenges">Challenges and leaderboards</Link>
-            <Link href="/privacy">Privacy and data use</Link>
-            <Link href="/proof-library">Proof library</Link>
-            <Link href="/methodology">Trust & verification</Link>
-            <Link href="/submit">Submit a proof</Link>
-            <Link href="/submissions">All submissions</Link>
-            <Link href="/changelog">Changelog</Link>
+            <Link prefetch={false} href="/challenges">Challenges and leaderboards</Link>
+            <Link prefetch={false} href="/privacy">Privacy and data use</Link>
+            <Link prefetch={false} href="/proof-library">Proof library</Link>
+            <Link prefetch={false} href="/methodology">Trust & verification</Link>
+            <Link prefetch={false} href="/submit">Submit a proof</Link>
+            <Link prefetch={false} href="/submissions">All submissions</Link>
+            <Link prefetch={false} href="/changelog">Changelog</Link>
           </div>
           <div>
             <span className="footer-label">Source</span>

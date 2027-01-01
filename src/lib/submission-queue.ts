@@ -55,6 +55,8 @@ const boatJobSchema = z.object({
   lastProviderStatus: z.number().int().min(100).max(599).optional(),
   retiredWorkerId: z.string().regex(/^bx_[23456789abcdefghjkmnpqrstuvwxyz]{8}$/).or(cubicleId).optional(),
   allocationPinned: z.literal(true).optional(),
+  // Older pinned jobs must keep their original allocation and retry policy.
+  initialXL: z.literal(true).optional(),
   baseCommitSha: shaSchema,
   track: competitionTrackSchema.optional(),
   previousRecordId: z.string().min(1).max(160),
@@ -175,13 +177,12 @@ function boardOf(job: QueuedVerificationJob): CompetitionTrack {
   return job.boat?.track ?? "critical-line";
 }
 
-// Keep the first job per board in order, even while it waits for the large slot.
+// Every board has one FIFO slot. Pending legacy retries keep their original place.
 // Legacy jobs are a barrier. They do not have the Boat isolation contract.
 export function runnableJobs(state: SubmissionQueueState): QueuedVerificationJob[] {
   if (!state.active) return [];
   const running: QueuedVerificationJob[] = [];
   const seen = new Set<CompetitionTrack>();
-  let large = false;
   for (const job of orderedJobs(state)) {
     if (!job.boat) {
       if (!running.length) running.push(job);
@@ -190,10 +191,6 @@ export function runnableJobs(state: SubmissionQueueState): QueuedVerificationJob
     const board = boardOf(job);
     if (seen.has(board)) continue;
     seen.add(board);
-    if (job.boat.memoryReplayOf) {
-      if (large) continue;
-      large = true;
-    }
     running.push(job);
     if (running.length === MAX_PARALLEL_BOARDS) break;
   }
@@ -212,7 +209,7 @@ function queuePosition(state: SubmissionQueueState, job: QueuedVerificationJob):
   let blockers = 0;
   for (const [index, entry] of ahead.entries()) {
     if (!entry.boat) blockers = index + 1;
-    else if (boardOf(entry) === boardOf(job) || (job.boat.memoryReplayOf && entry.boat.memoryReplayOf)) blockers++;
+    else if (boardOf(entry) === boardOf(job)) blockers++;
   }
   return Math.max(1, blockers, ahead.length - MAX_PARALLEL_BOARDS + 1);
 }
@@ -1039,7 +1036,7 @@ export function retryBoatMemoryState(
   }
   const boat = active?.boat;
   if (!active || active.jobId !== expected.jobId || !boat?.uploaded ||
-      !boat.workerId || boat.memoryReplayOf || boat.workerId !== expected.boat?.workerId) {
+      !boat.workerId || boat.initialXL || boat.memoryReplayOf || boat.workerId !== expected.boat?.workerId) {
     throw new Error("The standard worker is no longer eligible for a memory retry");
   }
   const replacement = replaceActiveQueueState(state, expected, {
@@ -1215,7 +1212,7 @@ export function claimBoatSetup(jobId: string, now = Date.now(), options: QueueOp
 
 export function updateBoatJob(jobId: string, setupLease: number, update: Partial<Pick<BoatState,
   "workerId" | "uploaded" | "assignedAt" | "stagedAt" | "lastProviderStatus" | "setupIssue" | "startedAt" | "retryAt"
->> | { allocationPinned: true; baseCommitSha: string; previousRecordId: string }) {
+>> | { allocationPinned: true; initialXL: true; baseCommitSha: string; previousRecordId: string }) {
   return mutateQueue({}, "queue: update Boat setup", state => {
     const job = runnableJobs(state).find(entry => entry.jobId === jobId);
     if (!job?.boat || job.boat.setupLease !== setupLease) throw new Error("Boat setup has moved on");

@@ -61,7 +61,7 @@ export default async function SubmissionsIndexPage({ searchParams }: { searchPar
             </select>
           </label>
           <button className="button button-dark" type="submit">Search</button>
-          {(query || track) && <Link className="text-link" href="/submissions">Clear filters</Link>}
+          {(query || track) && <Link prefetch={false} className="text-link" href="/submissions">Clear filters</Link>}
         </form>
         <p id="results">{matches.length
           ? `Showing ${offset + 1}–${offset + records.length} of ${matches.length}`
@@ -69,7 +69,7 @@ export default async function SubmissionsIndexPage({ searchParams }: { searchPar
         <ol className="submissions-list" start={offset + 1}>
           {records.map((record) => (
             <li key={record.id}>
-              <Link href={`/submissions/${record.id}`} className="submissions-item">
+              <Link prefetch={false} href={`/submissions/${record.id}`} className="submissions-item">
                 <span className="submissions-year">{record.date.slice(0, 4)}</span>
                 <span className="submissions-main">
                   <strong>{record.formalVerification ? record.author : record.title}</strong>
@@ -92,16 +92,16 @@ export default async function SubmissionsIndexPage({ searchParams }: { searchPar
           ))}
         </ol>
         {pages > 1 && <nav aria-label="Record pages" className="archive-pages">
-          {page > 1 && <Link href={pageLink(page - 1)} className="text-link">← Newer</Link>}
+          {page > 1 && <Link prefetch={false} href={pageLink(page - 1)} className="text-link">← Newer</Link>}
           <span>Page {page} of {pages}</span>
-          {page < pages && <Link href={pageLink(page + 1)} className="text-link">Older →</Link>}
+          {page < pages && <Link prefetch={false} href={pageLink(page + 1)} className="text-link">Older →</Link>}
         </nav>}
         <div className="submissions-open">
           <UploadCloud size={20} />
           <p>
             <strong>Working on a candidate?</strong> Upload a Lean file or project ZIP directly from the submission form.
           </p>
-          <Link className="button button-dark" href={track ? `/submit?track=${track}` : "/challenges"}>
+          <Link prefetch={false} className="button button-dark" href={track ? `/submit?track=${track}` : "/challenges"}>
             {track ? "Submit a proof" : "Choose a challenge"} <ArrowRight size={15} />
           </Link>
         </div>

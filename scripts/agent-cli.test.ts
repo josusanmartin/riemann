@@ -181,3 +181,30 @@ it("splits a large ZIP into private requests and never prints part receipts", as
     expect(JSON.parse(result.stdout).status).toBe(args[0] === "submit" ? "queued" : "layout-checked");
   }
 });
+
+it("waits a minute during verification and checks setup sooner",()=>{
+  const preload = join(dir, "clock.mjs");
+  writeFileSync(receipt, JSON.stringify(fixture));
+  writeFileSync(preload, `
+    import timers from "node:timers/promises";
+    import { syncBuiltinESMExports } from "node:module";
+    import assert from "node:assert/strict";
+    const waits = [];
+    timers.setTimeout = async ms => { waits.push(ms); };
+    syncBuiltinESMExports();
+    const responses = [
+      {status:"queued"}, {status:"running",stage:"allocation"},
+      {status:"running",stage:"checking"}, {status:"verified"}
+    ];
+    globalThis.fetch = async () => {
+      const result = responses.shift();
+      if(result.status==="verified") assert.deepEqual(waits,[60000,10000,60000]);
+      return Response.json(result);
+    };
+  `);
+  const result = spawnSync(process.execPath, ["--import",preload,cli,"status",receipt,"--wait"], {
+    encoding:"utf8",timeout:5000,env:{...process.env,RIEMANN_GITHUB_TOKEN:"private-identity"},
+  });
+  expect(result.status,result.stderr).toBe(0);
+  expect(JSON.parse(result.stdout).status).toBe("verified");
+});

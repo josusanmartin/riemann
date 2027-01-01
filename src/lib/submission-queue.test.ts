@@ -967,7 +967,7 @@ describe("parallel leaderboard scheduling", () => {
     expect(after.state.daily).toEqual(state.daily);
   });
 
-  it("reserves each retry’s board and serves other boards while the large worker is busy", () => {
+  it("keeps legacy retries in order per board while filling three XL slots", () => {
     let state = fixture();
     const retry = (id: number, next: number) => {
       const job = runnableJobs(state).find(j => j.jobId === input(id).jobId)!;
@@ -976,21 +976,19 @@ describe("parallel leaderboard scheduling", () => {
     };
     retry(1, 8);
     retry(3, 9);
-    expect(runnableJobs(state).map(job => job.jobId)).toEqual([input(8).jobId]);
+    expect(runnableJobs(state).map(job => job.jobId)).toEqual([input(8).jobId,input(9).jobId]);
     for (const [i, track] of (["simple-or-double", "second-moment"] as const).entries()) {
       state = enqueueQueueState(state, { ...input(i+5), boat: { track, previousRecordId: "previous",
         baseCommitSha: "a".repeat(40), issuedAt: firstDay.getTime() } }, "other", ownerSecret, firstDay).state;
     }
     const ids = () => runnableJobs(state).map(job => job.jobId).sort();
-    expect(ids()).toEqual([5,6,8].map(i => input(i).jobId));
+    expect(ids()).toEqual([5,8,9].map(i => input(i).jobId));
     retry(5, 10);
-    expect(ids()).toEqual([6,8].map(i => input(i).jobId));
-    for (const current of [8, 9]) {
-      state = completeQueueState(state, input(current).jobId, finish).state;
-      expect(ids()).toContain(input(current + 1).jobId);
-      expect(ids()).toContain(input(6).jobId);
-      expect(runnableJobs(state).filter(job => job.boat?.memoryReplayOf)).toHaveLength(1);
-    }
+    expect(ids()).toEqual([8,9,10].map(i => input(i).jobId));
+    state = completeQueueState(state, input(8).jobId, finish).state;
+    expect(ids()).toEqual([2,9,10].map(i => input(i).jobId));
+    expect(inspectQueueState(state,input(4).jobId).status).toBe("queued");
+    expect(inspectQueueState(state,input(6).jobId).status).toBe("queued");
   });
 
   it("dispatches all three boards when a legacy job releases its exclusive slot", () => {

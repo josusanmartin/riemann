@@ -19,7 +19,7 @@ export function Leaderboard({ records, heading = "Latest records" }: { records: 
   return <section className={styles.history} id="leaderboard" aria-labelledby="leaderboard-title">
     <div className={styles.bar}>
       <h2 id="leaderboard-title">{heading}</h2>
-      <Link href={archiveUrl}>Search archive <ArrowUpRight size={14}/></Link>
+      <Link prefetch={false} href={archiveUrl}>Search archive <ArrowUpRight size={14}/></Link>
     </div>
     <table className={styles.rows} aria-label="Recent verified records">
       <thead><tr><th>Rank</th><th>Bound</th><th>Contributor</th><th>Method</th><th>Verified (UTC)</th><th>Evidence</th></tr></thead>
@@ -30,16 +30,16 @@ export function Leaderboard({ records, heading = "Latest records" }: { records: 
         return <tr key={r.id}>
           <td className={styles.rank}>{i+1}</td>
           <td className={styles.value}>
-            <Link href={detail}>{truncateDecimalString(r.scorePercent,10)}%</Link>
+            <Link prefetch={false} href={detail}>{truncateDecimalString(r.scorePercent,10)}%</Link>
             <ScoreCopy value={exactValue(r)} label={r.id}/>
           </td>
-          <td className={styles.author}><Link href={detail}>{r.author}</Link></td>
+          <td className={styles.author}><Link prefetch={false} href={detail}>{r.author}</Link></td>
           <td className={styles.method}>
             <details>
               <summary><ChevronRight size={14}/><span>{r.method}</span></summary>
               <div>{[r.model,r.harness].filter(Boolean).join(" · ")}</div>
               <code>{exactValue(r)}</code>
-              <Link href={detail}>Record details</Link>
+              <Link prefetch={false} href={detail}>Record details</Link>
               {r.independentReview && <> · <a href={r.independentReview.url}>Expert review</a></>}
             </details>
           </td>

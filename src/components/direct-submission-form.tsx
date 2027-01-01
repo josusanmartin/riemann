@@ -1,5 +1,7 @@
 "use client";
 
+import { STATUS_POLL_MS, waitForVisiblePoll } from "@/lib/poll-timing";
+
 import type { CompetitionTrack } from "@/lib/challenge";
 import { isPublicationMismatch } from "@/lib/publication-feedback";
 import { privateDiagnostic } from "@/lib/private-diagnostic";
@@ -175,6 +177,7 @@ export function DirectSubmissionForm({
   const [digest, setDigest] = useState("");
   const [evidenceUrl, setEvidenceUrl] = useState("");
   const pollGeneration = useRef(0);
+  const pollController = useRef<AbortController | null>(null);
   const storageKey = `${ACTIVE_JOB_STORAGE_PREFIX}:${github.toLowerCase()}:${track}`;
   const excerpt = phase === "rejected" ? privateDiagnostic(log) : undefined;
   const busy = checking || ["starting", "queued", "allocation", "staging", "running"].includes(phase);
@@ -191,11 +194,14 @@ export function DirectSubmissionForm({
   }
 
   const poll = useCallback(async (jobToken: string, initialDelayMs = 5_000) => {
+    pollController.current?.abort();
+    const controller = new AbortController();
+    pollController.current = controller;
     const generation = ++pollGeneration.current;
     let transientFailures = 0;
     let delayMs = initialDelayMs;
     for (;;) {
-      await new Promise((resolve) => window.setTimeout(resolve, delayMs));
+      if (!await waitForVisiblePoll(delayMs, controller.signal)) return;
       if (pollGeneration.current !== generation) return;
       let lastCheck = "Could not connect to the status service.";
       try {
@@ -209,7 +215,7 @@ export function DirectSubmissionForm({
         if (pollGeneration.current !== generation) return;
         if (payload.jobId) setJobId(payload.jobId);
         if (response.status === 429) {
-          delayMs = Math.max(10_000, Math.min(60_000, Number(response.headers.get("retry-after")) * 1000 || 60_000));
+          delayMs = Math.max(STATUS_POLL_MS, Number(response.headers.get("retry-after")) * 1000 || 0);
           setMessage("Status checks are briefly rate limited. Your saved job will reconnect automatically.");
           continue;
         }
@@ -226,7 +232,7 @@ export function DirectSubmissionForm({
         transientFailures = 0;
 
         if (payload.status === "queued") {
-          delayMs = 30_000;
+          delayMs = STATUS_POLL_MS;
           setPhase("queued");
           const ahead = payload.queuePosition ?? 1;
           setMessage(payload.message ?? `${ahead} ${ahead === 1 ? "submission" : "submissions"} ahead. Your turn starts when earlier jobs finish.`);
@@ -234,7 +240,7 @@ export function DirectSubmissionForm({
         }
         if (payload.status === "running") {
           const settingUp = payload.stage === "allocation" || payload.stage === "staging";
-          delayMs = settingUp ? 3_000 : 10_000;
+          delayMs = settingUp ? 5_000 : STATUS_POLL_MS;
           setPhase(payload.stage === "allocation" || payload.stage === "staging" ? payload.stage : "running");
           const seconds = payload.stageStartedAt ? Math.max(0, Math.floor((Date.now() - payload.stageStartedAt) / 1000)) : null;
           const elapsed = seconds === null ? "" : ` Elapsed: ${seconds < 60 ? seconds + "s" : Math.floor(seconds / 60) + "m"}.`;
@@ -284,7 +290,9 @@ export function DirectSubmissionForm({
   useEffect(() => {
     let cancelled = false;
     const generation = pollGeneration.current;
+    const restoreController = new AbortController();
     const restore = async () => {
+      if (!await waitForVisiblePoll(0, restoreController.signal) || generation !== pollGeneration.current) return;
       // A queued or running job (possibly started on another device) wins
       // over the remembered handle, which may belong to a finished job.
       let storedJob = readStoredActiveJob(storageKey);
@@ -329,7 +337,9 @@ export function DirectSubmissionForm({
     const restoreTimer = window.setTimeout(() => void restore(), 0);
     return () => {
       cancelled = true;
+      restoreController.abort();
       window.clearTimeout(restoreTimer);
+      pollController.current?.abort();
       pollGeneration.current += 1;
     };
   }, [poll, storageKey, track]);
@@ -376,6 +386,7 @@ export function DirectSubmissionForm({
       return;
     }
 
+    pollController.current?.abort();
     pollGeneration.current += 1;
     setPhase("starting");
     setMessage("Uploading the proof and saving a private copy in the queue. Larger files can take longer.");

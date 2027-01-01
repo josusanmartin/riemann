@@ -20,7 +20,7 @@ export async function GET(request: Request): Promise<NextResponse> {
     },
     {
       headers: {
-        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Cache-Control": "public, max-age=0, must-revalidate", "Vercel-CDN-Cache-Control": "public, s-maxage=60",
       },
     },
   );
