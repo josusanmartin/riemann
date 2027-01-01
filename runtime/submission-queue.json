@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-5217cc0e-81ee-40c9-ab7a-33c1f199c098",
     "jobId": "5217cc0e-81ee-40c9-ab7a-33c1f199c098",
@@ -60,32 +60,27 @@
         "previousRecordId": "knausgard-rh-p22-hats-second-moment",
         "issuedAt": 1798840995866
       }
-    },
-    {
-      "sandboxId": "boat-4b236143-82a1-4e4c-849e-4f874eaf10da",
-      "jobId": "4b236143-82a1-4e4c-849e-4f874eaf10da",
-      "proofDigest": "d0fae2d5ad2bbdda8c0e474fbba482e1e8215fe8c2eb26d2f2c53f163c8f42ff",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "b4b433fd197095f99601df46f83fa62a56b25d43b70931b7b168cf8ce800cf2b",
-      "enqueuedAt": "2027-01-01T22:03:17.669Z",
-      "boat": {
-        "setupLease": 1798844546023,
-        "retryAt": 1798844641447,
-        "assignedAt": 1798844551447,
-        "stagedAt": 1798844566764,
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
-        "track": "simple-on-line",
-        "previousRecordId": "knausgard-ten-win10-simple-on-line",
-        "issuedAt": 1798840997669,
-        "startedAt": 1798844546023,
-        "workerId": "cb_33309bbb-fc6d-4396-8846-239583e153de",
-        "uploaded": true
-      }
     }
   ],
   "completed": [
+    {
+      "jobId": "4b236143-82a1-4e4c-849e-4f874eaf10da",
+      "proofDigest": "d0fae2d5ad2bbdda8c0e474fbba482e1e8215fe8c2eb26d2f2c53f163c8f42ff",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "A required declaration was found, but its exact type or a locked dependency differs from the challenge statement.",
+      "feedback": {
+        "code": "theorem-contract-mismatch",
+        "stage": "theorem-contract",
+        "title": "The theorem contract does not match",
+        "detail": "A required declaration was found, but its exact type or a locked dependency differs from the challenge statement.",
+        "action": "Copy the theorem signatures from the current template exactly and change only the proof bodies and permitted helper lemmas.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2027-01-01T23:14:47.410Z",
+      "logArchived": true
+    },
     {
       "jobId": "a5bc36bf-b5d0-441d-b05a-ec1db7338a22",
       "proofDigest": "0b97fe448ecdd12ddea9c3412a232fedd12d2ebdfb17be9726697cfac984a9b1",
@@ -3531,24 +3526,6 @@
       ],
       "logArchived": true,
       "firstAttemptLogId": "03af698b-4dd2-4699-ac1d-da23c37f6201"
-    },
-    {
-      "jobId": "03af698b-4dd2-4699-ac1d-da23c37f6201",
-      "proofDigest": "0c2a676a55a09e8767cfe5458673dfc46b24620a741cc9592f6b4ed727837816",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Nanoda exhausted its stack while replaying the exported proof. Verification ended before a kernel verdict.",
-      "feedback": {
-        "code": "nanoda-stack-overflow",
-        "stage": "nanoda-kernel",
-        "title": "Independent checker stack overflow",
-        "detail": "Nanoda exhausted its stack while replaying the exported proof. Verification ended before a kernel verdict.",
-        "action": "Share the job ID with the maintainers so they can check the checker version and arrange a replay.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-27T22:50:53.558Z",
-      "logArchived": true
     }
   ],
   "daily": {
