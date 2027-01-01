@@ -32,13 +32,14 @@
       "submissionKey": "15c564f1327452fdd6389dd33a04a314aca8c54aa79d49661f1356cec5bfdc4c",
       "enqueuedAt": "2027-01-01T22:03:15.866Z",
       "boat": {
-        "setupLease": 1798845469495,
-        "retryAt": 1798845482541,
+        "setupLease": 1798845485450,
+        "retryAt": 1798845575450,
         "setupIssue": "Waiting for another verifier sandbox to stop",
         "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
         "track": "second-moment",
         "previousRecordId": "knausgard-rh-p22-hats-second-moment",
-        "issuedAt": 1798840995866
+        "issuedAt": 1798840995866,
+        "startedAt": 1798845485450
       }
     }
   ],
