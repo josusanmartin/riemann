@@ -65,13 +65,14 @@
       "submissionKey": "8401b925020a2fe9e67b480454bc2df74244a34272e5c46675eee073ad1923b0",
       "enqueuedAt": "2026-12-31T18:12:29.727Z",
       "boat": {
-        "setupLease": 1798777618003,
-        "retryAt": 1798777630766,
+        "setupLease": 1798777633351,
+        "retryAt": 1798777723351,
         "setupIssue": "Waiting for another verifier sandbox to stop",
         "baseCommitSha": "3e3144ed6ed6488ea02dde254ece9c2b9e4fa4c7",
         "track": "simple-zeros",
         "previousRecordId": "sharp-dyads-vii-237-grid-simple-v1",
-        "issuedAt": 1798740749727
+        "issuedAt": 1798740749727,
+        "startedAt": 1798777633351
       }
     },
     {
