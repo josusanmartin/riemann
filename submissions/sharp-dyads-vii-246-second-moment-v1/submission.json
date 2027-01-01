@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-vii-246-second-moment-v1",
+  "track": "second-moment",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "denominator": "1284717425890282652524657309675189947677299356803013319869766913570873383352818444150785300352606422819424935143570846498496862010282615867945119010834200478984758025870166179621047358056029468413656"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Refine eight Gram factors of Kristian Muri Knausgård’s knausgard-rh-p22-hats-second-moment on the original dyadic grid. Alternating integer sweeps modify 44,621 entries while preserving all signs, zeros and bit lengths. Recompute the 25-detector trace, signed sum and 43,505 residual charges. Retain the W3 slope check and use the reciprocal second-moment transfer. Apply on both intervals.",
+  "method": "Sharp Dyads VII, joint Gram refinement on 246 coordinates",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
