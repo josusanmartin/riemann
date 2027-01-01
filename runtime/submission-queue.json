@@ -91,9 +91,10 @@
         "setupLease": 1798762523715,
         "retryAt": 1798762613715,
         "setupIssue": "Waiting for the new record to reach the deployed verifier",
-        "baseCommitSha": "e9d88f67a50f1984b32e754ebc2e61e58324b807",
+        "allocationPinned": true,
+        "baseCommitSha": "0ca0708318be0b17e0c21e832de69b09a1c16ef5",
         "track": "simple-or-double",
-        "previousRecordId": "low-moment-227-v2",
+        "previousRecordId": "beiyi-227-t075-simple-or-double",
         "issuedAt": 1798759048699,
         "startedAt": 1798762523715
       }
