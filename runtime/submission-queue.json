@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
     "jobId": "30ac97d8-3fe7-419c-bdd9-417f0c5e7891",
@@ -28,32 +28,26 @@
       "uploaded": true
     }
   },
-  "pending": [
+  "pending": [],
+  "completed": [
     {
-      "sandboxId": "boat-54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
       "jobId": "54bb0c8c-e501-4d7d-ae89-7559c01d3b92",
       "proofDigest": "656cfd6ad89ef7c7d57f79a77b77368b804b8fa2c76176c33cb096512d5221ee",
-      "ownerKey": "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e",
-      "submissionKey": "b1acea8a82d5d90fdcb7d4ecca3b69e7af8dd209a70f328a2b963e158bf6b397",
-      "enqueuedAt": "2027-01-01T00:27:22.613Z",
-      "boat": {
-        "setupLease": 1798777997386,
-        "retryAt": 1798778095371,
-        "assignedAt": 1798778005371,
-        "stagedAt": 1798778019171,
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "5ff68b164475a14542c70af406a5bdd421d66f0d",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
-        "issuedAt": 1798763242613,
-        "startedAt": 1798777997386,
-        "workerId": "cb_b4b7b227-1c45-4a5f-ad7b-616df2858bde",
-        "uploaded": true
-      }
-    }
-  ],
-  "completed": [
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The worker exhausted its memory before verification finished.",
+      "feedback": {
+        "code": "verification-out-of-memory",
+        "stage": "runtime",
+        "title": "Verifier memory limit reached",
+        "detail": "The worker exhausted its memory before verification finished.",
+        "action": "Review peak memory during local compilation and kernel replay before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2027-01-01T04:50:34.535Z",
+      "logArchived": true
+    },
     {
       "jobId": "3a460f3b-60f2-49c5-b676-38bec1dd8ca6",
       "proofDigest": "5227a3fac4ed22e4c12b38d681d632b6daa9bc24c0895b66c8d881c689ec77d1",
@@ -3498,29 +3492,6 @@
       "message": "Publication recovered from the verified Boat receipt for the identical admitted source. The original publisher had a verifier fingerprint mismatch.",
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/73d24928d2f260ef417e6c39d1cad04dacc2df3f/submissions/knausgard-rh-two-prime-855366",
       "completedAt": "2026-11-27T12:02:55.882Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "2a4de67f-dac0-4f47-93e4-4dee83406d35",
-      "proofDigest": "21f98ff0719f2ebb3174fd099f3e171d2b623fa33f5d462d361e4cad04094e65",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-      "feedback": {
-        "code": "lean-elaboration-failed",
-        "stage": "lean-compilation",
-        "title": "Lean could not elaborate the proof",
-        "detail": "The source parsed, but Lean found an unresolved name, type mismatch, missing instance, failed tactic, metavariable, or unfinished goal.",
-        "action": "Open the technical log and fix the first Lean error; later errors are often consequences of that one. Rebuild locally before resubmitting.",
-        "retryable": false,
-        "location": {
-          "file": "Solution.lean",
-          "line": 42,
-          "column": 0
-        }
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-27T09:15:30.746Z",
       "logArchived": true
     }
   ],
