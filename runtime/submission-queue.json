@@ -81,6 +81,20 @@
         "previousRecordId": "knausgard-rh-p22-hats-simple-or-double",
         "issuedAt": 1798840988605
       }
+    },
+    {
+      "sandboxId": "boat-1f504dc9-691d-4d2b-9a56-29517bcec04d",
+      "jobId": "1f504dc9-691d-4d2b-9a56-29517bcec04d",
+      "proofDigest": "00e8a0a30647283fec1b906a5f2f316dd619e4252f22fdc8deb1876eb789704d",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "7994a1cff446bd84f250191b5f2157b1310cc2334120526634741d072e94726c",
+      "enqueuedAt": "2027-01-01T22:03:07.358Z",
+      "boat": {
+        "baseCommitSha": "4671b5201be3135359d160572c2e486d97efdef4",
+        "track": "simple-zeros",
+        "previousRecordId": "sharp-dyads-vii-246-simple-v1",
+        "issuedAt": 1798840987358
+      }
     }
   ],
   "completed": [
@@ -3550,7 +3564,7 @@
     "attempts": {
       "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 1,
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 3,
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2
+      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 3
     }
   }
 }
