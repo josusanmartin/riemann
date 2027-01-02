@@ -4320,5 +4320,30 @@
     "pullRequestUrl": null,
     "summary": "Refine eight Gram factors of Kristian Muri Knausgård’s knausgard-rh-p22-hats-second-moment on the original dyadic grid. Alternating integer sweeps modify 44,621 entries while preserving all signs, zeros and bit lengths. Recompute the 25-detector trace, signed sum and 43,505 residual charges. Retain the W3 slope check and use the reciprocal second-moment transfer. Apply on both intervals.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "sharp-dyads-vii-t039-hw60-simple-on-line-v1",
+    "track": "simple-on-line",
+    "date": "2027-01-02",
+    "author": "N Thomson",
+    "github": "Pealie",
+    "title": "Certified simple-on-line bound 0.673639288166603967358714355985",
+    "method": "Ten-point T039 parent cover with a 60-place window bound for simple zeros on the critical line.",
+    "model": "OpenAI GPT-6",
+    "harness": "Codex",
+    "scoreDecimal": "0.673639288166603967358714355985",
+    "scorePercent": "67.3639288166603967358714355985",
+    "exactRational": {
+      "numerator": "333662509960129326571590016324156243257117992115577431798717",
+      "denominator": "495313316520232654473259616323709487915039062500000000000000"
+    },
+    "exactExpression": "(333662509960129326571590016324156243257117992115577431798717 : ℝ) / 495313316520232654473259616323709487915039062500000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/30e9730bb7452122615a35e403f8aaf620fcc87d/submissions/sharp-dyads-vii-t039-hw60-simple-on-line-v1/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/30e9730bb7452122615a35e403f8aaf620fcc87d/submissions/sharp-dyads-vii-t039-hw60-simple-on-line-v1/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Combine Bei Yi’s T039 certificate from @haakonrba’s bakken-ten-hw-one-unit with Kristian Muri Knausgård’s no-RH simple-on-line transfer. Retain the 16 harmonics, use 90 nested radicals for pi and sharpen the trigonometric enclosures. Apply the resulting 60-place window floor and T039 weights to N0simple in both height intervals. Inherited notices and source references are included."
   }
 ]
