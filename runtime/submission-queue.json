@@ -33,14 +33,16 @@
       "enqueuedAt": "2027-01-02T05:04:27.451Z",
       "boat": {
         "setupLease": 1798866274118,
-        "retryAt": 1798866364118,
+        "retryAt": 1798866369673,
+        "assignedAt": 1798866279673,
         "allocationPinned": true,
         "initialXL": true,
         "baseCommitSha": "463d8037e4ba2571ba90e1f3d74b66fdb7b5beda",
         "track": "critical-line",
         "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
         "issuedAt": 1798866267451,
-        "startedAt": 1798866274118
+        "startedAt": 1798866274118,
+        "workerId": "cb_b8f580c8-0645-4b5f-99f2-e047bc77254c"
       }
     }
   ],
