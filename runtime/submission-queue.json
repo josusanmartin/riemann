@@ -23,7 +23,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-9e2d19dc-cbb1-4507-80f7-393318866dbf",
+      "jobId": "9e2d19dc-cbb1-4507-80f7-393318866dbf",
+      "proofDigest": "56d389ef5250dc5b4485b0cca38b396671ae70b36f5eb1bdec97edff3fb9f2ff",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "cdf9762cc23e731a91bd7fbf88b331f3370ae5e86fca3872bef345f80ffffe3c",
+      "enqueuedAt": "2027-01-02T11:50:39.829Z",
+      "boat": {
+        "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
+        "track": "critical-line",
+        "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
+        "issuedAt": 1798890639829
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "e3004a1d-30ff-41d8-a6ec-8078e920ef64",
@@ -3468,7 +3483,7 @@
     "day": "2027-01-02",
     "attempts": {
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1,
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2,
+      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 3,
       "74b45193eae3d32187687d3d6703ffc758f79c34a8fb582d852ee17ed68fe5e9": 2
     }
   }
