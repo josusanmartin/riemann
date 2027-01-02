@@ -31,14 +31,16 @@
       "enqueuedAt": "2027-01-02T03:15:28.750Z",
       "boat": {
         "setupLease": 1798859742136,
-        "retryAt": 1798859832136,
+        "retryAt": 1798859837895,
+        "assignedAt": 1798859747895,
         "allocationPinned": true,
         "initialXL": true,
         "baseCommitSha": "5b28837cf31e62ce2b985287c22197b86971009e",
         "track": "second-moment",
         "previousRecordId": "sharp-dyads-vii-246-second-moment-v1",
         "issuedAt": 1798859728750,
-        "startedAt": 1798859742136
+        "startedAt": 1798859742136,
+        "workerId": "cb_b43da6ce-331c-429e-935d-f1118371f5f1"
       }
     }
   ],
