@@ -35,6 +35,8 @@
         "setupLease": 1798902619256,
         "retryAt": 1798902709256,
         "setupIssue": "Waiting for another verifier sandbox to stop",
+        "allocationPinned": true,
+        "initialXL": true,
         "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
         "track": "critical-line",
         "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
