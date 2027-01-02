@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
   "active": {
-    "sandboxId": "boat-69e0f20e-a41f-4b16-b80c-233a5a88612b",
-    "jobId": "69e0f20e-a41f-4b16-b80c-233a5a88612b",
-    "proofDigest": "ab52aa63f357beb3fbc2fd1daa48561543e9ad6ca81d9679878722ecd329ad9e",
-    "ownerKey": "74b45193eae3d32187687d3d6703ffc758f79c34a8fb582d852ee17ed68fe5e9",
-    "submissionKey": "11a714937a0875eb66e21ffdc3525e69a7c7cbbfc84541be49ae0e31e1d9e521",
-    "enqueuedAt": "2027-01-02T09:27:15.898Z",
+    "sandboxId": "boat-b1bb22b8-cef4-4251-b035-22fcd9012eec",
+    "jobId": "b1bb22b8-cef4-4251-b035-22fcd9012eec",
+    "proofDigest": "2359e62a13fd432e957a782727a8e4bc003cf25d3e43922da111edd0ac09555d",
+    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+    "submissionKey": "519fb5d3d3970f8727bdbe6ed56bcc7cec7aca82557f994870e06dab8d64097e",
+    "enqueuedAt": "2027-01-02T11:51:14.643Z",
     "boat": {
-      "setupLease": 1798882042279,
-      "retryAt": 1798882138481,
-      "assignedAt": 1798882048481,
-      "stagedAt": 1798882071908,
+      "setupLease": 1798890677720,
+      "retryAt": 1798890773582,
+      "assignedAt": 1798890683582,
+      "stagedAt": 1798890703389,
       "allocationPinned": true,
       "initialXL": true,
       "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
-      "track": "critical-line",
-      "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
-      "issuedAt": 1798882035897,
-      "startedAt": 1798882042279,
-      "workerId": "cb_ebde18a1-76c3-433c-bdf2-2f63cebfc006",
+      "track": "simple-or-double",
+      "previousRecordId": "sharp-dyads-vii-246-simple-or-double-v1",
+      "issuedAt": 1798890674643,
+      "startedAt": 1798890677720,
+      "workerId": "cb_2058a0a4-2100-4f63-baf2-55fbc8dbb595",
       "uploaded": true
     }
   },
@@ -37,32 +37,27 @@
         "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
         "issuedAt": 1798890639829
       }
-    },
-    {
-      "sandboxId": "boat-b1bb22b8-cef4-4251-b035-22fcd9012eec",
-      "jobId": "b1bb22b8-cef4-4251-b035-22fcd9012eec",
-      "proofDigest": "2359e62a13fd432e957a782727a8e4bc003cf25d3e43922da111edd0ac09555d",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "519fb5d3d3970f8727bdbe6ed56bcc7cec7aca82557f994870e06dab8d64097e",
-      "enqueuedAt": "2027-01-02T11:51:14.643Z",
-      "boat": {
-        "setupLease": 1798890677720,
-        "retryAt": 1798890773582,
-        "assignedAt": 1798890683582,
-        "stagedAt": 1798890703389,
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
-        "track": "simple-or-double",
-        "previousRecordId": "sharp-dyads-vii-246-simple-or-double-v1",
-        "issuedAt": 1798890674643,
-        "startedAt": 1798890677720,
-        "workerId": "cb_2058a0a4-2100-4f63-baf2-55fbc8dbb595",
-        "uploaded": true
-      }
     }
   ],
   "completed": [
+    {
+      "jobId": "69e0f20e-a41f-4b16-b80c-233a5a88612b",
+      "proofDigest": "ab52aa63f357beb3fbc2fd1daa48561543e9ad6ca81d9679878722ecd329ad9e",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The worker exhausted its memory before verification finished.",
+      "feedback": {
+        "code": "verification-out-of-memory",
+        "stage": "runtime",
+        "title": "Verifier memory limit reached",
+        "detail": "The worker exhausted its memory before verification finished.",
+        "action": "Review peak memory during local compilation and kernel replay before submitting again.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2027-01-02T15:09:54.165Z",
+      "logArchived": true
+    },
     {
       "jobId": "e3004a1d-30ff-41d8-a6ec-8078e920ef64",
       "proofDigest": "158851b3a61321f4a249dfabbdc003f798c182cde47bb2af20e2fad1f905fb92",
@@ -3481,24 +3476,6 @@
       "message": null,
       "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0bde2ecb266bf9a406f849f2c3b90bd7374e7c22/submissions/beiyi-devine-xu-detector-856103644555",
       "completedAt": "2026-11-28T11:49:02.002Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "0a091f4a-1ad3-40dd-9177-2b787cfcde33",
-      "proofDigest": "643321fb49941299e19ad971c36a37118eb7446e354ede7082b48c9db60d5fb2",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Boat declined worker setup.",
-      "feedback": {
-        "code": "verifier-infrastructure",
-        "stage": "infrastructure",
-        "title": "Boat declined worker setup",
-        "detail": "The provider declined a setup request. No proof verdict was recorded.",
-        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-28T09:53:19.907Z",
       "logArchived": true
     }
   ],
