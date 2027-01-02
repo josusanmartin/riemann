@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sharp-dyads-vii-t039-hw60-simple-on-line-v1",
+  "track": "simple-on-line",
+  "author": {
+    "github": "Pealie",
+    "displayName": "N Thomson"
+  },
+  "score": {
+    "numerator": "333662509960129326571590016324156243257117992115577431798717",
+    "denominator": "495313316520232654473259616323709487915039062500000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Combine Bei Yi’s T039 certificate from @haakonrba’s bakken-ten-hw-one-unit with Kristian Muri Knausgård’s no-RH simple-on-line transfer. Retain the 16 harmonics, use 90 nested radicals for pi and sharpen the trigonometric enclosures. Apply the resulting 60-place window floor and T039 weights to N0simple in both height intervals. Inherited notices and source references are included.",
+  "method": "Ten-point T039 parent cover with a 60-place window bound for simple zeros on the critical line.",
+  "model": "OpenAI GPT-6",
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
