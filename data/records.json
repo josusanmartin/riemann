@@ -4345,5 +4345,31 @@
     "proofUrl": "https://github.com/josusanmartin/riemann/blob/30e9730bb7452122615a35e403f8aaf620fcc87d/submissions/sharp-dyads-vii-t039-hw60-simple-on-line-v1/proof/Solution.lean",
     "pullRequestUrl": null,
     "summary": "Combine Bei Yi’s T039 certificate from @haakonrba’s bakken-ten-hw-one-unit with Kristian Muri Knausgård’s no-RH simple-on-line transfer. Retain the 16 harmonics, use 90 nested radicals for pi and sharpen the trigonometric enclosures. Apply the resulting 60-place window floor and T039 weights to N0simple in both height intervals. Inherited notices and source references are included."
+  },
+  {
+    "id": "beiyi-246-t078-simple",
+    "track": "simple-zeros",
+    "date": "2027-01-02",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified simple-zero bound 0.715317674797481404553532731658",
+    "method": "P22 Gram refinement and multiplicity transfer",
+    "model": null,
+    "harness": "Codex",
+    "scoreDecimal": "0.715317674797481404553532731658",
+    "scorePercent": "71.5317674797481404553532731658",
+    "exactRational": {
+      "numerator": "8941470934968517556919159145728480380470320854786045754602205649",
+      "denominator": "12500000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(8941470934968517556919159145728480380470320854786045754602205649 : ℝ) / 12500000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/f58aa12fbf456c94a64cdfcd7a45f5d9d6557c2d/submissions/beiyi-246-t078-simple/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/f58aa12fbf456c94a64cdfcd7a45f5d9d6557c2d/submissions/beiyi-246-t078-simple/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Under the supplied RH hypothesis, use the refined T078 distinct-zero certificate based on N Thomson’s Sharp Dyads VII and Kristian Muri Knausgård’s P22 grid. Apply the multiplicity inequality N_simple ≥ 2 N_distinct − N on both intervals to transfer the sharper bound to simple zeros.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
