@@ -1,30 +1,26 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-e3004a1d-30ff-41d8-a6ec-8078e920ef64",
-    "jobId": "e3004a1d-30ff-41d8-a6ec-8078e920ef64",
-    "proofDigest": "158851b3a61321f4a249dfabbdc003f798c182cde47bb2af20e2fad1f905fb92",
-    "ownerKey": "74b45193eae3d32187687d3d6703ffc758f79c34a8fb582d852ee17ed68fe5e9",
-    "submissionKey": "11a714937a0875eb66e21ffdc3525e69a7c7cbbfc84541be49ae0e31e1d9e521",
-    "enqueuedAt": "2027-01-02T05:04:27.451Z",
-    "boat": {
-      "setupLease": 1798866274118,
-      "retryAt": 1798866369673,
-      "assignedAt": 1798866279673,
-      "stagedAt": 1798866303998,
-      "allocationPinned": true,
-      "initialXL": true,
-      "baseCommitSha": "463d8037e4ba2571ba90e1f3d74b66fdb7b5beda",
-      "track": "critical-line",
-      "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
-      "issuedAt": 1798866267451,
-      "startedAt": 1798866274118,
-      "workerId": "cb_b8f580c8-0645-4b5f-99f2-e047bc77254c",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "e3004a1d-30ff-41d8-a6ec-8078e920ef64",
+      "proofDigest": "158851b3a61321f4a249dfabbdc003f798c182cde47bb2af20e2fad1f905fb92",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The verifier exited without a recognized diagnosis. The proof was not certified, but the summary alone cannot identify the mathematical cause.",
+      "feedback": {
+        "code": "unclassified-rejection",
+        "stage": "unknown",
+        "title": "The checker could not accept the proof",
+        "detail": "The verifier exited without a recognized diagnosis. The proof was not certified, but the summary alone cannot identify the mathematical cause.",
+        "action": "Open the technical verifier log and start with its first error. If it is unclear, send the proof digest and private log to the maintainers.",
+        "retryable": false
+      },
+      "evidenceUrl": null,
+      "completedAt": "2027-01-02T06:33:51.613Z",
+      "logArchived": true
+    },
     {
       "jobId": "af483d8d-8ff8-4ee0-b7b3-3541ff83c865",
       "proofDigest": "4daaa8c00a7b480ef16a5b3c2b3f87ca5a9714637f04f015b4a9004cddd1cc85",
@@ -3443,16 +3439,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-28T09:53:19.907Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "5516af12-f7e8-4c0d-ad2b-dee38abf6808",
-      "proofDigest": "b408798d749debae07d073381ab923f993c61b418850a3eed5c69642b85f1c26",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/75065e5f4ca6d2a6c4388c7166dedbbac9032e0d/submissions/devine-simple-zeros-opening",
-      "completedAt": "2026-11-28T09:53:02.736Z",
       "logArchived": true
     }
   ],
