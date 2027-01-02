@@ -4422,5 +4422,31 @@
     "pullRequestUrl": null,
     "summary": "Refine the integer correction weights of N Thomson’s Sharp Dyads VII second-moment certificate on Kristian Muri Knausgård’s P22 grid. Prove the upper bound in both intervals under the supplied RH hypothesis and express the ranked score as its exact reciprocal.",
     "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
+  },
+  {
+    "id": "beiyi-246-t079-simple-or-double",
+    "track": "simple-or-double",
+    "date": "2027-01-02",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified simple-or-double bound 0.977878246718049529647010705369",
+    "method": "P22 integer correction weights for simple and double zeros",
+    "model": null,
+    "harness": "Codex",
+    "scoreDecimal": "0.977878246718049529647010705369",
+    "scorePercent": "97.7878246718049529647010705369",
+    "exactRational": {
+      "numerator": "48893912335902476482350535268479466982323283685615999465249262249",
+      "denominator": "50000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "exactExpression": "(48893912335902476482350535268479466982323283685615999465249262249 : ℝ) / 50000000000000000000000000000000000000000000000000000000000000000",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/bcc0e809b56b4648601f6744c5a36359a67ba914/submissions/beiyi-246-t079-simple-or-double/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/bcc0e809b56b4648601f6744c5a36359a67ba914/submissions/beiyi-246-t079-simple-or-double/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Jointly refine the integer correction weights of N Thomson’s Sharp Dyads VII simple-or-double certificate, retaining Kristian Muri Knausgård’s P22 framework. Use the refined low-multiplicity bound on both intervals under the supplied RH hypothesis.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
