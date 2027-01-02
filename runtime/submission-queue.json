@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-1f504dc9-691d-4d2b-9a56-29517bcec04d",
     "jobId": "1f504dc9-691d-4d2b-9a56-29517bcec04d",
@@ -23,7 +23,22 @@
       "uploaded": true
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-7b7fe93b-cabd-4cf1-86d1-01d97971fa5e",
+      "jobId": "7b7fe93b-cabd-4cf1-86d1-01d97971fa5e",
+      "proofDigest": "6ba7177976e8be9433001172c85d7570431238bef38b476d798afcd16d0750fb",
+      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
+      "submissionKey": "844fa6431a4d9d2f11ae7ef891f73bf8ba8093e198ddd1c8dc1d35d9c7eea199",
+      "enqueuedAt": "2027-01-02T01:39:04.659Z",
+      "boat": {
+        "baseCommitSha": "b89904df7c511532282e9febcf687386e79aa60c",
+        "track": "simple-on-line",
+        "previousRecordId": "knausgard-ten-win10-simple-on-line",
+        "issuedAt": 1798853944659
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "e4a73aa5-8669-47da-8301-8b30ac105fb1",
@@ -3486,11 +3501,9 @@
     }
   ],
   "daily": {
-    "day": "2027-01-01",
+    "day": "2027-01-02",
     "attempts": {
-      "566145914a07766bed99963ca1d5e5fa2cd38712efeeefa0d9c90d8e93b45c6e": 1,
-      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 3,
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 5
+      "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1
     }
   }
 }
