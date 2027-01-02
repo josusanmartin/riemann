@@ -4396,5 +4396,31 @@
     "proofUrl": "https://github.com/josusanmartin/riemann/blob/54ac6720e5f9ae60bde5b32e75c47379d55d71c1/submissions/beiyi-ten-t079-hw66-simple-on-line/proof/Solution.lean",
     "pullRequestUrl": null,
     "summary": "Retain the T039 finite cover and the unconditional simple-on-line argument from N Thomson’s HW60 proof and Kristian Muri Knausgård’s transfer. Evaluate the Taylor enclosure at a quarter angle and apply the double-angle identities twice to certify a tighter 66-place window lower bound on both intervals."
+  },
+  {
+    "id": "beiyi-246-t079-second-moment",
+    "track": "second-moment",
+    "date": "2027-01-02",
+    "author": "贝奕",
+    "github": "shudetangbei-glitch",
+    "title": "Certified second-moment bound 0.778381284401612146571758088084",
+    "method": "P22 integer correction weights for the multiplicity second moment",
+    "model": null,
+    "harness": "Codex",
+    "scoreDecimal": "0.778381284401612146571758088084",
+    "scorePercent": "77.8381284401612146571758088084",
+    "exactRational": {
+      "numerator": "12500000000000000000000000000000000000000000000000000000000000000",
+      "denominator": "16058967822703357113346667376162769011889678794723739672803882357"
+    },
+    "exactExpression": "(12500000000000000000000000000000000000000000000000000000000000000 : ℝ) / 16058967822703357113346667376162769011889678794723739672803882357",
+    "status": "kernel-verified",
+    "formalVerification": true,
+    "independentReview": null,
+    "sourceUrl": "https://github.com/josusanmartin/riemann/blob/2aeb91bccd9c63068f2dd2b89d6ed2b3a3ca84b0/submissions/beiyi-246-t079-second-moment/submission.json",
+    "proofUrl": "https://github.com/josusanmartin/riemann/blob/2aeb91bccd9c63068f2dd2b89d6ed2b3a3ca84b0/submissions/beiyi-246-t079-second-moment/proof/Solution.lean",
+    "pullRequestUrl": null,
+    "summary": "Refine the integer correction weights of N Thomson’s Sharp Dyads VII second-moment certificate on Kristian Muri Knausgård’s P22 grid. Prove the upper bound in both intervals under the supplied RH hypothesis and express the ranked score as its exact reciprocal.",
+    "rhFoundationCommit": "72fead102f663d5c7a407964a13dc0cf9d977207"
   }
 ]
