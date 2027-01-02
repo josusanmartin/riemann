@@ -9,14 +9,16 @@
     "enqueuedAt": "2027-01-02T03:15:27.332Z",
     "boat": {
       "setupLease": 1798859730797,
-      "retryAt": 1798859820797,
+      "retryAt": 1798859826745,
+      "assignedAt": 1798859736745,
       "allocationPinned": true,
       "initialXL": true,
       "baseCommitSha": "5b28837cf31e62ce2b985287c22197b86971009e",
       "track": "simple-on-line",
       "previousRecordId": "sharp-dyads-vii-t039-hw60-simple-on-line-v1",
       "issuedAt": 1798859727331,
-      "startedAt": 1798859730797
+      "startedAt": 1798859730797,
+      "workerId": "cb_5dea3c0d-cd6f-4190-808b-fd90228ca0fb"
     }
   },
   "pending": [],
