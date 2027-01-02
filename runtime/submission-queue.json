@@ -35,7 +35,10 @@
         "baseCommitSha": "b89904df7c511532282e9febcf687386e79aa60c",
         "track": "simple-on-line",
         "previousRecordId": "knausgard-ten-win10-simple-on-line",
-        "issuedAt": 1798853944659
+        "issuedAt": 1798853944659,
+        "startedAt": 1798853948279,
+        "setupLease": 1798853948279,
+        "retryAt": 1798854038279
       }
     }
   ],
