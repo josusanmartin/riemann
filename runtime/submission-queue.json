@@ -35,6 +35,7 @@
         "setupLease": 1798853948279,
         "retryAt": 1798854044141,
         "assignedAt": 1798853954141,
+        "stagedAt": 1798853973280,
         "allocationPinned": true,
         "initialXL": true,
         "baseCommitSha": "b89904df7c511532282e9febcf687386e79aa60c",
@@ -42,7 +43,8 @@
         "previousRecordId": "knausgard-ten-win10-simple-on-line",
         "issuedAt": 1798853944659,
         "startedAt": 1798853948279,
-        "workerId": "cb_6dfb25fc-aacd-426b-ad64-f3ad767b3da6"
+        "workerId": "cb_6dfb25fc-aacd-426b-ad64-f3ad767b3da6",
+        "uploaded": true
       }
     }
   ],
