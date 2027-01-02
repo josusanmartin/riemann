@@ -35,6 +35,7 @@
         "setupLease": 1798859742136,
         "retryAt": 1798859837895,
         "assignedAt": 1798859747895,
+        "stagedAt": 1798859785510,
         "allocationPinned": true,
         "initialXL": true,
         "baseCommitSha": "5b28837cf31e62ce2b985287c22197b86971009e",
@@ -42,7 +43,8 @@
         "previousRecordId": "sharp-dyads-vii-246-second-moment-v1",
         "issuedAt": 1798859728750,
         "startedAt": 1798859742136,
-        "workerId": "cb_b43da6ce-331c-429e-935d-f1118371f5f1"
+        "workerId": "cb_b43da6ce-331c-429e-935d-f1118371f5f1",
+        "uploaded": true
       }
     }
   ],
