@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
     "sandboxId": "boat-1f504dc9-691d-4d2b-9a56-29517bcec04d",
     "jobId": "1f504dc9-691d-4d2b-9a56-29517bcec04d",
@@ -23,32 +23,18 @@
       "uploaded": true
     }
   },
-  "pending": [
+  "pending": [],
+  "completed": [
     {
-      "sandboxId": "boat-7b7fe93b-cabd-4cf1-86d1-01d97971fa5e",
       "jobId": "7b7fe93b-cabd-4cf1-86d1-01d97971fa5e",
       "proofDigest": "6ba7177976e8be9433001172c85d7570431238bef38b476d798afcd16d0750fb",
-      "ownerKey": "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28",
-      "submissionKey": "844fa6431a4d9d2f11ae7ef891f73bf8ba8093e198ddd1c8dc1d35d9c7eea199",
-      "enqueuedAt": "2027-01-02T01:39:04.659Z",
-      "boat": {
-        "setupLease": 1798853948279,
-        "retryAt": 1798854044141,
-        "assignedAt": 1798853954141,
-        "stagedAt": 1798853973280,
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "b89904df7c511532282e9febcf687386e79aa60c",
-        "track": "simple-on-line",
-        "previousRecordId": "knausgard-ten-win10-simple-on-line",
-        "issuedAt": 1798853944659,
-        "startedAt": 1798853948279,
-        "workerId": "cb_6dfb25fc-aacd-426b-ad64-f3ad767b3da6",
-        "uploaded": true
-      }
-    }
-  ],
-  "completed": [
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/30e9730bb7452122615a35e403f8aaf620fcc87d/submissions/sharp-dyads-vii-t039-hw60-simple-on-line-v1",
+      "completedAt": "2027-01-02T02:21:41.170Z",
+      "logArchived": true
+    },
     {
       "jobId": "e4a73aa5-8669-47da-8301-8b30ac105fb1",
       "proofDigest": "ff6e4155a2cc91f32454375fcdaae6bd405b22ab967cd094217c023beb2bfb86",
@@ -3488,24 +3474,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-28T05:38:54.229Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "fb63a73b-9679-4eba-98d3-1111842312bc",
-      "proofDigest": "54e5baccaafc660a1ca24b25689889fb53bacf13838361cd1181f0e6ac2564a4",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Boat declined worker setup.",
-      "feedback": {
-        "code": "verifier-infrastructure",
-        "stage": "infrastructure",
-        "title": "Boat declined worker setup",
-        "detail": "The provider declined a setup request. No proof verdict was recorded.",
-        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-28T05:33:09.002Z",
       "logArchived": true
     }
   ],
