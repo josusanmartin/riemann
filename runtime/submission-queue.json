@@ -46,13 +46,15 @@
       "submissionKey": "519fb5d3d3970f8727bdbe6ed56bcc7cec7aca82557f994870e06dab8d64097e",
       "enqueuedAt": "2027-01-02T11:51:14.643Z",
       "boat": {
+        "setupLease": 1798890677720,
+        "retryAt": 1798890767720,
+        "allocationPinned": true,
+        "initialXL": true,
         "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
         "track": "simple-or-double",
         "previousRecordId": "sharp-dyads-vii-246-simple-or-double-v1",
         "issuedAt": 1798890674643,
-        "startedAt": 1798890677720,
-        "setupLease": 1798890677720,
-        "retryAt": 1798890767720
+        "startedAt": 1798890677720
       }
     }
   ],
