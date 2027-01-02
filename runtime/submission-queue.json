@@ -8,13 +8,15 @@
     "submissionKey": "11a714937a0875eb66e21ffdc3525e69a7c7cbbfc84541be49ae0e31e1d9e521",
     "enqueuedAt": "2027-01-02T09:27:15.898Z",
     "boat": {
+      "setupLease": 1798882042279,
+      "retryAt": 1798882132279,
+      "allocationPinned": true,
+      "initialXL": true,
       "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
       "track": "critical-line",
       "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
       "issuedAt": 1798882035897,
-      "startedAt": 1798882042279,
-      "setupLease": 1798882042279,
-      "retryAt": 1798882132279
+      "startedAt": 1798882042279
     }
   },
   "pending": [],
