@@ -1,54 +1,40 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "active": {
-    "sandboxId": "boat-b1bb22b8-cef4-4251-b035-22fcd9012eec",
-    "jobId": "b1bb22b8-cef4-4251-b035-22fcd9012eec",
-    "proofDigest": "2359e62a13fd432e957a782727a8e4bc003cf25d3e43922da111edd0ac09555d",
+    "sandboxId": "boat-9e2d19dc-cbb1-4507-80f7-393318866dbf",
+    "jobId": "9e2d19dc-cbb1-4507-80f7-393318866dbf",
+    "proofDigest": "56d389ef5250dc5b4485b0cca38b396671ae70b36f5eb1bdec97edff3fb9f2ff",
     "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "519fb5d3d3970f8727bdbe6ed56bcc7cec7aca82557f994870e06dab8d64097e",
-    "enqueuedAt": "2027-01-02T11:51:14.643Z",
+    "submissionKey": "cdf9762cc23e731a91bd7fbf88b331f3370ae5e86fca3872bef345f80ffffe3c",
+    "enqueuedAt": "2027-01-02T11:50:39.829Z",
     "boat": {
-      "setupLease": 1798890677720,
-      "retryAt": 1798890773582,
-      "assignedAt": 1798890683582,
-      "stagedAt": 1798890703389,
+      "setupLease": 1798902619256,
+      "retryAt": 1798902715266,
+      "assignedAt": 1798902625266,
+      "stagedAt": 1798902650843,
       "allocationPinned": true,
       "initialXL": true,
       "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
-      "track": "simple-or-double",
-      "previousRecordId": "sharp-dyads-vii-246-simple-or-double-v1",
-      "issuedAt": 1798890674643,
-      "startedAt": 1798890677720,
-      "workerId": "cb_2058a0a4-2100-4f63-baf2-55fbc8dbb595",
+      "track": "critical-line",
+      "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
+      "issuedAt": 1798890639829,
+      "startedAt": 1798902619256,
+      "workerId": "cb_f0e4c267-d53d-439b-8ab1-a55e10e7587e",
       "uploaded": true
     }
   },
-  "pending": [
-    {
-      "sandboxId": "boat-9e2d19dc-cbb1-4507-80f7-393318866dbf",
-      "jobId": "9e2d19dc-cbb1-4507-80f7-393318866dbf",
-      "proofDigest": "56d389ef5250dc5b4485b0cca38b396671ae70b36f5eb1bdec97edff3fb9f2ff",
-      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-      "submissionKey": "cdf9762cc23e731a91bd7fbf88b331f3370ae5e86fca3872bef345f80ffffe3c",
-      "enqueuedAt": "2027-01-02T11:50:39.829Z",
-      "boat": {
-        "setupLease": 1798902619256,
-        "retryAt": 1798902715266,
-        "assignedAt": 1798902625266,
-        "stagedAt": 1798902650843,
-        "allocationPinned": true,
-        "initialXL": true,
-        "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
-        "track": "critical-line",
-        "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
-        "issuedAt": 1798890639829,
-        "startedAt": 1798902619256,
-        "workerId": "cb_f0e4c267-d53d-439b-8ab1-a55e10e7587e",
-        "uploaded": true
-      }
-    }
-  ],
+  "pending": [],
   "completed": [
+    {
+      "jobId": "b1bb22b8-cef4-4251-b035-22fcd9012eec",
+      "proofDigest": "2359e62a13fd432e957a782727a8e4bc003cf25d3e43922da111edd0ac09555d",
+      "outcome": "promoted",
+      "promotionStatus": "promoted",
+      "message": null,
+      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/bcc0e809b56b4648601f6744c5a36359a67ba914/submissions/beiyi-246-t079-simple-or-double",
+      "completedAt": "2027-01-02T16:00:51.552Z",
+      "logArchived": true
+    },
     {
       "jobId": "69e0f20e-a41f-4b16-b80c-233a5a88612b",
       "proofDigest": "ab52aa63f357beb3fbc2fd1daa48561543e9ad6ca81d9679878722ecd329ad9e",
@@ -3475,16 +3461,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-28T11:56:46.435Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "edcf60aa-ed38-42cc-9c7b-c49e5f23d167",
-      "proofDigest": "56f5e053b8dffe1ef4773a1f7bf59ad4c2def257a2f38e8629c519331696d6db",
-      "outcome": "promoted",
-      "promotionStatus": "promoted",
-      "message": null,
-      "evidenceUrl": "https://github.com/josusanmartin/riemann/tree/0bde2ecb266bf9a406f849f2c3b90bd7374e7c22/submissions/beiyi-devine-xu-detector-856103644555",
-      "completedAt": "2026-11-28T11:49:02.002Z",
       "logArchived": true
     }
   ],
