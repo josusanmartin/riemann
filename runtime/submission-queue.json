@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "active": {
     "sandboxId": "boat-d86ce967-0672-4cb2-9b6a-c1f3b896e9db",
     "jobId": "d86ce967-0672-4cb2-9b6a-c1f3b896e9db",
@@ -21,7 +21,22 @@
       "workerId": "cb_5dea3c0d-cd6f-4190-808b-fd90228ca0fb"
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "sandboxId": "boat-af483d8d-8ff8-4ee0-b7b3-3541ff83c865",
+      "jobId": "af483d8d-8ff8-4ee0-b7b3-3541ff83c865",
+      "proofDigest": "4daaa8c00a7b480ef16a5b3c2b3f87ca5a9714637f04f015b4a9004cddd1cc85",
+      "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
+      "submissionKey": "65a3fb6b35e3eaeb5ddbc970f984d6bbee402f6a9767ac277cfa113b9c8e51ad",
+      "enqueuedAt": "2027-01-02T03:15:28.750Z",
+      "boat": {
+        "baseCommitSha": "5b28837cf31e62ce2b985287c22197b86971009e",
+        "track": "second-moment",
+        "previousRecordId": "sharp-dyads-vii-246-second-moment-v1",
+        "issuedAt": 1798859728750
+      }
+    }
+  ],
   "completed": [
     {
       "jobId": "1f504dc9-691d-4d2b-9a56-29517bcec04d",
@@ -3471,7 +3486,7 @@
     "day": "2027-01-02",
     "attempts": {
       "13029fbf6cb82a1eec0cb1ed96b9971483bca5e8e8fff4a5bb615b205d266f28": 1,
-      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 1
+      "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631": 2
     }
   }
 }
