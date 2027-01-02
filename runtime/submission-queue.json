@@ -11,7 +11,10 @@
       "baseCommitSha": "5b28837cf31e62ce2b985287c22197b86971009e",
       "track": "simple-on-line",
       "previousRecordId": "sharp-dyads-vii-t039-hw60-simple-on-line-v1",
-      "issuedAt": 1798859727331
+      "issuedAt": 1798859727331,
+      "startedAt": 1798859730797,
+      "setupLease": 1798859730797,
+      "retryAt": 1798859820797
     }
   },
   "pending": [],
