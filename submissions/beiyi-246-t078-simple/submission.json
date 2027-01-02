@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "beiyi-246-t078-simple",
+  "track": "simple-zeros",
+  "author": {
+    "github": "shudetangbei-glitch",
+    "displayName": "贝奕"
+  },
+  "score": {
+    "numerator": "8941470934968517556919159145728480380470320854786045754602205649",
+    "denominator": "12500000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proof": {
+    "solution": "proof/Solution.lean",
+    "theorem": "candidate_critical_line_bound",
+    "cumulativeTheorem": "candidate_critical_line_bound_cumulative",
+    "improvementTheorem": "candidate_strict_improvement"
+  },
+  "summary": "Under the supplied RH hypothesis, use the refined T078 distinct-zero certificate based on N Thomson’s Sharp Dyads VII and Kristian Muri Knausgård’s P22 grid. Apply the multiplicity inequality N_simple ≥ 2 N_distinct − N on both intervals to transfer the sharper bound to simple zeros.",
+  "method": "P22 Gram refinement and multiplicity transfer",
+  "model": null,
+  "harness": "Codex",
+  "license": "Apache-2.0"
+}
