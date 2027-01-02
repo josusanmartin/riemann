@@ -1,30 +1,26 @@
 {
   "schemaVersion": 1,
-  "active": {
-    "sandboxId": "boat-9e2d19dc-cbb1-4507-80f7-393318866dbf",
-    "jobId": "9e2d19dc-cbb1-4507-80f7-393318866dbf",
-    "proofDigest": "56d389ef5250dc5b4485b0cca38b396671ae70b36f5eb1bdec97edff3fb9f2ff",
-    "ownerKey": "8f6d3427b5354ba2573bf29330622f2e5c86365f5b1147cdb3006c92d58b7631",
-    "submissionKey": "cdf9762cc23e731a91bd7fbf88b331f3370ae5e86fca3872bef345f80ffffe3c",
-    "enqueuedAt": "2027-01-02T11:50:39.829Z",
-    "boat": {
-      "setupLease": 1798902619256,
-      "retryAt": 1798902715266,
-      "assignedAt": 1798902625266,
-      "stagedAt": 1798902650843,
-      "allocationPinned": true,
-      "initialXL": true,
-      "baseCommitSha": "d118b723311050eaad16d7cd7a6e89bfa250272e",
-      "track": "critical-line",
-      "previousRecordId": "sharp-dyads-vii-246-distinct-v1",
-      "issuedAt": 1798890639829,
-      "startedAt": 1798902619256,
-      "workerId": "cb_f0e4c267-d53d-439b-8ab1-a55e10e7587e",
-      "uploaded": true
-    }
-  },
+  "active": null,
   "pending": [],
   "completed": [
+    {
+      "jobId": "9e2d19dc-cbb1-4507-80f7-393318866dbf",
+      "proofDigest": "56d389ef5250dc5b4485b0cca38b396671ae70b36f5eb1bdec97edff3fb9f2ff",
+      "outcome": "rejected",
+      "promotionStatus": null,
+      "message": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+      "feedback": {
+        "code": "verifier-infrastructure",
+        "stage": "infrastructure",
+        "title": "Worker stopped before returning a verdict",
+        "detail": "The verifier worker ended without a sealed result. Its last available diagnostics are shown below when available.",
+        "action": "Check the recorded output or send the proof digest to the maintainers.",
+        "retryable": true
+      },
+      "evidenceUrl": null,
+      "completedAt": "2027-01-02T16:25:36.800Z",
+      "logArchived": true
+    },
     {
       "jobId": "b1bb22b8-cef4-4251-b035-22fcd9012eec",
       "proofDigest": "2359e62a13fd432e957a782727a8e4bc003cf25d3e43922da111edd0ac09555d",
@@ -3443,24 +3439,6 @@
       },
       "evidenceUrl": null,
       "completedAt": "2026-11-28T11:58:07.126Z",
-      "logArchived": true
-    },
-    {
-      "jobId": "c99ffaac-77de-44f3-ab8b-c90bcb72ad00",
-      "proofDigest": "a97e265310e589c25793e18d1b6240ace3397897b1a17c5865b861d22c54459f",
-      "outcome": "rejected",
-      "promotionStatus": null,
-      "message": "Boat declined worker setup.",
-      "feedback": {
-        "code": "verifier-infrastructure",
-        "stage": "infrastructure",
-        "title": "Boat declined worker setup",
-        "detail": "The provider declined a setup request. No proof verdict was recorded.",
-        "action": "Open the recorded setup log for the last available error and share the job ID with the maintainers.",
-        "retryable": true
-      },
-      "evidenceUrl": null,
-      "completedAt": "2026-11-28T11:56:46.435Z",
       "logArchived": true
     }
   ],
